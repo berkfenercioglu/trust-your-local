@@ -28,6 +28,9 @@ try {
       ...process.env,
       CAPACITOR_BUILD: "1",
       NEXT_PUBLIC_IS_NATIVE_BUILD: "1",
+      NEXT_PUBLIC_API_BASE_URL:
+        process.env.NEXT_PUBLIC_API_BASE_URL ||
+        "https://trust-your-local.vercel.app",
     },
   });
   console.log("Mobile static export ready in out/!");

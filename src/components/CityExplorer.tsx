@@ -243,11 +243,13 @@ export default function CityExplorer() {
       }
     };
 
-    sync("/api/admin", (d) => {
-      if (d && typeof (d as { isAdmin?: unknown }).isAdmin === "boolean") {
-        setIsAdmin((d as { isAdmin: boolean }).isAdmin);
-      }
-    });
+    if (process.env.NEXT_PUBLIC_IS_NATIVE_BUILD !== "1") {
+      sync("/api/admin", (d) => {
+        if (d && typeof (d as { isAdmin?: unknown }).isAdmin === "boolean") {
+          setIsAdmin((d as { isAdmin: boolean }).isAdmin);
+        }
+      });
+    }
     sync("/api/cities", (d) => {
       if (Array.isArray(d) && d.length > 0) setCitiesState(d);
     });
@@ -979,33 +981,35 @@ export default function CityExplorer() {
               <span>{language.toUpperCase()}</span>
             </button>
 
-            <button
-              type="button"
-              onClick={() => setIsAdminModalOpen(true)}
-              title={
-                isAdmin
-                  ? language === "tr"
-                    ? "Admin Modu Aktif (Çıkış için tıklayın)"
-                    : "Admin Mode Active"
-                  : language === "tr"
-                    ? "Admin Girişi"
-                    : "Admin Login"
-              }
-              className={`inline-flex items-center gap-1 rounded-xl px-2.5 py-2 text-xs font-bold transition cursor-pointer ${
-                isAdmin
-                  ? "bg-[#14212E] text-emerald-300 shadow-xs hover:bg-[#1f3347]"
-                  : "border border-slate-200/80 bg-white text-slate-400 hover:border-slate-300 hover:text-[#14212E]"
-              }`}
-            >
-              {isAdmin ? (
-                <>
-                  <ShieldCheck className="w-3.5 h-3.5" />
-                  <span className="hidden md:inline">Admin</span>
-                </>
-              ) : (
-                <Lock className="w-3.5 h-3.5" />
-              )}
-            </button>
+            {process.env.NEXT_PUBLIC_IS_NATIVE_BUILD !== "1" && (
+              <button
+                type="button"
+                onClick={() => setIsAdminModalOpen(true)}
+                title={
+                  isAdmin
+                    ? language === "tr"
+                      ? "Admin Modu Aktif (Çıkış için tıklayın)"
+                      : "Admin Mode Active"
+                    : language === "tr"
+                      ? "Admin Girişi"
+                      : "Admin Login"
+                }
+                className={`inline-flex items-center gap-1 rounded-xl px-2.5 py-2 text-xs font-bold transition cursor-pointer ${
+                  isAdmin
+                    ? "bg-[#14212E] text-emerald-300 shadow-xs hover:bg-[#1f3347]"
+                    : "border border-slate-200/80 bg-white text-slate-400 hover:border-slate-300 hover:text-[#14212E]"
+                }`}
+              >
+                {isAdmin ? (
+                  <>
+                    <ShieldCheck className="w-3.5 h-3.5" />
+                    <span className="hidden md:inline">Admin</span>
+                  </>
+                ) : (
+                  <Lock className="w-3.5 h-3.5" />
+                )}
+              </button>
+            )}
           </div>
         </div>
       </header>
