@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import L from "leaflet";
-import { Crosshair, Globe2, LocateFixed, Route as RouteIcon } from "lucide-react";
+import { Crosshair, Globe2, Layers, LocateFixed, Route as RouteIcon } from "lucide-react";
 import { CATEGORY_MAP } from "@/data/cities";
 import { City, Language, Place } from "@/types/guide";
 import { getCategorySvgPath } from "./CategoryIcon";
@@ -57,9 +57,11 @@ export default function InteractiveMap({
   const routeLayerRef = useRef<L.LayerGroup | null>(null);
   const pickerLayerRef = useRef<L.LayerGroup | null>(null);
   const userLayerRef = useRef<L.LayerGroup | null>(null);
+  const tileLayerRef = useRef<L.TileLayer | null>(null);
   const lastCityIdRef = useRef<string | null>(null);
 
   const [isTurkeyOverview, setIsTurkeyOverview] = useState(false);
+  const [mapStyle, setMapStyle] = useState<"street" | "satellite">("street");
 
   // Initialize Leaflet map once
   useEffect(() => {
@@ -72,15 +74,15 @@ export default function InteractiveMap({
       preferCanvas: false,
     });
 
-    L.tileLayer(
-      "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",
+    const tileLayer = L.tileLayer(
+      "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
       {
         attribution:
-          '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
-        subdomains: "abcd",
+          '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
         maxZoom: 19,
       }
     ).addTo(map);
+    tileLayerRef.current = tileLayer;
 
     L.control.zoom({ position: "bottomright" }).addTo(map);
 
@@ -104,9 +106,38 @@ export default function InteractiveMap({
       routeLayerRef.current = null;
       pickerLayerRef.current = null;
       userLayerRef.current = null;
+      tileLayerRef.current = null;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // Switch cleanly between OpenStreetMap Street & Esri Satellite (both 100% API-key-free)
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map) return;
+
+    if (tileLayerRef.current) {
+      map.removeLayer(tileLayerRef.current);
+    }
+
+    const nextLayer =
+      mapStyle === "satellite"
+        ? L.tileLayer(
+            "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+            {
+              attribution: "&copy; Esri & OpenStreetMap",
+              maxZoom: 18,
+            }
+          )
+        : L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+            attribution:
+              '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+            maxZoom: 19,
+          });
+
+    nextLayer.addTo(map);
+    tileLayerRef.current = nextLayer;
+  }, [mapStyle]);
 
   // Fly to new city when city changes (and exit Turkey overview)
   useEffect(() => {
@@ -432,6 +463,25 @@ export default function InteractiveMap({
             </span>
           </button>
         )}
+
+        <button
+          type="button"
+          onClick={() =>
+            setMapStyle((s) => (s === "street" ? "satellite" : "street"))
+          }
+          className="flex items-center gap-2 rounded-xl bg-white/95 backdrop-blur-md px-3.5 py-2 text-xs font-semibold text-[#14212E] shadow-lg shadow-slate-900/10 ring-1 ring-slate-900/5 transition hover:bg-white hover:text-[#D95D39] cursor-pointer"
+        >
+          <Layers className="w-3.5 h-3.5" />
+          <span>
+            {mapStyle === "street"
+              ? language === "tr"
+                ? "Uydu Görünümü"
+                : "Satellite View"
+              : language === "tr"
+                ? "Harita Görünümü"
+                : "Street Map"}
+          </span>
+        </button>
 
         <button
           type="button"

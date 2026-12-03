@@ -6,7 +6,7 @@ export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl =
     process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
-    "https://trustyourlocal.vercel.app";
+    "https://trust-your-local.vercel.app";
 
   const staticPages: MetadataRoute.Sitemap = [
     {
