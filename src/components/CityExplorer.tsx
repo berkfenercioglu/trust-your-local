@@ -33,6 +33,7 @@ import initialDishesData from "@/data/city-dishes.json";
 import initialFactsData from "@/data/city-facts.json";
 import initialHistoriesData from "@/data/city-histories.json";
 import initialTransitData from "@/data/city-transit.json";
+import { PrivacyPreferences } from "@/lib/consent";
 import { haversineDistanceKm } from "@/lib/geo";
 import { getApiUrl, hapticTap, requestUserLocation } from "@/lib/native";
 import {
@@ -55,6 +56,7 @@ import LocalFactsPanel from "./LocalFactsPanel";
 import PlaceCard from "./PlaceCard";
 import PlaceDetailSheet from "./PlaceDetailSheet";
 import PlaceEditorForm from "./PlaceEditorForm";
+import PrivacyConsent from "./PrivacyConsent";
 import RouteDrawer from "./RouteDrawer";
 
 const InteractiveMap = dynamic(() => import("./InteractiveMap"), {
@@ -102,6 +104,11 @@ export default function CityExplorer() {
   // Admin auth session state (server-verified via HttpOnly cookie)
   const [isAdmin, setIsAdmin] = useState<boolean>(false);
   const [isAdminModalOpen, setIsAdminModalOpen] = useState<boolean>(false);
+
+  // KVKK / GDPR privacy consent state
+  const [allowFunctionalStorage, setAllowFunctionalStorage] =
+    useState<boolean>(false);
+  const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState<boolean>(false);
 
   // Native / Web GPS live user location & nearest-first sorting
   const [userLocation, setUserLocation] = useState<{
@@ -248,8 +255,21 @@ export default function CityExplorer() {
     });
   }, []);
 
-  // Load saved state from localStorage on mount
+  const handlePrivacyPrefsChange = useCallback(
+    (prefs: PrivacyPreferences) => {
+      setAllowFunctionalStorage(prefs.functionalStorage);
+    },
+    []
+  );
+
+  const handlePrivacyDataErased = useCallback(() => {
+    setFavorites([]);
+    setRoutesByCity(DEFAULT_ROUTES);
+  }, []);
+
+  // Load saved state from localStorage only when functional storage is consented
   useEffect(() => {
+    if (!allowFunctionalStorage) return;
     try {
       const savedFavs =
         localStorage.getItem("trustyourlocal_favorites_v1") ??
@@ -272,9 +292,10 @@ export default function CityExplorer() {
     } catch {
       // Ignore storage read errors
     }
-  }, []);
+  }, [allowFunctionalStorage]);
 
   useEffect(() => {
+    if (!allowFunctionalStorage) return;
     try {
       localStorage.setItem(
         "trustyourlocal_favorites_v1",
@@ -283,9 +304,10 @@ export default function CityExplorer() {
     } catch {
       // Ignore storage write errors
     }
-  }, [favorites]);
+  }, [favorites, allowFunctionalStorage]);
 
   useEffect(() => {
+    if (!allowFunctionalStorage) return;
     try {
       localStorage.setItem(
         "trustyourlocal_routes_v1",
@@ -294,7 +316,7 @@ export default function CityExplorer() {
     } catch {
       // Ignore storage write errors
     }
-  }, [routesByCity]);
+  }, [routesByCity, allowFunctionalStorage]);
 
   const activeCity = useMemo(
     () => citiesState.find((c) => c.id === activeCityId) ?? citiesState[0],
@@ -1392,15 +1414,24 @@ export default function CityExplorer() {
             </div>
               </>
             )}
-            {/* Subtle Legal / Brand Footer */}
-            <footer className="border-t border-slate-200/70 px-4 py-4 pb-20 lg:pb-5 text-center text-[11px] text-slate-400 flex items-center justify-between">
+            {/* Subtle Legal / Brand Footer (KVKK & GDPR links) */}
+            <footer className="border-t border-slate-200/70 px-4 py-4 pb-20 lg:pb-5 text-[11px] text-slate-400 flex flex-wrap items-center justify-between gap-2">
               <span>© {new Date().getFullYear()} Trust Your Local</span>
-              <a
-                href="/privacy"
-                className="font-semibold text-slate-500 hover:text-[#D95D39] transition"
-              >
-                {language === "tr" ? "Gizlilik Politikası" : "Privacy Policy"}
-              </a>
+              <div className="flex items-center gap-3">
+                <button
+                  type="button"
+                  onClick={() => setIsPrivacyModalOpen(true)}
+                  className="font-semibold text-slate-500 hover:text-[#D95D39] transition cursor-pointer"
+                >
+                  {language === "tr" ? "Gizlilik Ayarları" : "Privacy Settings"}
+                </button>
+                <a
+                  href="/privacy"
+                  className="font-semibold text-slate-500 hover:text-[#D95D39] transition"
+                >
+                  {language === "tr" ? "KVKK / GDPR" : "Privacy Notice"}
+                </a>
+              </div>
             </footer>
           </div>
         </section>
@@ -1519,6 +1550,16 @@ export default function CityExplorer() {
         onLoginSuccess={() => setIsAdmin(true)}
         onLogout={handleAdminLogout}
         onClose={() => setIsAdminModalOpen(false)}
+      />
+
+      {/* KVKK & GDPR Consent Banner & Privacy Rights Modal */}
+      <PrivacyConsent
+        language={language}
+        isModalOpen={isPrivacyModalOpen}
+        onOpenModal={() => setIsPrivacyModalOpen(true)}
+        onCloseModal={() => setIsPrivacyModalOpen(false)}
+        onPreferencesChange={handlePrivacyPrefsChange}
+        onDataErased={handlePrivacyDataErased}
       />
     </div>
   );
