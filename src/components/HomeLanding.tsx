@@ -130,9 +130,9 @@ export default function HomeLanding({
   };
 
   return (
-    <div className="min-h-[100dvh] bg-[#FAF8F5] text-[#14212E] flex flex-col">
+    <div className="h-[100dvh] w-full overflow-hidden bg-[#FAF8F5] text-[#14212E] flex flex-col">
       {/* Top Navbar */}
-      <header className="sticky top-0 z-[400] border-b border-slate-200/80 bg-white safe-top">
+      <header className="z-[400] shrink-0 border-b border-slate-200/80 bg-white safe-top">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
           <div className="flex items-center gap-2.5">
             <img
@@ -176,12 +176,13 @@ export default function HomeLanding({
         </div>
       </header>
 
-      <main className="flex-1">
+      <div
+        className="flex-1 min-h-0 overflow-y-auto overflow-x-hidden overscroll-y-contain custom-scroll"
+        style={{ WebkitOverflowScrolling: "touch", touchAction: "pan-y" }}
+      >
+      <main>
         {/* Hero Section */}
         <section className="relative overflow-hidden border-b border-slate-200/70 bg-gradient-to-b from-white via-[#FAF8F5] to-[#F4EFE8]">
-          {/* Subtle decorative blobs */}
-          <div className="pointer-events-none absolute -top-24 -right-24 h-80 w-80 rounded-full bg-[#F56A00]/8 blur-3xl" />
-          <div className="pointer-events-none absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-[#0F2233]/6 blur-3xl" />
 
           <div className="relative mx-auto max-w-6xl px-4 sm:px-6 py-10 sm:py-14 lg:py-16">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
@@ -695,7 +696,7 @@ export default function HomeLanding({
       </main>
 
       {/* Footer with KVKK & GDPR Links */}
-      <footer className="border-t border-slate-200/80 bg-white">
+      <footer className="border-t border-slate-200/80 bg-white pb-8 safe-bottom">
         <div className="mx-auto flex max-w-6xl flex-col sm:flex-row items-center justify-between gap-4 px-4 sm:px-6 py-6 text-xs text-slate-500">
           <div className="flex items-center gap-3">
             <img
@@ -733,6 +734,7 @@ export default function HomeLanding({
           </div>
         </div>
       </footer>
+      </div>
     </div>
   );
 }

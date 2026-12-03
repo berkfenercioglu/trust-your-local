@@ -9,8 +9,8 @@ export const metadata = {
 
 export default function PrivacyPage() {
   return (
-    <main className="min-h-screen bg-[#FAF8F5] text-[#14212E]">
-      <header className="border-b border-slate-200/80 bg-white sticky top-0 z-20">
+    <main className="h-[100dvh] w-full overflow-hidden bg-[#FAF8F5] text-[#14212E] flex flex-col">
+      <header className="shrink-0 border-b border-slate-200/80 bg-white z-20 safe-top">
         <div className="mx-auto flex max-w-4xl items-center justify-between px-5 py-4">
           <Link href="/" className="flex items-center gap-2">
             <img
@@ -30,7 +30,8 @@ export default function PrivacyPage() {
         </div>
       </header>
 
-      <article className="mx-auto max-w-4xl px-5 py-10 space-y-8">
+      <div className="flex-1 min-h-0 overflow-y-auto overflow-x-hidden custom-scroll">
+      <article className="mx-auto max-w-4xl px-5 py-10 pb-16 safe-bottom space-y-8">
         <div className="space-y-3">
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-800 ring-1 ring-emerald-200/80">
@@ -275,6 +276,7 @@ export default function PrivacyPage() {
           </div>
         </section>
       </article>
+      </div>
     </main>
   );
 }

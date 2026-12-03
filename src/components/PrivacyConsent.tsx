@@ -105,7 +105,7 @@ export default function PrivacyConsent({
       {/* First-visit KVKK & GDPR Consent Banner (equal-prominence options, zero dark patterns) */}
       {!hasDecision && !isModalOpen && (
         <div className="fixed inset-x-3 bottom-3 sm:inset-x-auto sm:right-5 sm:bottom-5 sm:max-w-md z-[960]">
-          <div className="rounded-3xl border border-slate-200/90 bg-white/98 backdrop-blur-md p-4 sm:p-5 shadow-2xl shadow-slate-950/20">
+          <div className="rounded-3xl border border-slate-200/90 bg-white p-4 sm:p-5 shadow-2xl shadow-slate-950/20">
             <div className="flex items-start gap-3">
               <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 ring-1 ring-emerald-200/80">
                 <ShieldCheck className="w-5 h-5" />
