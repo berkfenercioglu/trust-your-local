@@ -311,7 +311,8 @@
       "tr": "Balıkesir şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Balıkesir is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#C8522E"
+    "accentColor": "#C8522E",
+    "heroImage": "/images/cities/balikesir.jpg"
   },
   {
     "id": "bilecik",
@@ -342,7 +343,8 @@
       "tr": "Bilecik şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Bilecik is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#C8522E"
+    "accentColor": "#C8522E",
+    "heroImage": "/images/cities/bilecik.jpg"
   },
   {
     "id": "bingol",
@@ -497,7 +499,8 @@
       "tr": "Bursa şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Bursa is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#C8522E"
+    "accentColor": "#C8522E",
+    "heroImage": "/images/cities/bursa.jpg"
   },
   {
     "id": "canakkale",
@@ -528,7 +531,8 @@
       "tr": "Çanakkale şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Çanakkale is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#C8522E"
+    "accentColor": "#C8522E",
+    "heroImage": "/images/cities/canakkale.jpg"
   },
   {
     "id": "cankiri",
@@ -684,7 +688,8 @@
       "tr": "Edirne şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Edirne is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#C8522E"
+    "accentColor": "#C8522E",
+    "heroImage": "/images/cities/edirne.jpg"
   },
   {
     "id": "elazig",
@@ -1214,7 +1219,8 @@
       "tr": "Kırklareli şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Kırklareli is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#C8522E"
+    "accentColor": "#C8522E",
+    "heroImage": "/images/cities/kirklareli.jpg"
   },
   {
     "id": "kirsehir",
@@ -1683,7 +1689,8 @@
       "tr": "Sakarya şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Sakarya is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#C8522E"
+    "accentColor": "#C8522E",
+    "heroImage": "/images/cities/sakarya.jpg"
   },
   {
     "id": "samsun",
@@ -2398,7 +2405,8 @@
       "tr": "Yalova şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Yalova is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#C8522E"
+    "accentColor": "#C8522E",
+    "heroImage": "/images/cities/yalova.jpg"
   },
   {
     "id": "karabuk",
