@@ -33,6 +33,7 @@ import initialDishesData from "@/data/city-dishes.json";
 import initialFactsData from "@/data/city-facts.json";
 import initialHistoriesData from "@/data/city-histories.json";
 import initialTransitData from "@/data/city-transit.json";
+import { syncMobileBannerAd } from "@/lib/admob";
 import { PrivacyPreferences } from "@/lib/consent";
 import { haversineDistanceKm } from "@/lib/geo";
 import { getApiUrl, hapticTap, requestUserLocation } from "@/lib/native";
@@ -110,6 +111,9 @@ export default function CityExplorer() {
   // KVKK / GDPR privacy consent state
   const [allowFunctionalStorage, setAllowFunctionalStorage] =
     useState<boolean>(false);
+  const [allowPersonalizedAds, setAllowPersonalizedAds] =
+    useState<boolean>(false);
+  const [hasPrivacyDecision, setHasPrivacyDecision] = useState<boolean>(false);
   const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState<boolean>(false);
 
   // Native / Web GPS live user location & nearest-first sorting
@@ -277,9 +281,17 @@ export default function CityExplorer() {
   const handlePrivacyPrefsChange = useCallback(
     (prefs: PrivacyPreferences) => {
       setAllowFunctionalStorage(prefs.functionalStorage);
+      setAllowPersonalizedAds(Boolean(prefs.personalizedAds));
+      setHasPrivacyDecision(true);
     },
     []
   );
+
+  // Initialize & sync native iOS/Android AdMob adaptive bottom banner after privacy preference loads
+  useEffect(() => {
+    if (!hasPrivacyDecision) return;
+    void syncMobileBannerAd({ allowPersonalizedAds });
+  }, [hasPrivacyDecision, allowPersonalizedAds]);
 
   const handlePrivacyDataErased = useCallback(() => {
     setFavorites([]);
@@ -1618,9 +1630,12 @@ export default function CityExplorer() {
           />
         </section>
 
-        {/* Mobile Floating List/Map Toggle Pill */}
+        {/* Mobile Floating List/Map Toggle Pill (lifted cleanly above AdMob banner) */}
         {!selectedPlace && (
-          <div className="fixed bottom-5 left-1/2 -translate-x-1/2 z-[600] lg:hidden">
+          <div
+            className="fixed left-1/2 -translate-x-1/2 z-[600] lg:hidden"
+            style={{ bottom: "calc(1.25rem + var(--admob-banner-height, 0px))" }}
+          >
             <button
               type="button"
               onClick={() =>

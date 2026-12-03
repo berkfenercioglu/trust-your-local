@@ -33,7 +33,11 @@ npm run cap:sync
 
 ### App Store Connect İçin Hazır Olan Zorunlu Alanlar
 - **Privacy Policy URL:** `https://trust-your-local.vercel.app/privacy`
-- **Privacy Manifest:** `ios/App/App/PrivacyInfo.xcprivacy` eklendi (`NSPrivacyTracking: false`).
+- **app-ads.txt:** `https://trust-your-local.vercel.app/app-ads.txt` (`pub-3776226872178577`)
+- **AdMob iOS App ID:** `ca-app-pub-3776226872178577~1212189367` (Banner: `ca-app-pub-3776226872178577/3407767002`)
+- **App Tracking Transparency (ATT) & SKAdNetwork:** `Info.plist` içine eklendi.
+- **Privacy Manifest:** `ios/App/App/PrivacyInfo.xcprivacy` reklam/cihaz kimliği beyanıyla güncellendi.
+- **App Privacy (App Store Connect):** Third-Party Advertising için `Device ID` ve `Advertising Data` (Not Linked to User, Tracking = Yes via ATT) işaretlenecek.
 - **Export Compliance:** `ITSAppUsesNonExemptEncryption: false` (`Info.plist` içinde tanımlı).
 - **Konum İzni Açıklaması:** `NSLocationWhenInUseUsageDescription` Türkçe olarak eklendi.
 - **App Review Notu:** Üyelik veya demo hesabı gerektirmez; Admin girişi mobil derlemelerde gizlidir.
@@ -54,7 +58,8 @@ npm run cap:sync
 
 ### Google Play Data Safety İçin Hazır Bilgiler
 - **Gizlilik Politikası URL:** `https://trust-your-local.vercel.app/privacy`
+- **Reklam Beyanı:** **Evet, uygulamam reklam içeriyor** (Google AdMob Banner — `ca-app-pub-3776226872178577~6309262513`, `AD_ID` izni eklendi).
+- **Data Safety:** `Device or other IDs` (Advertising / Marketing — Third-Party Google AdMob).
 - **Hesap / Kayıt:** Yok (üye olmadan kullanılır).
 - **Konum Verisi:** Yalnızca isteğe bağlı olarak cihaz içinde mesafe hesaplamak için kullanılır; sunucuya gönderilmez.
-- **Reklam / İzleme:** Yok.
 - **Hedef SDK:** Android SDK `37` (`minSdk: 26`, Google Play gereksinimlerini fazlasıyla karşılar).

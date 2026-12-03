@@ -39,6 +39,7 @@ export default function PrivacyConsent({
   const [hasDecision, setHasDecision] = useState<boolean>(true);
   const [functionalStorage, setFunctionalStorage] = useState<boolean>(true);
   const [externalMedia, setExternalMedia] = useState<boolean>(true);
+  const [personalizedAds, setPersonalizedAds] = useState<boolean>(false);
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
 
   useEffect(() => {
@@ -49,17 +50,24 @@ export default function PrivacyConsent({
       setHasDecision(true);
       setFunctionalStorage(saved.functionalStorage);
       setExternalMedia(saved.externalMedia);
+      setPersonalizedAds(saved.personalizedAds);
       onPreferencesChange(saved);
     }
   }, [onPreferencesChange]);
 
-  const applyChoice = (functional: boolean, external: boolean) => {
+  const applyChoice = (
+    functional: boolean,
+    external: boolean,
+    adsPersonalized: boolean
+  ) => {
     const saved = savePrivacyPreferences({
       functionalStorage: functional,
       externalMedia: external,
+      personalizedAds: adsPersonalized,
     });
     setFunctionalStorage(saved.functionalStorage);
     setExternalMedia(saved.externalMedia);
+    setPersonalizedAds(saved.personalizedAds);
     setHasDecision(true);
     onPreferencesChange(saved);
     if (!functional) {
@@ -104,7 +112,10 @@ export default function PrivacyConsent({
     <>
       {/* First-visit KVKK & GDPR Consent Banner (equal-prominence options, zero dark patterns) */}
       {!hasDecision && !isModalOpen && (
-        <div className="fixed inset-x-3 bottom-3 sm:inset-x-auto sm:right-5 sm:bottom-5 sm:max-w-md z-[960]">
+        <div
+          className="fixed inset-x-3 sm:inset-x-auto sm:right-5 sm:max-w-md z-[960]"
+          style={{ bottom: "calc(0.75rem + var(--admob-banner-height, 0px))" }}
+        >
           <div className="rounded-3xl border border-slate-200/90 bg-white p-4 sm:p-5 shadow-2xl shadow-slate-950/20">
             <div className="flex items-start gap-3">
               <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 ring-1 ring-emerald-200/80">
@@ -113,13 +124,13 @@ export default function PrivacyConsent({
               <div className="min-w-0">
                 <h2 className="text-sm font-bold text-[#14212E]">
                   {language === "tr"
-                    ? "Gizlilik & Çerez Tercihleri (KVKK / GDPR)"
-                    : "Privacy & Cookie Choices (GDPR / KVKK)"}
+                    ? "Gizlilik & Reklam Tercihleri (KVKK / GDPR)"
+                    : "Privacy & Ad Choices (GDPR / KVKK)"}
                 </h2>
                 <p className="mt-1 text-xs leading-relaxed text-slate-600">
                   {language === "tr"
-                    ? "Reklam veya takip çerezi kullanmıyoruz. Favori ve rota kaydı yalnızca cihazında saklanır; harita ve fotoğraflar için OpenStreetMap/Wikimedia bağlantısı kullanılır."
-                    : "We use zero ad or tracking cookies. Saved favorites and routes stay only on your device; map tiles and photos load from OpenStreetMap & Wikimedia."}
+                    ? "Favori ve rota kaydı yalnızca cihazında tutulur. Mobil uygulamada ücretsiz hizmet için Google AdMob banner reklamı gösterilir; kişiselleştirilmiş reklamı reddedebilirsin."
+                    : "Favorites and routes stay on your device only. The mobile app displays Google AdMob banner ads to stay free; you can opt out of personalized ads anytime."}
                 </p>
                 <a
                   href="/privacy"
@@ -138,7 +149,7 @@ export default function PrivacyConsent({
             <div className="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-2">
               <button
                 type="button"
-                onClick={() => applyChoice(false, true)}
+                onClick={() => applyChoice(false, true, false)}
                 className="rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs font-bold text-[#14212E] transition hover:bg-slate-50 cursor-pointer"
               >
                 {language === "tr" ? "Yalnızca Zorunlu" : "Necessary Only"}
@@ -155,7 +166,7 @@ export default function PrivacyConsent({
 
               <button
                 type="button"
-                onClick={() => applyChoice(true, true)}
+                onClick={() => applyChoice(true, true, true)}
                 className="rounded-xl bg-[#14212E] px-3 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-[#1f3347] cursor-pointer"
               >
                 {language === "tr" ? "Tümünü Kabul Et" : "Accept All"}
@@ -267,6 +278,28 @@ export default function PrivacyConsent({
                 />
               </label>
 
+              {/* Toggle 4: Personalized Mobile Ads (Google AdMob) */}
+              <label className="rounded-2xl border border-slate-200/80 bg-white p-3.5 flex items-start justify-between gap-3 cursor-pointer">
+                <div>
+                  <div className="text-xs font-bold text-[#14212E]">
+                    {language === "tr"
+                      ? "Kişiselleştirilmiş Mobil Reklamlar (Google AdMob)"
+                      : "Personalized Mobile Ads (Google AdMob)"}
+                  </div>
+                  <p className="mt-0.5 text-[11px] leading-relaxed text-slate-500">
+                    {language === "tr"
+                      ? "Kapalı tutarsan mobil uygulamada yalnızca kişiselleştirilmemiş (bağlamsal) reklamlar gösterilir. Web sitesinde reklam gösterilmez."
+                      : "When off, the mobile app serves non-personalized ads only. The web version displays no ads."}
+                  </p>
+                </div>
+                <input
+                  type="checkbox"
+                  checked={personalizedAds}
+                  onChange={(e) => setPersonalizedAds(e.target.checked)}
+                  className="mt-1 h-4 w-4 accent-[#D95D39] shrink-0"
+                />
+              </label>
+
               {/* KVKK m.11 & GDPR Art. 15-20 Self-Service Rights */}
               <div className="rounded-2xl border border-slate-200/80 bg-[#FAF8F5] p-3.5 space-y-2.5">
                 <div className="text-xs font-bold text-[#14212E]">
@@ -325,7 +358,7 @@ export default function PrivacyConsent({
                 <div className="flex items-center gap-2">
                   <button
                     type="button"
-                    onClick={() => applyChoice(false, true)}
+                    onClick={() => applyChoice(false, true, false)}
                     className="rounded-xl border border-slate-200 px-3 py-2 text-xs font-bold text-slate-600 hover:bg-slate-50 cursor-pointer"
                   >
                     {language === "tr" ? "Yalnızca Zorunlu" : "Necessary Only"}
@@ -333,7 +366,11 @@ export default function PrivacyConsent({
                   <button
                     type="button"
                     onClick={() =>
-                      applyChoice(functionalStorage, externalMedia)
+                      applyChoice(
+                        functionalStorage,
+                        externalMedia,
+                        personalizedAds
+                      )
                     }
                     className="rounded-xl bg-[#14212E] px-4 py-2 text-xs font-bold text-white shadow-sm hover:bg-[#1f3347] cursor-pointer"
                   >

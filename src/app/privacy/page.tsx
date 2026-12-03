@@ -86,8 +86,15 @@ export default function PrivacyPage() {
               <li>
                 <strong>Üyelik / Kimlik Verisi Yoktur:</strong> Trust Your Local
                 ziyaretçilerden ad, soyad, e-posta, telefon numarası veya ödeme
-                bilgisi toplamaz. Reklam, profilleme veya üçüncü taraf izleme
-                çerezi kullanılmaz.
+                bilgisi toplamaz. Web sitesinde reklam çerezi kullanılmaz.
+              </li>
+              <li>
+                <strong>Mobil Reklamcılık (Google AdMob — Yalnızca iOS &amp; Android Uygulama):</strong>{" "}
+                Ücretsiz hizmeti sürdürebilmek amacıyla mobil uygulamada Google
+                AdMob banner reklamları gösterilir. Uygulama içi{" "}
+                <em>Gizlilik Ayarları</em> ve iOS App Tracking Transparency (ATT)
+                izni üzerinden kişiselleştirilmiş reklamları reddettiğinizde
+                yalnızca kişiselleştirilmemiş (bağlamsal) reklamlar sunulur.
               </li>
               <li>
                 <strong>Cihaz İçi Favori ve Rota Tercihleri (Açık Rıza — KVKK m.5/1):</strong>{" "}
@@ -167,6 +174,7 @@ export default function PrivacyPage() {
             <ul className="mt-2 list-disc pl-5 space-y-1">
               <li><strong>Vercel Inc. (ABD/AB):</strong> Web sitesi barındırma ve CDN altyapısı.</li>
               <li><strong>Supabase Inc.:</strong> Kamuya açık şehir rehberi içeriklerinin (mekanlar, yemekler, tarihçe, ulaşım kartları ve görseller) veritabanı ve medya barındırması (ziyaretçiye ait kişisel veri tutulmaz).</li>
+              <li><strong>Google LLC (Google AdMob):</strong> Yalnızca iOS ve Android mobil uygulamalarda banner reklam gösterimi (reklam kimliği / cihaz sinyalleri yalnızca açık rıza ve ATT izni ile kişiselleştirilmiş reklam için işlenir; aksi halde kişiselleştirilmemiş reklam gösterilir).</li>
               <li><strong>OpenStreetMap Vakfı &amp; Esri:</strong> İnteraktif harita ve uydu görüntüleri.</li>
               <li><strong>Wikimedia Foundation:</strong> Açık lisanslı gerçek mekan ve yemek fotoğrafları.</li>
               <li><strong>T.C. Merkez Bankası (TCMB):</strong> Günlük resmi döviz kurları (sunucu üzerinden çekilir, kullanıcı verisi iletilmez).</li>
@@ -222,9 +230,15 @@ export default function PrivacyPage() {
             </h3>
             <ul className="mt-2 list-disc pl-5 space-y-1.5">
               <li>
-                <strong>Privacy by Design:</strong> No account creation, no
-                marketing trackers, no behavioral advertising cookies, and no
-                sale of personal data.
+                <strong>Privacy by Design:</strong> No account creation, no sale
+                of personal data, and no advertising cookies on the website.
+              </li>
+              <li>
+                <strong>Mobile Advertising (Google AdMob — iOS &amp; Android App Only):</strong>{" "}
+                To keep the mobile app free, Google AdMob displays banner ads.
+                Personalized advertising is strictly opt-in (via our Privacy
+                Center and iOS App Tracking Transparency); otherwise,
+                non-personalized ads (<code>npa=1</code>) are served.
               </li>
               <li>
                 <strong>Consent (Art. 6(1)(a)):</strong> Optional on-device

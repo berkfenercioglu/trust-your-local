@@ -4,4 +4,5 @@
     <string name="title_activity_main">Trust Your Local</string>
     <string name="package_name">com.trustyourlocal.app</string>
     <string name="custom_url_scheme">com.trustyourlocal.app</string>
+    <string name="admob_app_id">ca-app-pub-3776226872178577~6309262513</string>
 </resources>

@@ -2,12 +2,13 @@ export interface PrivacyPreferences {
   necessary: true;
   functionalStorage: boolean; // Local favorites & custom routes in localStorage
   externalMedia: boolean; // Third-party map tiles & Wikimedia photos disclosure
+  personalizedAds: boolean; // Personalized vs non-personalized mobile AdMob ads (npa)
   decidedAt: string;
   version: string;
 }
 
 export const CONSENT_STORAGE_KEY = "trustyourlocal_consent_v1";
-export const CONSENT_VERSION = "2026-12";
+export const CONSENT_VERSION = "2026-12-ads";
 
 export const USER_DATA_KEYS = [
   "trustyourlocal_favorites_v1",
@@ -25,7 +26,13 @@ export function readPrivacyPreferences(): PrivacyPreferences | null {
     if (!raw) return null;
     const parsed = JSON.parse(raw) as PrivacyPreferences;
     if (parsed && typeof parsed.functionalStorage === "boolean") {
-      return parsed;
+      return {
+        ...parsed,
+        personalizedAds:
+          typeof parsed.personalizedAds === "boolean"
+            ? parsed.personalizedAds
+            : false,
+      };
     }
     return null;
   } catch {
@@ -40,6 +47,7 @@ export function savePrivacyPreferences(
     necessary: true,
     functionalStorage: prefs.functionalStorage,
     externalMedia: prefs.externalMedia,
+    personalizedAds: prefs.personalizedAds,
     decidedAt: new Date().toISOString(),
     version: CONSENT_VERSION,
   };
