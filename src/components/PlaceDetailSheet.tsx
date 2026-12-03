@@ -47,7 +47,7 @@ export default function PlaceDetailSheet({
 
   if (!place) return null;
 
-  const categoryMeta = CATEGORY_MAP[place.category];
+  const categoryMeta = CATEGORY_MAP[place.category] ?? CATEGORY_MAP.historical;
   const showImage = Boolean(place.imageUrl) && !imgError;
 
   return (
@@ -55,7 +55,7 @@ export default function PlaceDetailSheet({
       {/* Mobile backdrop */}
       <div
         onClick={onClose}
-        className="fixed inset-0 bg-slate-950/35 backdrop-blur-[2px] lg:hidden -z-10"
+        className="fixed inset-0 bg-slate-950/40 lg:hidden -z-10"
       />
 
       <div className="relative max-h-[84vh] lg:max-h-[calc(100vh-110px)] overflow-y-auto custom-scroll rounded-t-3xl lg:rounded-3xl bg-white shadow-2xl shadow-slate-950/25 ring-1 ring-slate-900/10">

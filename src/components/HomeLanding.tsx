@@ -132,7 +132,7 @@ export default function HomeLanding({
   return (
     <div className="min-h-[100dvh] bg-[#FAF8F5] text-[#14212E] flex flex-col">
       {/* Top Navbar */}
-      <header className="sticky top-0 z-[400] border-b border-slate-200/80 bg-white/90 backdrop-blur-md safe-top">
+      <header className="sticky top-0 z-[400] border-b border-slate-200/80 bg-white safe-top">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
           <div className="flex items-center gap-2.5">
             <img

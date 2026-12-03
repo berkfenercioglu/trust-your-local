@@ -46,7 +46,7 @@ export default function PlaceCard({
   onEdit,
   onDelete,
 }: PlaceCardProps) {
-  const categoryMeta = CATEGORY_MAP[place.category];
+  const categoryMeta = CATEGORY_MAP[place.category] ?? CATEGORY_MAP.historical;
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [imgError, setImgError] = useState(false);
   const showImage = Boolean(place.imageUrl) && !imgError;
@@ -65,7 +65,7 @@ export default function PlaceCard({
       className={`group relative overflow-hidden rounded-2xl border transition-all duration-200 cursor-pointer ${
         isSelected
           ? "border-[#D95D39] bg-white shadow-md shadow-[#D95D39]/10 ring-2 ring-[#D95D39]/20"
-          : "border-slate-200/80 bg-white/95 hover:border-slate-300 hover:bg-white hover:shadow-md hover:shadow-slate-900/5"
+          : "border-slate-200/80 bg-white hover:border-slate-300 hover:shadow-md hover:shadow-slate-900/5"
       }`}
     >
       {/* Real Place Photo Header */}
@@ -73,7 +73,7 @@ export default function PlaceCard({
         <div className="relative h-36 w-full overflow-hidden bg-slate-100">
           <img
             src={place.imageUrl}
-            alt={place.name[language]}
+            alt={place.name?.[language] ?? place.name?.tr ?? ""}
             loading="lazy"
             referrerPolicy="no-referrer"
             onError={() => setImgError(true)}
@@ -84,9 +84,8 @@ export default function PlaceCard({
           {/* Floating Category + MustSee Badges over Photo */}
           <div className="absolute left-3 top-3 flex flex-wrap items-center gap-1.5">
             <span
-              className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-semibold shadow-sm backdrop-blur-xs"
+              className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold shadow-sm"
               style={{
-                backgroundColor: "rgba(255,255,255,0.94)",
                 color: categoryMeta.textColor,
               }}
             >

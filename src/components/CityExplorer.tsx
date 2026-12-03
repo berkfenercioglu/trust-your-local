@@ -903,7 +903,7 @@ export default function CityExplorer() {
   return (
     <div className="flex h-[100dvh] w-full flex-col overflow-hidden bg-[#FAF8F5]">
       {/* Top Navigation Header */}
-      <header className="z-[500] shrink-0 border-b border-slate-200/80 bg-white/95 backdrop-blur-md safe-top">
+      <header className="z-[500] shrink-0 border-b border-slate-200/80 bg-white safe-top">
         <div className="flex h-16 items-center justify-between gap-3 px-4 lg:px-6">
           {/* Brand Logo (click to return to Homepage) */}
           <button
@@ -1080,14 +1080,14 @@ export default function CityExplorer() {
               )}
 
               <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5 text-white">
-                <div className="flex items-center gap-2">
-                  <span className="rounded-md bg-[#D95D39] px-1.5 py-0.5 text-[10px] font-extrabold text-white">
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span className="rounded-md bg-[#D95D39] px-1.5 py-0.5 text-[10px] font-extrabold text-white shadow-xs">
                     {activeCity.plateCode}
                   </span>
-                  <span className="rounded-full bg-white/20 backdrop-blur-md px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">
+                  <span className="rounded-full bg-[#0F2233]/75 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">
                     {activeCity.region[language]}
                   </span>
-                  <span className="text-[11px] font-medium text-white/80">
+                  <span className="rounded-full bg-[#0F2233]/70 px-2.5 py-0.5 text-[10px] font-semibold text-white/95">
                     {cityPlaces.length}{" "}
                     {language === "tr" ? "mekan" : "spots"} •{" "}
                     {activeCityHistory.eras.length}{" "}
@@ -1253,7 +1253,7 @@ export default function CityExplorer() {
             ) : (
               <>
                 {/* Sticky Search + Filter Controls */}
-                <div className="sticky top-0 z-20 border-b border-slate-200/80 bg-[#FAF8F5]/95 backdrop-blur-md px-4 pt-3.5 pb-3 space-y-2.5">
+                <div className="sticky top-0 z-20 border-b border-slate-200/80 bg-[#FAF8F5] px-4 pt-3.5 pb-3 space-y-2.5">
               {/* Search Box */}
               <div className="relative">
                 <Search className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
@@ -1317,75 +1317,73 @@ export default function CityExplorer() {
               </div>
 
               {/* Secondary Quick Filters */}
-              <div className="flex items-center justify-between gap-2 pt-0.5">
-                <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
-                  <button
-                    type="button"
-                    onClick={handleLocateMe}
-                    disabled={isLocating}
-                    className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
-                      sortByNearest && userLocation
-                        ? "bg-blue-100 text-blue-900 ring-1 ring-blue-300"
-                        : "bg-white/80 text-slate-600 ring-1 ring-slate-200/70 hover:bg-white"
+              <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
+                <button
+                  type="button"
+                  onClick={handleLocateMe}
+                  disabled={isLocating}
+                  className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
+                    sortByNearest && userLocation
+                      ? "bg-blue-100 text-blue-900 ring-1 ring-blue-300"
+                      : "bg-white text-slate-600 ring-1 ring-slate-200/80 hover:bg-slate-50"
+                  }`}
+                >
+                  <LocateFixed
+                    className={`w-3 h-3 text-blue-600 ${
+                      isLocating ? "animate-spin" : ""
                     }`}
-                  >
-                    <LocateFixed
-                      className={`w-3 h-3 text-blue-600 ${
-                        isLocating ? "animate-spin" : ""
-                      }`}
-                    />
-                    {language === "tr" ? "Yakınımdaki" : "Nearby"}
-                  </button>
+                  />
+                  {language === "tr" ? "Yakınımdaki" : "Nearby"}
+                </button>
 
-                  <button
-                    type="button"
-                    onClick={() =>
-                      setQuickFilter((f) => (f === "mustSee" ? "all" : "mustSee"))
-                    }
-                    className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
-                      quickFilter === "mustSee"
-                        ? "bg-amber-100 text-amber-900 ring-1 ring-amber-300"
-                        : "bg-white/80 text-slate-600 ring-1 ring-slate-200/70 hover:bg-white"
-                    }`}
-                  >
-                    <Sparkles className="w-3 h-3 text-amber-500" />
-                    {language === "tr" ? "Öne Çıkanlar" : "Must See"}
-                  </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setQuickFilter((f) => (f === "mustSee" ? "all" : "mustSee"))
+                  }
+                  className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
+                    quickFilter === "mustSee"
+                      ? "bg-amber-100 text-amber-900 ring-1 ring-amber-300"
+                      : "bg-white text-slate-600 ring-1 ring-slate-200/80 hover:bg-slate-50"
+                  }`}
+                >
+                  <Sparkles className="w-3 h-3 text-amber-500" />
+                  {language === "tr" ? "Öne Çıkanlar" : "Must See"}
+                </button>
 
-                  <button
-                    type="button"
-                    onClick={() =>
-                      setQuickFilter((f) => (f === "free" ? "all" : "free"))
-                    }
-                    className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
-                      quickFilter === "free"
-                        ? "bg-emerald-100 text-emerald-900 ring-1 ring-emerald-300"
-                        : "bg-white/80 text-slate-600 ring-1 ring-slate-200/70 hover:bg-white"
-                    }`}
-                  >
-                    {language === "tr" ? "Ücretsiz Giriş" : "Free Entry"}
-                  </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setQuickFilter((f) => (f === "free" ? "all" : "free"))
+                  }
+                  className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
+                    quickFilter === "free"
+                      ? "bg-emerald-100 text-emerald-900 ring-1 ring-emerald-300"
+                      : "bg-white text-slate-600 ring-1 ring-slate-200/80 hover:bg-slate-50"
+                  }`}
+                >
+                  {language === "tr" ? "Ücretsiz Giriş" : "Free Entry"}
+                </button>
 
-                  <button
-                    type="button"
-                    onClick={() =>
-                      setQuickFilter((f) =>
-                        f === "favorites" ? "all" : "favorites"
-                      )
-                    }
-                    className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
-                      quickFilter === "favorites"
-                        ? "bg-rose-100 text-rose-900 ring-1 ring-rose-300"
-                        : "bg-white/80 text-slate-600 ring-1 ring-slate-200/70 hover:bg-white"
-                    }`}
-                  >
-                    <Heart className="w-3 h-3 text-rose-500" />
-                    {language === "tr" ? "Favoriler" : "Saved"} (
-                    {cityFavoritesCount})
-                  </button>
-                </div>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setQuickFilter((f) =>
+                      f === "favorites" ? "all" : "favorites"
+                    )
+                  }
+                  className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
+                    quickFilter === "favorites"
+                      ? "bg-rose-100 text-rose-900 ring-1 ring-rose-300"
+                      : "bg-white text-slate-600 ring-1 ring-slate-200/80 hover:bg-slate-50"
+                  }`}
+                >
+                  <Heart className="w-3 h-3 text-rose-500" />
+                  {language === "tr" ? "Favoriler" : "Saved"} (
+                  {cityFavoritesCount})
+                </button>
 
-                <span className="shrink-0 text-[11px] font-semibold text-slate-400">
+                <span className="ml-auto shrink-0 text-[11px] font-semibold text-slate-400">
                   {filteredPlaces.length}{" "}
                   {language === "tr" ? "sonuç" : "results"}
                 </span>
@@ -1583,11 +1581,12 @@ export default function CityExplorer() {
         >
           <InteractiveMap
             city={activeCity}
-            allCities={CITIES}
+            allCities={citiesState}
             places={filteredPlaces}
             selectedPlaceId={selectedPlaceId}
             routeStopIds={currentCityRouteIds}
             language={language}
+            isVisible={mobileView === "map"}
             isPickingLocation={isPickingLocation}
             pickedCoords={pickedCoords}
             userLocation={userLocation}

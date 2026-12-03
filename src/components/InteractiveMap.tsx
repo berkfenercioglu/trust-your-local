@@ -14,6 +14,7 @@ interface InteractiveMapProps {
   selectedPlaceId: string | null;
   routeStopIds: string[];
   language: Language;
+  isVisible?: boolean;
   isPickingLocation?: boolean;
   pickedCoords?: [number, number] | null;
   userLocation?: { lat: number; lng: number } | null;
@@ -22,6 +23,51 @@ interface InteractiveMapProps {
   onSelectCity: (cityId: string) => void;
   onPickLocation?: (lat: number, lng: number) => void;
   onRequestLocation?: () => void;
+}
+
+function safeFlyTo(
+  map: L.Map,
+  center: [number, number],
+  zoom: number,
+  options?: L.ZoomPanOptions
+) {
+  try {
+    map.invalidateSize({ animate: false });
+    const size = map.getSize();
+    if (!size || size.x < 20 || size.y < 20) {
+      map.setView(center, zoom, { animate: false });
+      return;
+    }
+    map.flyTo(center, zoom, options);
+  } catch {
+    try {
+      map.setView(center, zoom, { animate: false });
+    } catch {
+      // Ignore if map was unmounted
+    }
+  }
+}
+
+function safeFitBounds(
+  map: L.Map,
+  bounds: L.LatLngBounds,
+  options?: L.FitBoundsOptions
+) {
+  try {
+    map.invalidateSize({ animate: false });
+    const size = map.getSize();
+    if (!size || size.x < 20 || size.y < 20) {
+      map.setView(bounds.getCenter(), 12, { animate: false });
+      return;
+    }
+    map.fitBounds(bounds, options);
+  } catch {
+    try {
+      map.setView(bounds.getCenter(), 12, { animate: false });
+    } catch {
+      // Ignore
+    }
+  }
 }
 
 function escapeHtml(text: string): string {
@@ -42,6 +88,7 @@ export default function InteractiveMap({
   selectedPlaceId,
   routeStopIds,
   language,
+  isVisible = true,
   isPickingLocation = false,
   pickedCoords = null,
   userLocation = null,
@@ -139,6 +186,28 @@ export default function InteractiveMap({
     tileLayerRef.current = nextLayer;
   }, [mapStyle]);
 
+  // Re-measure map container whenever mobile view switches to map
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !isVisible) return;
+    const raf = requestAnimationFrame(() => {
+      try {
+        map.invalidateSize({ animate: false });
+        if (selectedPlaceId) {
+          const target = places.find((p) => p.id === selectedPlaceId);
+          if (target) {
+            safeFlyTo(map, [target.lat, target.lng], Math.max(map.getZoom(), 13), {
+              duration: 0.5,
+            });
+          }
+        }
+      } catch {
+        // Ignore transient layout errors
+      }
+    });
+    return () => cancelAnimationFrame(raf);
+  }, [isVisible, selectedPlaceId, places]);
+
   // Fly to new city when city changes (and exit Turkey overview)
   useEffect(() => {
     const map = mapRef.current;
@@ -147,7 +216,7 @@ export default function InteractiveMap({
     if (lastCityIdRef.current !== city.id) {
       lastCityIdRef.current = city.id;
       setIsTurkeyOverview(false);
-      map.flyTo(city.center, city.defaultZoom, {
+      safeFlyTo(map, city.center, city.defaultZoom, {
         duration: 1.0,
         easeLinearity: 0.25,
       });
@@ -164,7 +233,7 @@ export default function InteractiveMap({
 
     setIsTurkeyOverview(false);
     const targetZoom = Math.max(map.getZoom(), 13);
-    map.flyTo([target.lat, target.lng], targetZoom, {
+    safeFlyTo(map, [target.lat, target.lng], targetZoom, {
       duration: 0.75,
       easeLinearity: 0.3,
     });
@@ -255,7 +324,7 @@ export default function InteractiveMap({
 
     // Add POI markers for active city
     places.forEach((place) => {
-      const meta = CATEGORY_MAP[place.category];
+      const meta = CATEGORY_MAP[place.category] ?? CATEGORY_MAP.historical;
       const isSelected = place.id === selectedPlaceId;
       const routeIdx = routeStopIds.indexOf(place.id);
       const isInRoute = routeIdx !== -1;
@@ -314,16 +383,18 @@ export default function InteractiveMap({
 
     if (!isTurkeyOverview) {
       setIsTurkeyOverview(true);
-      map.flyTo(TURKEY_CENTER, TURKEY_ZOOM, { duration: 0.85 });
+      safeFlyTo(map, TURKEY_CENTER, TURKEY_ZOOM, { duration: 0.85 });
     } else {
       setIsTurkeyOverview(false);
-      map.flyTo(city.center, city.defaultZoom, { duration: 0.85 });
+      safeFlyTo(map, city.center, city.defaultZoom, { duration: 0.85 });
     }
   };
 
   const handleRecenter = () => {
     setIsTurkeyOverview(false);
-    mapRef.current?.flyTo(city.center, city.defaultZoom, { duration: 0.7 });
+    if (mapRef.current) {
+      safeFlyTo(mapRef.current, city.center, city.defaultZoom, { duration: 0.7 });
+    }
   };
 
   const handleFitRoute = () => {
@@ -336,7 +407,7 @@ export default function InteractiveMap({
     if (stops.length === 0) return;
 
     const bounds = L.latLngBounds(stops.map((s) => [s.lat, s.lng]));
-    map.fitBounds(bounds, { padding: [64, 64], maxZoom: 15, animate: true });
+    safeFitBounds(map, bounds, { padding: [64, 64], maxZoom: 15, animate: true });
   };
 
   const activeCityRouteCount = routeStopIds.filter((id) =>
@@ -446,7 +517,7 @@ export default function InteractiveMap({
             className={`flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs font-semibold shadow-lg transition cursor-pointer ${
               userLocation
                 ? "bg-blue-600 text-white shadow-blue-900/20 hover:bg-blue-700"
-                : "bg-white/95 backdrop-blur-md text-[#14212E] shadow-slate-900/10 ring-1 ring-slate-900/5 hover:bg-white hover:text-blue-600"
+                : "bg-white text-[#14212E] shadow-slate-900/10 ring-1 ring-slate-900/5 hover:bg-white hover:text-blue-600"
             }`}
           >
             <LocateFixed
@@ -469,7 +540,7 @@ export default function InteractiveMap({
           onClick={() =>
             setMapStyle((s) => (s === "street" ? "satellite" : "street"))
           }
-          className="flex items-center gap-2 rounded-xl bg-white/95 backdrop-blur-md px-3.5 py-2 text-xs font-semibold text-[#14212E] shadow-lg shadow-slate-900/10 ring-1 ring-slate-900/5 transition hover:bg-white hover:text-[#D95D39] cursor-pointer"
+          className="flex items-center gap-2 rounded-xl bg-white px-3.5 py-2 text-xs font-semibold text-[#14212E] shadow-lg shadow-slate-900/10 ring-1 ring-slate-900/5 transition hover:bg-white hover:text-[#D95D39] cursor-pointer"
         >
           <Layers className="w-3.5 h-3.5" />
           <span>
@@ -489,7 +560,7 @@ export default function InteractiveMap({
           className={`flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs font-semibold shadow-lg transition cursor-pointer ${
             isTurkeyOverview
               ? "bg-[#14212E] text-white shadow-slate-900/25"
-              : "bg-white/95 backdrop-blur-md text-[#14212E] shadow-slate-900/10 ring-1 ring-slate-900/5 hover:bg-white hover:text-[#D95D39]"
+              : "bg-white text-[#14212E] shadow-slate-900/10 ring-1 ring-slate-900/5 hover:bg-white hover:text-[#D95D39]"
           }`}
         >
           <Globe2 className="w-3.5 h-3.5" />
@@ -511,7 +582,7 @@ export default function InteractiveMap({
             title={
               language === "tr" ? "Şehir merkezine dön" : "Recenter on city"
             }
-            className="flex items-center gap-2 rounded-xl bg-white/95 backdrop-blur-md px-3.5 py-2 text-xs font-semibold text-[#14212E] shadow-lg shadow-slate-900/10 ring-1 ring-slate-900/5 transition hover:bg-white hover:text-[#D95D39] cursor-pointer"
+            className="flex items-center gap-2 rounded-xl bg-white px-3.5 py-2 text-xs font-semibold text-[#14212E] shadow-lg shadow-slate-900/10 ring-1 ring-slate-900/5 transition hover:bg-white hover:text-[#D95D39] cursor-pointer"
           >
             <Crosshair className="w-3.5 h-3.5" />
             <span>{language === "tr" ? "Merkeze Odakla" : "Center Map"}</span>
