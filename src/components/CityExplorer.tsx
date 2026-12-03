@@ -1022,7 +1022,7 @@ export default function CityExplorer() {
             mobileView === "list" ? "flex" : "hidden lg:flex"
           }`}
         >
-          <div className="flex-1 overflow-y-auto custom-scroll">
+          <div className="flex-1 overflow-y-auto bg-[#FAF8F5] custom-scroll">
             {/* Editorial City Hero Banner */}
             <div
               className="relative h-48 sm:h-52 w-full overflow-hidden bg-[#14212E]"
