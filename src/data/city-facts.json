@@ -1,0 +1,2867 @@
+{
+  "adana": [
+    {
+      "id": "adana-fact-1",
+      "cityId": "adana",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Adana denince çoğu kişinin bilmediği detay: Hitit’ten Roma’ya Kilikya Merkezi",
+        "en": "A surprising fact about Adana: Hitit’ten Roma’ya Kilikya Merkezi"
+      },
+      "detail": {
+        "tr": "Adaniya adıyla Hitit metinlerinde geçen şehir, Roma döneminde Seyhan Nehri üzerine kurulan ve hâlâ kullanılan Taşköprü ile stratejik bir ticaret merkezi oldu. (MÖ 1600 – MS 395)",
+        "en": "Adaniya adıyla Hitit metinlerinde geçen şehir, Roma döneminde Seyhan Nehri üzerine kurulan ve hâlâ kullanılan Taşköprü ile stratejik bir ticaret merkezi oldu. (MÖ 1600 – MS 395)"
+      },
+      "relatedPlaceId": "adana-spot-1"
+    },
+    {
+      "id": "adana-fact-2",
+      "cityId": "adana",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Adana sohbetlerinde öne çıkarabileceğin bilgi: Ramazanoğulları’ndan Cumhuriyet’in Çukurova’sına",
+        "en": "Conversation starter in Adana: Ramazanoğulları’ndan Cumhuriyet’in Çukurova’sına"
+      },
+      "detail": {
+        "tr": "Ramazanoğulları Beyliği döneminde Ulu Camii ve külliyelerle şekillenen Adana, 19. yüzyıldan itibaren pamuk tarımı, sinema ve gastronomi kültürüyle öne çıktı. (1352 – Günümüz)",
+        "en": "Ramazanoğulları Beyliği döneminde Ulu Camii ve külliyelerle şekillenen Adana, 19. yüzyıldan itibaren pamuk tarımı, sinema ve gastronomi kültürüyle öne çıktı. (1352 – Günümüz)"
+      },
+      "relatedPlaceId": "adana-spot-2"
+    }
+  ],
+  "adiyaman": [
+    {
+      "id": "adiyaman-fact-1",
+      "cityId": "adiyaman",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Adıyaman denince çoğu kişinin bilmediği detay: Kommagene Krallığı ve Nemrut Tümülüsü",
+        "en": "A surprising fact about Adıyaman: Kommagene Krallığı ve Nemrut Tümülüsü"
+      },
+      "detail": {
+        "tr": "Kral I. Antiochos, Doğu ile Batı uygarlıklarını birleştirme idealiyle 2.150 metre rakımlı Nemrut Dağı zirvesine dev tanrı heykelleri ve anıt mezarını inşa ettirdi. (MÖ 163 – MS 72)",
+        "en": "Kral I. Antiochos, Doğu ile Batı uygarlıklarını birleştirme idealiyle 2.150 metre rakımlı Nemrut Dağı zirvesine dev tanrı heykelleri ve anıt mezarını inşa ettirdi. (MÖ 163 – MS 72)"
+      },
+      "relatedPlaceId": "adiyaman-spot-1"
+    },
+    {
+      "id": "adiyaman-fact-2",
+      "cityId": "adiyaman",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Adıyaman sohbetlerinde öne çıkarabileceğin bilgi: Roma Köprülerinden Modern Adıyaman’a",
+        "en": "Conversation starter in Adıyaman: Roma Köprülerinden Modern Adıyaman’a"
+      },
+      "detail": {
+        "tr": "Roma İmparatoru Septimius Severus döneminde yapılan Cendere Köprüsü ve Perre Antik Kenti ile kültürel zenginliğini koruyan şehir, 1987’de UNESCO mirasıyla dünyaya açıldı. (MS 72 – Günümüz)",
+        "en": "Roma İmparatoru Septimius Severus döneminde yapılan Cendere Köprüsü ve Perre Antik Kenti ile kültürel zenginliğini koruyan şehir, 1987’de UNESCO mirasıyla dünyaya açıldı. (MS 72 – Günümüz)"
+      },
+      "relatedPlaceId": "adiyaman-spot-2"
+    }
+  ],
+  "afyonkarahisar": [
+    {
+      "id": "afyonkarahisar-fact-1",
+      "cityId": "afyonkarahisar",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Afyonkarahisar denince çoğu kişinin bilmediği detay: Frigler, Kaya Anıtları ve Selçuklu Karahisarı",
+        "en": "A surprising fact about Afyonkarahisar: Frigler, Kaya Anıtları ve Selçuklu Karahisarı"
+      },
+      "detail": {
+        "tr": "Ayazini ve Frig Vadisi’ndeki kaya oyma anıtlarla şekillenen bölge, Selçuklu döneminde surları yenilenen görkemli kalesi ve Ulu Camii ile Anadolu yollarının kavşağı oldu. (MÖ 1200 – 13. Yüzyıl)",
+        "en": "Ayazini ve Frig Vadisi’ndeki kaya oyma anıtlarla şekillenen bölge, Selçuklu döneminde surları yenilenen görkemli kalesi ve Ulu Camii ile Anadolu yollarının kavşağı oldu. (MÖ 1200 – 13. Yüzyıl)"
+      },
+      "relatedPlaceId": "afyonkarahisar-spot-1"
+    },
+    {
+      "id": "afyonkarahisar-fact-2",
+      "cityId": "afyonkarahisar",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Afyonkarahisar sohbetlerinde öne çıkarabileceğin bilgi: Büyük Taarruz ve UNESCO Gastronomi Başkenti",
+        "en": "Conversation starter in Afyonkarahisar: Büyük Taarruz ve UNESCO Gastronomi Başkenti"
+      },
+      "detail": {
+        "tr": "26 Ağustos 1922’de Kocatepe’den başlayan Büyük Taarruz ile Kurtuluş Savaşı’nın zafer simgesi olan Afyon, kaymağı, lokumu ve termal kaynaklarıyla ünlüdür. (1922 – Günümüz)",
+        "en": "26 Ağustos 1922’de Kocatepe’den başlayan Büyük Taarruz ile Kurtuluş Savaşı’nın zafer simgesi olan Afyon, kaymağı, lokumu ve termal kaynaklarıyla ünlüdür. (1922 – Günümüz)"
+      },
+      "relatedPlaceId": "afyonkarahisar-spot-2"
+    }
+  ],
+  "agri": [
+    {
+      "id": "agri-fact-1",
+      "cityId": "agri",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Ağrı denince çoğu kişinin bilmediği detay: Urartular ve Doğubayazıt Kalesi",
+        "en": "A surprising fact about Ağrı: Urartular ve Doğubayazıt Kalesi"
+      },
+      "detail": {
+        "tr": "Urartu Krallığı’nın doğu sınır kalelerinden biri olan bölge, yüzyıllar boyunca Anadolu ile İran arasındaki kervan yollarının kilit geçidi oldu. (MÖ 900 – 17. Yüzyıl)",
+        "en": "Urartu Krallığı’nın doğu sınır kalelerinden biri olan bölge, yüzyıllar boyunca Anadolu ile İran arasındaki kervan yollarının kilit geçidi oldu. (MÖ 900 – 17. Yüzyıl)"
+      },
+      "relatedPlaceId": "agri-spot-1"
+    },
+    {
+      "id": "agri-fact-2",
+      "cityId": "agri",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Ağrı sohbetlerinde öne çıkarabileceğin bilgi: İshak Paşa Sarayı ve Modern Ağrı",
+        "en": "Conversation starter in Ağrı: İshak Paşa Sarayı ve Modern Ağrı"
+      },
+      "detail": {
+        "tr": "Yapımı 99 yıl süren ve dünyanın ilk kalorifer sistemli saraylarından sayılan İshak Paşa Sarayı, Osmanlı, Selçuklu ve Fars mimarisini tek çatıda buluşturur. (1685 – Günümüz)",
+        "en": "Yapımı 99 yıl süren ve dünyanın ilk kalorifer sistemli saraylarından sayılan İshak Paşa Sarayı, Osmanlı, Selçuklu ve Fars mimarisini tek çatıda buluşturur. (1685 – Günümüz)"
+      },
+      "relatedPlaceId": "agri-spot-2"
+    }
+  ],
+  "amasya": [
+    {
+      "id": "amasya-fact-1",
+      "cityId": "amasya",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Amasya denince çoğu kişinin bilmediği detay: Pontus Krallığı ve Kaya Mezarları",
+        "en": "A surprising fact about Amasya: Pontus Krallığı ve Kaya Mezarları"
+      },
+      "detail": {
+        "tr": "Pontus Krallığı’na başkentlik yapan Amasya’da Harşena Dağı’nın dik kalker kayalarına oyulan görkemli Kral Kaya Mezarları ve ünlü coğrafyacı Strabon bu çağın mirasıdır. (MÖ 300 – MS 395)",
+        "en": "Pontus Krallığı’na başkentlik yapan Amasya’da Harşena Dağı’nın dik kalker kayalarına oyulan görkemli Kral Kaya Mezarları ve ünlü coğrafyacı Strabon bu çağın mirasıdır. (MÖ 300 – MS 395)"
+      },
+      "relatedPlaceId": "amasya-spot-1"
+    },
+    {
+      "id": "amasya-fact-2",
+      "cityId": "amasya",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Amasya sohbetlerinde öne çıkarabileceğin bilgi: Osmanlı Şehzadeleri ve Amasya Tamimi",
+        "en": "Conversation starter in Amasya: Osmanlı Şehzadeleri ve Amasya Tamimi"
+      },
+      "detail": {
+        "tr": "II. Murad, Fatih ve Yavuz gibi padişahların yetiştiği şehir, 22 Haziran 1919’da yayımlanan Amasya Genelgesi ile Milli Mücadele’nin dönüm noktasına ev sahipliği yaptı. (1386 – Günümüz)",
+        "en": "II. Murad, Fatih ve Yavuz gibi padişahların yetiştiği şehir, 22 Haziran 1919’da yayımlanan Amasya Genelgesi ile Milli Mücadele’nin dönüm noktasına ev sahipliği yaptı. (1386 – Günümüz)"
+      },
+      "relatedPlaceId": "amasya-spot-2"
+    }
+  ],
+  "ankara": [
+    {
+      "id": "ankara-fact-1",
+      "cityId": "ankara",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Ankara denince çoğu kişinin bilmediği detay: Hititler, Galatlar, Augustus Tapınağı ve Ahiler",
+        "en": "A surprising fact about Ankara: Hititler, Galatlar, Augustus Tapınağı ve Ahiler"
+      },
+      "detail": {
+        "tr": "MÖ 1. binde Frig ve Galat yerleşimi olan Ancyra, Roma döneminde eyalet başkenti oldu. 13. yüzyılda Ahi teşkilatı ve Hacı Bayram-ı Veli ile Anadolu’nun manevi merkezlerinden biri haline geldi. (MÖ 2000 – MS 1402)",
+        "en": "MÖ 1. binde Frig ve Galat yerleşimi olan Ancyra, Roma döneminde eyalet başkenti oldu. 13. yüzyılda Ahi teşkilatı ve Hacı Bayram-ı Veli ile Anadolu’nun manevi merkezlerinden biri haline geldi. (MÖ 2000 – MS 1402)"
+      },
+      "relatedPlaceId": "ankara-spot-1"
+    },
+    {
+      "id": "ankara-fact-2",
+      "cityId": "ankara",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Ankara sohbetlerinde öne çıkarabileceğin bilgi: TBMM’nin Açılışı ve Başkent Ankara",
+        "en": "Conversation starter in Ankara: TBMM’nin Açılışı ve Başkent Ankara"
+      },
+      "detail": {
+        "tr": "23 Nisan 1920’de TBMM’nin açılması ve 13 Ekim 1923’te başkent ilan edilmesiyle Ankara, modern Türkiye Cumhuriyeti’nin simgesi ve kültür başkenti oldu. (1920 – Günümüz)",
+        "en": "23 Nisan 1920’de TBMM’nin açılması ve 13 Ekim 1923’te başkent ilan edilmesiyle Ankara, modern Türkiye Cumhuriyeti’nin simgesi ve kültür başkenti oldu. (1920 – Günümüz)"
+      },
+      "relatedPlaceId": "ankara-spot-2"
+    }
+  ],
+  "antalya": [
+    {
+      "id": "ant-fact-1",
+      "cityId": "antalya",
+      "tag": {
+        "tr": "Tarihi Hikaye",
+        "en": "Origin Story"
+      },
+      "hook": {
+        "tr": "Antalya, bir kralın 'Bana yeryüzündeki cenneti bulun' emriyle kuruldu!",
+        "en": "Antalya was founded when a king ordered his men to find 'Paradise on Earth'!"
+      },
+      "detail": {
+        "tr": "MÖ 2. yüzyılda Bergama Kralı II. Attalos, askerlerine dünyadaki en güzel yeri bulmalarını emretti. Falezlerin üzerindeki bugünkü Kaleiçi koyunu gören kral buraya hayran kalıp kendi adını ('Attaleia') verdi; o isim yüzyıllar içinde Antalya’ya dönüştü.",
+        "en": "In the 2nd century BC, King Attalus II of Pergamon sent scouts to find heaven on earth. Captivated by the cliff-ringed cove of today's Kaleiçi, he founded 'Attaleia'—a name that evolved into Antalya."
+      },
+      "relatedPlaceId": "ant-kaleici"
+    },
+    {
+      "id": "ant-fact-2",
+      "cityId": "antalya",
+      "tag": {
+        "tr": "Sayılarla Şaşırt",
+        "en": "Hidden Detail"
+      },
+      "hook": {
+        "tr": "Hadrian Kapısı’nın cam zemini altında 1.900 yıllık Roma at arabası tekerlek izleri duruyor!",
+        "en": "1,900-year-old Roman chariot ruts still sit right under the glass floor of Hadrian's Gate!"
+      },
+      "detail": {
+        "tr": "MS 130’da İmparator Hadrianus için yapılan Üç Kapılar’dan geçerken sadece yukarıdaki mermer oymalara değil aşağıya da bakın: Yüzyıllar boyu aynı taş yoldan geçen antik arabaların mermerde açtığı derin tekerlek olukları cam yürüyüş yolunun hemen altındadır.",
+        "en": "When walking through Hadrian's Gate (130 AD), look straight down through the glass walkway—you're standing over deep stone grooves worn down by centuries of Roman chariots entering the walled harbor."
+      },
+      "relatedPlaceId": "ant-hadrian"
+    }
+  ],
+  "artvin": [
+    {
+      "id": "artvin-fact-1",
+      "cityId": "artvin",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Artvin denince çoğu kişinin bilmediği detay: Urartu, Orta Çağ Kaleleri ve Tao-Klarceti Mimarisi",
+        "en": "A surprising fact about Artvin: Urartu, Orta Çağ Kaleleri ve Tao-Klarceti Mimarisi"
+      },
+      "detail": {
+        "tr": "Sarp vadiler boyunca yükselen Orta Çağ taş kaleleri ve manastırlarıyla tarih boyunca doğal bir kale olan Artvin, 16. yüzyılda Osmanlı topraklarına katıldı. (MÖ 1000 – 1551)",
+        "en": "Sarp vadiler boyunca yükselen Orta Çağ taş kaleleri ve manastırlarıyla tarih boyunca doğal bir kale olan Artvin, 16. yüzyılda Osmanlı topraklarına katıldı. (MÖ 1000 – 1551)"
+      },
+      "relatedPlaceId": "artvin-spot-1"
+    },
+    {
+      "id": "artvin-fact-2",
+      "cityId": "artvin",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Artvin sohbetlerinde öne çıkarabileceğin bilgi: Biyosfer Rezervi ve Eko-Turizm Cenneti",
+        "en": "Conversation starter in Artvin: Biyosfer Rezervi ve Eko-Turizm Cenneti"
+      },
+      "detail": {
+        "tr": "Türkiye’nin ilk UNESCO Biyosfer Rezerv Alanı olan Camili (Macahel) havzası, ahşap mimarisi ve Şavşat’ın 'Sakin Şehir' kimliğiyle doğa tutkunlarının gözdesidir. (1921 – Günümüz)",
+        "en": "Türkiye’nin ilk UNESCO Biyosfer Rezerv Alanı olan Camili (Macahel) havzası, ahşap mimarisi ve Şavşat’ın 'Sakin Şehir' kimliğiyle doğa tutkunlarının gözdesidir. (1921 – Günümüz)"
+      },
+      "relatedPlaceId": "artvin-spot-2"
+    }
+  ],
+  "aydin": [
+    {
+      "id": "ayd-fact-1",
+      "cityId": "aydin",
+      "tag": {
+        "tr": "Sayılarla Şaşırt",
+        "en": "Ancient Scale"
+      },
+      "hook": {
+        "tr": "Afrodisias’taki antik stadyum 30.000 kişilikti — bugünkü pek çok Süper Lig stadından bile büyük!",
+        "en": "Aphrodisias's 2,000-year-old stadium seated 30,000—bigger than many modern arenas!"
+      },
+      "detail": {
+        "tr": "Üstelik 270 metre uzunluğundaki bu stadyum dünyanın en iyi korunmuş antik stadyumudur; taş tribünlerin üzerinde hâlâ antik loncaların 'rezerve koltuk' kazımalarını okuyabilirsiniz.",
+        "en": "Measuring 270 meters long, it is the best-preserved stadium from the ancient world—and you can still read ancient guild 'reserved seating' inscriptions carved right into the marble benches."
+      },
+      "relatedPlaceId": "aydin-spot-1"
+    }
+  ],
+  "balikesir": [
+    {
+      "id": "balikesir-fact-1",
+      "cityId": "balikesir",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Balıkesir denince çoğu kişinin bilmediği detay: Antik Misya, Kyzikos ve Karesi Beyliği",
+        "en": "A surprising fact about Balıkesir: Antik Misya, Kyzikos ve Karesi Beyliği"
+      },
+      "detail": {
+        "tr": "Hem Marmara’ya hem Ege’ye kıyısı bulunan bölge, antik Kyzikos ve Antandros kentlerinin ardından Karesi Beyliği ile Osmanlı denizciliğinin temelini oluşturdu. (MÖ 700 – 1345)",
+        "en": "Hem Marmara’ya hem Ege’ye kıyısı bulunan bölge, antik Kyzikos ve Antandros kentlerinin ardından Karesi Beyliği ile Osmanlı denizciliğinin temelini oluşturdu. (MÖ 700 – 1345)"
+      },
+      "relatedPlaceId": "balikesir-spot-1"
+    },
+    {
+      "id": "balikesir-fact-2",
+      "cityId": "balikesir",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Balıkesir sohbetlerinde öne çıkarabileceğin bilgi: Kuva-yı Milliye ve Zeytin-Cunda Kültürü",
+        "en": "Conversation starter in Balıkesir: Kuva-yı Milliye ve Zeytin-Cunda Kültürü"
+      },
+      "detail": {
+        "tr": "Milli Mücadele’nin ilk örgütlenme merkezlerinden olan Balıkesir, bugün Kazdağları doğası, Cunda mimarisi ve ödüllü zeytinyağlarıyla öne çıkar. (1919 – Günümüz)",
+        "en": "Milli Mücadele’nin ilk örgütlenme merkezlerinden olan Balıkesir, bugün Kazdağları doğası, Cunda mimarisi ve ödüllü zeytinyağlarıyla öne çıkar. (1919 – Günümüz)"
+      },
+      "relatedPlaceId": "balikesir-spot-2"
+    }
+  ],
+  "bilecik": [
+    {
+      "id": "bilecik-fact-1",
+      "cityId": "bilecik",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Bilecik denince çoğu kişinin bilmediği detay: Ertuğrul Gazi, Söğüt ve Kuruluşun İlk Adımları",
+        "en": "A surprising fact about Bilecik: Ertuğrul Gazi, Söğüt ve Kuruluşun İlk Adımları"
+      },
+      "detail": {
+        "tr": "Kayı Boyu’nun Söğüt’ü yurt edinmesi ve Osman Gazi’nin 1299’da bağımsızlığını ilan etmesiyle dünya tarihini değiştiren Osmanlı İmparatorluğu bu topraklarda doğdu. (1281 – 1326)",
+        "en": "Kayı Boyu’nun Söğüt’ü yurt edinmesi ve Osman Gazi’nin 1299’da bağımsızlığını ilan etmesiyle dünya tarihini değiştiren Osmanlı İmparatorluğu bu topraklarda doğdu. (1281 – 1326)"
+      },
+      "relatedPlaceId": "bilecik-spot-1"
+    },
+    {
+      "id": "bilecik-fact-2",
+      "cityId": "bilecik",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Bilecik sohbetlerinde öne çıkarabileceğin bilgi: İnönü Zaferleri ve Mermer-Seramik Kenti",
+        "en": "Conversation starter in Bilecik: İnönü Zaferleri ve Mermer-Seramik Kenti"
+      },
+      "detail": {
+        "tr": "Kurtuluş Savaşı’nın dönüm noktası İnönü Muharebeleri’ne sahne olan Bilecik, bugün Şeyh Edebali Türbesi ve Harmankaya Kanyonu ile tarih ve doğa gezginlerini ağırlar. (1921 – Günümüz)",
+        "en": "Kurtuluş Savaşı’nın dönüm noktası İnönü Muharebeleri’ne sahne olan Bilecik, bugün Şeyh Edebali Türbesi ve Harmankaya Kanyonu ile tarih ve doğa gezginlerini ağırlar. (1921 – Günümüz)"
+      },
+      "relatedPlaceId": "bilecik-spot-2"
+    }
+  ],
+  "bingol": [
+    {
+      "id": "bingol-fact-1",
+      "cityId": "bingol",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Bingöl denince çoğu kişinin bilmediği detay: Urartular ve Çapakçur Tarihi",
+        "en": "A surprising fact about Bingöl: Urartular ve Çapakçur Tarihi"
+      },
+      "detail": {
+        "tr": "Tarih boyunca 'Çapakçur' (temiz su) adıyla anılan bölge, Urartu, Roma ve Selçuklu medeniyetlerinin yüksek yayla yerleşimlerine ev sahipliği yaptı. (MÖ 900 – 1514)",
+        "en": "Tarih boyunca 'Çapakçur' (temiz su) adıyla anılan bölge, Urartu, Roma ve Selçuklu medeniyetlerinin yüksek yayla yerleşimlerine ev sahipliği yaptı. (MÖ 900 – 1514)"
+      },
+      "relatedPlaceId": "bingol-spot-1"
+    },
+    {
+      "id": "bingol-fact-2",
+      "cityId": "bingol",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Bingöl sohbetlerinde öne çıkarabileceğin bilgi: Doğa Harikaları ve Yayla Kültürü",
+        "en": "Conversation starter in Bingöl: Doğa Harikaları ve Yayla Kültürü"
+      },
+      "detail": {
+        "tr": "Buzul göllerinden ilhamla 'Bingöl' adını alan şehir; Solhan Yüzen Adaları, Hesarek Kayak Merkezi ve organik balıyla doğaseverlerin dikkatini çeker. (1944 – Günümüz)",
+        "en": "Buzul göllerinden ilhamla 'Bingöl' adını alan şehir; Solhan Yüzen Adaları, Hesarek Kayak Merkezi ve organik balıyla doğaseverlerin dikkatini çeker. (1944 – Günümüz)"
+      },
+      "relatedPlaceId": "bingol-spot-2"
+    }
+  ],
+  "bitlis": [
+    {
+      "id": "bitlis-fact-1",
+      "cityId": "bitlis",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Bitlis denince çoğu kişinin bilmediği detay: Ahlatşahlar ve Anıtsal Taş İşçiliği",
+        "en": "A surprising fact about Bitlis: Ahlatşahlar ve Anıtsal Taş İşçiliği"
+      },
+      "detail": {
+        "tr": "Malazgirt sonrası Anadolu’nun en büyük ilim ve sanat merkezlerinden biri olan Ahlat, boyu 4 metreyi bulan oyma Selçuklu mezar taşlarıyla UNESCO Geçici Listesi’ndedir. (1071 – 15. Yüzyıl)",
+        "en": "Malazgirt sonrası Anadolu’nun en büyük ilim ve sanat merkezlerinden biri olan Ahlat, boyu 4 metreyi bulan oyma Selçuklu mezar taşlarıyla UNESCO Geçici Listesi’ndedir. (1071 – 15. Yüzyıl)"
+      },
+      "relatedPlaceId": "bitlis-spot-1"
+    },
+    {
+      "id": "bitlis-fact-2",
+      "cityId": "bitlis",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Bitlis sohbetlerinde öne çıkarabileceğin bilgi: Bitlis Hanları ve Nemrut Kalderası",
+        "en": "Conversation starter in Bitlis: Bitlis Hanları ve Nemrut Kalderası"
+      },
+      "detail": {
+        "tr": "Şerefiye Külliyesi, El-Aman Hanı ve dünyanın ikinci büyük krater gölü olan Nemrut Kalderası ile Bitlis eşsiz bir tarih-doğa rotasıdır. (16. Yüzyıl – Günümüz)",
+        "en": "Şerefiye Külliyesi, El-Aman Hanı ve dünyanın ikinci büyük krater gölü olan Nemrut Kalderası ile Bitlis eşsiz bir tarih-doğa rotasıdır. (16. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "bitlis-spot-2"
+    }
+  ],
+  "bolu": [
+    {
+      "id": "bolu-fact-1",
+      "cityId": "bolu",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Bolu denince çoğu kişinin bilmediği detay: Claudiopolis (Bithynium) ve Antik Miras",
+        "en": "A surprising fact about Bolu: Claudiopolis (Bithynium) ve Antik Miras"
+      },
+      "detail": {
+        "tr": "Roma İmparatoru Hadrianus döneminin parlak kentlerinden Claudiopolis, 14. yüzyılda Osmanlı yönetimine geçerek İstanbul-Anadolu yolunun ana konağı oldu. (MÖ 300 – 1324)",
+        "en": "Roma İmparatoru Hadrianus döneminin parlak kentlerinden Claudiopolis, 14. yüzyılda Osmanlı yönetimine geçerek İstanbul-Anadolu yolunun ana konağı oldu. (MÖ 300 – 1324)"
+      },
+      "relatedPlaceId": "bolu-spot-1"
+    },
+    {
+      "id": "bolu-fact-2",
+      "cityId": "bolu",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Bolu sohbetlerinde öne çıkarabileceğin bilgi: Mengen Aşçılık Geleneği ve Doğa Başkenti",
+        "en": "Conversation starter in Bolu: Mengen Aşçılık Geleneği ve Doğa Başkenti"
+      },
+      "detail": {
+        "tr": "Osmanlı saray mutfağını yöneten Mengenli aşçılarla ünlenen Bolu, bugün dört mevsim renk şöleni sunan Yedigöller ve Abant ile Türkiye’nin en sevilen doğa kaçamağıdır. (15. Yüzyıl – Günümüz)",
+        "en": "Osmanlı saray mutfağını yöneten Mengenli aşçılarla ünlenen Bolu, bugün dört mevsim renk şöleni sunan Yedigöller ve Abant ile Türkiye’nin en sevilen doğa kaçamağıdır. (15. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "bolu-spot-2"
+    }
+  ],
+  "burdur": [
+    {
+      "id": "burdur-fact-1",
+      "cityId": "burdur",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Burdur denince çoğu kişinin bilmediği detay: Hacılar Höyüğü ve Sagalassos’un Altın Çağı",
+        "en": "A surprising fact about Burdur: Hacılar Höyüğü ve Sagalassos’un Altın Çağı"
+      },
+      "detail": {
+        "tr": "Neolitik Hacılar ve Kuruçay höyükleriyle bilinen Burdur, 1.700 metrede kurulu Pisidya başkenti Sagalassos’un hâlâ su akan Antoninler Çeşmesi ile benzersizdir. (MÖ 6500 – MS 6. Yüzyıl)",
+        "en": "Neolitik Hacılar ve Kuruçay höyükleriyle bilinen Burdur, 1.700 metrede kurulu Pisidya başkenti Sagalassos’un hâlâ su akan Antoninler Çeşmesi ile benzersizdir. (MÖ 6500 – MS 6. Yüzyıl)"
+      },
+      "relatedPlaceId": "burdur-spot-1"
+    },
+    {
+      "id": "burdur-fact-2",
+      "cityId": "burdur",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Burdur sohbetlerinde öne çıkarabileceğin bilgi: Hamitoğulları’ndan Lavanta ve Salda Rotasına",
+        "en": "Conversation starter in Burdur: Hamitoğulları’ndan Lavanta ve Salda Rotasına"
+      },
+      "detail": {
+        "tr": "Hamitoğulları ve Osmanlı dönemlerinden kalan Taşoda ve Bakibey konaklarıyla öne çıkan şehir, bugün Salda Gölü ve Sagalassos ile uluslararası ilgi görmektedir. (1300 – Günümüz)",
+        "en": "Hamitoğulları ve Osmanlı dönemlerinden kalan Taşoda ve Bakibey konaklarıyla öne çıkan şehir, bugün Salda Gölü ve Sagalassos ile uluslararası ilgi görmektedir. (1300 – Günümüz)"
+      },
+      "relatedPlaceId": "burdur-spot-2"
+    }
+  ],
+  "bursa": [
+    {
+      "id": "bursa-fact-1",
+      "cityId": "bursa",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Bursa denince çoğu kişinin bilmediği detay: Prusa’nın Kuruluşu ve 1326 Fethi",
+        "en": "A surprising fact about Bursa: Prusa’nın Kuruluşu ve 1326 Fethi"
+      },
+      "detail": {
+        "tr": "Bitinya Kralı Prusias tarafından kurulan şehir, 1326’da Orhan Gazi tarafından fethedilerek Osmanlı Devleti’nin ilk başkenti oldu. (MÖ 185 – 1326)",
+        "en": "Bitinya Kralı Prusias tarafından kurulan şehir, 1326’da Orhan Gazi tarafından fethedilerek Osmanlı Devleti’nin ilk başkenti oldu. (MÖ 185 – 1326)"
+      },
+      "relatedPlaceId": "bursa-spot-1"
+    },
+    {
+      "id": "bursa-fact-2",
+      "cityId": "bursa",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Bursa sohbetlerinde öne çıkarabileceğin bilgi: UNESCO Külliyeleri, İpek Yolu ve Yeşil Bursa",
+        "en": "Conversation starter in Bursa: UNESCO Külliyeleri, İpek Yolu ve Yeşil Bursa"
+      },
+      "detail": {
+        "tr": "Ulu Camii, Yeşil Türbe, Koza Han ve 700 yıllık Cumalıkızık köyüyle UNESCO Dünya Mirası olan Bursa, aynı zamanda kaplıcaları ve gastronomisiyle öne çıkar. (1326 – Günümüz)",
+        "en": "Ulu Camii, Yeşil Türbe, Koza Han ve 700 yıllık Cumalıkızık köyüyle UNESCO Dünya Mirası olan Bursa, aynı zamanda kaplıcaları ve gastronomisiyle öne çıkar. (1326 – Günümüz)"
+      },
+      "relatedPlaceId": "bursa-spot-2"
+    }
+  ],
+  "canakkale": [
+    {
+      "id": "canakkale-fact-1",
+      "cityId": "canakkale",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Çanakkale denince çoğu kişinin bilmediği detay: Troya, Assos ve Hellespont Boğazı",
+        "en": "A surprising fact about Çanakkale: Troya, Assos ve Hellespont Boğazı"
+      },
+      "detail": {
+        "tr": "Homeros’un İlyada destanına konu olan Troya ve Aristoteles’in felsefe okulu kurduğu Assos ile Çanakkale Boğazı antik çağın en stratejik geçidi oldu. (MÖ 3000 – MS 500)",
+        "en": "Homeros’un İlyada destanına konu olan Troya ve Aristoteles’in felsefe okulu kurduğu Assos ile Çanakkale Boğazı antik çağın en stratejik geçidi oldu. (MÖ 3000 – MS 500)"
+      },
+      "relatedPlaceId": "canakkale-spot-1"
+    },
+    {
+      "id": "canakkale-fact-2",
+      "cityId": "canakkale",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Çanakkale sohbetlerinde öne çıkarabileceğin bilgi: Çanakkale Zaferi ve Barış Kenti",
+        "en": "Conversation starter in Çanakkale: Çanakkale Zaferi ve Barış Kenti"
+      },
+      "detail": {
+        "tr": "1915’te 'Çanakkale Geçilmez' destanının yazıldığı Gelibolu Yarımadası, bugün dünya barışının simgesi ve Türkiye’nin en dokunaklı tarih rotasıdır. (1915 – Günümüz)",
+        "en": "1915’te 'Çanakkale Geçilmez' destanının yazıldığı Gelibolu Yarımadası, bugün dünya barışının simgesi ve Türkiye’nin en dokunaklı tarih rotasıdır. (1915 – Günümüz)"
+      },
+      "relatedPlaceId": "canakkale-spot-2"
+    }
+  ],
+  "cankiri": [
+    {
+      "id": "cankiri-fact-1",
+      "cityId": "cankiri",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Çankırı denince çoğu kişinin bilmediği detay: Gangra ve Hititlerin Tuz Yolu",
+        "en": "A surprising fact about Çankırı: Gangra ve Hititlerin Tuz Yolu"
+      },
+      "detail": {
+        "tr": "Antik çağda Gangra olarak bilinen Çankırı, Hititlerden beri işletilen devasa kaya tuzu yataklarıyla Anadolu’nun en stratejik kaynak merkezlerinden biri oldu. (MÖ 3000 – 1074)",
+        "en": "Antik çağda Gangra olarak bilinen Çankırı, Hititlerden beri işletilen devasa kaya tuzu yataklarıyla Anadolu’nun en stratejik kaynak merkezlerinden biri oldu. (MÖ 3000 – 1074)"
+      },
+      "relatedPlaceId": "cankiri-spot-1"
+    },
+    {
+      "id": "cankiri-fact-2",
+      "cityId": "cankiri",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Çankırı sohbetlerinde öne çıkarabileceğin bilgi: Karatekin Bey, Taş Mescit ve Yaran Kültürü",
+        "en": "Conversation starter in Çankırı: Karatekin Bey, Taş Mescit ve Yaran Kültürü"
+      },
+      "detail": {
+        "tr": "Anadolu’nun ilk darüşşifalarından Taş Mescit ve UNESCO Somut Olmayan Miras listesindeki Yaran sohbet geleneği şehrin kültürel kimliğini yaşatır. (1074 – Günümüz)",
+        "en": "Anadolu’nun ilk darüşşifalarından Taş Mescit ve UNESCO Somut Olmayan Miras listesindeki Yaran sohbet geleneği şehrin kültürel kimliğini yaşatır. (1074 – Günümüz)"
+      },
+      "relatedPlaceId": "cankiri-spot-2"
+    }
+  ],
+  "corum": [
+    {
+      "id": "crm-fact-1",
+      "cityId": "corum",
+      "tag": {
+        "tr": "Dünya Tarihi",
+        "en": "World History"
+      },
+      "hook": {
+        "tr": "Birleşmiş Milletler binasının duvarında asılı olan tarihin ilk barış antlaşması Çorum Hattuşa’dan çıktı!",
+        "en": "The world's oldest peace treaty—hanging at UN Headquarters—was found in Çorum's Hattusa!"
+      },
+      "detail": {
+        "tr": "MÖ 1259’da Hititler ile Mısırlılar arasında imzalanan Kadeş Barış Antlaşması’nın kil tableti Hattuşa kazılarında bulundu; büyütülmüş kopyası bugün New York’taki Birleşmiş Milletler merkezinde barış simgesi olarak sergileniyor.",
+        "en": "The clay cuneiform tablet of the 1259 BC Treaty of Kadesh between the Hittites and Egyptians was unearthed in Hattusa; an enlarged replica hangs at UN Headquarters in New York as a symbol of diplomacy."
+      },
+      "relatedPlaceId": "corum-spot-1"
+    }
+  ],
+  "denizli": [
+    {
+      "id": "dnz-fact-1",
+      "cityId": "denizli",
+      "tag": {
+        "tr": "Sayılarla Şaşırt",
+        "en": "Mind-Blowing Math"
+      },
+      "hook": {
+        "tr": "Antik çağda bir şehrin nüfusu, tiyatrosunun kapasitesinin 10 katı sayılırdı!",
+        "en": "In antiquity, a city's population was estimated at 10× its theater capacity!"
+      },
+      "detail": {
+        "tr": "Arkeologlar antik kentlerin nüfusunu tahmin ederken tiyatro koltuk sayısını 10 ile çarpar. Hierapolis’in 15.000 kişilik dev Roma tiyatrosu, buranın bir zamanlar yaklaşık 150.000 kişinin yaşadığı dev bir antik metropol olduğuna işaret eder. Üstelik hemen karşı tepedeki Laodikeia’da bir değil, tam iki antik tiyatro vardır!",
+        "en": "Archaeologists estimate ancient urban populations by multiplying theater seating by 10. Hierapolis's 15,000-seat Roman theater reveals a metropolis of ~150,000 people—and nearby Laodikeia boasted not one, but two grand theaters!"
+      },
+      "relatedPlaceId": "dnz-hierapolis"
+    },
+    {
+      "id": "dnz-fact-2",
+      "cityId": "denizli",
+      "tag": {
+        "tr": "Antik Sır",
+        "en": "Ancient Mystery"
+      },
+      "hook": {
+        "tr": "Hierapolis’teki 'Cehennem Kapısı'ndaki mucizenin sırrı 2.000 yıl sonra çözüldü.",
+        "en": "The deadly 'Gate to Hell' in Hierapolis was finally explained by science 2,000 years later."
+      },
+      "detail": {
+        "tr": "Antik çağda Plutonion mağarasına sokulan kurban hayvanları anında yere yığılır, rahipler ise zarar görmeden çıkardı. 2013’te yapılan ölçümler, yeraltı fayından çıkan ağır karbondioksit gazının yerden ilk 40 cm’de ölümcül tabaka oluşturduğunu; ayakta durup nefesini tutan rahiplerin bu sayede hayatta kaldığını kanıtladı.",
+        "en": "Ancient accounts told of sacrificial bulls dropping dead at the Plutonium cave while priests walked out unharmed. In 2013, scientists discovered volcanic CO₂ pools thickly in the bottom 40 cm of air—lethal to animals near the ground, while standing priests stayed above the toxic layer."
+      },
+      "relatedPlaceId": "dnz-hierapolis"
+    },
+    {
+      "id": "dnz-fact-3",
+      "cityId": "denizli",
+      "tag": {
+        "tr": "Kelime Kökeni",
+        "en": "Word Origin"
+      },
+      "hook": {
+        "tr": "Denizi olmayan Denizli’nin adı nereden geliyor?",
+        "en": "Why is landlocked Denizli named after the 'sea' (deniz)?"
+      },
+      "detail": {
+        "tr": "Şehrin denize kıyısı olmamasına rağmen adının 'Denizli' olmasının sebebi, eski Türkçede 'suyu, kaynağı ve pınarı bol yer' anlamına gelen 'Tengüzlü / Tonguzlu' isminin yüzyıllar içinde ses değişimine uğramasıdır. 14. yüzyıl gezgini İbn Battuta da şehri akarsuları ve bahçeleriyle anlatır.",
+        "en": "Despite being inland, Denizli's name evolved from the Old Turkic 'Tengüzlü' meaning 'abundant in springs and waters'—a nod to the region's countless thermal springs and rivers praised by 14th-century traveler Ibn Battuta."
+      },
+      "relatedPlaceId": "dnz-pamukkale"
+    },
+    {
+      "id": "dnz-fact-4",
+      "cityId": "denizli",
+      "tag": {
+        "tr": "Tarihi Marka",
+        "en": "Ancient Luxury"
+      },
+      "hook": {
+        "tr": "Denizli’nin dünyaca ünlü tekstil gücü 2.000 yıl önce Roma senatörleriyle başladı!",
+        "en": "Denizli's textile fame started 2,000 years ago dressing Roman senators!"
+      },
+      "detail": {
+        "tr": "Bugün Avrupa’nın havlu ve bornoz devi olan Denizli’nin tekstil geleneği yeni değil: Antik Laodikeia’da üretilen parlak siyah yünlü 'Trimita' kumaşları Roma İmparatorluğu’nda o kadar meşhurdu ki, antik çağın en lüks ihraç ürünü sayılıyor ve imparatorluk fiyat fermanlarında özel olarak anılıyordu.",
+        "en": "Long before modern cotton exports, ancient Laodikeia's glossy black wool 'Trimita' tunics were prized across the Roman Empire and explicitly listed in Emperor Diocletian's Edict on Maximum Prices."
+      },
+      "relatedPlaceId": "dnz-laodikeia"
+    },
+    {
+      "id": "dnz-fact-5",
+      "cityId": "denizli",
+      "tag": {
+        "tr": "Gastronomi Kuralı",
+        "en": "Foodie Rule"
+      },
+      "hook": {
+        "tr": "Gerçek Denizli Kebabı’nda masaya çatal-bıçak getirilmez!",
+        "en": "Authentic Denizli Kebab is served with zero forks or knives!"
+      },
+      "detail": {
+        "tr": "Sakız ağacı odunuyla taş fırında saatlerce kendi yağıyla pişen tescilli Denizli Kebabı öylesine lokum gibi dağılır ki, Kaleiçi’nin köklü ustalarında masaya çatal-bıçak konulmaz; sıcak tırnaklı pideyle elle yenmesi şehrin yazılı olmayan lezzet ritüelidir.",
+        "en": "Slow-roasted for hours over aromatic mastic wood, authentic Denizli lamb kebab is so fall-apart tender that historic Kaleiçi kitchens skip cutlery altogether—eating it by hand with warm pide is the local badge of honor."
+      },
+      "relatedPlaceId": "dnz-enver-kebap"
+    },
+    {
+      "id": "dnz-fact-6",
+      "cityId": "denizli",
+      "tag": {
+        "tr": "Doğa Kimyası",
+        "en": "Nature Chemistry"
+      },
+      "hook": {
+        "tr": "Pamukkale aslında donmuş buz değil, saniye saniye büyüyen canlı bir kaya!",
+        "en": "Pamukkale isn't static rock—it's a living mineral sculpture growing every second!"
+      },
+      "detail": {
+        "tr": "Yerin altından 35°C’de çıkan kalsiyum bikarbonat zengini termal su güneş ve havayla buluşunca karbondioksit uçar, geriye pamuk gibi yumuşak bir jel çöker. Zamanla sertleşen bu mineral tabaka, Pamukkale’nin bembeyaz teraslarını binlerce yıldır kendi kendine yenilemesini sağlar.",
+        "en": "When 35°C mineral-rich thermal water hits open air, CO₂ escapes and soft white calcium carbonate precipitates like jelly—gradually hardening into gleaming travertine terraces that have rebuilt themselves for millennia."
+      },
+      "relatedPlaceId": "dnz-pamukkale"
+    }
+  ],
+  "diyarbakir": [
+    {
+      "id": "diyarbakir-fact-1",
+      "cityId": "diyarbakir",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Diyarbakır denince çoğu kişinin bilmediği detay: Çayönü, Amida Surları ve İslam’ın 5. Harem-i Şerifi",
+        "en": "A surprising fact about Diyarbakır: Çayönü, Amida Surları ve İslam’ın 5. Harem-i Şerifi"
+      },
+      "detail": {
+        "tr": "İnsanlığın tarıma geçtiği Çayönü’nden Roma’nın kara bazalt surlarına uzanan şehirde, 1091’de Büyük Selçuklu Sultanı Melikşah’ın onardığı Ulu Camii Anadolu’nun en eski camisidir. (MÖ 7000 – 1091)",
+        "en": "İnsanlığın tarıma geçtiği Çayönü’nden Roma’nın kara bazalt surlarına uzanan şehirde, 1091’de Büyük Selçuklu Sultanı Melikşah’ın onardığı Ulu Camii Anadolu’nun en eski camisidir. (MÖ 7000 – 1091)"
+      },
+      "relatedPlaceId": "diyarbakir-spot-1"
+    },
+    {
+      "id": "diyarbakir-fact-2",
+      "cityId": "diyarbakir",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Diyarbakır sohbetlerinde öne çıkarabileceğin bilgi: Artuklular, Hasan Paşa Hanı ve UNESCO Mirası",
+        "en": "Conversation starter in Diyarbakır: Artuklular, Hasan Paşa Hanı ve UNESCO Mirası"
+      },
+      "detail": {
+        "tr": "El-Cezeri’nin robotik biliminin temellerini attığı Artuklu sarayının ardından, Diyarbakır Surları ve 8.000 yıllık Hevsel Bahçeleri 2015’te UNESCO Dünya Mirası seçildi. (12. Yüzyıl – Günümüz)",
+        "en": "El-Cezeri’nin robotik biliminin temellerini attığı Artuklu sarayının ardından, Diyarbakır Surları ve 8.000 yıllık Hevsel Bahçeleri 2015’te UNESCO Dünya Mirası seçildi. (12. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "diyarbakir-spot-2"
+    }
+  ],
+  "edirne": [
+    {
+      "id": "edirne-fact-1",
+      "cityId": "edirne",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Edirne denince çoğu kişinin bilmediği detay: Hadrianopolis’ten Osmanlı’nın İkinci Başkentine",
+        "en": "A surprising fact about Edirne: Hadrianopolis’ten Osmanlı’nın İkinci Başkentine"
+      },
+      "detail": {
+        "tr": "Roma İmparatoru Hadrianus tarafından kurulan şehir, 1361’de I. Murad tarafından fethedilerek İstanbul’un fethine kadar 92 yıl boyunca Osmanlı İmparatorluğu’na başkentlik yaptı. (MS 125 – 1361)",
+        "en": "Roma İmparatoru Hadrianus tarafından kurulan şehir, 1361’de I. Murad tarafından fethedilerek İstanbul’un fethine kadar 92 yıl boyunca Osmanlı İmparatorluğu’na başkentlik yaptı. (MS 125 – 1361)"
+      },
+      "relatedPlaceId": "edirne-spot-1"
+    },
+    {
+      "id": "edirne-fact-2",
+      "cityId": "edirne",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Edirne sohbetlerinde öne çıkarabileceğin bilgi: Selimiye Camii, Külliyeler ve Barış Köprüleri",
+        "en": "Conversation starter in Edirne: Selimiye Camii, Külliyeler ve Barış Köprüleri"
+      },
+      "detail": {
+        "tr": "Mimar Sinan’ın 80 yaşında tamamladığı UNESCO mirası Selimiye Camii, II. Bayezid Sağlık Müzesi ve tarihi köprüleriyle Edirne adeta bir açık hava müzesidir. (1575 – Günümüz)",
+        "en": "Mimar Sinan’ın 80 yaşında tamamladığı UNESCO mirası Selimiye Camii, II. Bayezid Sağlık Müzesi ve tarihi köprüleriyle Edirne adeta bir açık hava müzesidir. (1575 – Günümüz)"
+      },
+      "relatedPlaceId": "edirne-spot-2"
+    }
+  ],
+  "elazig": [
+    {
+      "id": "elazig-fact-1",
+      "cityId": "elazig",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Elazığ denince çoğu kişinin bilmediği detay: Harput Kalesi, Artuklular ve Eğri Minare",
+        "en": "A surprising fact about Elazığ: Harput Kalesi, Artuklular ve Eğri Minare"
+      },
+      "detail": {
+        "tr": "Urartuların inşa ettiği Süt Kalesi (Harput), Artuklu döneminde Anadolu’nun en eski camilerinden olan ve Pisa Kulesi’nden daha eğik minaresiyle ünlü Harput Ulu Camii’ne kavuştu. (MÖ 2000 – 1516)",
+        "en": "Urartuların inşa ettiği Süt Kalesi (Harput), Artuklu döneminde Anadolu’nun en eski camilerinden olan ve Pisa Kulesi’nden daha eğik minaresiyle ünlü Harput Ulu Camii’ne kavuştu. (MÖ 2000 – 1516)"
+      },
+      "relatedPlaceId": "elazig-spot-1"
+    },
+    {
+      "id": "elazig-fact-2",
+      "cityId": "elazig",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Elazığ sohbetlerinde öne çıkarabileceğin bilgi: Mezre’den Elazığ’a ve Gakgoş Kültürü",
+        "en": "Conversation starter in Elazığ: Mezre’den Elazığ’a ve Gakgoş Kültürü"
+      },
+      "detail": {
+        "tr": "19. yüzyılda ovaya taşınarak Mamuretü’l-Aziz (Elazığ) adını alan şehir, Harput musikisi, Orcik ve Hazar Gölü ile Doğu Anadolu’nun sıcak yüzüdür. (1834 – Günümüz)",
+        "en": "19. yüzyılda ovaya taşınarak Mamuretü’l-Aziz (Elazığ) adını alan şehir, Harput musikisi, Orcik ve Hazar Gölü ile Doğu Anadolu’nun sıcak yüzüdür. (1834 – Günümüz)"
+      },
+      "relatedPlaceId": "elazig-spot-2"
+    }
+  ],
+  "erzincan": [
+    {
+      "id": "erzincan-fact-1",
+      "cityId": "erzincan",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Erzincan denince çoğu kişinin bilmediği detay: Altıntepe Urartu Kenti ve Mengücekliler",
+        "en": "A surprising fact about Erzincan: Altıntepe Urartu Kenti ve Mengücekliler"
+      },
+      "detail": {
+        "tr": "Fırat vadisindeki Altıntepe’de Urartuların görkemli tapınaklarını barındıran Erzincan, Mengücekliler döneminde Anadolu’nun önemli kültür ve bakır sanatları merkezi oldu. (MÖ 900 – 1228)",
+        "en": "Fırat vadisindeki Altıntepe’de Urartuların görkemli tapınaklarını barındıran Erzincan, Mengücekliler döneminde Anadolu’nun önemli kültür ve bakır sanatları merkezi oldu. (MÖ 900 – 1228)"
+      },
+      "relatedPlaceId": "erzincan-spot-1"
+    },
+    {
+      "id": "erzincan-fact-2",
+      "cityId": "erzincan",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Erzincan sohbetlerinde öne çıkarabileceğin bilgi: Yeniden Doğan Şehir ve Ekoturizm Merkezi",
+        "en": "Conversation starter in Erzincan: Yeniden Doğan Şehir ve Ekoturizm Merkezi"
+      },
+      "detail": {
+        "tr": "Modern planlı şehir yapısı, UNESCO Geçici Listesi’ndeki Kemaliye (Eğin) taş evleri ve Karanlık Kanyon ile doğa sporlarının gözde adresidir. (1939 – Günümüz)",
+        "en": "Modern planlı şehir yapısı, UNESCO Geçici Listesi’ndeki Kemaliye (Eğin) taş evleri ve Karanlık Kanyon ile doğa sporlarının gözde adresidir. (1939 – Günümüz)"
+      },
+      "relatedPlaceId": "erzincan-spot-2"
+    }
+  ],
+  "erzurum": [
+    {
+      "id": "erzurum-fact-1",
+      "cityId": "erzurum",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Erzurum denince çoğu kişinin bilmediği detay: Saltuklular ve Anadolu’nun Taş Medreseleri",
+        "en": "A surprising fact about Erzurum: Saltuklular ve Anadolu’nun Taş Medreseleri"
+      },
+      "detail": {
+        "tr": "Anadolu’nun ilk Türk beyliklerinden Saltuklulara başkentlik yapan Erzurum; Ulu Camii, Üç Kümbetler, Yakutiye ve Çifte Minareli Medrese ile Selçuklu sanatının müzesidir. (1071 – 1310)",
+        "en": "Anadolu’nun ilk Türk beyliklerinden Saltuklulara başkentlik yapan Erzurum; Ulu Camii, Üç Kümbetler, Yakutiye ve Çifte Minareli Medrese ile Selçuklu sanatının müzesidir. (1071 – 1310)"
+      },
+      "relatedPlaceId": "erzurum-spot-1"
+    },
+    {
+      "id": "erzurum-fact-2",
+      "cityId": "erzurum",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Erzurum sohbetlerinde öne çıkarabileceğin bilgi: Erzurum Kongresi ve Kış Sporları Başkenti",
+        "en": "Conversation starter in Erzurum: Erzurum Kongresi ve Kış Sporları Başkenti"
+      },
+      "detail": {
+        "tr": "23 Temmuz 1919’da toplanan Erzurum Kongresi ile Milli Mücadele’nin temellerinin atıldığı şehir, bugün Palandöken Kayak Merkezi ve Oltu taşı işçiliğiyle ünlüdür. (1919 – Günümüz)",
+        "en": "23 Temmuz 1919’da toplanan Erzurum Kongresi ile Milli Mücadele’nin temellerinin atıldığı şehir, bugün Palandöken Kayak Merkezi ve Oltu taşı işçiliğiyle ünlüdür. (1919 – Günümüz)"
+      },
+      "relatedPlaceId": "erzurum-spot-2"
+    }
+  ],
+  "eskisehir": [
+    {
+      "id": "eskisehir-fact-1",
+      "cityId": "eskisehir",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Eskişehir denince çoğu kişinin bilmediği detay: Frigler, Dorylaion ve Yunus Emre’nin Toprakları",
+        "en": "A surprising fact about Eskişehir: Frigler, Dorylaion ve Yunus Emre’nin Toprakları"
+      },
+      "detail": {
+        "tr": "Antik Dorylaion ve Yazılıkaya (Midas Anıtı) ile Frigya’nın kalbinde yer alan şehir, sevgi şairi Yunus Emre’nin ve Nasreddin Hoca’nın kültürel mirasını taşır. (MÖ 1000 – 13. Yüzyıl)",
+        "en": "Antik Dorylaion ve Yazılıkaya (Midas Anıtı) ile Frigya’nın kalbinde yer alan şehir, sevgi şairi Yunus Emre’nin ve Nasreddin Hoca’nın kültürel mirasını taşır. (MÖ 1000 – 13. Yüzyıl)"
+      },
+      "relatedPlaceId": "eskisehir-spot-1"
+    },
+    {
+      "id": "eskisehir-fact-2",
+      "cityId": "eskisehir",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Eskişehir sohbetlerinde öne çıkarabileceğin bilgi: Demiryolu Kavşağı, Devrim Arabası ve Kültür Kenti",
+        "en": "Conversation starter in Eskişehir: Demiryolu Kavşağı, Devrim Arabası ve Kültür Kenti"
+      },
+      "detail": {
+        "tr": "Anadolu demiryolu atölyeleri ve Türkiye’nin ilk yerli otomobili Devrim’in üretildiği Eskişehir, bugün Porsuk Çayı, Odunpazarı ve müzeleriyle örnek bir kültür kentidir. (1894 – Günümüz)",
+        "en": "Anadolu demiryolu atölyeleri ve Türkiye’nin ilk yerli otomobili Devrim’in üretildiği Eskişehir, bugün Porsuk Çayı, Odunpazarı ve müzeleriyle örnek bir kültür kentidir. (1894 – Günümüz)"
+      },
+      "relatedPlaceId": "eskisehir-spot-2"
+    }
+  ],
+  "gaziantep": [
+    {
+      "id": "gaziantep-fact-1",
+      "cityId": "gaziantep",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Gaziantep denince çoğu kişinin bilmediği detay: Zeugma, Dülük ve İpek Yolu Hanları",
+        "en": "A surprising fact about Gaziantep: Zeugma, Dülük ve İpek Yolu Hanları"
+      },
+      "detail": {
+        "tr": "Fırat kıyısındaki Zeugma’nın dünyaca ünlü Roma villaları ve mozaiklerinin ardından, şehir Osmanlı döneminde çarşıları, hanları ve zanaatkarlarıyla ticaret merkezi oldu. (MÖ 300 – 16. Yüzyıl)",
+        "en": "Fırat kıyısındaki Zeugma’nın dünyaca ünlü Roma villaları ve mozaiklerinin ardından, şehir Osmanlı döneminde çarşıları, hanları ve zanaatkarlarıyla ticaret merkezi oldu. (MÖ 300 – 16. Yüzyıl)"
+      },
+      "relatedPlaceId": "gaziantep-spot-1"
+    },
+    {
+      "id": "gaziantep-fact-2",
+      "cityId": "gaziantep",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Gaziantep sohbetlerinde öne çıkarabileceğin bilgi: Gazi Unvanı ve Dünya Mutfağının Yıldızı",
+        "en": "Conversation starter in Gaziantep: Gazi Unvanı ve Dünya Mutfağının Yıldızı"
+      },
+      "detail": {
+        "tr": "Kurtuluş Savaşı’ndaki kahramanca savunmasıyla 'Gazi' unvanını alan şehir, baklavası, katmeri ve 400’ü aşkın yöresel yemeğiyle 2015’te UNESCO Gastronomi Ağı’na girdi. (1921 – Günümüz)",
+        "en": "Kurtuluş Savaşı’ndaki kahramanca savunmasıyla 'Gazi' unvanını alan şehir, baklavası, katmeri ve 400’ü aşkın yöresel yemeğiyle 2015’te UNESCO Gastronomi Ağı’na girdi. (1921 – Günümüz)"
+      },
+      "relatedPlaceId": "gaziantep-spot-2"
+    }
+  ],
+  "giresun": [
+    {
+      "id": "grs-fact-1",
+      "cityId": "giresun",
+      "tag": {
+        "tr": "Kelime Kökeni",
+        "en": "Word Origin"
+      },
+      "hook": {
+        "tr": "İngilizce 'Cherry', Fransızca 'Cerise' ve Türkçe 'Kiraz' kelimelerinin hepsi Giresun’dan doğdu!",
+        "en": "The English word 'Cherry' literally comes from Giresun's ancient name, Kerasus!"
+      },
+      "detail": {
+        "tr": "MÖ 1. yüzyılda Romalı komutan Lucullus, Giresun’un antik adı olan 'Kerasus'tan Roma’ya kiraz fidanları götürünce meyve tüm Avrupa dillerine bu şehrin adıyla yayıldı.",
+        "en": "When Roman general Lucullus brought cherry trees back to Rome from ancient 'Kerasus' (modern Giresun) in the 1st century BC, the city's name became the root of 'cherry' across European languages."
+      },
+      "relatedPlaceId": "giresun-spot-1"
+    }
+  ],
+  "gumushane": [
+    {
+      "id": "gumushane-fact-1",
+      "cityId": "gumushane",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Gümüşhane denince çoğu kişinin bilmediği detay: Argyropolis ve Osmanlı Gümüş Darphanesi",
+        "en": "A surprising fact about Gümüşhane: Argyropolis ve Osmanlı Gümüş Darphanesi"
+      },
+      "detail": {
+        "tr": "Zengin gümüş madenleri nedeniyle antik çağda Argyropolis adını alan şehir, Kanuni Sultan Süleyman döneminde kendi darphanesiyle stratejik bir maden şehri oldu. (MÖ 1000 – 16. Yüzyıl)",
+        "en": "Zengin gümüş madenleri nedeniyle antik çağda Argyropolis adını alan şehir, Kanuni Sultan Süleyman döneminde kendi darphanesiyle stratejik bir maden şehri oldu. (MÖ 1000 – 16. Yüzyıl)"
+      },
+      "relatedPlaceId": "gumushane-spot-1"
+    },
+    {
+      "id": "gumushane-fact-2",
+      "cityId": "gumushane",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Gümüşhane sohbetlerinde öne çıkarabileceğin bilgi: Süleymaniye Mahallesi ve Doğa Rotaları",
+        "en": "Conversation starter in Gümüşhane: Süleymaniye Mahallesi ve Doğa Rotaları"
+      },
+      "detail": {
+        "tr": "Tarihi Süleymaniye yerleşimi, Tomara Şelalesi, Limni Gölü ve eşsiz Karaca Mağarası ile sakin ve otantik bir Karadeniz iç kesim rotası sunar. (19. Yüzyıl – Günümüz)",
+        "en": "Tarihi Süleymaniye yerleşimi, Tomara Şelalesi, Limni Gölü ve eşsiz Karaca Mağarası ile sakin ve otantik bir Karadeniz iç kesim rotası sunar. (19. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "gumushane-spot-2"
+    }
+  ],
+  "hakkari": [
+    {
+      "id": "hakkari-fact-1",
+      "cityId": "hakkari",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Hakkari denince çoğu kişinin bilmediği detay: Gevaruk Kaya Resimleri ve Meydan Medresesi",
+        "en": "A surprising fact about Hakkari: Gevaruk Kaya Resimleri ve Meydan Medresesi"
+      },
+      "detail": {
+        "tr": "Yüksek yaylalardaki binlerce yıllık kaya resimleriyle insanlığın en eski izlerini taşıyan Hakkari, 1700 yılında inşa edilen Meydan Medresesi ile bölgenin eğitim merkezi oldu. (MÖ 2000 – 16. Yüzyıl)",
+        "en": "Yüksek yaylalardaki binlerce yıllık kaya resimleriyle insanlığın en eski izlerini taşıyan Hakkari, 1700 yılında inşa edilen Meydan Medresesi ile bölgenin eğitim merkezi oldu. (MÖ 2000 – 16. Yüzyıl)"
+      },
+      "relatedPlaceId": "hakkari-spot-1"
+    },
+    {
+      "id": "hakkari-fact-2",
+      "cityId": "hakkari",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Hakkari sohbetlerinde öne çıkarabileceğin bilgi: Cilo ve Sat Dağları Milli Parkı",
+        "en": "Conversation starter in Hakkari: Cilo ve Sat Dağları Milli Parkı"
+      },
+      "detail": {
+        "tr": "Türkiye’nin en büyük vadi buzullarına ve 20.000 yıllık buzul göllerine ev sahipliği yapan Cilo-Sat Milli Parkı, dağcılık ve doğa fotoğrafçılığının zirve noktasıdır. (2020 – Günümüz)",
+        "en": "Türkiye’nin en büyük vadi buzullarına ve 20.000 yıllık buzul göllerine ev sahipliği yapan Cilo-Sat Milli Parkı, dağcılık ve doğa fotoğrafçılığının zirve noktasıdır. (2020 – Günümüz)"
+      },
+      "relatedPlaceId": "hakkari-spot-2"
+    }
+  ],
+  "hatay": [
+    {
+      "id": "hatay-fact-1",
+      "cityId": "hatay",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Hatay denince çoğu kişinin bilmediği detay: Antiochia, St. Pierre Kilisesi ve Roma İhtişamı",
+        "en": "A surprising fact about Hatay: Antiochia, St. Pierre Kilisesi ve Roma İhtişamı"
+      },
+      "detail": {
+        "tr": "Seleukoslar tarafından kurulan Antakya, Roma’nın en büyük üçüncü kenti oldu; dünyanın ilk mağara kilisesi St. Pierre ve ilk ışıklandırılan caddesi Kurtuluş burada doğdu. (MÖ 300 – MS 638)",
+        "en": "Seleukoslar tarafından kurulan Antakya, Roma’nın en büyük üçüncü kenti oldu; dünyanın ilk mağara kilisesi St. Pierre ve ilk ışıklandırılan caddesi Kurtuluş burada doğdu. (MÖ 300 – MS 638)"
+      },
+      "relatedPlaceId": "hatay-spot-1"
+    },
+    {
+      "id": "hatay-fact-2",
+      "cityId": "hatay",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Hatay sohbetlerinde öne çıkarabileceğin bilgi: Anavatana Katılış ve UNESCO Gastronomi Kenti",
+        "en": "Conversation starter in Hatay: Anavatana Katılış ve UNESCO Gastronomi Kenti"
+      },
+      "detail": {
+        "tr": "1939’da kendi meclisinin kararıyla Türkiye’ye katılan Hatay; 600’e yakın yemeği, mozaik müzesi ve Titus Tüneli ile eşsiz bir kültür hazinesidir. (1939 – Günümüz)",
+        "en": "1939’da kendi meclisinin kararıyla Türkiye’ye katılan Hatay; 600’e yakın yemeği, mozaik müzesi ve Titus Tüneli ile eşsiz bir kültür hazinesidir. (1939 – Günümüz)"
+      },
+      "relatedPlaceId": "hatay-spot-2"
+    }
+  ],
+  "isparta": [
+    {
+      "id": "isparta-fact-1",
+      "cityId": "isparta",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Isparta denince çoğu kişinin bilmediği detay: Pisidya Antiokheia ve Hamitoğulları",
+        "en": "A surprising fact about Isparta: Pisidya Antiokheia ve Hamitoğulları"
+      },
+      "detail": {
+        "tr": "Yalvaç’taki Pisidya Antiokheia antik kenti Roma’nın önemli eyalet merkezlerindendi; 14. yüzyılda Hamitoğulları Beyliği ile şehir Türk-İslam kimliğine kavuştu. (MÖ 300 – 1381)",
+        "en": "Yalvaç’taki Pisidya Antiokheia antik kenti Roma’nın önemli eyalet merkezlerindendi; 14. yüzyılda Hamitoğulları Beyliği ile şehir Türk-İslam kimliğine kavuştu. (MÖ 300 – 1381)"
+      },
+      "relatedPlaceId": "isparta-spot-1"
+    },
+    {
+      "id": "isparta-fact-2",
+      "cityId": "isparta",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Isparta sohbetlerinde öne çıkarabileceğin bilgi: Gül Yağı Başkenti ve Kuyucak Lavanta Köyü",
+        "en": "Conversation starter in Isparta: Gül Yağı Başkenti ve Kuyucak Lavanta Köyü"
+      },
+      "detail": {
+        "tr": "Müftüzade İsmail Efendi’nin 1888’de başlattığı gülcülükle dünya gül yağı üretiminin yaklaşık %65’ini karşılayan Isparta, yaz başında mor lavanta tarlalarıyla büyülenir. (1888 – Günümüz)",
+        "en": "Müftüzade İsmail Efendi’nin 1888’de başlattığı gülcülükle dünya gül yağı üretiminin yaklaşık %65’ini karşılayan Isparta, yaz başında mor lavanta tarlalarıyla büyülenir. (1888 – Günümüz)"
+      },
+      "relatedPlaceId": "isparta-spot-2"
+    }
+  ],
+  "mersin": [
+    {
+      "id": "mersin-fact-1",
+      "cityId": "mersin",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Mersin denince çoğu kişinin bilmediği detay: Yumuktepe, Kleopatra Kapısı ve Antik Soli-Elaiussa",
+        "en": "A surprising fact about Mersin: Yumuktepe, Kleopatra Kapısı ve Antik Soli-Elaiussa"
+      },
+      "detail": {
+        "tr": "9.000 yıllık Yumuktepe Höyüğü ile Anadolu’nun en eski yerleşimlerinden olan Mersin; Kleopatra ile Marcus Antonius’un buluştuğu Tarsus ve Korykos kaleleriyle tarih doludur. (MÖ 7000 – MS 500)",
+        "en": "9.000 yıllık Yumuktepe Höyüğü ile Anadolu’nun en eski yerleşimlerinden olan Mersin; Kleopatra ile Marcus Antonius’un buluştuğu Tarsus ve Korykos kaleleriyle tarih doludur. (MÖ 7000 – MS 500)"
+      },
+      "relatedPlaceId": "mersin-spot-1"
+    },
+    {
+      "id": "mersin-fact-2",
+      "cityId": "mersin",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Mersin sohbetlerinde öne çıkarabileceğin bilgi: Akdeniz’in Büyük Limanı ve 321 km Kıyı Şeridi",
+        "en": "Conversation starter in Mersin: Akdeniz’in Büyük Limanı ve 321 km Kıyı Şeridi"
+      },
+      "detail": {
+        "tr": "1860’larda modern bir liman kentine dönüşen Mersin, bugün 321 kilometrelik sahili, Anamur’dan Silifke’ye antik kentleri ve tantunisiyle Akdeniz’in dinamik yüzüdür. (19. Yüzyıl – Günümüz)",
+        "en": "1860’larda modern bir liman kentine dönüşen Mersin, bugün 321 kilometrelik sahili, Anamur’dan Silifke’ye antik kentleri ve tantunisiyle Akdeniz’in dinamik yüzüdür. (19. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "mersin-spot-2"
+    }
+  ],
+  "istanbul": [
+    {
+      "id": "ist-fact-1",
+      "cityId": "istanbul",
+      "tag": {
+        "tr": "Gizli Detay",
+        "en": "Hidden Detail"
+      },
+      "hook": {
+        "tr": "Ayasofya’nın mermer korkuluğunda 9. yüzyıldan kalma bir Viking grafitisi var!",
+        "en": "There is a real 9th-century Viking graffiti carved inside Hagia Sophia!"
+      },
+      "detail": {
+        "tr": "Bizans imparatorlarının Viking muhafız birliğinde (Vareg Muhafızları) görev yapan 'Halfdan' adlı bir asker, üst galerideki mermer korkuluğa İskandinav runik alfabesiyle 'Halfdan buradaydı' anlamında bir iz kazımıştır ve bugün hâlâ görülebilir.",
+        "en": "A Norse warrior serving in the Byzantine Emperor's Varangian Guard carved 'Halfdan was here' in runes onto a marble parapet in Hagia Sophia's upper gallery—and visitors can still spot it today."
+      },
+      "relatedPlaceId": "ist-ayasofya"
+    },
+    {
+      "id": "ist-fact-2",
+      "cityId": "istanbul",
+      "tag": {
+        "tr": "Mühendislik Sırrı",
+        "en": "Engineering Trick"
+      },
+      "hook": {
+        "tr": "Yerebatan Sarnıcı’ndaki Medusa başları neden ters ve yan duruyor?",
+        "en": "Why are the famous Medusa heads in the Basilica Cistern upside-down and sideways?"
+      },
+      "detail": {
+        "tr": "Antik mitolojide Medusa’nın gözlerine bakanların taşa dönüştüğüne inanıldığı için kötü bakışı kırmak amacıyla ters konulduğu söylense de, arkeologlar bunun aynı zamanda dev mermer sütunun yüksekliğini tam dengelemek için pratik bir Bizans inşaat çözümü olduğunu belirtir.",
+        "en": "While legend says they were flipped to neutralize Medusa's petrifying gaze, archaeologists note the Byzantine builders also cleverly rotated the reused Roman blocks to match the exact height needed for the columns."
+      },
+      "relatedPlaceId": "ist-yerebatan"
+    },
+    {
+      "id": "ist-fact-3",
+      "cityId": "istanbul",
+      "tag": {
+        "tr": "Dünya Rekoru",
+        "en": "World First"
+      },
+      "hook": {
+        "tr": "İstanbul’un Tünel’i, Londra’dan sonra dünyanın en eski 2. metrosudur!",
+        "en": "Istanbul's Tünel (1875) is the world's second-oldest subterranean urban railway after London!"
+      },
+      "detail": {
+        "tr": "Karaköy ile Beyoğlu’nu (İstiklal Caddesi) dik yokuşu tırmanmadan 90 saniyede bağlayan tarihi Tünel, 17 Ocak 1875’te açıldı ve 150 yılı aşkın süredir her gün yolcu taşımaya devam ediyor.",
+        "en": "Opened on January 17, 1875, the 573-meter underground funicular linking Karaköy to Beyoğlu whisked commuters up the steep hill in 90 seconds—and still runs daily over 150 years later."
+      },
+      "relatedPlaceId": "ist-galata"
+    }
+  ],
+  "izmir": [
+    {
+      "id": "izm-fact-1",
+      "cityId": "izmir",
+      "tag": {
+        "tr": "Antik Sosyal Medya",
+        "en": "Ancient Social Media"
+      },
+      "hook": {
+        "tr": "İzmir Agorası’nın duvarlarında 2.000 yıllık aşk itirafları, bilmeceler ve gemi çizimleri var!",
+        "en": "The Roman Agora in Izmir holds one of the world's largest collections of 2,000-year-old graffiti!"
+      },
+      "detail": {
+        "tr": "Smyrna Agorası’nın kemerli alt galerisinde antik İzmirlilerin sıva üzerine kazıdığı yüzlerce günlük mesaj bulunur: Aşk şiirleri, gladyatör skorları, 'gözlerimi iyileştiren tanrılara şükürler olsun' notları ve hatta bir kelime bulmacası!",
+        "en": "Inside the vaulted basement of Smyrna's Agora, ancient locals scratched love notes, gladiator scores, merchant ship sketches, and even a Greek word-square puzzle into the plaster—an ancient social feed."
+      },
+      "relatedPlaceId": "izm-agora"
+    },
+    {
+      "id": "izm-fact-2",
+      "cityId": "izmir",
+      "tag": {
+        "tr": "Şehir Efsanesi Gerçek",
+        "en": "True Story"
+      },
+      "hook": {
+        "tr": "Tarihi Asansör, bir komşunun ayağı kırılınca 155 merdiveni bitirmek için yapıldı!",
+        "en": "Izmir's Historic Elevator was built after a neighbor broke his leg climbing 155 steep stairs!"
+      },
+      "detail": {
+        "tr": "1907’de Karataş ile üst mahalle arasındaki 155 basamaklı dik merdivende komşusu düşüp bacağını kırınca, iş insanı Nesim Levi Bayraklıoğlu Marsilya’dan tuğla getirtip halka açık asansör kulesini yaptırdı. Geliri yıllarca hastaneye bağışlandı.",
+        "en": "In 1907, after his friend fractured his leg on the steep 155-step staircase linking Karataş to the cliffside quarter, philanthropist Nesim Levi imported bricks from Marseille to build a public elevator tower."
+      },
+      "relatedPlaceId": "izm-asansor"
+    }
+  ],
+  "kars": [
+    {
+      "id": "kars-fact-1",
+      "cityId": "kars",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Kars denince çoğu kişinin bilmediği detay: Orta Çağ Metropolü Ani Ören Yeri",
+        "en": "A surprising fact about Kars: Orta Çağ Metropolü Ani Ören Yeri"
+      },
+      "detail": {
+        "tr": "İpek Yolu’nun Anadolu’ya giriş kapısındaki Ani, 10. ve 11. yüzyıllarda 100.000’e yaklaşan nüfusu, katedrali ve Anadolu’daki ilk Türk camisi Ebu’l-Menuçehr ile parladı. (961 – 1064)",
+        "en": "İpek Yolu’nun Anadolu’ya giriş kapısındaki Ani, 10. ve 11. yüzyıllarda 100.000’e yaklaşan nüfusu, katedrali ve Anadolu’daki ilk Türk camisi Ebu’l-Menuçehr ile parladı. (961 – 1064)"
+      },
+      "relatedPlaceId": "kars-spot-1"
+    },
+    {
+      "id": "kars-fact-2",
+      "cityId": "kars",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Kars sohbetlerinde öne çıkarabileceğin bilgi: Baltık Mimari Dokusu ve Kış Turizmi Yıldızı",
+        "en": "Conversation starter in Kars: Baltık Mimari Dokusu ve Kış Turizmi Yıldızı"
+      },
+      "detail": {
+        "tr": "Izgara planlı caddeleri ve 19. yüzyıl Baltık tarzı taş binalarıyla özgün bir siluete kavuşan Kars, Sarıkamış’ın kristal karı ve Çıldır Gölü ile kışın masal şehrine dönüşür. (1878 – Günümüz)",
+        "en": "Izgara planlı caddeleri ve 19. yüzyıl Baltık tarzı taş binalarıyla özgün bir siluete kavuşan Kars, Sarıkamış’ın kristal karı ve Çıldır Gölü ile kışın masal şehrine dönüşür. (1878 – Günümüz)"
+      },
+      "relatedPlaceId": "kars-spot-2"
+    }
+  ],
+  "kastamonu": [
+    {
+      "id": "kastamonu-fact-1",
+      "cityId": "kastamonu",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Kastamonu denince çoğu kişinin bilmediği detay: Candaroğulları Beyliği ve Çivisiz Ahşap Sanat",
+        "en": "A surprising fact about Kastamonu: Candaroğulları Beyliği ve Çivisiz Ahşap Sanat"
+      },
+      "detail": {
+        "tr": "Candaroğulları döneminde bilim ve mimari merkezi olan şehirde 1366’da tek bir metal çivi kullanılmadan yapılan Kasaba Köyü Mahmut Bey Camii UNESCO Dünya Mirası’ndadır. (1292 – 1461)",
+        "en": "Candaroğulları döneminde bilim ve mimari merkezi olan şehirde 1366’da tek bir metal çivi kullanılmadan yapılan Kasaba Köyü Mahmut Bey Camii UNESCO Dünya Mirası’ndadır. (1292 – 1461)"
+      },
+      "relatedPlaceId": "kastamonu-spot-1"
+    },
+    {
+      "id": "kastamonu-fact-2",
+      "cityId": "kastamonu",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Kastamonu sohbetlerinde öne çıkarabileceğin bilgi: İstiklal Yolu, Şerife Bacı ve Kanyonlar Diyarı",
+        "en": "Conversation starter in Kastamonu: İstiklal Yolu, Şerife Bacı ve Kanyonlar Diyarı"
+      },
+      "detail": {
+        "tr": "İnebolu’dan Ankara’ya cephane taşınan İstiklal Yolu’nun kalbi olan Kastamonu; Horma ve Valla kanyonlarıyla doğa ve tarih tutkunlarını büyüler. (1919 – Günümüz)",
+        "en": "İnebolu’dan Ankara’ya cephane taşınan İstiklal Yolu’nun kalbi olan Kastamonu; Horma ve Valla kanyonlarıyla doğa ve tarih tutkunlarını büyüler. (1919 – Günümüz)"
+      },
+      "relatedPlaceId": "kastamonu-spot-2"
+    }
+  ],
+  "kayseri": [
+    {
+      "id": "kayseri-fact-1",
+      "cityId": "kayseri",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Kayseri denince çoğu kişinin bilmediği detay: Kültepe Kaniş-Karum ve Antik Caesarea",
+        "en": "A surprising fact about Kayseri: Kültepe Kaniş-Karum ve Antik Caesarea"
+      },
+      "detail": {
+        "tr": "Anadolu’nun ilk yazılı belgeleri olan Asur ticaret tabletlerinin bulunduğu Kültepe, Kayseri’nin 4.000 yıllık ticaret dehasının başlangıcıdır. (MÖ 2000 – MS 395)",
+        "en": "Anadolu’nun ilk yazılı belgeleri olan Asur ticaret tabletlerinin bulunduğu Kültepe, Kayseri’nin 4.000 yıllık ticaret dehasının başlangıcıdır. (MÖ 2000 – MS 395)"
+      },
+      "relatedPlaceId": "kayseri-spot-1"
+    },
+    {
+      "id": "kayseri-fact-2",
+      "cityId": "kayseri",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Kayseri sohbetlerinde öne çıkarabileceğin bilgi: Selçuklu Tıp Medresesi ve Erciyes’in Gölgesi",
+        "en": "Conversation starter in Kayseri: Selçuklu Tıp Medresesi ve Erciyes’in Gölgesi"
+      },
+      "detail": {
+        "tr": "Dünyanın ilk tıp fakültelerinden Gevher Nesibe Darüşşifası (1206) ve Hunat Hatun Külliyesi’ne ev sahipliği yapan şehir, bugün Erciyes Kayak Merkezi ve pastırma-mantısıyla ünlüdür. (1078 – Günümüz)",
+        "en": "Dünyanın ilk tıp fakültelerinden Gevher Nesibe Darüşşifası (1206) ve Hunat Hatun Külliyesi’ne ev sahipliği yapan şehir, bugün Erciyes Kayak Merkezi ve pastırma-mantısıyla ünlüdür. (1078 – Günümüz)"
+      },
+      "relatedPlaceId": "kayseri-spot-2"
+    }
+  ],
+  "kirklareli": [
+    {
+      "id": "kirklareli-fact-1",
+      "cityId": "kirklareli",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Kırklareli denince çoğu kişinin bilmediği detay: Aşağı Pınar, Traklar ve Kırkkilise",
+        "en": "A surprising fact about Kırklareli: Aşağı Pınar, Traklar ve Kırkkilise"
+      },
+      "detail": {
+        "tr": "Aşağı Pınar Neolitik yerleşimiyle Avrupa’ya tarımın geçiş kapısı olan bölge, Trak krallıklarının tümülüsleri ve 1363’te Osmanlı fethiyle stratejik Trakya kenti oldu. (MÖ 6000 – 1363)",
+        "en": "Aşağı Pınar Neolitik yerleşimiyle Avrupa’ya tarımın geçiş kapısı olan bölge, Trak krallıklarının tümülüsleri ve 1363’te Osmanlı fethiyle stratejik Trakya kenti oldu. (MÖ 6000 – 1363)"
+      },
+      "relatedPlaceId": "kirklareli-spot-1"
+    },
+    {
+      "id": "kirklareli-fact-2",
+      "cityId": "kirklareli",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Kırklareli sohbetlerinde öne çıkarabileceğin bilgi: Longoz Ekosistemi ve Trakya Bağ Rotası",
+        "en": "Conversation starter in Kırklareli: Longoz Ekosistemi ve Trakya Bağ Rotası"
+      },
+      "detail": {
+        "tr": "Avrupa’nın en büyük su basar (longoz) ormanlarından İğneada’ya ev sahipliği yapan Kırklareli, sakin Karadeniz koyları ve organik bağ rotalarıyla keşfedilmeyi bekliyor. (20. Yüzyıl – Günümüz)",
+        "en": "Avrupa’nın en büyük su basar (longoz) ormanlarından İğneada’ya ev sahipliği yapan Kırklareli, sakin Karadeniz koyları ve organik bağ rotalarıyla keşfedilmeyi bekliyor. (20. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "kirklareli-spot-2"
+    }
+  ],
+  "kirsehir": [
+    {
+      "id": "kirsehir-fact-1",
+      "cityId": "kirsehir",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Kırşehir denince çoğu kişinin bilmediği detay: Ahi Evran, Cacabey Medresesi ve Aşık Paşa",
+        "en": "A surprising fact about Kırşehir: Ahi Evran, Cacabey Medresesi ve Aşık Paşa"
+      },
+      "detail": {
+        "tr": "13. yüzyılda Ahi Evran’ın kurduğu Ahilik teşkilatı ve 1272’de Anadolu’nun ilk gözlemevi olarak inşa edilen Cacabey Medresesi, Kırşehir’i dönemin ilim merkezi yaptı. (1200 – 1330)",
+        "en": "13. yüzyılda Ahi Evran’ın kurduğu Ahilik teşkilatı ve 1272’de Anadolu’nun ilk gözlemevi olarak inşa edilen Cacabey Medresesi, Kırşehir’i dönemin ilim merkezi yaptı. (1200 – 1330)"
+      },
+      "relatedPlaceId": "kirsehir-spot-1"
+    },
+    {
+      "id": "kirsehir-fact-2",
+      "cityId": "kirsehir",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Kırşehir sohbetlerinde öne çıkarabileceğin bilgi: Neşet Ertaş ve UNESCO Müzik Kenti",
+        "en": "Conversation starter in Kırşehir: Neşet Ertaş ve UNESCO Müzik Kenti"
+      },
+      "detail": {
+        "tr": "Bozkırın Tezenesi Neşet Ertaş ve Abdal müzik geleneği sayesinde 2019’da Türkiye’nin ilk UNESCO Müzik Şehri seçilen Kırşehir, kültürel derinliğiyle fark yaratır. (20. Yüzyıl – Günümüz)",
+        "en": "Bozkırın Tezenesi Neşet Ertaş ve Abdal müzik geleneği sayesinde 2019’da Türkiye’nin ilk UNESCO Müzik Şehri seçilen Kırşehir, kültürel derinliğiyle fark yaratır. (20. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "kirsehir-spot-2"
+    }
+  ],
+  "kocaeli": [
+    {
+      "id": "kocaeli-fact-1",
+      "cityId": "kocaeli",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Kocaeli denince çoğu kişinin bilmediği detay: Bitinya Krallığı ve Roma Başkenti Nikomedia",
+        "en": "A surprising fact about Kocaeli: Bitinya Krallığı ve Roma Başkenti Nikomedia"
+      },
+      "detail": {
+        "tr": "İmparator Diocletianus döneminde Roma İmparatorluğu’nun doğu başkenti olan Nikomedia (İzmit), 1337’de Orhan Gazi tarafından Osmanlı topraklarına katıldı. (MÖ 264 – 1337)",
+        "en": "İmparator Diocletianus döneminde Roma İmparatorluğu’nun doğu başkenti olan Nikomedia (İzmit), 1337’de Orhan Gazi tarafından Osmanlı topraklarına katıldı. (MÖ 264 – 1337)"
+      },
+      "relatedPlaceId": "kocaeli-spot-1"
+    },
+    {
+      "id": "kocaeli-fact-2",
+      "cityId": "kocaeli",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Kocaeli sohbetlerinde öne çıkarabileceğin bilgi: Kasr-ı Hümayun, Kartepe ve Kandıra Koyları",
+        "en": "Conversation starter in Kocaeli: Kasr-ı Hümayun, Kartepe ve Kandıra Koyları"
+      },
+      "detail": {
+        "tr": "Osmanlı’nın İstanbul dışındaki tek sarayı İzmit Kasr-ı Hümayun, Seka Kağıt Müzesi, Kartepe ve Karadeniz kıyısındaki Kerpe kayalıklarıyla sürprizlerle doludur. (19. Yüzyıl – Günümüz)",
+        "en": "Osmanlı’nın İstanbul dışındaki tek sarayı İzmit Kasr-ı Hümayun, Seka Kağıt Müzesi, Kartepe ve Karadeniz kıyısındaki Kerpe kayalıklarıyla sürprizlerle doludur. (19. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "kocaeli-spot-2"
+    }
+  ],
+  "konya": [
+    {
+      "id": "konya-fact-1",
+      "cityId": "konya",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Konya denince çoğu kişinin bilmediği detay: İnsanlığın İlk Kenti Çatalhöyük ve Antik İkonium",
+        "en": "A surprising fact about Konya: İnsanlığın İlk Kenti Çatalhöyük ve Antik İkonium"
+      },
+      "detail": {
+        "tr": "UNESCO Dünya Mirası Çatalhöyük, duvar resimleri ve bitişik evleriyle insanlık tarihinin en eski kentsel yerleşimlerinden biridir. (MÖ 7400 – 1097)",
+        "en": "UNESCO Dünya Mirası Çatalhöyük, duvar resimleri ve bitişik evleriyle insanlık tarihinin en eski kentsel yerleşimlerinden biridir. (MÖ 7400 – 1097)"
+      },
+      "relatedPlaceId": "konya-spot-1"
+    },
+    {
+      "id": "konya-fact-2",
+      "cityId": "konya",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Konya sohbetlerinde öne çıkarabileceğin bilgi: Anadolu Selçuklu Başkenti ve Mevlana’nın Çağrısı",
+        "en": "Conversation starter in Konya: Anadolu Selçuklu Başkenti ve Mevlana’nın Çağrısı"
+      },
+      "detail": {
+        "tr": "200 yıl boyunca Anadolu Selçuklu Devleti’ne başkentlik yapan Konya, Alaeddin Tepesi, Karatay Medresesi ve Mevlana’nın 'Gel, ne olursan ol yine gel' çağrısıyla dünyaya mal olmuştur. (1097 – Günümüz)",
+        "en": "200 yıl boyunca Anadolu Selçuklu Devleti’ne başkentlik yapan Konya, Alaeddin Tepesi, Karatay Medresesi ve Mevlana’nın 'Gel, ne olursan ol yine gel' çağrısıyla dünyaya mal olmuştur. (1097 – Günümüz)"
+      },
+      "relatedPlaceId": "konya-spot-2"
+    }
+  ],
+  "kutahya": [
+    {
+      "id": "kth-fact-1",
+      "cityId": "kutahya",
+      "tag": {
+        "tr": "Dünya İlki",
+        "en": "World First"
+      },
+      "hook": {
+        "tr": "Dünyanın ilk borsa binası ve ilk enflasyonla mücadele fermanı Kütahya Aizanoi’de duruyor!",
+        "en": "The world's first commodity exchange and anti-inflation price edict stand in Aizanoi, Kütahya!"
+      },
+      "detail": {
+        "tr": "MS 301’de Roma İmparatoru Diocletianus’un tavan fiyat listesi Aizanoi’deki yuvarlak Macellum (Borsa) duvarlarına kazınmıştır: Bir atın, bir kile buğdayın ve bir işçinin günlük ücretinin tavan fiyatı hâlâ taşta okunabilir!",
+        "en": "In 301 AD, Emperor Diocletian had maximum prices for horses, wheat, wine, and daily wages carved onto the circular stone walls of Aizanoi's Macellum to curb empire-wide inflation."
+      },
+      "relatedPlaceId": "kutahya-spot-1"
+    }
+  ],
+  "malatya": [
+    {
+      "id": "malatya-fact-1",
+      "cityId": "malatya",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Malatya denince çoğu kişinin bilmediği detay: UNESCO Mirası Arslantepe ve İlk Devlet Sarayı",
+        "en": "A surprising fact about Malatya: UNESCO Mirası Arslantepe ve İlk Devlet Sarayı"
+      },
+      "detail": {
+        "tr": "2021’de UNESCO Dünya Mirası Listesi’ne giren Arslantepe Höyüğü’nde dünyanın bilinen ilk kerpiç sarayı, ilk kılıçları ve bürokratik mühür sistemi keşfedilmiştir. (MÖ 5000 – MÖ 712)",
+        "en": "2021’de UNESCO Dünya Mirası Listesi’ne giren Arslantepe Höyüğü’nde dünyanın bilinen ilk kerpiç sarayı, ilk kılıçları ve bürokratik mühür sistemi keşfedilmiştir. (MÖ 5000 – MÖ 712)"
+      },
+      "relatedPlaceId": "malatya-spot-1"
+    },
+    {
+      "id": "malatya-fact-2",
+      "cityId": "malatya",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Malatya sohbetlerinde öne çıkarabileceğin bilgi: Battalgazi Ulu Camii ve Kayısı Diyarı",
+        "en": "Conversation starter in Malatya: Battalgazi Ulu Camii ve Kayısı Diyarı"
+      },
+      "detail": {
+        "tr": "Eski Malatya’daki (Battalgazi) Selçuklu Ulu Camii ve Silahtar Mustafa Paşa Kervansarayı ile tarihini koruyan şehir, dünyadaki kuru kayısının büyük bölümünü üretir. (11. Yüzyıl – Günümüz)",
+        "en": "Eski Malatya’daki (Battalgazi) Selçuklu Ulu Camii ve Silahtar Mustafa Paşa Kervansarayı ile tarihini koruyan şehir, dünyadaki kuru kayısının büyük bölümünü üretir. (11. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "malatya-spot-2"
+    }
+  ],
+  "manisa": [
+    {
+      "id": "mns-fact-1",
+      "cityId": "manisa",
+      "tag": {
+        "tr": "Dünya İlki",
+        "en": "World First"
+      },
+      "hook": {
+        "tr": "İnsanlık tarihinde ilk madeni para MÖ 7. yüzyılda Manisa’daki Sardes’te basıldı!",
+        "en": "Humanity's very first minted metal coins were struck in Sardis (Manisa) in the 7th century BC!"
+      },
+      "detail": {
+        "tr": "Lidya Krallığı, Paktolos (Sart) Çayı’ndan çıkan altın-gümüş karışımı elektrumu standart ağırlıkta damgalayarak tarihteki ilk parayı icat etti. Bugün kullandığımız 'Karun kadar zengin' deyimi de Lidya Kralı Kroisos’tan gelir!",
+        "en": "Using naturally occurring gold-silver electrum from the Pactolus stream, the Lydians minted the world's first standardized coinage—and King Croesus ('rich as Croesus') became the symbol of wealth forever."
+      },
+      "relatedPlaceId": "manisa-spot-1"
+    }
+  ],
+  "kahramanmaras": [
+    {
+      "id": "kahramanmaras-fact-1",
+      "cityId": "kahramanmaras",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Kahramanmaraş denince çoğu kişinin bilmediği detay: Gurgum Krallığı, Germanicia ve Dulkadiroğulları",
+        "en": "A surprising fact about Kahramanmaraş: Gurgum Krallığı, Germanicia ve Dulkadiroğulları"
+      },
+      "detail": {
+        "tr": "Geç Hitit Gurgum Krallığı’nın başkenti olan şehirde Roma dönemine ait Germanicia taban mozaikleri ve Dulkadiroğulları’ndan kalan Ulu Camii ile Taş Medrese öne çıkar. (MÖ 1100 – 1515)",
+        "en": "Geç Hitit Gurgum Krallığı’nın başkenti olan şehirde Roma dönemine ait Germanicia taban mozaikleri ve Dulkadiroğulları’ndan kalan Ulu Camii ile Taş Medrese öne çıkar. (MÖ 1100 – 1515)"
+      },
+      "relatedPlaceId": "kahramanmaras-spot-1"
+    },
+    {
+      "id": "kahramanmaras-fact-2",
+      "cityId": "kahramanmaras",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Kahramanmaraş sohbetlerinde öne çıkarabileceğin bilgi: İstiklal Madalyalı Şehir ve Dondurma Geleneği",
+        "en": "Conversation starter in Kahramanmaraş: İstiklal Madalyalı Şehir ve Dondurma Geleneği"
+      },
+      "detail": {
+        "tr": "Kurtuluş Savaşı’nda kendi kendini kurtaran ve İstiklal Madalyası alan şehir, Yedi Güzel Adam’ın edebiyat mirası ve keçi sütlü dövme dondurmasıyla tanınır. (1920 – Günümüz)",
+        "en": "Kurtuluş Savaşı’nda kendi kendini kurtaran ve İstiklal Madalyası alan şehir, Yedi Güzel Adam’ın edebiyat mirası ve keçi sütlü dövme dondurmasıyla tanınır. (1920 – Günümüz)"
+      },
+      "relatedPlaceId": "kahramanmaras-spot-2"
+    }
+  ],
+  "mardin": [
+    {
+      "id": "mardin-fact-1",
+      "cityId": "mardin",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Mardin denince çoğu kişinin bilmediği detay: Dara Antik Kenti, Deyrulzafaran ve Artuklu Mimarisi",
+        "en": "A surprising fact about Mardin: Dara Antik Kenti, Deyrulzafaran ve Artuklu Mimarisi"
+      },
+      "detail": {
+        "tr": "Mezopotamya ovasına hakim yamaçta kurulan Mardin; 5. yüzyıl Deyrulzafaran Manastırı, Dara Antik Kenti’nin dev sarnıçları ve Artuklu dönemi Zinciriye ile Kasımiye medreseleriyle eşsizdir. (MÖ 3000 – 1409)",
+        "en": "Mezopotamya ovasına hakim yamaçta kurulan Mardin; 5. yüzyıl Deyrulzafaran Manastırı, Dara Antik Kenti’nin dev sarnıçları ve Artuklu dönemi Zinciriye ile Kasımiye medreseleriyle eşsizdir. (MÖ 3000 – 1409)"
+      },
+      "relatedPlaceId": "mardin-spot-1"
+    },
+    {
+      "id": "mardin-fact-2",
+      "cityId": "mardin",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Mardin sohbetlerinde öne çıkarabileceğin bilgi: Hoşgörü Kültürleri, Telkari ve Midyat",
+        "en": "Conversation starter in Mardin: Hoşgörü Kültürleri, Telkari ve Midyat"
+      },
+      "detail": {
+        "tr": "Farklı inançların ve dillerin yüzyıllardır yan yana yaşadığı Mardin, sarı kalker taşı mimarisi, telkari gümüş ustalığı ve eşsiz mutfağıyla masalsı bir açık hava müzesidir. (16. Yüzyıl – Günümüz)",
+        "en": "Farklı inançların ve dillerin yüzyıllardır yan yana yaşadığı Mardin, sarı kalker taşı mimarisi, telkari gümüş ustalığı ve eşsiz mutfağıyla masalsı bir açık hava müzesidir. (16. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "mardin-spot-2"
+    }
+  ],
+  "mugla": [
+    {
+      "id": "mugla-fact-1",
+      "cityId": "mugla",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Muğla denince çoğu kişinin bilmediği detay: Halikarnassos Mozolesi, Kaunos ve Knidos",
+        "en": "A surprising fact about Muğla: Halikarnassos Mozolesi, Kaunos ve Knidos"
+      },
+      "detail": {
+        "tr": "Dünyanın Yedi Harikası’ndan Halikarnassos Mozolesi’ne (Bodrum), tarihçi Herodot’a, Kaunos kaya mezarlarına ve Stratonikeia’ya yurt olan Muğla antik çağın parlayan yıldızıydı. (MÖ 1000 – MS 395)",
+        "en": "Dünyanın Yedi Harikası’ndan Halikarnassos Mozolesi’ne (Bodrum), tarihçi Herodot’a, Kaunos kaya mezarlarına ve Stratonikeia’ya yurt olan Muğla antik çağın parlayan yıldızıydı. (MÖ 1000 – MS 395)"
+      },
+      "relatedPlaceId": "mugla-spot-1"
+    },
+    {
+      "id": "mugla-fact-2",
+      "cityId": "mugla",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Muğla sohbetlerinde öne çıkarabileceğin bilgi: Menteşeoğulları’ndan Mavi Yolculuğun Doğuşuna",
+        "en": "Conversation starter in Muğla: Menteşeoğulları’ndan Mavi Yolculuğun Doğuşuna"
+      },
+      "detail": {
+        "tr": "Muğla bacalı geleneksel evleri ve Halikarnas Balıkçısı’nın başlattığı 'Mavi Yolculuk' geleneğiyle bugün Akdeniz ve Ege’nin en sevilen yelken ve kültür rotasıdır. (14. Yüzyıl – Günümüz)",
+        "en": "Muğla bacalı geleneksel evleri ve Halikarnas Balıkçısı’nın başlattığı 'Mavi Yolculuk' geleneğiyle bugün Akdeniz ve Ege’nin en sevilen yelken ve kültür rotasıdır. (14. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "mugla-spot-2"
+    }
+  ],
+  "mus": [
+    {
+      "id": "mus-fact-1",
+      "cityId": "mus",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Muş denince çoğu kişinin bilmediği detay: Urartular ve 26 Ağustos 1071 Malazgirt Zaferi",
+        "en": "A surprising fact about Muş: Urartular ve 26 Ağustos 1071 Malazgirt Zaferi"
+      },
+      "detail": {
+        "tr": "Sultan Alparslan’ın 26 Ağustos 1071’de kazandığı Malazgirt Zaferi, Anadolu tarihinin seyrini değiştiren ve Türklerin Anadolu’yu yurt edinmesini başlatan dönüm noktasıdır. (MÖ 900 – 1071)",
+        "en": "Sultan Alparslan’ın 26 Ağustos 1071’de kazandığı Malazgirt Zaferi, Anadolu tarihinin seyrini değiştiren ve Türklerin Anadolu’yu yurt edinmesini başlatan dönüm noktasıdır. (MÖ 900 – 1071)"
+      },
+      "relatedPlaceId": "mus-spot-1"
+    },
+    {
+      "id": "mus-fact-2",
+      "cityId": "mus",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Muş sohbetlerinde öne çıkarabileceğin bilgi: Tarihi Murat Köprüsü ve Muş Lalesi",
+        "en": "Conversation starter in Muş: Tarihi Murat Köprüsü ve Muş Lalesi"
+      },
+      "detail": {
+        "tr": "Selçuklu döneminden günümüze uzanan 12 gözlü Murat Köprüsü ve her bahar ovayı kırmızıya boyayan endemik Muş laleleriyle şehrin doğası ve tarihi iç içedir. (13. Yüzyıl – Günümüz)",
+        "en": "Selçuklu döneminden günümüze uzanan 12 gözlü Murat Köprüsü ve her bahar ovayı kırmızıya boyayan endemik Muş laleleriyle şehrin doğası ve tarihi iç içedir. (13. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "mus-spot-2"
+    }
+  ],
+  "nevsehir": [
+    {
+      "id": "nev-fact-1",
+      "cityId": "nevsehir",
+      "tag": {
+        "tr": "Mühendislik Mucizesi",
+        "en": "Underground Marvel"
+      },
+      "hook": {
+        "tr": "Kapadokya’daki yeraltı şehirleri 20.000 kişiyi ahırları ve şarap mahzenleriyle aylarca saklayabiliyordu!",
+        "en": "Cappadocia's underground cities could shelter 20,000 people—plus livestock and wineries—for months!"
+      },
+      "detail": {
+        "tr": "Yerin 85 metre altına inen 8 katlı Derinkuyu gibi yeraltı şehirlerinde yalnızca içeriden açılabilen tonlarca ağırlıkta yuvarlak taş kapılar, su kuyuları, okullar ve 50’den fazla gizli havalandırma bacası bulunuyordu.",
+        "en": "Descending 85 meters across 8 subterranean floors, cities like Derinkuyu featured massive rolling stone doors that could only be opened from inside, deep water wells, chapels, and over 50 clever ventilation shafts."
+      },
+      "relatedPlaceId": "kap-goreme-muze"
+    },
+    {
+      "id": "nev-fact-2",
+      "cityId": "nevsehir",
+      "tag": {
+        "tr": "Kelime Kökeni",
+        "en": "Word Origin"
+      },
+      "hook": {
+        "tr": "Kapadokya ismi Persçe 'Güzel Atlar Ülkesi' (Katpatuka) anlamına gelir!",
+        "en": "'Cappadocia' comes from the ancient Persian 'Katpatuka'—Land of Beautiful Horses!"
+      },
+      "detail": {
+        "tr": "Antik çağda bölgenin volkanik otlaklarında yetişen hızlı ve dayanıklı atlar o kadar ünlüydü ki, Pers ve Asur imparatorlukları bu bölgeye vergi olarak altın yerine at talep ederdi.",
+        "en": "Volcanic pastures here bred horses so swift and prized that ancient Assyrian and Persian kings famously collected tribute from the region in horses rather than gold."
+      },
+      "relatedPlaceId": "kap-ask-vadisi"
+    }
+  ],
+  "nigde": [
+    {
+      "id": "nigde-fact-1",
+      "cityId": "nigde",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Niğde denince çoğu kişinin bilmediği detay: Antik Tyana, Roma Havuzu ve Gümüşler Manastırı",
+        "en": "A surprising fact about Niğde: Antik Tyana, Roma Havuzu ve Gümüşler Manastırı"
+      },
+      "detail": {
+        "tr": "Kemerhisar’daki antik Tyana su kemerleri ve kayaya oyulmuş Gümüşler Manastırı’ndaki Anadolu’nun tek 'gülümseyen Meryem Ana' freski bölgenin eşsiz hazineleridir. (MÖ 2000 – MS 1000)",
+        "en": "Kemerhisar’daki antik Tyana su kemerleri ve kayaya oyulmuş Gümüşler Manastırı’ndaki Anadolu’nun tek 'gülümseyen Meryem Ana' freski bölgenin eşsiz hazineleridir. (MÖ 2000 – MS 1000)"
+      },
+      "relatedPlaceId": "nigde-spot-1"
+    },
+    {
+      "id": "nigde-fact-2",
+      "cityId": "nigde",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Niğde sohbetlerinde öne çıkarabileceğin bilgi: Alaeddin Camii, Hüdavent Hatun ve Aladağlar",
+        "en": "Conversation starter in Niğde: Alaeddin Camii, Hüdavent Hatun ve Aladağlar"
+      },
+      "detail": {
+        "tr": "Selçuklu taş işçiliğinin şaheseri Hüdavent Hatun Türbesi ve Türkiye’nin en önemli dağcılık cenneti Aladağlar Milli Parkı ile Niğde keşif dolu bir duraktır. (1223 – Günümüz)",
+        "en": "Selçuklu taş işçiliğinin şaheseri Hüdavent Hatun Türbesi ve Türkiye’nin en önemli dağcılık cenneti Aladağlar Milli Parkı ile Niğde keşif dolu bir duraktır. (1223 – Günümüz)"
+      },
+      "relatedPlaceId": "nigde-spot-2"
+    }
+  ],
+  "ordu": [
+    {
+      "id": "ordu-fact-1",
+      "cityId": "ordu",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Ordu denince çoğu kişinin bilmediği detay: Kotyora, Yason Burnu ve Kurul Kalesi",
+        "en": "A surprising fact about Ordu: Kotyora, Yason Burnu ve Kurul Kalesi"
+      },
+      "detail": {
+        "tr": "Ksenophon’un 'Onbinlerin Dönüşü'nde anlattığı antik Kotyora ve 2.100 yıllık Kibele heykelinin bulunduğu Kurul Kalesi, Ordu’nun zengin arkeolojik geçmişini ortaya koyar. (MÖ 400 – 1461)",
+        "en": "Ksenophon’un 'Onbinlerin Dönüşü'nde anlattığı antik Kotyora ve 2.100 yıllık Kibele heykelinin bulunduğu Kurul Kalesi, Ordu’nun zengin arkeolojik geçmişini ortaya koyar. (MÖ 400 – 1461)"
+      },
+      "relatedPlaceId": "ordu-spot-1"
+    },
+    {
+      "id": "ordu-fact-2",
+      "cityId": "ordu",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Ordu sohbetlerinde öne çıkarabileceğin bilgi: Sakin Şehir Perşembe ve Yayla Turizmi",
+        "en": "Conversation starter in Ordu: Sakin Şehir Perşembe ve Yayla Turizmi"
+      },
+      "detail": {
+        "tr": "Türkiye’nin 'Cittaslow' (Sakin Şehir) unvanlı Perşembe kıyısı, Boztepe teleferiği ve kıvrımlı menderesleriyle Perşembe Yaylası Karadeniz’in en fotojenik duraklarıdır. (19. Yüzyıl – Günümüz)",
+        "en": "Türkiye’nin 'Cittaslow' (Sakin Şehir) unvanlı Perşembe kıyısı, Boztepe teleferiği ve kıvrımlı menderesleriyle Perşembe Yaylası Karadeniz’in en fotojenik duraklarıdır. (19. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "ordu-spot-2"
+    }
+  ],
+  "rize": [
+    {
+      "id": "rize-fact-1",
+      "cityId": "rize",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Rize denince çoğu kişinin bilmediği detay: Rhizus, Fırtına Vadisi ve Zilkale",
+        "en": "A surprising fact about Rize: Rhizus, Fırtına Vadisi ve Zilkale"
+      },
+      "detail": {
+        "tr": "Antik çağda Rhizus (dağ eteği) adıyla anılan Rize; Fırtına Deresi üzerindeki zarif Osmanlı kemer köprüleri ve sarp kayalığa tünemiş 14. yüzyıl Zilkale ile tarih boyunca büyüleyicidir. (MÖ 700 – 1461)",
+        "en": "Antik çağda Rhizus (dağ eteği) adıyla anılan Rize; Fırtına Deresi üzerindeki zarif Osmanlı kemer köprüleri ve sarp kayalığa tünemiş 14. yüzyıl Zilkale ile tarih boyunca büyüleyicidir. (MÖ 700 – 1461)"
+      },
+      "relatedPlaceId": "rize-spot-1"
+    },
+    {
+      "id": "rize-fact-2",
+      "cityId": "rize",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Rize sohbetlerinde öne çıkarabileceğin bilgi: Türkiye’nin Çay Başkenti ve Yayla Cenneti",
+        "en": "Conversation starter in Rize: Türkiye’nin Çay Başkenti ve Yayla Cenneti"
+      },
+      "detail": {
+        "tr": "Zihni Derin’in öncülüğünde 1924’te başlayan çay tarımıyla yamaçları zümrüt yeşiline bürünen Rize, Pokut, Gito ve Ayder yaylalarıyla doğa tutkunlarının vazgeçilmezidir. (1924 – Günümüz)",
+        "en": "Zihni Derin’in öncülüğünde 1924’te başlayan çay tarımıyla yamaçları zümrüt yeşiline bürünen Rize, Pokut, Gito ve Ayder yaylalarıyla doğa tutkunlarının vazgeçilmezidir. (1924 – Günümüz)"
+      },
+      "relatedPlaceId": "rize-spot-2"
+    }
+  ],
+  "sakarya": [
+    {
+      "id": "sakarya-fact-1",
+      "cityId": "sakarya",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Sakarya denince çoğu kişinin bilmediği detay: İmparator Justinianus Köprüsü ve İlk Osmanlı Yurdu",
+        "en": "A surprising fact about Sakarya: İmparator Justinianus Köprüsü ve İlk Osmanlı Yurdu"
+      },
+      "detail": {
+        "tr": "Bizans İmparatoru Justinianus’un 562 yılında inşa ettirdiği 365 metrelik 12 kemerli taş köprü (Beşköprü), Sakarya’nın 1.500 yıllık mühendislik mirasıdır. (MS 562 – 1326)",
+        "en": "Bizans İmparatoru Justinianus’un 562 yılında inşa ettirdiği 365 metrelik 12 kemerli taş köprü (Beşköprü), Sakarya’nın 1.500 yıllık mühendislik mirasıdır. (MS 562 – 1326)"
+      },
+      "relatedPlaceId": "sakarya-spot-1"
+    },
+    {
+      "id": "sakarya-fact-2",
+      "cityId": "sakarya",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Sakarya sohbetlerinde öne çıkarabileceğin bilgi: Sakin Şehir Taraklı ve Doğanın Kalbi",
+        "en": "Conversation starter in Sakarya: Sakin Şehir Taraklı ve Doğanın Kalbi"
+      },
+      "detail": {
+        "tr": "Mimar Sinan eseri Yunus Paşa Camii’ne ev sahipliği yapan Taraklı’nın korunmuş sokakları, Sapanca Gölü ve Acarlar Longozu ile Sakarya İstanbul’a yakın eşsiz bir kaçış rotasıdır. (16. Yüzyıl – Günümüz)",
+        "en": "Mimar Sinan eseri Yunus Paşa Camii’ne ev sahipliği yapan Taraklı’nın korunmuş sokakları, Sapanca Gölü ve Acarlar Longozu ile Sakarya İstanbul’a yakın eşsiz bir kaçış rotasıdır. (16. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "sakarya-spot-2"
+    }
+  ],
+  "samsun": [
+    {
+      "id": "samsun-fact-1",
+      "cityId": "samsun",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Samsun denince çoğu kişinin bilmediği detay: Amisos Hazinesi ve Karadeniz’in Ana Limanı",
+        "en": "A surprising fact about Samsun: Amisos Hazinesi ve Karadeniz’in Ana Limanı"
+      },
+      "detail": {
+        "tr": "Miletli kolonistlerin kurduğu Amisos’un altın hazineleri ve tepedeki kaya mezarları, Samsun’un binlerce yıllık Karadeniz deniz ticareti geçmişini sergiler. (MÖ 600 – 1420)",
+        "en": "Miletli kolonistlerin kurduğu Amisos’un altın hazineleri ve tepedeki kaya mezarları, Samsun’un binlerce yıllık Karadeniz deniz ticareti geçmişini sergiler. (MÖ 600 – 1420)"
+      },
+      "relatedPlaceId": "samsun-spot-1"
+    },
+    {
+      "id": "samsun-fact-2",
+      "cityId": "samsun",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Samsun sohbetlerinde öne çıkarabileceğin bilgi: 19 Mayıs 1919 ve Milli Mücadele’nin Başlangıcı",
+        "en": "Conversation starter in Samsun: 19 Mayıs 1919 ve Milli Mücadele’nin Başlangıcı"
+      },
+      "detail": {
+        "tr": "Mustafa Kemal Atatürk’ün 19 Mayıs 1919’da Bandırma Vapuru ile çıktığı Samsun, Türkiye Cumhuriyeti tarihinin ilk adımının atıldığı onurlu şehirdir. (1919 – Günümüz)",
+        "en": "Mustafa Kemal Atatürk’ün 19 Mayıs 1919’da Bandırma Vapuru ile çıktığı Samsun, Türkiye Cumhuriyeti tarihinin ilk adımının atıldığı onurlu şehirdir. (1919 – Günümüz)"
+      },
+      "relatedPlaceId": "samsun-spot-2"
+    }
+  ],
+  "siirt": [
+    {
+      "id": "siirt-fact-1",
+      "cityId": "siirt",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Siirt denince çoğu kişinin bilmediği detay: Siirt Ulu Camii ve Tillo’da İbrahim Hakkı’nın Işık Düzeneği",
+        "en": "A surprising fact about Siirt: Siirt Ulu Camii ve Tillo’da İbrahim Hakkı’nın Işık Düzeneği"
+      },
+      "detail": {
+        "tr": "1129’da Selçuklu döneminde yapılan çinili Ulu Camii’nin ardından, 18. yüzyılda Erzurumlu İbrahim Hakkı’nın hocası için Tillo’da kurduğu ekinoks ışık düzeneği astronomi tarihine geçmiştir. (1129 – 18. Yüzyıl)",
+        "en": "1129’da Selçuklu döneminde yapılan çinili Ulu Camii’nin ardından, 18. yüzyılda Erzurumlu İbrahim Hakkı’nın hocası için Tillo’da kurduğu ekinoks ışık düzeneği astronomi tarihine geçmiştir. (1129 – 18. Yüzyıl)"
+      },
+      "relatedPlaceId": "siirt-spot-1"
+    },
+    {
+      "id": "siirt-fact-2",
+      "cityId": "siirt",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Siirt sohbetlerinde öne çıkarabileceğin bilgi: Botan Milli Parkı, Perde Pilavı ve Siirt Fıstığı",
+        "en": "Conversation starter in Siirt: Botan Milli Parkı, Perde Pilavı ve Siirt Fıstığı"
+      },
+      "detail": {
+        "tr": "Botan Çayı’nın oyduğu görkemli kanyonu, ince işçilikli tiftik battaniyeleri, büryan kebabı ve perde pilavıyla Güneydoğu’nun özgün kültür duraklarındandır. (20. Yüzyıl – Günümüz)",
+        "en": "Botan Çayı’nın oyduğu görkemli kanyonu, ince işçilikli tiftik battaniyeleri, büryan kebabı ve perde pilavıyla Güneydoğu’nun özgün kültür duraklarındandır. (20. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "siirt-spot-2"
+    }
+  ],
+  "sinop": [
+    {
+      "id": "sinop-fact-1",
+      "cityId": "sinop",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Sinop denince çoğu kişinin bilmediği detay: Sinope, Filozof Diyojen ve Selçuklu Tersanesi",
+        "en": "A surprising fact about Sinop: Sinope, Filozof Diyojen ve Selçuklu Tersanesi"
+      },
+      "detail": {
+        "tr": "Ünlü filozof Diyojen’in doğduğu antik Sinope, Karadeniz’in tek doğal limanı olarak asırlarca parladı; 1214’te Selçukluların fethiyle görkemli kale ve Alaeddin Camii yükseldi. (MÖ 700 – 1214)",
+        "en": "Ünlü filozof Diyojen’in doğduğu antik Sinope, Karadeniz’in tek doğal limanı olarak asırlarca parladı; 1214’te Selçukluların fethiyle görkemli kale ve Alaeddin Camii yükseldi. (MÖ 700 – 1214)"
+      },
+      "relatedPlaceId": "sinop-spot-1"
+    },
+    {
+      "id": "sinop-fact-2",
+      "cityId": "sinop",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Sinop sohbetlerinde öne çıkarabileceğin bilgi: Tarihi Cezaevi Müzesi ve Türkiye’nin En Mutlu Şehri",
+        "en": "Conversation starter in Sinop: Tarihi Cezaevi Müzesi ve Türkiye’nin En Mutlu Şehri"
+      },
+      "detail": {
+        "tr": "Sabahattin Ali’nin dizelerine konu olan Tarihi Sinop Cezaevi bugün müze olarak gezilmekte; Hamsilos Koyu ve Erfelek Şelaleleri şehri eşsiz bir sahil rotasına dönüştürmektedir. (1887 – Günümüz)",
+        "en": "Sabahattin Ali’nin dizelerine konu olan Tarihi Sinop Cezaevi bugün müze olarak gezilmekte; Hamsilos Koyu ve Erfelek Şelaleleri şehri eşsiz bir sahil rotasına dönüştürmektedir. (1887 – Günümüz)"
+      },
+      "relatedPlaceId": "sinop-spot-2"
+    }
+  ],
+  "sivas": [
+    {
+      "id": "svs-fact-1",
+      "cityId": "sivas",
+      "tag": {
+        "tr": "Mimari Mucize",
+        "en": "Architectural Marvel"
+      },
+      "hook": {
+        "tr": "Divriği Ulu Camii’nin taş kapısında 10.000’den fazla motif var ve hiçbiri birbirini tekrar etmez!",
+        "en": "Divriği Great Mosque features over 10,000 carved stone motifs—and not a single one repeats!"
+      },
+      "detail": {
+        "tr": "1228’de Ahlatlı usta Hürremşah’ın yonttuğu kapı o kadar karmaşık bir geometriye sahiptir ki, ikindi güneşi vurduğunda taş kabartmaların gölgesi duvar üzerinde namaz kılan dev bir insan silueti oluşturur.",
+        "en": "Carved in 1228 by master artisan Hürremşah, its asymmetrical stone relief is so intricate that late-afternoon sunlight casts a crisp shadow resembling a praying figure across the portal."
+      },
+      "relatedPlaceId": "sivas-spot-1"
+    }
+  ],
+  "tekirdag": [
+    {
+      "id": "tekirdag-fact-1",
+      "cityId": "tekirdag",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Tekirdağ denince çoğu kişinin bilmediği detay: Antik Bisanthe ve Mimar Sinan’ın Rüstem Paşa Camii",
+        "en": "A surprising fact about Tekirdağ: Antik Bisanthe ve Mimar Sinan’ın Rüstem Paşa Camii"
+      },
+      "detail": {
+        "tr": "Marmara kıyısında antik Bisanthe olarak kurulan şehir, Osmanlı döneminde Rodosçuk adını aldı ve 1553’te Mimar Sinan’ın zarif Rüstem Paşa Külliyesi ile süslendi. (MÖ 600 – 1553)",
+        "en": "Marmara kıyısında antik Bisanthe olarak kurulan şehir, Osmanlı döneminde Rodosçuk adını aldı ve 1553’te Mimar Sinan’ın zarif Rüstem Paşa Külliyesi ile süslendi. (MÖ 600 – 1553)"
+      },
+      "relatedPlaceId": "tekirdag-spot-1"
+    },
+    {
+      "id": "tekirdag-fact-2",
+      "cityId": "tekirdag",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Tekirdağ sohbetlerinde öne çıkarabileceğin bilgi: Rakoczi, Namık Kemal ve Uçmakdere Kıyıları",
+        "en": "Conversation starter in Tekirdağ: Rakoczi, Namık Kemal ve Uçmakdere Kıyıları"
+      },
+      "detail": {
+        "tr": "Macar prensi II. Ferenc Rakoczi’ye 15 yıl ev sahipliği yapan ve Vatan Şairi Namık Kemal’in doğduğu Tekirdağ, bugün Şarköy-Uçmakdere sahilleri ve bağlarıyla keyifli bir rotadır. (1720 – Günümüz)",
+        "en": "Macar prensi II. Ferenc Rakoczi’ye 15 yıl ev sahipliği yapan ve Vatan Şairi Namık Kemal’in doğduğu Tekirdağ, bugün Şarköy-Uçmakdere sahilleri ve bağlarıyla keyifli bir rotadır. (1720 – Günümüz)"
+      },
+      "relatedPlaceId": "tekirdag-spot-2"
+    }
+  ],
+  "tokat": [
+    {
+      "id": "tokat-fact-1",
+      "cityId": "tokat",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Tokat denince çoğu kişinin bilmediği detay: Komana Pontika, Danişmendliler ve Gök Medrese",
+        "en": "A surprising fact about Tokat: Komana Pontika, Danişmendliler ve Gök Medrese"
+      },
+      "detail": {
+        "tr": "Antik Komana’nın ardından Danişmendliler döneminde Anadolu’nun ilk medreselerinden Yağıbasan’a (1151) ve Selçuklu şaheseri Gök Medrese’ye ev sahipliği yaptı. (MÖ 1000 – 1275)",
+        "en": "Antik Komana’nın ardından Danişmendliler döneminde Anadolu’nun ilk medreselerinden Yağıbasan’a (1151) ve Selçuklu şaheseri Gök Medrese’ye ev sahipliği yaptı. (MÖ 1000 – 1275)"
+      },
+      "relatedPlaceId": "tokat-spot-1"
+    },
+    {
+      "id": "tokat-fact-2",
+      "cityId": "tokat",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Tokat sohbetlerinde öne çıkarabileceğin bilgi: Taşhan, Sulusokak ve Yazmacılık Sanatı",
+        "en": "Conversation starter in Tokat: Taşhan, Sulusokak ve Yazmacılık Sanatı"
+      },
+      "detail": {
+        "tr": "17. yüzyıl eseri görkemli Taşhan’ın avlusunda hâlâ yaşatılan el baskısı Tokat yazmacılığı, Sulusokak’taki 15 tarihi eser ve 3,4 milyon yıllık Ballıca Mağarası ile eşsizdir. (1631 – Günümüz)",
+        "en": "17. yüzyıl eseri görkemli Taşhan’ın avlusunda hâlâ yaşatılan el baskısı Tokat yazmacılığı, Sulusokak’taki 15 tarihi eser ve 3,4 milyon yıllık Ballıca Mağarası ile eşsizdir. (1631 – Günümüz)"
+      },
+      "relatedPlaceId": "tokat-spot-2"
+    }
+  ],
+  "trabzon": [
+    {
+      "id": "trabzon-fact-1",
+      "cityId": "trabzon",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Trabzon denince çoğu kişinin bilmediği detay: Trapezus, Sümela Manastırı ve Komnenos Başkenti",
+        "en": "A surprising fact about Trabzon: Trapezus, Sümela Manastırı ve Komnenos Başkenti"
+      },
+      "detail": {
+        "tr": "MÖ 756’da kurulan liman kenti, 4. yüzyılda Karadağ yamacına oyulan Sümela Manastırı ve 13. yüzyıl Trabzon Ayasofyası ile Doğu Karadeniz’in kültür başkenti oldu. (MÖ 756 – 1461)",
+        "en": "MÖ 756’da kurulan liman kenti, 4. yüzyılda Karadağ yamacına oyulan Sümela Manastırı ve 13. yüzyıl Trabzon Ayasofyası ile Doğu Karadeniz’in kültür başkenti oldu. (MÖ 756 – 1461)"
+      },
+      "relatedPlaceId": "trabzon-spot-1"
+    },
+    {
+      "id": "trabzon-fact-2",
+      "cityId": "trabzon",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Trabzon sohbetlerinde öne çıkarabileceğin bilgi: Fatih’in Fethi, Kanuni’nin Doğduğu Şehir",
+        "en": "Conversation starter in Trabzon: Fatih’in Fethi, Kanuni’nin Doğduğu Şehir"
+      },
+      "detail": {
+        "tr": "1461’de Fatih Sultan Mehmet tarafından fethedilen ve Kanuni Sultan Süleyman’ın doğduğu Trabzon; Atatürk Köşkü, Uzungöl ve yaylalarıyla dört mevsim büyüleyicidir. (1461 – Günümüz)",
+        "en": "1461’de Fatih Sultan Mehmet tarafından fethedilen ve Kanuni Sultan Süleyman’ın doğduğu Trabzon; Atatürk Köşkü, Uzungöl ve yaylalarıyla dört mevsim büyüleyicidir. (1461 – Günümüz)"
+      },
+      "relatedPlaceId": "trabzon-spot-2"
+    }
+  ],
+  "tunceli": [
+    {
+      "id": "tunceli-fact-1",
+      "cityId": "tunceli",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Tunceli denince çoğu kişinin bilmediği detay: Urartu İzleri, Pertek Kalesi ve Çemişgezek",
+        "en": "A surprising fact about Tunceli: Urartu İzleri, Pertek Kalesi ve Çemişgezek"
+      },
+      "detail": {
+        "tr": "Fırat kollarının şekillendirdiği sarp vadilerde Urartu kaya odaları, Selçuklu köprüleri ve bugün baraj gölü ortasında adaya dönüşen görkemli Pertek Kalesi yer alır. (MÖ 2000 – 16. Yüzyıl)",
+        "en": "Fırat kollarının şekillendirdiği sarp vadilerde Urartu kaya odaları, Selçuklu köprüleri ve bugün baraj gölü ortasında adaya dönüşen görkemli Pertek Kalesi yer alır. (MÖ 2000 – 16. Yüzyıl)"
+      },
+      "relatedPlaceId": "tunceli-spot-1"
+    },
+    {
+      "id": "tunceli-fact-2",
+      "cityId": "tunceli",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Tunceli sohbetlerinde öne çıkarabileceğin bilgi: Munzur Vadisi Milli Parkı ve Doğa Sporları",
+        "en": "Conversation starter in Tunceli: Munzur Vadisi Milli Parkı ve Doğa Sporları"
+      },
+      "detail": {
+        "tr": "Türkiye’nin en zengin endemik bitki ve yaban hayatına sahip Munzur Vadisi Milli Parkı, rafting, trekking ve el değmemiş doğasıyla keşif tutkunlarını ağırlar. (1971 – Günümüz)",
+        "en": "Türkiye’nin en zengin endemik bitki ve yaban hayatına sahip Munzur Vadisi Milli Parkı, rafting, trekking ve el değmemiş doğasıyla keşif tutkunlarını ağırlar. (1971 – Günümüz)"
+      },
+      "relatedPlaceId": "tunceli-spot-2"
+    }
+  ],
+  "sanliurfa": [
+    {
+      "id": "urf-fact-1",
+      "cityId": "sanliurfa",
+      "tag": {
+        "tr": "Zaman Algısını Boz",
+        "en": "Time Warp"
+      },
+      "hook": {
+        "tr": "Göbeklitepe, Mısır Piramitleri’nden 7.000 yıl, Stonehenge’den 6.500 yıl daha eskidir!",
+        "en": "Göbeklitepe is 7,000 years older than the Egyptian Pyramids and 6,500 years older than Stonehenge!"
+      },
+      "detail": {
+        "tr": "12.000 yıl önce insanlar henüz çömlekçiliği, tekerleği ve yazıyı bile icat etmemişken Şanlıurfa’da 20 tonluk T biçimli dikilitaşları yontup dev tapınaklar inşa etti. Bu keşif 'önce tarım, sonra tapınak' tezini tersine çevirdi.",
+        "en": "Built 12,000 years ago—before pottery, writing, or the wheel existed—its 20-ton carved limestone pillars overturned archaeology by suggesting monumental temples came before settled farming."
+      },
+      "relatedPlaceId": "sanliurfa-spot-1"
+    }
+  ],
+  "usak": [
+    {
+      "id": "usak-fact-1",
+      "cityId": "usak",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Uşak denince çoğu kişinin bilmediği detay: Lidya’nın Karun Hazinesi ve Blaundus Antik Kenti",
+        "en": "A surprising fact about Uşak: Lidya’nın Karun Hazinesi ve Blaundus Antik Kenti"
+      },
+      "detail": {
+        "tr": "Kanatlı Denizatı Broşu ile ünlenen paha biçilmez Lidya Karun Hazinesi ve üç yanı derin kanyonla çevrili Büyük İskender dönemi Blaundus kenti Uşak’ın kadim geçmişini yansıtır. (MÖ 700 – MS 395)",
+        "en": "Kanatlı Denizatı Broşu ile ünlenen paha biçilmez Lidya Karun Hazinesi ve üç yanı derin kanyonla çevrili Büyük İskender dönemi Blaundus kenti Uşak’ın kadim geçmişini yansıtır. (MÖ 700 – MS 395)"
+      },
+      "relatedPlaceId": "usak-spot-1"
+    },
+    {
+      "id": "usak-fact-2",
+      "cityId": "usak",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Uşak sohbetlerinde öne çıkarabileceğin bilgi: Dünyaca Ünlü Uşak Halıları ve Cumhuriyet İlkleri",
+        "en": "Conversation starter in Uşak: Dünyaca Ünlü Uşak Halıları ve Cumhuriyet İlkleri"
+      },
+      "detail": {
+        "tr": "Rönesans tablolarında bile resmedilen tarihi Uşak halıları, Türkiye’nin ilk şeker fabrikası ve dünyanın en uzun kanyonlarından Ulubey ile Ege’nin saklı hazinesidir. (15. Yüzyıl – Günümüz)",
+        "en": "Rönesans tablolarında bile resmedilen tarihi Uşak halıları, Türkiye’nin ilk şeker fabrikası ve dünyanın en uzun kanyonlarından Ulubey ile Ege’nin saklı hazinesidir. (15. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "usak-spot-2"
+    }
+  ],
+  "van": [
+    {
+      "id": "van-fact-1",
+      "cityId": "van",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Van denince çoğu kişinin bilmediği detay: Urartu Krallığı, Van Kalesi ve Akdamar Kilisesi",
+        "en": "A surprising fact about Van: Urartu Krallığı, Van Kalesi ve Akdamar Kilisesi"
+      },
+      "detail": {
+        "tr": "MÖ 9. yüzyılda Urartu Krallığı’na başkentlik yapan Tuşpa (Van Kalesi) ve 915-921 yıllarında Akdamar Adası’na inşa edilen kabartmalı Kutsal Haç Kilisesi tarihe meydan okur. (MÖ 855 – MS 921)",
+        "en": "MÖ 9. yüzyılda Urartu Krallığı’na başkentlik yapan Tuşpa (Van Kalesi) ve 915-921 yıllarında Akdamar Adası’na inşa edilen kabartmalı Kutsal Haç Kilisesi tarihe meydan okur. (MÖ 855 – MS 921)"
+      },
+      "relatedPlaceId": "van-spot-1"
+    },
+    {
+      "id": "van-fact-2",
+      "cityId": "van",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Van sohbetlerinde öne çıkarabileceğin bilgi: Hoşap Kalesi, Van Kedisi ve Kahvaltı Kültürü",
+        "en": "Conversation starter in Van: Hoşap Kalesi, Van Kedisi ve Kahvaltı Kültürü"
+      },
+      "detail": {
+        "tr": "Badem çiçekleriyle bezeli Akdamar baharı, Van Gölü’nün sodalı suları, görkemli Hoşap Kalesi ve onlarca çeşitlik meşhur Van kahvaltısı unutulmaz bir deneyim sunar. (16. Yüzyıl – Günümüz)",
+        "en": "Badem çiçekleriyle bezeli Akdamar baharı, Van Gölü’nün sodalı suları, görkemli Hoşap Kalesi ve onlarca çeşitlik meşhur Van kahvaltısı unutulmaz bir deneyim sunar. (16. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "van-spot-2"
+    }
+  ],
+  "yozgat": [
+    {
+      "id": "yozgat-fact-1",
+      "cityId": "yozgat",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Yozgat denince çoğu kişinin bilmediği detay: Sarıkaya Roma Hamamı ve Çapanoğlu Mirası",
+        "en": "A surprising fact about Yozgat: Sarıkaya Roma Hamamı ve Çapanoğlu Mirası"
+      },
+      "detail": {
+        "tr": "Sarıkaya’daki 2.000 yıllık Basilica Therma, dünyada termal suyunun hâlâ doğal olarak dolduğu nadir Roma hamamlarındandır. 1779’da yapılan Çapanoğlu Camii ise Osmanlı barok üslubunun seçkin örneğidir. (MS 150 – 1779)",
+        "en": "Sarıkaya’daki 2.000 yıllık Basilica Therma, dünyada termal suyunun hâlâ doğal olarak dolduğu nadir Roma hamamlarındandır. 1779’da yapılan Çapanoğlu Camii ise Osmanlı barok üslubunun seçkin örneğidir. (MS 150 – 1779)"
+      },
+      "relatedPlaceId": "yozgat-spot-1"
+    },
+    {
+      "id": "yozgat-fact-2",
+      "cityId": "yozgat",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Yozgat sohbetlerinde öne çıkarabileceğin bilgi: Çamlık Milli Parkı ve Bozok Yaylası",
+        "en": "Conversation starter in Yozgat: Çamlık Milli Parkı ve Bozok Yaylası"
+      },
+      "detail": {
+        "tr": "1958’de Türkiye’nin ilk milli parkı ilan edilen Yozgat Çamlığı, 400-500 yıllık karaçamları, Saat Kulesi ve meşhur testi kebabıyla Bozok Yaylası’nın kalbidir. (1958 – Günümüz)",
+        "en": "1958’de Türkiye’nin ilk milli parkı ilan edilen Yozgat Çamlığı, 400-500 yıllık karaçamları, Saat Kulesi ve meşhur testi kebabıyla Bozok Yaylası’nın kalbidir. (1958 – Günümüz)"
+      },
+      "relatedPlaceId": "yozgat-spot-2"
+    }
+  ],
+  "zonguldak": [
+    {
+      "id": "zonguldak-fact-1",
+      "cityId": "zonguldak",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Zonguldak denince çoğu kişinin bilmediği detay: Filyos (Tios) Antik Kenti ve Taşkömürünün Keşfi",
+        "en": "A surprising fact about Zonguldak: Filyos (Tios) Antik Kenti ve Taşkömürünün Keşfi"
+      },
+      "detail": {
+        "tr": "Karadeniz’in kazılan tek antik liman kentlerinden Filyos’un (Tios) ardından, 1829’da Uzun Mehmet’in taşkömürünü keşfetmesiyle Zonguldak modern sanayi tarihine geçti. (MÖ 700 – 1829)",
+        "en": "Karadeniz’in kazılan tek antik liman kentlerinden Filyos’un (Tios) ardından, 1829’da Uzun Mehmet’in taşkömürünü keşfetmesiyle Zonguldak modern sanayi tarihine geçti. (MÖ 700 – 1829)"
+      },
+      "relatedPlaceId": "zonguldak-spot-1"
+    },
+    {
+      "id": "zonguldak-fact-2",
+      "cityId": "zonguldak",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Zonguldak sohbetlerinde öne çıkarabileceğin bilgi: Cumhuriyetin İlk Vilayeti ve Jeopark Mirası",
+        "en": "Conversation starter in Zonguldak: Cumhuriyetin İlk Vilayeti ve Jeopark Mirası"
+      },
+      "detail": {
+        "tr": "Cumhuriyet döneminde kurulan ilk il olan Zonguldak, Türkiye’nin ilk Maden Müzesi, 350 milyon yıllık Gökgöl Mağarası ve Cehennemağzı Mağaraları ile benzersiz bir endüstri-doğa rotasıdır. (1924 – Günümüz)",
+        "en": "Cumhuriyet döneminde kurulan ilk il olan Zonguldak, Türkiye’nin ilk Maden Müzesi, 350 milyon yıllık Gökgöl Mağarası ve Cehennemağzı Mağaraları ile benzersiz bir endüstri-doğa rotasıdır. (1924 – Günümüz)"
+      },
+      "relatedPlaceId": "zonguldak-spot-2"
+    }
+  ],
+  "aksaray": [
+    {
+      "id": "aksaray-fact-1",
+      "cityId": "aksaray",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Aksaray denince çoğu kişinin bilmediği detay: Aşıklı Höyük ve Ihlara’nın Kaya Kiliseleri",
+        "en": "A surprising fact about Aksaray: Aşıklı Höyük ve Ihlara’nın Kaya Kiliseleri"
+      },
+      "detail": {
+        "tr": "Orta Anadolu’nun ilk yerleşik köyü ve ilk beyin ameliyatı izinin bulunduğu Aşıklı Höyük’ün ardından, Melendiz Çayı’nın oyduğu Ihlara Vadisi yüzlerce freskli kaya kilisesine ev sahipliği yaptı. (MÖ 8200 – MS 1000)",
+        "en": "Orta Anadolu’nun ilk yerleşik köyü ve ilk beyin ameliyatı izinin bulunduğu Aşıklı Höyük’ün ardından, Melendiz Çayı’nın oyduğu Ihlara Vadisi yüzlerce freskli kaya kilisesine ev sahipliği yaptı. (MÖ 8200 – MS 1000)"
+      },
+      "relatedPlaceId": "aksaray-spot-1"
+    },
+    {
+      "id": "aksaray-fact-2",
+      "cityId": "aksaray",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Aksaray sohbetlerinde öne çıkarabileceğin bilgi: Sultanhanı Kervansarayı ve Kapadokya’nın Batı Kapısı",
+        "en": "Conversation starter in Aksaray: Sultanhanı Kervansarayı ve Kapadokya’nın Batı Kapısı"
+      },
+      "detail": {
+        "tr": "Selçuklu Sultanı I. Alaeddin Keykubad’ın 1229’da yaptırdığı Anadolu’nun en büyük kervansarayı Sultanhanı ve 3.268 metrelik Hasan Dağı şehrin en güçlü simgeleridir. (1229 – Günümüz)",
+        "en": "Selçuklu Sultanı I. Alaeddin Keykubad’ın 1229’da yaptırdığı Anadolu’nun en büyük kervansarayı Sultanhanı ve 3.268 metrelik Hasan Dağı şehrin en güçlü simgeleridir. (1229 – Günümüz)"
+      },
+      "relatedPlaceId": "aksaray-spot-2"
+    }
+  ],
+  "bayburt": [
+    {
+      "id": "bayburt-fact-1",
+      "cityId": "bayburt",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Bayburt denince çoğu kişinin bilmediği detay: Marco Polo’nun Anlattığı Bayburt Kalesi ve Dede Korkut",
+        "en": "A surprising fact about Bayburt: Marco Polo’nun Anlattığı Bayburt Kalesi ve Dede Korkut"
+      },
+      "detail": {
+        "tr": "Ünlü gezgin Marco Polo’nun seyahatnamesinde övdüğü sarp Bayburt Kalesi, Saltuklu ve Akkoyunlu dönemlerinde Doğu ile Karadeniz arasındaki ticaretin kalbi oldu. (MÖ 1000 – 1514)",
+        "en": "Ünlü gezgin Marco Polo’nun seyahatnamesinde övdüğü sarp Bayburt Kalesi, Saltuklu ve Akkoyunlu dönemlerinde Doğu ile Karadeniz arasındaki ticaretin kalbi oldu. (MÖ 1000 – 1514)"
+      },
+      "relatedPlaceId": "bayburt-spot-1"
+    },
+    {
+      "id": "bayburt-fact-2",
+      "cityId": "bayburt",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Bayburt sohbetlerinde öne çıkarabileceğin bilgi: Avrupa Ödüllü Baksı Müzesi ve Modern Sanat Buluşması",
+        "en": "Conversation starter in Bayburt: Avrupa Ödüllü Baksı Müzesi ve Modern Sanat Buluşması"
+      },
+      "detail": {
+        "tr": "Çoruh Vadisi’ne bakan bir tepede çağdaş sanatla geleneksel el sanatlarını buluşturan ve Avrupa Konseyi Müze Ödülü kazanan Baksı Müzesi, Bayburt’u kültür haritasına taşıdı. (2010 – Günümüz)",
+        "en": "Çoruh Vadisi’ne bakan bir tepede çağdaş sanatla geleneksel el sanatlarını buluşturan ve Avrupa Konseyi Müze Ödülü kazanan Baksı Müzesi, Bayburt’u kültür haritasına taşıdı. (2010 – Günümüz)"
+      },
+      "relatedPlaceId": "bayburt-spot-2"
+    }
+  ],
+  "karaman": [
+    {
+      "id": "karaman-fact-1",
+      "cityId": "karaman",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Karaman denince çoğu kişinin bilmediği detay: Karamanoğulları Beyliği ve 13 Mayıs 1277 Fermanı",
+        "en": "A surprising fact about Karaman: Karamanoğulları Beyliği ve 13 Mayıs 1277 Fermanı"
+      },
+      "detail": {
+        "tr": "Karamanoğlu Mehmet Bey’in 13 Mayıs 1277’de 'Bugünden sonra divanda, dergahta ve meydanda Türkçeden başka dil kullanılmayacaktır' fermanıyla Karaman Türk dil tarihine altın harflerle yazıldı. (1256 – 1487)",
+        "en": "Karamanoğlu Mehmet Bey’in 13 Mayıs 1277’de 'Bugünden sonra divanda, dergahta ve meydanda Türkçeden başka dil kullanılmayacaktır' fermanıyla Karaman Türk dil tarihine altın harflerle yazıldı. (1256 – 1487)"
+      },
+      "relatedPlaceId": "karaman-spot-1"
+    },
+    {
+      "id": "karaman-fact-2",
+      "cityId": "karaman",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Karaman sohbetlerinde öne çıkarabileceğin bilgi: Hatuniye Medresesi, Taşkale ve İncesu Mağarası",
+        "en": "Conversation starter in Karaman: Hatuniye Medresesi, Taşkale ve İncesu Mağarası"
+      },
+      "detail": {
+        "tr": "Mevlana’nın annesi Mümine Hatun’un türbesi, 250’den fazla kaya oyma Taşkale tahıl ambarı ve Karadağ’daki Binbirkilise kalıntıları şehri eşsiz kılar. (14. Yüzyıl – Günümüz)",
+        "en": "Mevlana’nın annesi Mümine Hatun’un türbesi, 250’den fazla kaya oyma Taşkale tahıl ambarı ve Karadağ’daki Binbirkilise kalıntıları şehri eşsiz kılar. (14. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "karaman-spot-2"
+    }
+  ],
+  "kirikkale": [
+    {
+      "id": "kirikkale-fact-1",
+      "cityId": "kirikkale",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Kırıkkale denince çoğu kişinin bilmediği detay: Tarihi Çeşnigir Köprüsü ve Kızılırmak Kervan Yolu",
+        "en": "A surprising fact about Kırıkkale: Tarihi Çeşnigir Köprüsü ve Kızılırmak Kervan Yolu"
+      },
+      "detail": {
+        "tr": "Selçuklu döneminde inşa edilip Mimar Sinan tarafından onarılan Çeşnigir Köprüsü, yüzyıllar boyunca Kızılırmak’ı aşan kervan ve orduların geçiş noktası oldu. (13. Yüzyıl – 1925)",
+        "en": "Selçuklu döneminde inşa edilip Mimar Sinan tarafından onarılan Çeşnigir Köprüsü, yüzyıllar boyunca Kızılırmak’ı aşan kervan ve orduların geçiş noktası oldu. (13. Yüzyıl – 1925)"
+      },
+      "relatedPlaceId": "kirikkale-spot-1"
+    },
+    {
+      "id": "kirikkale-fact-2",
+      "cityId": "kirikkale",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Kırıkkale sohbetlerinde öne çıkarabileceğin bilgi: Genç Cumhuriyetin Sanayi Üssü ve Doğa Rotaları",
+        "en": "Conversation starter in Kırıkkale: Genç Cumhuriyetin Sanayi Üssü ve Doğa Rotaları"
+      },
+      "detail": {
+        "tr": "1925’te kurulan savunma ve makine fabrikalarıyla hızla büyüyen Kırıkkale, bugün Çeşnigir Kanyonu’ndaki cam terası, tekne turları ve Sulu Mağara ile hafta sonu rotası sunuyor. (1925 – Günümüz)",
+        "en": "1925’te kurulan savunma ve makine fabrikalarıyla hızla büyüyen Kırıkkale, bugün Çeşnigir Kanyonu’ndaki cam terası, tekne turları ve Sulu Mağara ile hafta sonu rotası sunuyor. (1925 – Günümüz)"
+      },
+      "relatedPlaceId": "kirikkale-spot-2"
+    }
+  ],
+  "batman": [
+    {
+      "id": "batman-fact-1",
+      "cityId": "batman",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Batman denince çoğu kişinin bilmediği detay: Hasankeyf, Artuklular ve Zeynel Bey Türbesi",
+        "en": "A surprising fact about Batman: Hasankeyf, Artuklular ve Zeynel Bey Türbesi"
+      },
+      "detail": {
+        "tr": "Dicle kıyısında binlerce kaya mağarası, Artuklu köprü ayakları ve benzersiz çinili Akkoyunlu eseri Zeynel Bey Türbesi ile Hasankeyf Yukarı Mezopotamya’nın kalbiydi. (MÖ 10000 – 15. Yüzyıl)",
+        "en": "Dicle kıyısında binlerce kaya mağarası, Artuklu köprü ayakları ve benzersiz çinili Akkoyunlu eseri Zeynel Bey Türbesi ile Hasankeyf Yukarı Mezopotamya’nın kalbiydi. (MÖ 10000 – 15. Yüzyıl)"
+      },
+      "relatedPlaceId": "batman-spot-1"
+    },
+    {
+      "id": "batman-fact-2",
+      "cityId": "batman",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Batman sohbetlerinde öne çıkarabileceğin bilgi: Raman Petrolü ve Yeni Hasankeyf Kültür Parkı",
+        "en": "Conversation starter in Batman: Raman Petrolü ve Yeni Hasankeyf Kültür Parkı"
+      },
+      "detail": {
+        "tr": "1940’ta Raman Dağı’nda petrolün bulunmasıyla modern bir kente dönüşen Batman, bugün tekne turları yapılan Hasankeyf kanyonu ve modern Hasankeyf Müzesi ile ziyaretçilerini ağırlıyor. (1940 – Günümüz)",
+        "en": "1940’ta Raman Dağı’nda petrolün bulunmasıyla modern bir kente dönüşen Batman, bugün tekne turları yapılan Hasankeyf kanyonu ve modern Hasankeyf Müzesi ile ziyaretçilerini ağırlıyor. (1940 – Günümüz)"
+      },
+      "relatedPlaceId": "batman-spot-2"
+    }
+  ],
+  "sirnak": [
+    {
+      "id": "sirnak-fact-1",
+      "cityId": "sirnak",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Şırnak denince çoğu kişinin bilmediği detay: Cizre, El-Cezeri ve Bilim Tarihi",
+        "en": "A surprising fact about Şırnak: Cizre, El-Cezeri ve Bilim Tarihi"
+      },
+      "detail": {
+        "tr": "12. yüzyılda Cizre’de yaşayan dahi mühendis El-Cezeri, fil saati ve otomatik makineleriyle dünya sibernetik ve robotik biliminin öncüsü olarak tarihe geçti. (MÖ 3000 – 1206)",
+        "en": "12. yüzyılda Cizre’de yaşayan dahi mühendis El-Cezeri, fil saati ve otomatik makineleriyle dünya sibernetik ve robotik biliminin öncüsü olarak tarihe geçti. (MÖ 3000 – 1206)"
+      },
+      "relatedPlaceId": "sirnak-spot-1"
+    },
+    {
+      "id": "sirnak-fact-2",
+      "cityId": "sirnak",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Şırnak sohbetlerinde öne çıkarabileceğin bilgi: Kırmızı Medrese, Mem u Zin ve Cudi Yaylaları",
+        "en": "Conversation starter in Şırnak: Kırmızı Medrese, Mem u Zin ve Cudi Yaylaları"
+      },
+      "detail": {
+        "tr": "Cizre Ulu Camii, Kırmızı Medrese, Finik Ören Yeri ve doğal su şelaleleriyle Şırnak, Mezopotamya ile Doğu Anadolu’nun kesiştiği köklü bir kültür coğrafyasıdır. (15. Yüzyıl – Günümüz)",
+        "en": "Cizre Ulu Camii, Kırmızı Medrese, Finik Ören Yeri ve doğal su şelaleleriyle Şırnak, Mezopotamya ile Doğu Anadolu’nun kesiştiği köklü bir kültür coğrafyasıdır. (15. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "sirnak-spot-2"
+    }
+  ],
+  "bartin": [
+    {
+      "id": "bartin-fact-1",
+      "cityId": "bartin",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Bartın denince çoğu kişinin bilmediği detay: Sesamos, Kraliçe Amastris ve Ceneviz Kalesi",
+        "en": "A surprising fact about Bartın: Sesamos, Kraliçe Amastris ve Ceneviz Kalesi"
+      },
+      "detail": {
+        "tr": "Pers prensesi Amastris’in adını taşıyan yarımada, Roma döneminden Kuşkayası Yol Anıtı ve Ceneviz surlarının ardından 1460’ta Fatih Sultan Mehmet’in hayranlığıyla savaşsız fethedildi. (MÖ 1200 – 1460)",
+        "en": "Pers prensesi Amastris’in adını taşıyan yarımada, Roma döneminden Kuşkayası Yol Anıtı ve Ceneviz surlarının ardından 1460’ta Fatih Sultan Mehmet’in hayranlığıyla savaşsız fethedildi. (MÖ 1200 – 1460)"
+      },
+      "relatedPlaceId": "bartin-spot-1"
+    },
+    {
+      "id": "bartin-fact-2",
+      "cityId": "bartin",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Bartın sohbetlerinde öne çıkarabileceğin bilgi: Çekiciler Çarşısı, Bartın Evleri ve Balık-Salata",
+        "en": "Conversation starter in Bartın: Çekiciler Çarşısı, Bartın Evleri ve Balık-Salata"
+      },
+      "detail": {
+        "tr": "Tarihi ahşap oyma Çekiciler Çarşısı, Bartın Çayı ve Güzelcehisar’ın 80 milyon yıllık lav sütunlarıyla Batı Karadeniz’in en gözde sahil destinasyonudur. (15. Yüzyıl – Günümüz)",
+        "en": "Tarihi ahşap oyma Çekiciler Çarşısı, Bartın Çayı ve Güzelcehisar’ın 80 milyon yıllık lav sütunlarıyla Batı Karadeniz’in en gözde sahil destinasyonudur. (15. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "bartin-spot-2"
+    }
+  ],
+  "ardahan": [
+    {
+      "id": "ardahan-fact-1",
+      "cityId": "ardahan",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Ardahan denince çoğu kişinin bilmediği detay: Urartu Kanyonları, Şeytan Kalesi ve Kanuni Kalesi",
+        "en": "A surprising fact about Ardahan: Urartu Kanyonları, Şeytan Kalesi ve Kanuni Kalesi"
+      },
+      "detail": {
+        "tr": "Kura Nehri’nin oyduğu derin kayalıkta yükselen Urartu dönemine ait Şeytan Kalesi ve 16. yüzyılda Kanuni Sultan Süleyman’ın inşa ettirdiği Ardahan Kalesi bölgenin simgeleridir. (MÖ 1000 – 1551)",
+        "en": "Kura Nehri’nin oyduğu derin kayalıkta yükselen Urartu dönemine ait Şeytan Kalesi ve 16. yüzyılda Kanuni Sultan Süleyman’ın inşa ettirdiği Ardahan Kalesi bölgenin simgeleridir. (MÖ 1000 – 1551)"
+      },
+      "relatedPlaceId": "ardahan-spot-1"
+    },
+    {
+      "id": "ardahan-fact-2",
+      "cityId": "ardahan",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Ardahan sohbetlerinde öne çıkarabileceğin bilgi: Çıldır Gölü, Yalnızçam ve Yayla Ekosistemi",
+        "en": "Conversation starter in Ardahan: Çıldır Gölü, Yalnızçam ve Yayla Ekosistemi"
+      },
+      "detail": {
+        "tr": "Kış aylarında tamamen donan Çıldır Gölü’nde Eskimo usulü balık avı ve atlı kızak deneyimi, yazın ise çiçekli yüksek yaylalarıyla Ardahan özgün bir kuzeydoğu rotasıdır. (1921 – Günümüz)",
+        "en": "Kış aylarında tamamen donan Çıldır Gölü’nde Eskimo usulü balık avı ve atlı kızak deneyimi, yazın ise çiçekli yüksek yaylalarıyla Ardahan özgün bir kuzeydoğu rotasıdır. (1921 – Günümüz)"
+      },
+      "relatedPlaceId": "ardahan-spot-2"
+    }
+  ],
+  "igdir": [
+    {
+      "id": "igdir-fact-1",
+      "cityId": "igdir",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Iğdır denince çoğu kişinin bilmediği detay: Kültepe, Koç Başlı Mezarlar ve Kervansaray",
+        "en": "A surprising fact about Iğdır: Kültepe, Koç Başlı Mezarlar ve Kervansaray"
+      },
+      "detail": {
+        "tr": "Ağrı Dağı’nın kuzey eteklerindeki verimli ovada Urartu kalıntıları, Karakoyunlular döneminden kalma koç başlı taş mezarlar ve 12. yüzyıl Harmandöven Kervansarayı bulunur. (MÖ 2000 – 14. Yüzyıl)",
+        "en": "Ağrı Dağı’nın kuzey eteklerindeki verimli ovada Urartu kalıntıları, Karakoyunlular döneminden kalma koç başlı taş mezarlar ve 12. yüzyıl Harmandöven Kervansarayı bulunur. (MÖ 2000 – 14. Yüzyıl)"
+      },
+      "relatedPlaceId": "igdir-spot-1"
+    },
+    {
+      "id": "igdir-fact-2",
+      "cityId": "igdir",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Iğdır sohbetlerinde öne çıkarabileceğin bilgi: Tuz Terapi Mağaraları ve Gökkuşağı Tepeleri",
+        "en": "Conversation starter in Iğdır: Tuz Terapi Mağaraları ve Gökkuşağı Tepeleri"
+      },
+      "detail": {
+        "tr": "Ilıman mikroklimasıyla kayısı ve pamuk yetişen Iğdır; Tuzluca’daki devasa tuz mağaraları ve renkli jeolojik Gökkuşağı Tepeleri ile fotoğrafçıların yeni keşfidir. (20. Yüzyıl – Günümüz)",
+        "en": "Ilıman mikroklimasıyla kayısı ve pamuk yetişen Iğdır; Tuzluca’daki devasa tuz mağaraları ve renkli jeolojik Gökkuşağı Tepeleri ile fotoğrafçıların yeni keşfidir. (20. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "igdir-spot-2"
+    }
+  ],
+  "yalova": [
+    {
+      "id": "ylv-fact-1",
+      "cityId": "yalova",
+      "tag": {
+        "tr": "İnanılmaz Hikaye",
+        "en": "True Story"
+      },
+      "hook": {
+        "tr": "Atatürk, tek bir çınar dalı kesilmesin diye koca köşkü raylarla 4,8 metre kaydırdı!",
+        "en": "Atatürk had an entire mansion rolled 4.8 meters on tram rails just to save one plane-tree branch!"
+      },
+      "detail": {
+        "tr": "1930’da Yalova’daki köşkün çatısına dayanan çınar dalını kesmek isteyen bahçıvanı durduran Atatürk, 'Dal kesilmeyecek, bina kaydırılacak!' dedi. İstanbul’dan getirilen tramvay rayları üzerinde bina 3 günde hasarsız şekilde 4,8 metre taşındı.",
+        "en": "In 1930, when gardeners planned to trim a plane tree brushing against the roof, Atatürk refused—engineers slid the entire two-story house 4.8 meters along tram rails over three days without cracking a window."
+      },
+      "relatedPlaceId": "yalova-spot-1"
+    }
+  ],
+  "karabuk": [
+    {
+      "id": "karabuk-fact-1",
+      "cityId": "karabuk",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Karabük denince çoğu kişinin bilmediği detay: İpek Yolu’nun Incisi Safranbolu Konakları",
+        "en": "A surprising fact about Karabük: İpek Yolu’nun Incisi Safranbolu Konakları"
+      },
+      "detail": {
+        "tr": "Anadolu ile Karadeniz arasındaki kervan yolunda zenginleşen Safranbolu; Cinci Hanı, Arasta Çarşısı ve 18–19. yüzyıl ahşap konaklarıyla 1994’te UNESCO Dünya Mirası oldu. (14. Yüzyıl – 19. Yüzyıl)",
+        "en": "Anadolu ile Karadeniz arasındaki kervan yolunda zenginleşen Safranbolu; Cinci Hanı, Arasta Çarşısı ve 18–19. yüzyıl ahşap konaklarıyla 1994’te UNESCO Dünya Mirası oldu. (14. Yüzyıl – 19. Yüzyıl)"
+      },
+      "relatedPlaceId": "karabuk-spot-1"
+    },
+    {
+      "id": "karabuk-fact-2",
+      "cityId": "karabuk",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Karabük sohbetlerinde öne çıkarabileceğin bilgi: Türkiye’nin İlk Ağır Sanayisi ve Safran Çiçeği",
+        "en": "Conversation starter in Karabük: Türkiye’nin İlk Ağır Sanayisi ve Safran Çiçeği"
+      },
+      "detail": {
+        "tr": "1937’de temeli atılan Demir-Çelik Fabrikalarıyla modern sanayinin öncüsü olan Karabük, dünyanın en değerli baharatı safran ve el değmemiş Yenice Ormanları ile öne çıkar. (1937 – Günümüz)",
+        "en": "1937’de temeli atılan Demir-Çelik Fabrikalarıyla modern sanayinin öncüsü olan Karabük, dünyanın en değerli baharatı safran ve el değmemiş Yenice Ormanları ile öne çıkar. (1937 – Günümüz)"
+      },
+      "relatedPlaceId": "karabuk-spot-2"
+    }
+  ],
+  "kilis": [
+    {
+      "id": "kilis-fact-1",
+      "cityId": "kilis",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Kilis denince çoğu kişinin bilmediği detay: Oylum Höyük, Ravanda Kalesi ve Mercidabık",
+        "en": "A surprising fact about Kilis: Oylum Höyük, Ravanda Kalesi ve Mercidabık"
+      },
+      "detail": {
+        "tr": "Güneydoğu’nun en büyük höyüklerinden Oylum Höyük, Bronz Çağı saray kalıntılarıyla dikkat çeker; 1516’da Mercidabık Zaferi ile şehir Osmanlı dönemine girdi. (MÖ 3500 – 1516)",
+        "en": "Güneydoğu’nun en büyük höyüklerinden Oylum Höyük, Bronz Çağı saray kalıntılarıyla dikkat çeker; 1516’da Mercidabık Zaferi ile şehir Osmanlı dönemine girdi. (MÖ 3500 – 1516)"
+      },
+      "relatedPlaceId": "kilis-spot-1"
+    },
+    {
+      "id": "kilis-fact-2",
+      "cityId": "kilis",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Kilis sohbetlerinde öne çıkarabileceğin bilgi: Taş Konaklar, Zeytinyağı ve Kilis Mutfağı",
+        "en": "Conversation starter in Kilis: Taş Konaklar, Zeytinyağı ve Kilis Mutfağı"
+      },
+      "detail": {
+        "tr": "Kabaltı geçitleri, tarihi hamamları, doğal zeytinyağlı sabunları, Kilis tavası ve cennet çamuru tatlısıyla Güneydoğu’nun samimi ve otantik gastronomi duraklarındandır. (16. Yüzyıl – Günümüz)",
+        "en": "Kabaltı geçitleri, tarihi hamamları, doğal zeytinyağlı sabunları, Kilis tavası ve cennet çamuru tatlısıyla Güneydoğu’nun samimi ve otantik gastronomi duraklarındandır. (16. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "kilis-spot-2"
+    }
+  ],
+  "osmaniye": [
+    {
+      "id": "osmaniye-fact-1",
+      "cityId": "osmaniye",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Osmaniye denince çoğu kişinin bilmediği detay: Karatepe-Aslantaş ve Kastabala (Hierapolis)",
+        "en": "A surprising fact about Osmaniye: Karatepe-Aslantaş ve Kastabala (Hierapolis)"
+      },
+      "detail": {
+        "tr": "Fenikece ve Luvi hiyeroglifleriyle yazılmış çift dilli yazıtlar sayesinde Anadolu hiyerogliflerinin çözülmesini sağlayan Karatepe-Aslantaş, Türkiye’nin ilk açık hava müzesidir. (MÖ 8. Yüzyıl – MS 395)",
+        "en": "Fenikece ve Luvi hiyeroglifleriyle yazılmış çift dilli yazıtlar sayesinde Anadolu hiyerogliflerinin çözülmesini sağlayan Karatepe-Aslantaş, Türkiye’nin ilk açık hava müzesidir. (MÖ 8. Yüzyıl – MS 395)"
+      },
+      "relatedPlaceId": "osmaniye-spot-1"
+    },
+    {
+      "id": "osmaniye-fact-2",
+      "cityId": "osmaniye",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Osmaniye sohbetlerinde öne çıkarabileceğin bilgi: Kaleler Şehri ve Zorkun Yaylası",
+        "en": "Conversation starter in Osmaniye: Kaleler Şehri ve Zorkun Yaylası"
+      },
+      "detail": {
+        "tr": "Sınırları içindeki 20’yi aşkın tarihi kalesiyle 'Kaleler Şehri' olarak bilinen Osmaniye, Zorkun Yaylası serinliği ve Türkiye’nin en kaliteli yer fıstığıyla tanınır. (19. Yüzyıl – Günümüz)",
+        "en": "Sınırları içindeki 20’yi aşkın tarihi kalesiyle 'Kaleler Şehri' olarak bilinen Osmaniye, Zorkun Yaylası serinliği ve Türkiye’nin en kaliteli yer fıstığıyla tanınır. (19. Yüzyıl – Günümüz)"
+      },
+      "relatedPlaceId": "osmaniye-spot-2"
+    }
+  ],
+  "duzce": [
+    {
+      "id": "duzce-fact-1",
+      "cityId": "duzce",
+      "tag": {
+        "tr": "Tarihten Sır",
+        "en": "Historical Gem"
+      },
+      "hook": {
+        "tr": "Düzce denince çoğu kişinin bilmediği detay: Konuralp (Prusias ad Hypium) ve Ceneviz Kalesi",
+        "en": "A surprising fact about Düzce: Konuralp (Prusias ad Hypium) ve Ceneviz Kalesi"
+      },
+      "detail": {
+        "tr": "Bölgenin tek ayakta kalan antik Roma tiyatrosuna sahip Prusias ad Hypium (Konuralp) ve UNESCO Geçici Listesi’ndeki Akçakoca Ceneviz Kalesi, Düzce’nin 2.300 yıllık tarihini taşır. (MÖ 3. Yüzyıl – MS 1323)",
+        "en": "Bölgenin tek ayakta kalan antik Roma tiyatrosuna sahip Prusias ad Hypium (Konuralp) ve UNESCO Geçici Listesi’ndeki Akçakoca Ceneviz Kalesi, Düzce’nin 2.300 yıllık tarihini taşır. (MÖ 3. Yüzyıl – MS 1323)"
+      },
+      "relatedPlaceId": "duzce-spot-1"
+    },
+    {
+      "id": "duzce-fact-2",
+      "cityId": "duzce",
+      "tag": {
+        "tr": "Yerel Bilgi",
+        "en": "Local Trivia"
+      },
+      "hook": {
+        "tr": "Düzce sohbetlerinde öne çıkarabileceğin bilgi: Türkiye’nin 81. İli ve Doğa Kaçış Rotası",
+        "en": "Conversation starter in Düzce: Türkiye’nin 81. İli ve Doğa Kaçış Rotası"
+      },
+      "detail": {
+        "tr": "İstanbul ile Ankara’nın tam ortasında yer alan Düzce; 120 metrelik Güzeldere Şelalesi, Samandere, Efteni Gölü ve Pürenli Yaylası ile hafta sonlarının yemyeşil yıldızıdır. (1999 – Günümüz)",
+        "en": "İstanbul ile Ankara’nın tam ortasında yer alan Düzce; 120 metrelik Güzeldere Şelalesi, Samandere, Efteni Gölü ve Pürenli Yaylası ile hafta sonlarının yemyeşil yıldızıdır. (1999 – Günümüz)"
+      },
+      "relatedPlaceId": "duzce-spot-2"
+    }
+  ]
+}

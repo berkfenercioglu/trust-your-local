@@ -1,0 +1,2282 @@
+{
+  "adana": {
+    "cityId": "adana",
+    "cardName": "Adana Kentkart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Adana Metrosu istasyon gişeleri, Otogar ve Kentkart bayileri",
+      "en": "Adana Metro station kiosks, Bus Terminal, and Kentkart vendors"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Belediye otobüsleri ve metroda temassız kredi/banka kartıyla doğrudan biniş yapabilirsiniz.",
+        "Fiziksel Kentkart’ı metro durakları ve bayilerden alıp Kentkart Mobil uygulamasından yükleme yapabilirsiniz.",
+        "Şehir içi sarı dolmuşlarda nakit TL geçerlidir."
+      ],
+      "en": [
+        "Tap a contactless bank card on municipal buses and Adana Metro.",
+        "Pick up a Kentkart at metro stations and top up online via Kentkart Mobil.",
+        "Traditional city dolmuş minibuses accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Taşköprü ve Sabancı Merkez Camii çevresi yürüyerek gezmeye çok uygundur; metro ile merkeze kolayca inebilirsiniz.",
+      "en": "Central Adana around the Stone Bridge and Sabancı Mosque is very walkable once you arrive by metro."
+    }
+  },
+  "adiyaman": {
+    "cityId": "adiyaman",
+    "cardName": "Adıyaman Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Adıyaman Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Adıyaman Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Adıyaman şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Adıyaman Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Adıyaman, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Adıyaman Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Adıyaman Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Adıyaman Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "afyonkarahisar": {
+    "cityId": "afyonkarahisar",
+    "cardName": "Afyon Kart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Afyonkarahisar Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Afyonkarahisar Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Afyonkarahisar şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Afyon Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Afyonkarahisar, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Afyon Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Afyon Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Afyon Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "agri": {
+    "cityId": "agri",
+    "cardName": "Ağrı Ulaşım / Dolmuş",
+    "hasOfficialApp": false,
+    "contactlessBankCard": false,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Ağrı Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
+      "en": "Ağrı Bus Terminal and central minibus stops (no transit card needed)"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Ağrı şehir içi ulaşımında ayrı bir kart uygulaması gerekmez; belediye otobüsü ve dolmuşlarda doğrudan nakit TL ödeyerek binebilirsiniz.",
+        "İlçelere ve çevredeki doğal/tarihi alanlara giden minibüsler Ağrı Otogarı’ndan veya merkez duraklardan hareket eder.",
+        "Biniş öncesi şoföre gideceğiniz durağı söylemeniz yeterlidir; yanınızda küçük banknotlar bulundurmanız pratik olur."
+      ],
+      "en": [
+        "No separate transit card or app is needed in Ağrı—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
+        "Minibuses to nearby attractions and districts depart from Ağrı Bus Terminal or central stops.",
+        "Carry small TRY bills for smooth boarding."
+      ]
+    },
+    "touristTip": {
+      "tr": "Ağrı merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
+      "en": "Central Ağrı is easy to walk; check minibus departure times at the terminal for outer attractions."
+    }
+  },
+  "amasya": {
+    "cityId": "amasya",
+    "cardName": "Amasya Elma Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Amasya Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Amasya Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Amasya şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Amasya Elma Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Amasya, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Amasya Elma Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Amasya Elma Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Amasya Elma Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "ankara": {
+    "cityId": "ankara",
+    "cardName": "ANKARAKART",
+    "hasOfficialApp": true,
+    "appName": "EGO CEP'TE",
+    "websiteUrl": "https://www.ankarakart.com.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Kızılay, AŞTİ ve tüm Metro/Ankaray istasyonlarındaki gişeler ve otomatik kiosklar",
+      "en": "Ticket booths and kiosks at AŞTİ bus station, Kızılay, and all Metro/Ankaray stations"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "EGO otobüsleri, Metro ve Ankaray’da temassız kredi/banka kartınızla doğrudan geçiş yapabilirsiniz.",
+        "Daha ekonomik tarife için istasyon kiosklardan ANKARAKART alıp EGO CEP’TE uygulamasından bakiye yükleyebilirsiniz.",
+        "Esenboğa Havalimanı’ndan merkeze 442 numaralı EGO otobüsüyle ANKARAKART veya temassız kartla gidebilirsiniz."
+      ],
+      "en": [
+        "Tap a contactless credit/debit card directly on EGO buses, Metro, and Ankaray.",
+        "For standard local fares, purchase an ANKARAKART at metro kiosks and top up via the EGO CEP'TE app.",
+        "EGO bus 442 connects Esenboğa Airport to Kızılay and AŞTİ seamlessly."
+      ]
+    },
+    "touristTip": {
+      "tr": "Anıtkabir’e giderken Ankaray’ın Anadolu/Tandoğan durağında inip kısa bir yürüyüşle Tandoğan kapısına ulaşabilirsiniz.",
+      "en": "Take Ankaray to Anadolu/Tandoğan station for the easiest walk up to Anıtkabir."
+    }
+  },
+  "antalya": {
+    "cityId": "antalya",
+    "cardName": "AntalyaKart",
+    "hasOfficialApp": true,
+    "appName": "AntalyaKart",
+    "websiteUrl": "https://www.antalyakart.com.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": false,
+    "whereToBuy": {
+      "tr": "Antalya Havalimanı tramvay durağı, AntRay duraklarındaki kart dolum makineleri ve yetkili bayiler",
+      "en": "Antalya Airport tram stop, automated kiosks at AntRay stations, and authorized shops"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Antalya otobüsleri ve AntRay tramvayında temassız kredi/banka kartınızla (Visa/Mastercard) ekstra kart almadan doğrudan binebilirsiniz.",
+        "Daha uygun biniş ücreti için AntRay duraklarındaki makinelerden AntalyaKart alabilir veya mobil uygulamadan QR bilet oluşturabilirsiniz.",
+        "AntalyaKart uygulaması ile canlı otobüs konumlarını ve durak geçiş sürelerini görebilirsiniz."
+      ],
+      "en": [
+        "Tap your contactless Visa/Mastercard directly on AntRay trams and city buses with no separate card needed.",
+        "For lower local fares, buy a physical AntalyaKart at station kiosks or generate mobile QR tickets in the AntalyaKart app.",
+        "Track real-time bus and tram arrivals right inside the AntalyaKart app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Antalya Havalimanı’ndan şehir merkezine ve Kaleiçi’ne T1A AntRay tramvayı ile doğrudan ve çok ekonomik şekilde ulaşabilirsiniz.",
+      "en": "Take the T1A AntRay tram directly from Antalya Airport to downtown and Kaleiçi using a contactless card or AntalyaKart."
+    }
+  },
+  "artvin": {
+    "cityId": "artvin",
+    "cardName": "Artvin Şehir İçi Dolmuş",
+    "hasOfficialApp": false,
+    "contactlessBankCard": false,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Artvin Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
+      "en": "Artvin Bus Terminal and central minibus stops (no transit card needed)"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Artvin şehir içi ulaşımında ayrı bir kart uygulaması gerekmez; belediye otobüsü ve dolmuşlarda doğrudan nakit TL ödeyerek binebilirsiniz.",
+        "İlçelere ve çevredeki doğal/tarihi alanlara giden minibüsler Artvin Otogarı’ndan veya merkez duraklardan hareket eder.",
+        "Biniş öncesi şoföre gideceğiniz durağı söylemeniz yeterlidir; yanınızda küçük banknotlar bulundurmanız pratik olur."
+      ],
+      "en": [
+        "No separate transit card or app is needed in Artvin—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
+        "Minibuses to nearby attractions and districts depart from Artvin Bus Terminal or central stops.",
+        "Carry small TRY bills for smooth boarding."
+      ]
+    },
+    "touristTip": {
+      "tr": "Artvin merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
+      "en": "Central Artvin is easy to walk; check minibus departure times at the terminal for outer attractions."
+    }
+  },
+  "aydin": {
+    "cityId": "aydin",
+    "cardName": "AyKart",
+    "hasOfficialApp": true,
+    "appName": "AyKart",
+    "websiteUrl": "https://ulasim.aydin.bel.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Aydın Otogarı, Kuşadası, Didim ve Söke’deki AyKart bayileri",
+      "en": "AyKart kiosks at Aydın Bus Terminal, Kuşadası, Didim, and Söke"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Aydın Büyükşehir belediye otobüslerinde (Sarı Otobüsler) temassız banka kartı veya AyKart geçerlidir.",
+        "İlçe merkezlerindeki yetkili bayilerden fiziksel AyKart alabilir, AyKart uygulamasından bakiye yükleyebilirsiniz.",
+        "Kuşadası ve Didim içi dolmuşlarda nakit TL geçerlidir."
+      ],
+      "en": [
+        "Aydın's yellow municipal buses accept contactless bank cards and AyKart.",
+        "Purchase an AyKart at local kiosks and manage balance via the AyKart app.",
+        "Local coastal dolmuş minibuses in Kuşadası and Didim accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Kuşadası’ndan Efes veya Didim’den Milet-Priene yönüne sık dolmuş ve sarı otobüs seferleri bulunur.",
+      "en": "Frequent buses and dolmuş minibuses connect Kuşadası and Didim to nearby ancient sites."
+    }
+  },
+  "balikesir": {
+    "cityId": "balikesir",
+    "cardName": "Balkart",
+    "hasOfficialApp": true,
+    "appName": "Balıkesir Ulaşım",
+    "websiteUrl": "https://www.balikesirulasim.com.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Balıkesir Merkez, Ayvalık, Edremit ve Bandırma BTT Balkart noktaları",
+      "en": "Balkart desks in central Balıkesir, Ayvalık, Edremit, and Bandırma"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Belediye otobüslerinde temassız banka kartı veya Balkart geçerlidir.",
+        "Balıkesir Ulaşım mobil uygulamasından otobüs hatlarını ve saatlerini görebilirsiniz.",
+        "Ayvalık–Cunda arası yazın deniz motorları ve dolmuşlar da sık çalışır (nakit geçer)."
+      ],
+      "en": [
+        "Municipal buses accept contactless bank cards and Balkart.",
+        "Check routes and schedules in the Balıkesir Ulaşım app.",
+        "Between Ayvalık and Cunda Island, scenic motorboats and dolmuş shuttles run frequently."
+      ]
+    },
+    "touristTip": {
+      "tr": "Ayvalık merkezden Cunda Adası’na deniz motoruyla geçmek hem trafik stresini bitirir hem de harika bir körfez turu sunar.",
+      "en": "Take the little passenger boat from Ayvalık harbor to Cunda Island for lovely bay views."
+    }
+  },
+  "bilecik": {
+    "cityId": "bilecik",
+    "cardName": "Bilecik Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Bilecik Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Bilecik Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Bilecik şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Bilecik Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Bilecik, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Bilecik Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Bilecik Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Bilecik Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "bingol": {
+    "cityId": "bingol",
+    "cardName": "Bingöl Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Bingöl Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Bingöl Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Bingöl şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Bingöl Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Bingöl, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Bingöl Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Bingöl Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Bingöl Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "bitlis": {
+    "cityId": "bitlis",
+    "cardName": "Bitlis Şehir İçi Dolmuş",
+    "hasOfficialApp": false,
+    "contactlessBankCard": false,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Bitlis Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
+      "en": "Bitlis Bus Terminal and central minibus stops (no transit card needed)"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Bitlis şehir içi ulaşımında ayrı bir kart uygulaması gerekmez; belediye otobüsü ve dolmuşlarda doğrudan nakit TL ödeyerek binebilirsiniz.",
+        "İlçelere ve çevredeki doğal/tarihi alanlara giden minibüsler Bitlis Otogarı’ndan veya merkez duraklardan hareket eder.",
+        "Biniş öncesi şoföre gideceğiniz durağı söylemeniz yeterlidir; yanınızda küçük banknotlar bulundurmanız pratik olur."
+      ],
+      "en": [
+        "No separate transit card or app is needed in Bitlis—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
+        "Minibuses to nearby attractions and districts depart from Bitlis Bus Terminal or central stops.",
+        "Carry small TRY bills for smooth boarding."
+      ]
+    },
+    "touristTip": {
+      "tr": "Bitlis merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
+      "en": "Central Bitlis is easy to walk; check minibus departure times at the terminal for outer attractions."
+    }
+  },
+  "bolu": {
+    "cityId": "bolu",
+    "cardName": "Bolu Kart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Bolu Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Bolu Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Bolu şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Bolu Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Bolu, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Bolu Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Bolu Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Bolu Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "burdur": {
+    "cityId": "burdur",
+    "cardName": "Burdur Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Burdur Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Burdur Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Burdur şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Burdur Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Burdur, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Burdur Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Burdur Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Burdur Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "bursa": {
+    "cityId": "bursa",
+    "cardName": "BursaKart",
+    "hasOfficialApp": true,
+    "appName": "BursaKart",
+    "websiteUrl": "https://www.burulas.com.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Tüm BursaRay metro istasyonları, kent meydanı bayileri ve BUDO iskele kioskları",
+      "en": "All BursaRay metro stations, Kent Meydanı kiosks, and BUDO ferry terminals"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "BursaRay metrosu, tramvay ve belediye otobüslerinde temassız banka kartı doğrudan geçerlidir.",
+        "Fiziksel BursaKart’ı tüm BursaRay istasyonlarındaki dolum makinelerinden alabilirsiniz.",
+        "BursaKart Mobil uygulaması ile NFC veya QR kod kullanarak telefonsuz bile geçiş yapabilirsiniz."
+      ],
+      "en": [
+        "Contactless bank cards work directly on BursaRay metro, trams, and municipal buses.",
+        "Buy a physical BursaKart at any BursaRay station kiosk.",
+        "Use the BursaKart app for live transit routing and digital QR boarding."
+      ]
+    },
+    "touristTip": {
+      "tr": "Cumalıkızık’a gitmek için BursaRay ile Cumalıkızık-Değirmenönü durağında inip kısa bir dolmuş aktarımı yapabilirsiniz.",
+      "en": "Ride BursaRay to Cumalıkızık station, then hop on a quick local minibus straight to the historic village."
+    }
+  },
+  "canakkale": {
+    "cityId": "canakkale",
+    "cardName": "Çanakkale Kentkart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "İskele Meydanı, Otogar ve Kentkart bayileri",
+      "en": "Ferry Pier Square (İskele), Bus Terminal, and Kentkart vendors"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Şehir içi otobüslerde temassız banka kartı veya Çanakkale Kentkart geçerlidir.",
+        "GESTAŞ feribotları (Eceabat, Kilitbahir, Bozcaada, Gökçeada) için iskele gişesinden bilet veya Gestaş Kart alabilirsiniz.",
+        "Troya Antik Kenti minibüsleri iskele yakınından kalkar ve nakit/kart ile çalışır."
+      ],
+      "en": [
+        "City buses accept contactless bank cards and Çanakkale Kentkart.",
+        "For GESTAŞ ferries (Gallipoli, Bozcaada, Gökçeada), buy tickets at the pier or online via GESTAŞ.",
+        "Minibuses to Ancient Troy depart near the ferry pier."
+      ]
+    },
+    "touristTip": {
+      "tr": "Gelibolu Yarımadası’na geçmek için İskele Meydanı’ndan her 15-30 dakikada kalkan Eceabat/Kilitbahir feribotlarına binebilirsiniz.",
+      "en": "Frequent passenger ferries depart from İskele Square across the Dardanelles to Gallipoli."
+    }
+  },
+  "cankiri": {
+    "cityId": "cankiri",
+    "cardName": "Çankırı Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Çankırı Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Çankırı Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Çankırı şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Çankırı Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Çankırı, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Çankırı Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Çankırı Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Çankırı Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "corum": {
+    "cityId": "corum",
+    "cardName": "Çorum Kart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Çorum Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Çorum Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Çorum şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Çorum Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Çorum, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Çorum Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Çorum Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Çorum Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "denizli": {
+    "cityId": "denizli",
+    "cardName": "Denizli Kart",
+    "hasOfficialApp": true,
+    "appName": "Denizli Ulaşım",
+    "websiteUrl": "https://ulasim.denizli.bel.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Denizli Otogarı, Bayramyeri, Çınar ve Valilik Kart Dolum Merkezleri, kiosklar ve yetkili bayiler",
+      "en": "Denizli Bus Terminal, Bayramyeri & Çınar Card Centers, automated kiosks, and authorized kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa süreli gezilerde belediye otobüslerinde doğrudan temassız kredi/banka kartınızı okutabilirsiniz.",
+        "Fiziksel Denizli Kart almak için Otogar, Bayramyeri veya Çınar’daki Denizli Kart merkezlerine/bayilere uğrayın.",
+        "Denizli Ulaşım mobil uygulamasından otobüs saatlerini canlı takip edebilir ve kartınıza online bakiye yükleyebilirsiniz.",
+        "Pamukkale, Karahayıt ve Laodikeia minibüsleri Otogar alt katından kalkar ve nakit (TL) ile çalışır."
+      ],
+      "en": [
+        "For short visits, you can tap a contactless Visa/Mastercard directly on Denizli municipal buses.",
+        "To buy a physical Denizli Kart, visit the Card Centers or kiosks at the Bus Terminal, Bayramyeri, or Çınar Square.",
+        "Use the Denizli Ulaşım app for live bus arrival times and online balance top-ups.",
+        "Pamukkale, Karahayıt, and Laodikeia minibuses depart from the lower level of the Bus Terminal and accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Belediye otobüslerinde temassız banka kartı çok pratiktir; ancak Pamukkale ve çevre ilçe minibüsleri için yanınızda mutlaka bir miktar nakit TL bulundurun.",
+      "en": "Contactless bank cards work smoothly on city buses, but keep some Turkish Lira cash on hand for Pamukkale and district minibuses."
+    }
+  },
+  "diyarbakir": {
+    "cityId": "diyarbakir",
+    "cardName": "Diyarkart",
+    "hasOfficialApp": true,
+    "appName": "Diyarkart",
+    "websiteUrl": "https://www.diyarbakir.bel.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Dağkapı, Ofis ve Otogar çevresindeki Diyarkart dolum noktaları ve kiosklar",
+      "en": "Dağkapı Gate, Ofis district, Bus Terminal, and Diyarkart kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Belediye otobüslerinde temassız banka kartı veya Diyarkart geçerlidir.",
+        "Dağkapı ve merkezdeki bayilerden Diyarkart alıp bakiye yükleyebilirsiniz.",
+        "Sur içi (Ulu Camii, Hasan Paşa Hanı, Surlar) tamamen yürüyerek gezilir."
+      ],
+      "en": [
+        "Municipal buses accept contactless bank cards and Diyarkart.",
+        "Pick up a Diyarkart near Dağkapı Gate or downtown kiosks.",
+        "Historic Sur (Grand Mosque, Hasan Paşa Inn, City Walls) is best explored on foot."
+      ]
+    },
+    "touristTip": {
+      "tr": "Sur içi yürüyüşünden sonra On Gözlü Köprü’ye kısa bir belediye otobüsü veya taksiyle inebilirsiniz.",
+      "en": "After walking inside the basalt walls, hop on a quick bus or taxi down to the Ten-Arched Bridge."
+    }
+  },
+  "edirne": {
+    "cityId": "edirne",
+    "cardName": "ETUS Kentkart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": false,
+    "whereToBuy": {
+      "tr": "Saraçlar Caddesi girişi, Otogar ve ETUS Kentkart bayileri",
+      "en": "Saraçlar Street entrance, Bus Terminal, and ETUS Kentkart kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "ETUS şehir içi toplu taşıma araçlarında temassız kredi/banka kartı doğrudan geçerlidir.",
+        "Fiziksel kartı merkezdeki bayilerden alıp Kentkart Mobil uygulamasından bakiye yükleyebilirsiniz.",
+        "Selimiye Camii, Eski Camii ve Saraçlar Caddesi tamamen yürüyerek gezilebilir."
+      ],
+      "en": [
+        "Tap a contactless bank card directly on ETUS city buses.",
+        "Buy physical cards from central vendors and top up via Kentkart Mobil.",
+        "Selimiye Mosque and the historic bazaar core are easy to walk on foot."
+      ]
+    },
+    "touristTip": {
+      "tr": "Karaağaç ve Meriç Köprüsü’ne merkezden ETUS otobüsleriyle kolayca gidip gün batımında çay içebilirsiniz.",
+      "en": "Hop on an ETUS bus from downtown to historic Meriç Bridge and leafy Karaağaç."
+    }
+  },
+  "elazig": {
+    "cityId": "elazig",
+    "cardName": "Elazığ ELZ Kart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Elazığ Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Elazığ Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Elazığ şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Elazığ ELZ Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Elazığ, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Elazığ ELZ Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Elazığ ELZ Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Elazığ ELZ Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "erzincan": {
+    "cityId": "erzincan",
+    "cardName": "Can Kart (Erzincan)",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Erzincan Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Erzincan Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Erzincan şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Can Kart (Erzincan) almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Erzincan, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Can Kart (Erzincan), stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Can Kart (Erzincan) veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Can Kart (Erzincan) or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "erzurum": {
+    "cityId": "erzurum",
+    "cardName": "Kardelen Kart",
+    "hasOfficialApp": true,
+    "appName": "Erzurum Ulaşım",
+    "websiteUrl": "https://www.erzurum.bel.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Cumhuriyet Caddesi, Havuzbaşı Kart İşlem Merkezi ve yetkili bayiler",
+      "en": "Cumhuriyet Street, Havuzbaşı Card Center, and authorized vendors"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Belediye otobüslerinde temassız banka kartı veya Kardelen Kart ile binebilirsiniz.",
+        "Merkezdeki bayilerden fiziksel kart alıp Erzurum Ulaşım uygulamasından otobüs saatlerini görebilirsiniz.",
+        "Kışın Palandöken Kayak Merkezi’ne düzenli belediye otobüsü seferleri bulunur."
+      ],
+      "en": [
+        "Tap a contactless bank card or Kardelen Kart on municipal buses.",
+        "Buy physical cards downtown and check schedules in the Erzurum Ulaşım app.",
+        "Direct municipal buses run to Palandöken Ski Center throughout winter."
+      ]
+    },
+    "touristTip": {
+      "tr": "Tarihi medreseler (Çifte Minareli, Yakutiye, Ulu Camii) birbirine yürüme mesafesindedir; Palandöken için merkezden kalkan belediye otobüsünü kullanabilirsiniz.",
+      "en": "Historic madrasas are all within walking distance downtown; use municipal buses for Palandöken."
+    }
+  },
+  "eskisehir": {
+    "cityId": "eskisehir",
+    "cardName": "EsKart",
+    "hasOfficialApp": true,
+    "appName": "EsKart",
+    "websiteUrl": "https://www.estram.com.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Estram tramvay duraklarındaki kiosklar, YHT Garı çevresi ve EsKart bayileri",
+      "en": "ESTRAM tram stop kiosks, High-Speed Train Station area, and EsKart vendors"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "ESTRAM tramvayları ve belediye otobüslerinde temassız banka kartı veya QR/EsKart ile biniş yapabilirsiniz.",
+        "Fiziksel EsKart veya tek kullanımlık EsBilet’i tramvay duraklarındaki kiosklardan alabilirsiniz.",
+        "EsKart mobil uygulaması ile dijital kart oluşturup çevrimiçi bakiye yükleyebilirsiniz."
+      ],
+      "en": [
+        "Ride ESTRAM trams and city buses using a contactless bank card or mobile QR via the EsKart app.",
+        "Single-ride EsBilet tickets and reusable EsKarts are available at tram stop kiosks.",
+        "Use the EsKart app for online top-ups and tram route maps."
+      ]
+    },
+    "touristTip": {
+      "tr": "YHT Garı’ndan tramvayla Odunpazarı’na ve Sazova Parkı’na birkaç dakikada ulaşabilirsiniz.",
+      "en": "Catch the ESTRAM tram right from the High-Speed Train station to Odunpazarı and Sazova Park."
+    }
+  },
+  "gaziantep": {
+    "cityId": "gaziantep",
+    "cardName": "Gaziantep Kart",
+    "hasOfficialApp": true,
+    "appName": "Gaziantep Kart",
+    "websiteUrl": "https://www.gaziantepkart.com.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": false,
+    "whereToBuy": {
+      "tr": "Tramvay ve Gaziray istasyonlarındaki dolum cihazları, 15 Temmuz Demokrasi Meydanı kart merkezi",
+      "en": "Tram and Gaziray station kiosks and Demokrasi Square Card Center"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Tramvay, Gaziray ve otobüslerde temassız kredi/banka kartınızı doğrudan okutarak binebilirsiniz.",
+        "Fiziksel Gaziantep Kart’ı tüm tramvay duraklarındaki makinelerden temin edebilirsiniz.",
+        "Gaziantep Kart mobil uygulamasıyla NFC/QR biniş ve canlı durak takibi yapabilirsiniz."
+      ],
+      "en": [
+        "Tap a contactless bank card directly on trams, Gaziray trains, and city buses.",
+        "Physical Gaziantep Karts are sold at kiosks in every tram station.",
+        "Use the Gaziantep Kart app for QR boarding and live arrival times."
+      ]
+    },
+    "touristTip": {
+      "tr": "Zeugma Mozaik Müzesi ve Kale/Bakırcılar Çarşısı arasında otobüs veya kısa bir taksi yolculuğu çok pratiktir.",
+      "en": "Contactless cards work across all trams and buses linking the Old Bazaar and Zeugma Museum."
+    }
+  },
+  "giresun": {
+    "cityId": "giresun",
+    "cardName": "Giresun Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Giresun Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Giresun Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Giresun şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Giresun Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Giresun, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Giresun Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Giresun Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Giresun Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "gumushane": {
+    "cityId": "gumushane",
+    "cardName": "Gümüşhane Şehir İçi Dolmuş",
+    "hasOfficialApp": false,
+    "contactlessBankCard": false,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Gümüşhane Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
+      "en": "Gümüşhane Bus Terminal and central minibus stops (no transit card needed)"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Gümüşhane şehir içi ulaşımında ayrı bir kart uygulaması gerekmez; belediye otobüsü ve dolmuşlarda doğrudan nakit TL ödeyerek binebilirsiniz.",
+        "İlçelere ve çevredeki doğal/tarihi alanlara giden minibüsler Gümüşhane Otogarı’ndan veya merkez duraklardan hareket eder.",
+        "Biniş öncesi şoföre gideceğiniz durağı söylemeniz yeterlidir; yanınızda küçük banknotlar bulundurmanız pratik olur."
+      ],
+      "en": [
+        "No separate transit card or app is needed in Gümüşhane—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
+        "Minibuses to nearby attractions and districts depart from Gümüşhane Bus Terminal or central stops.",
+        "Carry small TRY bills for smooth boarding."
+      ]
+    },
+    "touristTip": {
+      "tr": "Gümüşhane merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
+      "en": "Central Gümüşhane is easy to walk; check minibus departure times at the terminal for outer attractions."
+    }
+  },
+  "hakkari": {
+    "cityId": "hakkari",
+    "cardName": "Hakkari Şehir İçi Ulaşım",
+    "hasOfficialApp": false,
+    "contactlessBankCard": false,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Hakkari Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
+      "en": "Hakkari Bus Terminal and central minibus stops (no transit card needed)"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Hakkari şehir içi ulaşımında ayrı bir kart uygulaması gerekmez; belediye otobüsü ve dolmuşlarda doğrudan nakit TL ödeyerek binebilirsiniz.",
+        "İlçelere ve çevredeki doğal/tarihi alanlara giden minibüsler Hakkari Otogarı’ndan veya merkez duraklardan hareket eder.",
+        "Biniş öncesi şoföre gideceğiniz durağı söylemeniz yeterlidir; yanınızda küçük banknotlar bulundurmanız pratik olur."
+      ],
+      "en": [
+        "No separate transit card or app is needed in Hakkari—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
+        "Minibuses to nearby attractions and districts depart from Hakkari Bus Terminal or central stops.",
+        "Carry small TRY bills for smooth boarding."
+      ]
+    },
+    "touristTip": {
+      "tr": "Hakkari merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
+      "en": "Central Hakkari is easy to walk; check minibus departure times at the terminal for outer attractions."
+    }
+  },
+  "hatay": {
+    "cityId": "hatay",
+    "cardName": "Hatay Kart",
+    "hasOfficialApp": true,
+    "appName": "Hatay Kart",
+    "websiteUrl": "https://www.hatay.bel.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Antakya ve İskenderun merkezdeki Hatay Kart bayileri",
+      "en": "Authorized Hatay Kart kiosks in Antakya and İskenderun"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Belediye otobüslerinde temassız banka kartı veya Hatay Kart kullanılabilir.",
+        "Samandağ (Titus Tüneli) ve Harbiye yönüne ilçe minibüslerinde nakit TL geçerlidir."
+      ],
+      "en": [
+        "Municipal buses accept contactless bank cards and Hatay Kart.",
+        "Regional minibuses to Samandağ (Titus Tunnel) and Harbiye accept TRY cash."
+      ]
+    },
+    "touristTip": {
+      "tr": "Samandağ ve Titus Tüneli gezisi için yarım gün ayırmanız ve minibüsler için nakit bulundurmanız önerilir.",
+      "en": "Set aside half a day for Samandağ and Titus Tunnel, carrying cash for local minibuses."
+    }
+  },
+  "isparta": {
+    "cityId": "isparta",
+    "cardName": "Gülkart (Isparta)",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Isparta Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Isparta Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Isparta şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Gülkart (Isparta) almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Isparta, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Gülkart (Isparta), stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Gülkart (Isparta) veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Gülkart (Isparta) or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "mersin": {
+    "cityId": "mersin",
+    "cardName": "Mersin 33 Kart",
+    "hasOfficialApp": true,
+    "appName": "Teksin Mersin",
+    "websiteUrl": "https://ulasim.mersin.bel.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Mersin Otogarı, Forum çevresi, sahil bulvarındaki Kart 33 bayileri ve kiosklar",
+      "en": "Mersin Bus Terminal, coastal boulevard kiosks, and authorized Kart 33 vendors"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Belediye otobüslerinde temassız banka kartı veya Mersin 33 Kart geçerlidir.",
+        "Teksin Mersin uygulamasından otobüs güzergahlarını ve canlı konumları takip edebilirsiniz.",
+        "Kızkalesi ve Erdemli yönüne giden ilçe minibüslerinde nakit ödeyebilirsiniz."
+      ],
+      "en": [
+        "Use a contactless bank card or Mersin 33 Kart on municipal buses.",
+        "Track live bus locations inside the Teksin Mersin app.",
+        "Regional minibuses to Kızkalesi and Silifke accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Kızkalesi ve Cennet-Cehennem’e giderken Mersin merkezden kalkan Silifke/Kızkalesi kooperatif minibüslerini kullanabilirsiniz.",
+      "en": "Frequent coastal minibuses connect central Mersin directly to Kızkalesi and Heaven & Hell."
+    }
+  },
+  "istanbul": {
+    "cityId": "istanbul",
+    "cardName": "İstanbulkart",
+    "hasOfficialApp": true,
+    "appName": "İstanbulkart",
+    "websiteUrl": "https://www.istanbulkart.istanbul",
+    "contactlessBankCard": false,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Havalimanları, tüm metro/tramvay/vapur istasyonlarındaki sarı Biletmatik makineleri ve büfeler",
+      "en": "Airports, yellow Biletmatik kiosks at every metro/tram/ferry station, and neighborhood kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Metro, tramvay, metrobüs veya vapur girişlerindeki sarı Biletmatik cihazlarından Anonim İstanbulkart veya 3/5/10 geçişlik kart alın.",
+        "İstanbulkart Mobil uygulamasını indirerek dijital QR kod ile telefondan geçiş yapabilir ve kredi kartıyla bakiye yükleyebilirsiniz.",
+        "Tek bir Anonim İstanbulkart’ı birden fazla kişi arka arkaya okutarak kullanabilir."
+      ],
+      "en": [
+        "Buy an anonymous İstanbulkart (or 3/5/10-ride tourist pass) from yellow Biletmatik machines at airports, metro, tram, or ferry piers.",
+        "Download the İstanbulkart app to pay via mobile QR code and top up directly with a credit card.",
+        "A single physical İstanbulkart can be tapped multiple times for companions traveling together."
+      ]
+    },
+    "touristTip": {
+      "tr": "Metro, tramvay, Marmaray ve vapurların tamamında geçerlidir. Taksi yerine T1 Tramvayı ve vapurları İstanbulkart ile kullanmak hem çok ucuz hem trafiksizdir.",
+      "en": "Works across metro, trams, ferries, and Marmaray. Using the T1 Tram and Bosphorus ferries with İstanbulkart saves hours over taxis."
+    }
+  },
+  "izmir": {
+    "cityId": "izmir",
+    "cardName": "İzmirim Kart",
+    "hasOfficialApp": true,
+    "appName": "İzmirim Kart",
+    "websiteUrl": "https://www.izmirimkart.com.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Adnan Menderes Havalimanı İZBAN istasyonu, metro/vapur iskelelerindeki dolum cihazları ve büfeler",
+      "en": "Izmir Airport İZBAN station, metro/ferry kiosks, and corner newsstands"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "ESHOT otobüsleri, metro, tramvay ve vapurlarda temassız banka kartı veya İzmirim Kart mobil uygulamasındaki QR kod ile biniş yapabilirsiniz.",
+        "Fiziksel kartı metro ve İZBAN istasyonlarındaki kiosklardan alıp anında bakiye yükleyebilirsiniz.",
+        "İZBAN banliyö treninde mesafeye göre ücret kesildiği için indiğiniz istasyondaki iade cihazına kartınızı okutmayı unutmayın."
+      ],
+      "en": [
+        "Ride ESHOT buses, metro, tram, and ferries using a contactless bank card or mobile QR codes inside the İzmirim Kart app.",
+        "Physical cards are sold and topped up at kiosks in all metro, ferry, and İZBAN stations.",
+        "On İZBAN commuter rail (including Airport/Selçuk), tap the refund validator upon exiting to reclaim unused distance deposit."
+      ]
+    },
+    "touristTip": {
+      "tr": "İzmirim Kart’ta 90 dakika içinde yapılan aktarmalarda çok avantajlı tarife uygulanır; Konak–Karşıyaka vapuru bu kartla İzmir’in en keyifli yolculuğudur.",
+      "en": "Take advantage of Izmir's 90-minute transfer window and hop on the scenic Konak–Karşıyaka bay ferry."
+    }
+  },
+  "kars": {
+    "cityId": "kars",
+    "cardName": "Kars Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Kars Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Kars Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Kars şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Kars Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Kars, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Kars Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Kars Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Kars Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "kastamonu": {
+    "cityId": "kastamonu",
+    "cardName": "Kastamonu Kart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Kastamonu Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Kastamonu Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Kastamonu şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Kastamonu Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Kastamonu, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Kastamonu Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Kastamonu Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Kastamonu Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "kayseri": {
+    "cityId": "kayseri",
+    "cardName": "Kart38",
+    "hasOfficialApp": true,
+    "appName": "Kayseri Ulaşım",
+    "websiteUrl": "https://www.kayseriulasim.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Cumhuriyet Meydanı, Kayseray tramvay istasyon kioskları ve yetkili bayiler",
+      "en": "Cumhuriyet Square, Kayseray tram kiosks, and authorized shops"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kayseray tramvayları ve belediye otobüslerinde temassız banka kartı doğrudan çalışır.",
+        "Fiziksel Kart38 veya kullan-at biletleri tramvay duraklarındaki makinelerden alabilirsiniz.",
+        "Kayseri Ulaşım mobil uygulamasından Erciyes otobüs saatlerini ve hatları kontrol edebilirsiniz."
+      ],
+      "en": [
+        "Contactless bank cards work directly on Kayseray trams and city buses.",
+        "Pick up a Kart38 or single-ride ticket at tram station kiosks.",
+        "Check Erciyes ski bus schedules inside the Kayseri Ulaşım app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Kış sezonunda şehir merkezinden Erciyes Kayak Merkezi’ne düzenli belediye otobüsleri çalışır.",
+      "en": "During winter, direct municipal buses run from central Kayseri up to Erciyes Ski Center."
+    }
+  },
+  "kirklareli": {
+    "cityId": "kirklareli",
+    "cardName": "Kırklareli Kentkart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Kırklareli Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Kırklareli Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Kırklareli şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Kırklareli Kentkart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Kırklareli, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Kırklareli Kentkart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Kırklareli Kentkart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Kırklareli Kentkart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "kirsehir": {
+    "cityId": "kirsehir",
+    "cardName": "Kırşehir Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Kırşehir Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Kırşehir Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Kırşehir şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Kırşehir Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Kırşehir, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Kırşehir Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Kırşehir Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Kırşehir Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "kocaeli": {
+    "cityId": "kocaeli",
+    "cardName": "Kocaeli Kart",
+    "hasOfficialApp": true,
+    "appName": "e-Komobil",
+    "websiteUrl": "https://www.e-komobil.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": false,
+    "whereToBuy": {
+      "tr": "Akçaray tramvay durak kioskları, İzmit Kent Meydanı ve seyahat kartları ofisleri",
+      "en": "Akçaray tram kiosks, İzmit City Square, and Kocaeli Kart offices"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Akçaray tramvayı, belediye otobüsleri ve deniz ulaşımında temassız banka kartı veya Kocaeli Kart geçer.",
+        "e-Komobil uygulamasından canlı durak saatlerini ve sanal QR kartı kullanabilirsiniz.",
+        "Tramvay duraklarındaki makinelerden kolayca kart alıp yükleme yapabilirsiniz."
+      ],
+      "en": [
+        "Akçaray trams, buses, and bay ferries accept contactless bank cards and Kocaeli Kart.",
+        "Use the e-Komobil app for live arrivals and digital QR boarding.",
+        "Top up physical cards at automated kiosks along the tram line."
+      ]
+    },
+    "touristTip": {
+      "tr": "SEKA Park ve Kağıt Müzesi’ne Akçaray tramvayı ile doğrudan ulaşabilirsiniz.",
+      "en": "Take the Akçaray tram straight to SEKA Park and the SEKA Paper Museum."
+    }
+  },
+  "konya": {
+    "cityId": "konya",
+    "cardName": "Elkart (KonyaKart)",
+    "hasOfficialApp": true,
+    "appName": "Konya",
+    "websiteUrl": "https://atus.konya.bel.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Alaeddin Tepesi ve tramvay duraklarındaki Elkart dolum makineleri ve yetkili bayiler",
+      "en": "Automated kiosks at Alaeddin Hill & tram stops, plus authorized shops"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Konya tramvayları ve belediye otobüslerinin tamamında temassız banka/kredi kartınızla doğrudan binebilirsiniz.",
+        "İsterseniz tramvay duraklarındaki makinelerden Elkart alabilir veya Konya mobil uygulamasından ATUS sefer saatlerini görebilirsiniz.",
+        "Alaeddin–Adliye tramvayı Mevlana Müzesi’ne yürüyüş mesafesinde durur."
+      ],
+      "en": [
+        "Tap any contactless bank card directly on Konya trams and municipal buses.",
+        "Buy a physical Elkart at tram kiosks or check live ATUS arrivals in the official Konya app.",
+        "The Alaeddin–Adliye tram line drops you right near Mevlana Museum."
+      ]
+    },
+    "touristTip": {
+      "tr": "Konya’nın dümdüz yapısı sayesinde tramvaya ek olarak bisiklet yolları da Mevlana ve Alaeddin çevresinde çok rahattır.",
+      "en": "Konya is flat and bike-friendly—pairing the tram with waterfront/central walks is effortless."
+    }
+  },
+  "kutahya": {
+    "cityId": "kutahya",
+    "cardName": "Kart43 (Kütahya)",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Kütahya Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Kütahya Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Kütahya şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Kart43 (Kütahya) almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Kütahya, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Kart43 (Kütahya), stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Kart43 (Kütahya) veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Kart43 (Kütahya) or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "malatya": {
+    "cityId": "malatya",
+    "cardName": "MOTAŞ Kart",
+    "hasOfficialApp": true,
+    "appName": "MOTAŞ",
+    "websiteUrl": "https://www.motas.com.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "MAŞTİ Otogarı, merkez MOTAŞ kart satış noktaları ve dolum kioskları",
+      "en": "MAŞTİ Bus Terminal, central MOTAŞ kiosks, and authorized vendors"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Trambüs ve MOTAŞ belediye otobüslerinde temassız banka kartı veya MOTAŞ Kart geçerlidir.",
+        "MOTAŞ uygulamasından durak ve saat bilgilerini canlı takip edebilirsiniz."
+      ],
+      "en": [
+        "Trambüs and MOTAŞ buses accept contactless bank cards and MOTAŞ Kart.",
+        "Use the MOTAŞ app for live bus schedules and stop info."
+      ]
+    },
+    "touristTip": {
+      "tr": "Arslantepe Höyüğü şehir merkezine sadece 7 km mesafededir; Battalgazi hattı otobüsleriyle kolayca ulaşabilirsiniz.",
+      "en": "UNESCO Arslantepe Mound is just 7 km from downtown and easily reached via Battalgazi buses."
+    }
+  },
+  "manisa": {
+    "cityId": "manisa",
+    "cardName": "Manisa Kart",
+    "hasOfficialApp": true,
+    "appName": "Manisa Kart",
+    "websiteUrl": "https://www.manisakart.com.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Manisa Otogarı, Manolya Meydanı ve yetkili Manisa Kart bayileri",
+      "en": "Manisa Bus Terminal, Manolya Square, and authorized Manisa Kart kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Belediye otobüslerinde temassız banka kartı veya Manisa Kart geçerlidir.",
+        "Manisa Kart mobil uygulamasından durak geçiş saatlerini ve bakiye yüklemesini yapabilirsiniz.",
+        "Sardes (Salihli) ve Kula yönüne ilçe otobüsleri Otogar’dan kalkar."
+      ],
+      "en": [
+        "Municipal buses accept contactless bank cards and Manisa Kart.",
+        "Use the Manisa Kart app for live schedules and online top-ups.",
+        "Buses to ancient Sardis (Salihli) and Kula depart from the main bus terminal."
+      ]
+    },
+    "touristTip": {
+      "tr": "İzmir’den Manisa’ya tren veya sık otobüslerle 45 dakikada geçebilirsiniz.",
+      "en": "Manisa is an easy 45-minute hop from Izmir by frequent buses or regional train."
+    }
+  },
+  "kahramanmaras": {
+    "cityId": "kahramanmaras",
+    "cardName": "Kahramankart",
+    "hasOfficialApp": true,
+    "appName": "Kahramankart",
+    "websiteUrl": "https://www.kahramankart.com.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Trabzon Bulvarı, Otogar ve Kahramankart dolum bayileri",
+      "en": "Trabzon Boulevard, Bus Terminal, and Kahramankart kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Şehir içi belediye otobüslerinde temassız banka kartı veya Kahramankart geçerlidir.",
+        "Kahramankart uygulamasından canlı sefer takibi ve online yükleme yapabilirsiniz."
+      ],
+      "en": [
+        "City buses accept contactless bank cards and Kahramankart.",
+        "Track buses and top up online via the Kahramankart app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Kapalı Çarşı, Arkeoloji Müzesi ve dondurmacılar şehir merkezinde birbirine çok yakındır.",
+      "en": "The historic bazaar, museum, and famous ice cream parlors are clustered closely downtown."
+    }
+  },
+  "mardin": {
+    "cityId": "mardin",
+    "cardName": "Mardin Kart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Yenişehir ve Eski Mardin Cumhuriyet Meydanı çevresindeki Kentkart dolum bayileri",
+      "en": "Kentkart kiosks in Yenişehir and around Old Mardin's Cumhuriyet Square"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Yenişehir ile Eski Mardin arasındaki belediye otobüslerinde temassız banka kartı veya Mardin Kart geçer.",
+        "Kentkart Mobil uygulamasıyla hatları ve durakları görebilirsiniz.",
+        "Midyat ve Dara Antik Kenti minibüsleri için yanınızda nakit TL bulundurun."
+      ],
+      "en": [
+        "Municipal buses linking Yenişehir and Old Mardin accept contactless bank cards and Mardin Kart.",
+        "Check routes in the Kentkart Mobil app.",
+        "Keep TRY cash handy for regional minibuses to Midyat and Ancient Dara."
+      ]
+    },
+    "touristTip": {
+      "tr": "Eski Mardin’in dar taş sokakları araç trafiğine büyük ölçüde kapalıdır; ana caddede inip yürüyerek keşfetmek en iyisidir.",
+      "en": "Old Mardin's stone alleys are pedestrian-only—get off on Birinci Cadde and explore on foot."
+    }
+  },
+  "mugla": {
+    "cityId": "mugla",
+    "cardName": "Muğla Kart",
+    "hasOfficialApp": true,
+    "appName": "Muğla Kart",
+    "websiteUrl": "https://ulasim.mugla.bel.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Bodrum, Fethiye, Marmaris, Datça ve Menteşe otogarlarındaki MUTTAŞ kart noktaları ve bayiler",
+      "en": "MUTTAŞ card desks at Bodrum, Fethiye, Marmaris, Datça, and Menteşe bus terminals"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "MUTTAŞ otobüsleri ve ilçe toplu taşımalarının çoğunda temassız kredi/banka kartıyla doğrudan binebilirsiniz.",
+        "Daha uygun yerel tarife için otogarlardaki noktalardan Muğla Kart alabilir veya mobil uygulamadan QR bilet kullanabilirsiniz.",
+        "Havalimanlarından (Dalaman / Milas-Bodrum) merkeze MUTTAŞ servisleri doğrudan kalkar."
+      ],
+      "en": [
+        "Most MUTTAŞ buses and coastal shuttles accept contactless Visa/Mastercard directly.",
+        "Buy a Muğla Kart at district bus terminals or use mobile QR tickets in the Muğla Kart app.",
+        "MUTTAŞ airport shuttles connect Dalaman and Bodrum airports directly to resort towns."
+      ]
+    },
+    "touristTip": {
+      "tr": "Bodrum, Fethiye ve Marmaris’in tamamında tek Muğla Kart veya temassız banka kartınız geçerlidir.",
+      "en": "One Muğla Kart (or contactless bank card) covers Bodrum, Fethiye, Marmaris, and Datça."
+    }
+  },
+  "mus": {
+    "cityId": "mus",
+    "cardName": "Muş Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Muş Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Muş Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Muş şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Muş Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Muş, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Muş Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Muş Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Muş Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "nevsehir": {
+    "cityId": "nevsehir",
+    "cardName": "Nevşehir Kart & Bölge Minibüsleri",
+    "hasOfficialApp": false,
+    "websiteUrl": "https://www.nevsehir.bel.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Nevşehir merkezdeki kart dolum bayileri (turistik vadiler arası minibüslerde kart gerekmez, nakit geçer)",
+      "en": "Downtown Nevşehir card kiosks (no card needed for tourist valley minibuses—cash is accepted)"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kapadokya’nın ana turistik noktaları (Göreme, Uçhisar, Avanos, Ürgüp) arasında çalışan minibüslerde ulaşım kartı gerekmez; şoföre nakit TL ödeyerek binebilirsiniz.",
+        "Nevşehir şehir merkezindeki belediye otobüslerinde temassız banka kartı veya Nevşehir Kart geçerlidir.",
+        "Uzak vadiler ve gün doğumu/gün batımı noktaları için araç kiralama veya yerel servisler en pratik çözümdür."
+      ],
+      "en": [
+        "Minibuses connecting Cappadocia's tourist towns (Göreme, Uçhisar, Avanos, Ürgüp) do not require a transit card—simply pay cash (TRY) to the driver.",
+        "Inside Nevşehir city center, municipal buses accept contactless bank cards or Nevşehir Kart.",
+        "For sunrise balloon spots and remote valleys, renting a car or booking local shuttles is most convenient."
+      ]
+    },
+    "touristTip": {
+      "tr": "Kapadokya’da Göreme Otogarı ana aktarma merkezidir; yanınızda minibüsler için bozuk nakit TL bulundurun.",
+      "en": "Göreme bus station is the central hub for regional minibuses—carry small TRY cash bills."
+    }
+  },
+  "nigde": {
+    "cityId": "nigde",
+    "cardName": "Niğde Kart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Niğde Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Niğde Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Niğde şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Niğde Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Niğde, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Niğde Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Niğde Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Niğde Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "ordu": {
+    "cityId": "ordu",
+    "cardName": "Ordum Kart",
+    "hasOfficialApp": true,
+    "appName": "Ordum Kart",
+    "websiteUrl": "https://www.ordu.bel.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Altınordu merkez, teleferik alt istasyonu çevresi ve Ordum Kart bayileri",
+      "en": "Altınordu downtown, near the cable car base station, and Ordum Kart vendors"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Şehir içi toplu taşımada temassız banka kartı veya Ordum Kart geçerlidir.",
+        "Boztepe Teleferiği için alt istasyon gişesinden doğrudan bilet alabilirsiniz."
+      ],
+      "en": [
+        "City buses accept contactless bank cards and Ordum Kart.",
+        "Buy Boztepe Cable Car tickets directly at the waterfront lower station."
+      ]
+    },
+    "touristTip": {
+      "tr": "Perşembe ve Yason Burnu’na sahil yolundan kalkan düzenli minibüslerle kolayca gidebilirsiniz.",
+      "en": "Regular coastal minibuses run from Altınordu out to Perşembe and Cape Jason."
+    }
+  },
+  "rize": {
+    "cityId": "rize",
+    "cardName": "Rize Kart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Rize Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Rize Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Rize şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Rize Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Rize, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Rize Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Rize Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Rize Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "sakarya": {
+    "cityId": "sakarya",
+    "cardName": "Kart54",
+    "hasOfficialApp": true,
+    "appName": "SAKUS",
+    "websiteUrl": "https://www.kart54.net",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Adapazarı Gar Meydanı, Demokrasi Meydanı Kart54 noktaları ve yetkili bayiler",
+      "en": "Adapazarı Train Square, Demokrasi Square Kart54 desks, and authorized shops"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Belediye otobüslerinde temassız banka kartı veya Kart54 geçerlidir.",
+        "SAKUS mobil uygulamasından otobüslerin anlık konumunu görebilirsiniz.",
+        "Sapanca ve Taraklı yönüne giden minibüslerde nakit/kart seçenekleri mevcuttur."
+      ],
+      "en": [
+        "Municipal buses accept contactless bank cards and Kart54.",
+        "Track live bus locations with the SAKUS mobile app.",
+        "Minibuses to Lake Sapanca and Taraklı operate regularly from downtown."
+      ]
+    },
+    "touristTip": {
+      "tr": "Sapanca Gölü’ne Adapazarı merkezden hem belediye otobüsü hem Ada Ekspresi/minibüs ile ulaşabilirsiniz.",
+      "en": "Reach Lake Sapanca easily by bus or minibus from central Adapazarı."
+    }
+  },
+  "samsun": {
+    "cityId": "samsun",
+    "cardName": "Samkart",
+    "hasOfficialApp": true,
+    "appName": "Samulaş",
+    "websiteUrl": "https://www.samulas.com.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Tüm SAMULAŞ tramvay istasyonlarındaki kiosklar ve Samkart başvuru merkezleri",
+      "en": "Kiosks at all SAMULAŞ tram stations and Samkart centers"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Samsun tramvayı ve belediye otobüslerinde temassız banka kartıyla doğrudan geçiş yapabilirsiniz.",
+        "Tramvay duraklarındaki makinelerden Samkart alıp bakiye yükleyebilirsiniz.",
+        "Tramvayda mesafe bazlı iade sistemi için çıkışta iade cihazına kartınızı okutabilirsiniz."
+      ],
+      "en": [
+        "Tap a contactless bank card directly on Samsun trams and municipal buses.",
+        "Buy and top up Samkart at any tram station kiosk.",
+        "Remember to tap the exit refund validator on trams for short-distance fare rebates."
+      ]
+    },
+    "touristTip": {
+      "tr": "Sahil boyunca uzanan tramvay hattı Bandırma Vapuru, Atakum sahili ve şehir merkezini harika biçimde bağlar.",
+      "en": "The waterfront tram links Bandırma Ferry Museum, downtown, and Atakum Beach effortlessly."
+    }
+  },
+  "siirt": {
+    "cityId": "siirt",
+    "cardName": "Siirt Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Siirt Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Siirt Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Siirt şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Siirt Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Siirt, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Siirt Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Siirt Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Siirt Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "sinop": {
+    "cityId": "sinop",
+    "cardName": "Sinop Şehir İçi Dolmuş",
+    "hasOfficialApp": false,
+    "contactlessBankCard": false,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Sinop Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
+      "en": "Sinop Bus Terminal and central minibus stops (no transit card needed)"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Sinop şehir içi ulaşımında ayrı bir kart uygulaması gerekmez; belediye otobüsü ve dolmuşlarda doğrudan nakit TL ödeyerek binebilirsiniz.",
+        "İlçelere ve çevredeki doğal/tarihi alanlara giden minibüsler Sinop Otogarı’ndan veya merkez duraklardan hareket eder.",
+        "Biniş öncesi şoföre gideceğiniz durağı söylemeniz yeterlidir; yanınızda küçük banknotlar bulundurmanız pratik olur."
+      ],
+      "en": [
+        "No separate transit card or app is needed in Sinop—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
+        "Minibuses to nearby attractions and districts depart from Sinop Bus Terminal or central stops.",
+        "Carry small TRY bills for smooth boarding."
+      ]
+    },
+    "touristTip": {
+      "tr": "Sinop merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
+      "en": "Central Sinop is easy to walk; check minibus departure times at the terminal for outer attractions."
+    }
+  },
+  "sivas": {
+    "cityId": "sivas",
+    "cardName": "Sivas Kentkart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Kent Meydanı, YHT Garı çevresi ve Kentkart bayileri",
+      "en": "Kent Square, High-Speed Train Station area, and Kentkart vendors"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Halk otobüslerinde temassız banka kartı veya Sivas Kentkart geçerlidir.",
+        "Divriği Ulu Camii için Sivas Garı’ndan kalkan bölgesel tren harika bir alternatiftir."
+      ],
+      "en": [
+        "City buses accept contactless bank cards and Sivas Kentkart.",
+        "Consider the scenic regional train from Sivas station to visit UNESCO Divriği."
+      ]
+    },
+    "touristTip": {
+      "tr": "Kongre Müzesi ve tarihi medreselerin tamamı Kent Meydanı’nda yürüyerek 5 dakika mesafededir.",
+      "en": "The Congress Museum and Seljuk madrasas are all clustered within a 5-minute walk of Kent Square."
+    }
+  },
+  "tekirdag": {
+    "cityId": "tekirdag",
+    "cardName": "TekKart",
+    "hasOfficialApp": true,
+    "appName": "TekUlaş",
+    "websiteUrl": "https://www.tekulas.com.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Süleymanpaşa sahil, Çorlu ve Otogar TekKart dolum bayileri",
+      "en": "Süleymanpaşa waterfront, Çorlu, and Bus Terminal TekKart kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "TEKULAŞ otobüslerinde temassız banka kartı veya TekKart geçerlidir.",
+        "TekUlaş uygulamasından sefer saatlerini ve güzergahları takip edebilirsiniz."
+      ],
+      "en": [
+        "TEKULAŞ buses accept contactless bank cards and TekKart.",
+        "Check routes and schedules in the TekUlaş app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Uçmakdere ve Şarköy bağ rotaları için özel araç veya sahil minibüslerini tercih edebilirsiniz.",
+      "en": "Use coastal minibuses or a rental car to explore Uçmakdere cliffs and Thracian vineyards."
+    }
+  },
+  "tokat": {
+    "cityId": "tokat",
+    "cardName": "Tokat Kart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Tokat Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Tokat Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Tokat şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Tokat Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Tokat, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Tokat Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Tokat Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Tokat Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "trabzon": {
+    "cityId": "trabzon",
+    "cardName": "Trabzon Kart (Metropol)",
+    "hasOfficialApp": true,
+    "appName": "Trabzon Ulaşım",
+    "websiteUrl": "https://www.trabzon.bel.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Meydan Parkı (Atatürk Alanı) kart dolum merkezi, havalimanı çıkışı ve yetkili bayiler",
+      "en": "Meydan Park Card Center, airport exit kiosks, and local authorized shops"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Trabzon belediye otobüslerinde temassız banka kartı veya Trabzon Kart kullanabilirsiniz.",
+        "Meydan Parkı’ndaki dolum noktasından fiziksel kart alabilir veya Trabzon Ulaşım uygulamasından hat saatlerine bakabilirsiniz.",
+        "Şehir içi dolmuşlar ve Uzungöl/Sümela tur servisleri nakit ile çalışır."
+      ],
+      "en": [
+        "Municipal buses accept contactless bank cards as well as Trabzon Kart.",
+        "Get a physical card at Meydan Park or check live bus schedules in the Trabzon Ulaşım app.",
+        "Local dolmuş minibuses and shuttles to Sumela/Uzungöl take cash."
+      ]
+    },
+    "touristTip": {
+      "tr": "Sümela Manastırı ve Uzungöl için Meydan çevresinden her sabah düzenli turistik servis ve minibüsler kalkar.",
+      "en": "Daily shuttles to Sumela Monastery and Uzungöl depart from around Meydan Square."
+    }
+  },
+  "tunceli": {
+    "cityId": "tunceli",
+    "cardName": "Tunceli Şehir İçi Ulaşım",
+    "hasOfficialApp": false,
+    "contactlessBankCard": false,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Tunceli Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
+      "en": "Tunceli Bus Terminal and central minibus stops (no transit card needed)"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Tunceli şehir içi ulaşımında ayrı bir kart uygulaması gerekmez; belediye otobüsü ve dolmuşlarda doğrudan nakit TL ödeyerek binebilirsiniz.",
+        "İlçelere ve çevredeki doğal/tarihi alanlara giden minibüsler Tunceli Otogarı’ndan veya merkez duraklardan hareket eder.",
+        "Biniş öncesi şoföre gideceğiniz durağı söylemeniz yeterlidir; yanınızda küçük banknotlar bulundurmanız pratik olur."
+      ],
+      "en": [
+        "No separate transit card or app is needed in Tunceli—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
+        "Minibuses to nearby attractions and districts depart from Tunceli Bus Terminal or central stops.",
+        "Carry small TRY bills for smooth boarding."
+      ]
+    },
+    "touristTip": {
+      "tr": "Tunceli merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
+      "en": "Central Tunceli is easy to walk; check minibus departure times at the terminal for outer attractions."
+    }
+  },
+  "sanliurfa": {
+    "cityId": "sanliurfa",
+    "cardName": "UrfaKart",
+    "hasOfficialApp": true,
+    "appName": "Urfa Ulaşım",
+    "websiteUrl": "https://www.urfakart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Abide Kavşağı, Balıklıgöl çevresi, Otogar ve UrfaKart dolum bayileri",
+      "en": "Abide Junction, Balıklıgöl area, Bus Terminal, and UrfaKart kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Belediye otobüsleri ve Trambüs hattında temassız banka kartı veya UrfaKart kullanabilirsiniz.",
+        "Balıklıgöl çevresindeki bayilerden UrfaKart alıp Urfa Ulaşım uygulamasından hatları takip edebilirsiniz.",
+        "Göbeklitepe’ye giden 100 numaralı belediye otobüsünde de UrfaKart/temassız kart geçerlidir."
+      ],
+      "en": [
+        "Municipal buses and the Trambüs line accept contactless bank cards and UrfaKart.",
+        "Buy an UrfaKart near Balıklıgöl or the bus station, and track routes in the Urfa Ulaşım app.",
+        "Municipal bus #100 runs directly to Göbeklitepe using UrfaKart or contactless payment."
+      ]
+    },
+    "touristTip": {
+      "tr": "Göbeklitepe’ye merkezden doğrudan giden 100 numaralı belediye otobüsü çok ekonomik bir alternatiftir.",
+      "en": "Bus #100 from downtown Şanlıurfa offers an easy, affordable ride straight to Göbeklitepe."
+    }
+  },
+  "usak": {
+    "cityId": "usak",
+    "cardName": "Uşak Kart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Uşak Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Uşak Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Uşak şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Uşak Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Uşak, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Uşak Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Uşak Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Uşak Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "van": {
+    "cityId": "van",
+    "cardName": "Belvan Kart",
+    "hasOfficialApp": true,
+    "appName": "Belvan Kart",
+    "websiteUrl": "https://www.van.bel.tr",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Beşyol Meydanı, Cumhuriyet Caddesi Belvan Kart merkezi ve yetkili bayiler",
+      "en": "Beşyol Square, Cumhuriyet Street Belvan Card Center, and local kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Şehir içi belediye otobüslerinde temassız banka kartı veya Belvan Kart kullanabilirsiniz.",
+        "Fiziksel Belvan Kart’ı Beşyol ve Cumhuriyet Caddesi’ndeki noktalardan temin edebilirsiniz.",
+        "Akdamar Adası iskelesine (Gevaş) giden minibüsler merkezden kalkar ve nakit ile çalışır."
+      ],
+      "en": [
+        "City buses accept contactless bank cards and Belvan Kart.",
+        "Buy physical cards at Beşyol Square or along Cumhuriyet Street.",
+        "Minibuses to Gevaş pier for Akdamar Island boats depart from central Van and take cash."
+      ]
+    },
+    "touristTip": {
+      "tr": "Akdamar Adası tekneleri Gevaş iskelesinden kalkar; merkezden Gevaş minibüsleri için yanınızda nakit bulundurun.",
+      "en": "Boats to Akdamar Island leave from Gevaş pier—bring TRY cash for the minibus and ferry."
+    }
+  },
+  "yozgat": {
+    "cityId": "yozgat",
+    "cardName": "Yozgat Kentkart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Yozgat Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Yozgat Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Yozgat şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Yozgat Kentkart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Yozgat, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Yozgat Kentkart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Yozgat Kentkart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Yozgat Kentkart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "zonguldak": {
+    "cityId": "zonguldak",
+    "cardName": "Zonguldak Kart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Zonguldak Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Zonguldak Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Zonguldak şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Zonguldak Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Zonguldak, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Zonguldak Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Zonguldak Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Zonguldak Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "aksaray": {
+    "cityId": "aksaray",
+    "cardName": "Aksaray Kart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Aksaray Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Aksaray Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Aksaray şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Aksaray Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Aksaray, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Aksaray Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Aksaray Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Aksaray Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "bayburt": {
+    "cityId": "bayburt",
+    "cardName": "Bayburt Şehir İçi Ulaşım",
+    "hasOfficialApp": false,
+    "contactlessBankCard": false,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Bayburt Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
+      "en": "Bayburt Bus Terminal and central minibus stops (no transit card needed)"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Bayburt şehir içi ulaşımında ayrı bir kart uygulaması gerekmez; belediye otobüsü ve dolmuşlarda doğrudan nakit TL ödeyerek binebilirsiniz.",
+        "İlçelere ve çevredeki doğal/tarihi alanlara giden minibüsler Bayburt Otogarı’ndan veya merkez duraklardan hareket eder.",
+        "Biniş öncesi şoföre gideceğiniz durağı söylemeniz yeterlidir; yanınızda küçük banknotlar bulundurmanız pratik olur."
+      ],
+      "en": [
+        "No separate transit card or app is needed in Bayburt—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
+        "Minibuses to nearby attractions and districts depart from Bayburt Bus Terminal or central stops.",
+        "Carry small TRY bills for smooth boarding."
+      ]
+    },
+    "touristTip": {
+      "tr": "Bayburt merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
+      "en": "Central Bayburt is easy to walk; check minibus departure times at the terminal for outer attractions."
+    }
+  },
+  "karaman": {
+    "cityId": "karaman",
+    "cardName": "Karaman Kart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Karaman Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Karaman Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Karaman şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Karaman Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Karaman, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Karaman Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Karaman Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Karaman Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "kirikkale": {
+    "cityId": "kirikkale",
+    "cardName": "Kırıkkale Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Kırıkkale Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Kırıkkale Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Kırıkkale şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Kırıkkale Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Kırıkkale, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Kırıkkale Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Kırıkkale Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Kırıkkale Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "batman": {
+    "cityId": "batman",
+    "cardName": "Batman Kart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Batman Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Batman Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Batman şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Batman Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Batman, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Batman Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Batman Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Batman Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "sirnak": {
+    "cityId": "sirnak",
+    "cardName": "Şırnak Şehir İçi Ulaşım",
+    "hasOfficialApp": false,
+    "contactlessBankCard": false,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Şırnak Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
+      "en": "Şırnak Bus Terminal and central minibus stops (no transit card needed)"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Şırnak şehir içi ulaşımında ayrı bir kart uygulaması gerekmez; belediye otobüsü ve dolmuşlarda doğrudan nakit TL ödeyerek binebilirsiniz.",
+        "İlçelere ve çevredeki doğal/tarihi alanlara giden minibüsler Şırnak Otogarı’ndan veya merkez duraklardan hareket eder.",
+        "Biniş öncesi şoföre gideceğiniz durağı söylemeniz yeterlidir; yanınızda küçük banknotlar bulundurmanız pratik olur."
+      ],
+      "en": [
+        "No separate transit card or app is needed in Şırnak—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
+        "Minibuses to nearby attractions and districts depart from Şırnak Bus Terminal or central stops.",
+        "Carry small TRY bills for smooth boarding."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şırnak merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
+      "en": "Central Şırnak is easy to walk; check minibus departure times at the terminal for outer attractions."
+    }
+  },
+  "bartin": {
+    "cityId": "bartin",
+    "cardName": "Bartın Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Bartın Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Bartın Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Bartın şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Bartın Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Bartın, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Bartın Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Bartın Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Bartın Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "ardahan": {
+    "cityId": "ardahan",
+    "cardName": "Ardahan Şehir İçi Dolmuş",
+    "hasOfficialApp": false,
+    "contactlessBankCard": false,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Ardahan Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
+      "en": "Ardahan Bus Terminal and central minibus stops (no transit card needed)"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Ardahan şehir içi ulaşımında ayrı bir kart uygulaması gerekmez; belediye otobüsü ve dolmuşlarda doğrudan nakit TL ödeyerek binebilirsiniz.",
+        "İlçelere ve çevredeki doğal/tarihi alanlara giden minibüsler Ardahan Otogarı’ndan veya merkez duraklardan hareket eder.",
+        "Biniş öncesi şoföre gideceğiniz durağı söylemeniz yeterlidir; yanınızda küçük banknotlar bulundurmanız pratik olur."
+      ],
+      "en": [
+        "No separate transit card or app is needed in Ardahan—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
+        "Minibuses to nearby attractions and districts depart from Ardahan Bus Terminal or central stops.",
+        "Carry small TRY bills for smooth boarding."
+      ]
+    },
+    "touristTip": {
+      "tr": "Ardahan merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
+      "en": "Central Ardahan is easy to walk; check minibus departure times at the terminal for outer attractions."
+    }
+  },
+  "igdir": {
+    "cityId": "igdir",
+    "cardName": "Iğdır Şehir İçi Dolmuş",
+    "hasOfficialApp": false,
+    "contactlessBankCard": false,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Iğdır Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
+      "en": "Iğdır Bus Terminal and central minibus stops (no transit card needed)"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Iğdır şehir içi ulaşımında ayrı bir kart uygulaması gerekmez; belediye otobüsü ve dolmuşlarda doğrudan nakit TL ödeyerek binebilirsiniz.",
+        "İlçelere ve çevredeki doğal/tarihi alanlara giden minibüsler Iğdır Otogarı’ndan veya merkez duraklardan hareket eder.",
+        "Biniş öncesi şoföre gideceğiniz durağı söylemeniz yeterlidir; yanınızda küçük banknotlar bulundurmanız pratik olur."
+      ],
+      "en": [
+        "No separate transit card or app is needed in Iğdır—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
+        "Minibuses to nearby attractions and districts depart from Iğdır Bus Terminal or central stops.",
+        "Carry small TRY bills for smooth boarding."
+      ]
+    },
+    "touristTip": {
+      "tr": "Iğdır merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
+      "en": "Central Iğdır is easy to walk; check minibus departure times at the terminal for outer attractions."
+    }
+  },
+  "yalova": {
+    "cityId": "yalova",
+    "cardName": "Yalova Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Yalova Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Yalova Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Yalova şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Yalova Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Yalova, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Yalova Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Yalova Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Yalova Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "karabuk": {
+    "cityId": "karabuk",
+    "cardName": "Karabük Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Karabük Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Karabük Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Karabük şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Karabük Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Karabük, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Karabük Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Karabük Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Karabük Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "kilis": {
+    "cityId": "kilis",
+    "cardName": "Kilis Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Kilis Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Kilis Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Kilis şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Kilis Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Kilis, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Kilis Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Kilis Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Kilis Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "osmaniye": {
+    "cityId": "osmaniye",
+    "cardName": "Osmaniye Kart",
+    "hasOfficialApp": false,
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Osmaniye Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Osmaniye Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Osmaniye şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Osmaniye Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Bazı hatlarda ve ilçe minibüslerinde nakit TL ile de biniş yapılabilir."
+      ],
+      "en": [
+        "On most city buses in Osmaniye, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Osmaniye Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "District minibuses and dolmuş routes also accept cash (TRY)."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Osmaniye Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Osmaniye Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  },
+  "duzce": {
+    "cityId": "duzce",
+    "cardName": "Düzce Kart",
+    "hasOfficialApp": true,
+    "appName": "Kentkart Mobil",
+    "websiteUrl": "https://www.kentkart.com",
+    "contactlessBankCard": true,
+    "cashOnMinibus": true,
+    "whereToBuy": {
+      "tr": "Düzce Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
+      "en": "Düzce Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+    },
+    "howToGetSteps": {
+      "tr": [
+        "Kısa ziyaretlerde Düzce şehir içi otobüslerinin çoğunda temassız kredi/banka kartınızı doğrudan okutabilirsiniz.",
+        "Fiziksel Düzce Kart almak için Otogar’daki veya şehir merkezindeki yetkili kart dolum bayilerine/büfelere uğrayın.",
+        "Kentkart Mobil uygulaması üzerinden durak ve bakiye takibi yapabilirsiniz."
+      ],
+      "en": [
+        "On most city buses in Düzce, you can tap a contactless credit/debit card directly.",
+        "To buy a physical Düzce Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
+        "Track routes and manage balance with the Kentkart Mobil app."
+      ]
+    },
+    "touristTip": {
+      "tr": "Şehir içi otobüslerde Düzce Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
+      "en": "Use Düzce Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+    }
+  }
+}

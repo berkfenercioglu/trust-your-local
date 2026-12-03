@@ -1,0 +1,595 @@
+"use client";
+
+import { useState } from "react";
+import {
+  Award,
+  Camera,
+  Check,
+  ChevronDown,
+  ChevronUp,
+  Edit3,
+  Plus,
+  Save,
+  Sparkles,
+  Trash2,
+  Upload,
+  Utensils,
+  X,
+} from "lucide-react";
+import { City, DishType, Language, LocalDish } from "@/types/guide";
+
+interface CityDishesPanelProps {
+  city: City;
+  dishes: LocalDish[];
+  language: Language;
+  isAdmin: boolean;
+  isSaving: boolean;
+  saveStatus: "idle" | "saved" | "error";
+  onSaveDishes: (updated: LocalDish[]) => Promise<void>;
+}
+
+const DISH_TYPES: { id: DishType; label: { tr: string; en: string }; color: string; bg: string }[] = [
+  { id: "main", label: { tr: "Ana Yemek", en: "Main Dish" }, color: "#B84726", bg: "#FDF0EB" },
+  { id: "street", label: { tr: "Sokak Lezzeti", en: "Street Food" }, color: "#8E5B0E", bg: "#FDF6E7" },
+  { id: "dessert", label: { tr: "Tatlı", en: "Dessert" }, color: "#7B4B94", bg: "#F5EFF9" },
+  { id: "breakfast", label: { tr: "Kahvaltılık", en: "Breakfast" }, color: "#1F5D42", bg: "#EBF7F1" },
+  { id: "drink", label: { tr: "İçecek", en: "Drink" }, color: "#1F486B", bg: "#EBF3FA" },
+];
+
+const DISH_TYPE_MAP = Object.fromEntries(DISH_TYPES.map((d) => [d.id, d])) as Record<
+  DishType,
+  (typeof DISH_TYPES)[number]
+>;
+
+interface DishDraft {
+  id: string;
+  nameTr: string;
+  nameEn: string;
+  type: DishType;
+  geoIndicated: boolean;
+  shortDescTr: string;
+  shortDescEn: string;
+  howToEatTr: string;
+  howToEatEn: string;
+  imageUrl: string;
+  imageCredit: string;
+}
+
+function emptyDraft(cityId: string): DishDraft {
+  return {
+    id: `${cityId}-dish-${Date.now()}`,
+    nameTr: "",
+    nameEn: "",
+    type: "main",
+    geoIndicated: false,
+    shortDescTr: "",
+    shortDescEn: "",
+    howToEatTr: "",
+    howToEatEn: "",
+    imageUrl: "",
+    imageCredit: "",
+  };
+}
+
+export default function CityDishesPanel({
+  city,
+  dishes,
+  language,
+  isAdmin,
+  isSaving,
+  saveStatus,
+  onSaveDishes,
+}: CityDishesPanelProps) {
+  const [isManageMode, setIsManageMode] = useState(false);
+  const [formMode, setFormMode] = useState<"closed" | "add" | "edit">("closed");
+  const [draft, setDraft] = useState<DishDraft>(emptyDraft(city.id));
+  const [showEnglish, setShowEnglish] = useState(false);
+  const [isUploading, setIsUploading] = useState(false);
+  const [brokenImages, setBrokenImages] = useState<Record<string, boolean>>({});
+
+  const openAddForm = () => {
+    setDraft(emptyDraft(city.id));
+    setShowEnglish(false);
+    setFormMode("add");
+  };
+
+  const openEditForm = (dish: LocalDish) => {
+    setDraft({
+      id: dish.id,
+      nameTr: dish.name.tr,
+      nameEn: dish.name.en === dish.name.tr ? "" : dish.name.en,
+      type: dish.type,
+      geoIndicated: Boolean(dish.geoIndicated),
+      shortDescTr: dish.shortDesc.tr,
+      shortDescEn:
+        dish.shortDesc.en === dish.shortDesc.tr ? "" : dish.shortDesc.en,
+      howToEatTr: dish.howToEat.tr,
+      howToEatEn:
+        dish.howToEat.en === dish.howToEat.tr ? "" : dish.howToEat.en,
+      imageUrl: dish.imageUrl ?? "",
+      imageCredit: dish.imageCredit ?? "",
+    });
+    setShowEnglish(false);
+    setFormMode("edit");
+  };
+
+  const handlePhotoUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    setIsUploading(true);
+    try {
+      const fd = new FormData();
+      fd.append("file", file);
+      const res = await fetch("/api/upload", { method: "POST", body: fd });
+      const data = await res.json();
+      if (res.ok && data.url) {
+        setDraft((d) => ({
+          ...d,
+          imageUrl: data.url,
+          imageCredit: d.imageCredit || "Trust Your Local",
+        }));
+      }
+    } finally {
+      setIsUploading(false);
+      e.target.value = "";
+    }
+  };
+
+  const handleSave = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const nameTr = draft.nameTr.trim();
+    const shortDescTr = draft.shortDescTr.trim();
+    if (!nameTr || !shortDescTr) return;
+
+    const howToEatTr =
+      draft.howToEatTr.trim() ||
+      "Yerel mutfaklarda ve şehrin köklü esnaf lokantalarında taze olarak deneyin.";
+
+    const newDish: LocalDish = {
+      id: draft.id,
+      cityId: city.id,
+      name: { tr: nameTr, en: draft.nameEn.trim() || nameTr },
+      type: draft.type,
+      geoIndicated: draft.geoIndicated,
+      shortDesc: {
+        tr: shortDescTr,
+        en: draft.shortDescEn.trim() || shortDescTr,
+      },
+      howToEat: {
+        tr: howToEatTr,
+        en: draft.howToEatEn.trim() || howToEatTr,
+      },
+      ...(draft.imageUrl.trim() ? { imageUrl: draft.imageUrl.trim() } : {}),
+      ...(draft.imageCredit.trim()
+        ? { imageCredit: draft.imageCredit.trim() }
+        : {}),
+    };
+
+    const updated =
+      formMode === "add"
+        ? [newDish, ...dishes]
+        : dishes.map((item) => (item.id === newDish.id ? newDish : item));
+
+    await onSaveDishes(updated);
+    setFormMode("closed");
+  };
+
+  const handleDelete = async (dishId: string) => {
+    await onSaveDishes(dishes.filter((d) => d.id !== dishId));
+  };
+
+  return (
+    <div className="p-4 pb-24 lg:pb-8 space-y-4">
+      {/* Top Toolbar */}
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex items-center gap-2">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-3 py-1 text-[11px] font-bold text-amber-900 ring-1 ring-amber-200/80">
+            <Utensils className="w-3.5 h-3.5 text-[#D95D39]" />
+            {language === "tr"
+              ? `${city.name.tr}’de Ne Yenir?`
+              : `What to Eat in ${city.name.en}`}
+          </span>
+
+          {saveStatus === "saved" && (
+            <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-1 text-[11px] font-bold text-emerald-700 ring-1 ring-emerald-200">
+              <Check className="w-3 h-3" />
+              {language === "tr" ? "Kaydedildi" : "Saved"}
+            </span>
+          )}
+        </div>
+
+        {isAdmin && (
+          <div className="flex items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => setIsManageMode((v) => !v)}
+              className={`inline-flex items-center gap-1 rounded-xl px-2.5 py-1.5 text-[11px] font-bold transition cursor-pointer ${
+                isManageMode
+                  ? "bg-[#14212E] text-white"
+                  : "border border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:text-[#14212E]"
+              }`}
+            >
+              <Edit3 className="w-3.5 h-3.5" />
+              <span>
+                {isManageMode
+                  ? language === "tr"
+                    ? "Bitti"
+                    : "Done"
+                  : language === "tr"
+                    ? "Düzenle"
+                    : "Edit"}
+              </span>
+            </button>
+
+            <button
+              type="button"
+              onClick={openAddForm}
+              className="inline-flex items-center gap-1 rounded-xl bg-[#D95D39] px-3 py-1.5 text-[11px] font-bold text-white shadow-sm shadow-[#D95D39]/25 transition hover:bg-[#c24d2b] cursor-pointer"
+            >
+              <Plus className="w-3.5 h-3.5" />
+              <span>{language === "tr" ? "Yemek Ekle" : "Add Dish"}</span>
+            </button>
+          </div>
+        )}
+      </div>
+
+      {/* Add / Edit Dish Form */}
+      {isAdmin && formMode !== "closed" && (
+        <form
+          onSubmit={handleSave}
+          className="rounded-2xl border-2 border-[#D95D39]/45 bg-white p-4 shadow-lg space-y-3"
+        >
+          <div className="flex items-center justify-between">
+            <h3 className="text-sm font-bold text-[#14212E]">
+              {formMode === "add"
+                ? language === "tr"
+                  ? `${city.name.tr} İçin Yöresel Lezzet Ekle`
+                  : `Add Famous Dish for ${city.name.en}`
+                : language === "tr"
+                  ? "Yemek Bilgisini Düzenle"
+                  : "Edit Dish"}
+            </h3>
+            <button
+              type="button"
+              onClick={() => setFormMode("closed")}
+              className="rounded-full p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-700 cursor-pointer"
+            >
+              <X className="w-4 h-4" />
+            </button>
+          </div>
+
+          <div>
+            <label className="block text-[11px] font-semibold text-slate-600 mb-1">
+              {language === "tr" ? "Yemek / Lezzet Adı *" : "Dish Name *"}
+            </label>
+            <input
+              type="text"
+              required
+              value={draft.nameTr}
+              onChange={(e) =>
+                setDraft((d) => ({ ...d, nameTr: e.target.value }))
+              }
+              placeholder="Örn: Denizli Tandır Kebabı"
+              className="w-full rounded-xl border border-slate-200 px-3 py-2 text-xs text-[#14212E] outline-none focus:border-[#D95D39]"
+            />
+          </div>
+
+          {/* Type Selector */}
+          <div>
+            <label className="block text-[11px] font-semibold text-slate-600 mb-1.5">
+              {language === "tr" ? "Tür" : "Type"}
+            </label>
+            <div className="flex flex-wrap gap-1.5">
+              {DISH_TYPES.map((t) => {
+                const active = draft.type === t.id;
+                return (
+                  <button
+                    key={t.id}
+                    type="button"
+                    onClick={() => setDraft((d) => ({ ...d, type: t.id }))}
+                    className={`rounded-full px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
+                      active
+                        ? "bg-[#14212E] text-white"
+                        : "bg-slate-100 text-slate-600 hover:bg-slate-200"
+                    }`}
+                  >
+                    {t.label[language]}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          <label className="flex items-center gap-2 text-xs font-semibold text-amber-900 cursor-pointer">
+            <input
+              type="checkbox"
+              checked={draft.geoIndicated}
+              onChange={(e) =>
+                setDraft((d) => ({ ...d, geoIndicated: e.target.checked }))
+              }
+              className="h-4 w-4 accent-[#D95D39]"
+            />
+            <Award className="w-3.5 h-3.5 text-amber-600" />
+            <span>
+              {language === "tr"
+                ? "Coğrafi İşaretli Ürün"
+                : "Geographical Indication Protected"}
+            </span>
+          </label>
+
+          {/* Real Photo Upload / URL */}
+          <div className="rounded-xl bg-[#FAF8F5] border border-slate-200/80 p-3 space-y-2">
+            <div className="flex items-center justify-between gap-2">
+              <span className="inline-flex items-center gap-1.5 text-[11px] font-bold text-[#14212E]">
+                <Camera className="w-3.5 h-3.5 text-[#D95D39]" />
+                {language === "tr" ? "Gerçek Yemek Fotoğrafı" : "Dish Photo"}
+              </span>
+              <label className="inline-flex items-center gap-1 rounded-lg bg-[#14212E] px-2.5 py-1 text-[11px] font-bold text-white hover:bg-[#1f3347] cursor-pointer">
+                <Upload className="w-3 h-3" />
+                <span>
+                  {isUploading
+                    ? language === "tr"
+                      ? "Yükleniyor..."
+                      : "Uploading..."
+                    : language === "tr"
+                      ? "Fotoğraf Yükle"
+                      : "Upload"}
+                </span>
+                <input
+                  type="file"
+                  accept="image/jpeg,image/png,image/webp"
+                  onChange={handlePhotoUpload}
+                  disabled={isUploading}
+                  className="hidden"
+                />
+              </label>
+            </div>
+            <input
+              type="text"
+              value={draft.imageUrl}
+              onChange={(e) =>
+                setDraft((d) => ({ ...d, imageUrl: e.target.value }))
+              }
+              placeholder="Veya fotoğraf URL'si yapıştır (https://...)"
+              className="w-full rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs text-[#14212E] outline-none focus:border-[#D95D39]"
+            />
+          </div>
+
+          <div>
+            <label className="block text-[11px] font-semibold text-slate-600 mb-1">
+              {language === "tr"
+                ? "Nedir / Neden Meşhur? *"
+                : "What is it & Why Famous? *"}
+            </label>
+            <textarea
+              rows={2}
+              required
+              value={draft.shortDescTr}
+              onChange={(e) =>
+                setDraft((d) => ({ ...d, shortDescTr: e.target.value }))
+              }
+              placeholder="İçeriğini ve bu şehre özgü yapan özelliğini kısaca anlatın..."
+              className="w-full rounded-xl border border-slate-200 px-3 py-2 text-xs leading-relaxed text-[#14212E] outline-none focus:border-[#D95D39]"
+            />
+          </div>
+
+          <div>
+            <label className="block text-[11px] font-semibold text-slate-600 mb-1">
+              {language === "tr"
+                ? "Nasıl Yenir? (Yerel Ritüel)"
+                : "How Locals Eat It"}
+            </label>
+            <input
+              type="text"
+              value={draft.howToEatTr}
+              onChange={(e) =>
+                setDraft((d) => ({ ...d, howToEatTr: e.target.value }))
+              }
+              placeholder="Örn: Çatal-bıçaksız elle, yanında yayık ayranı ve soğanla yenir..."
+              className="w-full rounded-xl border border-slate-200 px-3 py-2 text-xs text-[#14212E] outline-none focus:border-[#D95D39]"
+            />
+          </div>
+
+          {/* Optional English */}
+          <div className="border-t border-slate-100 pt-2">
+            <button
+              type="button"
+              onClick={() => setShowEnglish((v) => !v)}
+              className="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 hover:text-[#14212E] cursor-pointer"
+            >
+              {showEnglish ? (
+                <ChevronUp className="w-3.5 h-3.5" />
+              ) : (
+                <ChevronDown className="w-3.5 h-3.5" />
+              )}
+              <span>
+                {language === "tr"
+                  ? "İngilizce çeviri ekle (opsiyonel)"
+                  : "English translation (optional)"}
+              </span>
+            </button>
+
+            {showEnglish && (
+              <div className="mt-2 space-y-2 rounded-xl bg-[#FAF8F5] p-3">
+                <input
+                  type="text"
+                  value={draft.nameEn}
+                  onChange={(e) =>
+                    setDraft((d) => ({ ...d, nameEn: e.target.value }))
+                  }
+                  placeholder="Dish name in English"
+                  className="w-full rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs outline-none focus:border-[#D95D39]"
+                />
+                <textarea
+                  rows={2}
+                  value={draft.shortDescEn}
+                  onChange={(e) =>
+                    setDraft((d) => ({ ...d, shortDescEn: e.target.value }))
+                  }
+                  placeholder="Short description in English"
+                  className="w-full rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs outline-none focus:border-[#D95D39]"
+                />
+              </div>
+            )}
+          </div>
+
+          <div className="flex justify-end gap-2">
+            <button
+              type="button"
+              onClick={() => setFormMode("closed")}
+              className="rounded-xl px-3.5 py-2 text-xs font-semibold text-slate-500 hover:bg-slate-100 cursor-pointer"
+            >
+              {language === "tr" ? "Vazgeç" : "Cancel"}
+            </button>
+            <button
+              type="submit"
+              disabled={isSaving}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-[#D95D39] px-4 py-2 text-xs font-bold text-white shadow-sm hover:bg-[#c24d2b] disabled:opacity-50 cursor-pointer"
+            >
+              <Save className="w-3.5 h-3.5" />
+              <span>{language === "tr" ? "Kaydet" : "Save Dish"}</span>
+            </button>
+          </div>
+        </form>
+      )}
+
+      {/* Famous Dishes Cards */}
+      {dishes.length === 0 ? (
+        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center">
+          <p className="text-sm font-bold text-[#14212E]">
+            {language === "tr"
+              ? "Bu şehir için henüz yemek eklenmemiş."
+              : "No famous dishes added yet."}
+          </p>
+          {isAdmin && (
+            <button
+              type="button"
+              onClick={openAddForm}
+              className="mt-3 inline-flex items-center gap-1.5 rounded-xl bg-[#D95D39] px-4 py-2 text-xs font-bold text-white cursor-pointer"
+            >
+              <Plus className="w-3.5 h-3.5" />
+              {language === "tr" ? "İlk Yemeği Ekle" : "Add First Dish"}
+            </button>
+          )}
+        </div>
+      ) : (
+        <div className="space-y-3.5">
+          {dishes.map((dish) => {
+            const typeMeta = DISH_TYPE_MAP[dish.type] ?? DISH_TYPES[0];
+            const showImg = Boolean(dish.imageUrl) && !brokenImages[dish.id];
+
+            return (
+              <article
+                key={dish.id}
+                className="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-2xs transition hover:border-slate-300 hover:shadow-md"
+              >
+                {showImg && (
+                  <div className="relative h-40 w-full overflow-hidden bg-slate-100">
+                    <img
+                      src={dish.imageUrl}
+                      alt={dish.name[language]}
+                      loading="lazy"
+                      referrerPolicy="no-referrer"
+                      onError={() =>
+                        setBrokenImages((prev) => ({ ...prev, [dish.id]: true }))
+                      }
+                      className="h-full w-full object-cover"
+                    />
+                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-transparent" />
+
+                    <div className="absolute left-3 top-3 flex flex-wrap gap-1.5">
+                      <span
+                        className="rounded-full px-2.5 py-1 text-[10px] font-bold shadow-sm"
+                        style={{
+                          backgroundColor: "rgba(255,255,255,0.94)",
+                          color: typeMeta.color,
+                        }}
+                      >
+                        {typeMeta.label[language]}
+                      </span>
+
+                      {dish.geoIndicated && (
+                        <span className="inline-flex items-center gap-1 rounded-full bg-amber-400/95 px-2.5 py-1 text-[10px] font-extrabold text-[#14212E] shadow-sm">
+                          <Award className="w-3 h-3" />
+                          {language === "tr"
+                            ? "Coğrafi İşaretli"
+                            : "Protected Origin"}
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                )}
+
+                <div className="p-4">
+                  <div className="flex items-start justify-between gap-2">
+                    <div className="min-w-0">
+                      {!showImg && (
+                        <div className="mb-2 flex flex-wrap gap-1.5">
+                          <span
+                            className="rounded-full px-2.5 py-0.5 text-[10px] font-bold"
+                            style={{
+                              backgroundColor: typeMeta.bg,
+                              color: typeMeta.color,
+                            }}
+                          >
+                            {typeMeta.label[language]}
+                          </span>
+                          {dish.geoIndicated && (
+                            <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-bold text-amber-800 ring-1 ring-amber-200/70">
+                              <Award className="w-3 h-3 text-amber-600" />
+                              {language === "tr"
+                                ? "Coğrafi İşaretli"
+                                : "Protected Origin"}
+                            </span>
+                          )}
+                        </div>
+                      )}
+
+                      <h3 className="font-[family-name:var(--font-display)] text-[17px] font-bold text-[#14212E] leading-snug">
+                        {dish.name[language]}
+                      </h3>
+                    </div>
+
+                    {isAdmin && isManageMode && (
+                      <div className="flex items-center gap-1 shrink-0">
+                        <button
+                          type="button"
+                          onClick={() => openEditForm(dish)}
+                          className="flex h-7 w-7 items-center justify-center rounded-lg text-slate-400 hover:bg-[#FDF0EB] hover:text-[#D95D39] cursor-pointer"
+                        >
+                          <Edit3 className="w-3.5 h-3.5" />
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => handleDelete(dish.id)}
+                          className="flex h-7 w-7 items-center justify-center rounded-lg text-slate-400 hover:bg-rose-50 hover:text-rose-500 cursor-pointer"
+                        >
+                          <Trash2 className="w-3.5 h-3.5" />
+                        </button>
+                      </div>
+                    )}
+                  </div>
+
+                  <p className="mt-1.5 text-[13px] leading-relaxed text-slate-600">
+                    {dish.shortDesc[language]}
+                  </p>
+
+                  {/* How locals eat it */}
+                  <div className="mt-3 rounded-xl bg-[#FDF5F0] border border-[#F3D8C8] px-3 py-2 text-xs text-[#6B3220] flex items-start gap-2">
+                    <Sparkles className="w-3.5 h-3.5 shrink-0 text-[#D95D39] mt-0.5" />
+                    <span className="leading-snug">
+                      <strong className="text-[#B84726]">
+                        {language === "tr" ? "Nasıl yenir: " : "How to eat: "}
+                      </strong>
+                      {dish.howToEat[language]}
+                    </span>
+                  </div>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+}

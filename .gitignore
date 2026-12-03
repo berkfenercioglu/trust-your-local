@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+.env*.local
+.DS_Store
+.api-backup-mobile-build
+ios/App/App/public
+android/app/src/main/assets/public
+android/.gradle
+android/build
+android/app/build

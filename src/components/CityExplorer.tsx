@@ -1,0 +1,1525 @@
+"use client";
+
+import dynamic from "next/dynamic";
+import { useCallback, useEffect, useMemo, useState } from "react";
+import {
+  Banknote,
+  BookOpen,
+  Calendar,
+  Camera,
+  Check,
+  ChevronDown,
+  Compass,
+  CreditCard,
+  Edit3,
+  Flame,
+  Globe,
+  Heart,
+  List,
+  LocateFixed,
+  Lock,
+  Map as MapIcon,
+  Plus,
+  Route as RouteIcon,
+  Search,
+  ShieldCheck,
+  Sparkles,
+  TrainFront,
+  Utensils,
+  X,
+} from "lucide-react";
+import { CATEGORIES, CITIES, PLACES } from "@/data/cities";
+import initialDishesData from "@/data/city-dishes.json";
+import initialFactsData from "@/data/city-facts.json";
+import initialHistoriesData from "@/data/city-histories.json";
+import initialTransitData from "@/data/city-transit.json";
+import { haversineDistanceKm } from "@/lib/geo";
+import { getApiUrl, hapticTap, requestUserLocation } from "@/lib/native";
+import {
+  CategoryId,
+  CityHistory,
+  CityTransitCard,
+  Language,
+  LocalDish,
+  LocalFact,
+  Place,
+} from "@/types/guide";
+import AdminLoginModal from "./AdminLoginModal";
+import { CategoryIcon } from "./CategoryIcon";
+import CityDishesPanel from "./CityDishesPanel";
+import CityHistoryPanel from "./CityHistoryPanel";
+import CityPickerModal from "./CityPickerModal";
+import CityTransitPanel from "./CityTransitPanel";
+import CurrencyDrawer from "./CurrencyDrawer";
+import LocalFactsPanel from "./LocalFactsPanel";
+import PlaceCard from "./PlaceCard";
+import PlaceDetailSheet from "./PlaceDetailSheet";
+import PlaceEditorForm from "./PlaceEditorForm";
+import RouteDrawer from "./RouteDrawer";
+
+const InteractiveMap = dynamic(() => import("./InteractiveMap"), {
+  ssr: false,
+  loading: () => (
+    <div className="flex h-full w-full items-center justify-center bg-[#E8EEF0] text-slate-500">
+      <div className="flex flex-col items-center gap-3">
+        <div className="h-9 w-9 animate-spin rounded-full border-3 border-slate-300 border-t-[#D95D39]" />
+        <span className="text-xs font-semibold tracking-wide">
+          Harita yükleniyor...
+        </span>
+      </div>
+    </div>
+  ),
+});
+
+type QuickFilter = "all" | "free" | "mustSee" | "favorites";
+
+const DEFAULT_ROUTES: Record<string, string[]> = {
+  denizli: [
+    "dnz-pamukkale",
+    "dnz-hierapolis",
+    "dnz-kleopatra",
+    "dnz-laodikeia",
+    "dnz-kaleici",
+  ],
+  istanbul: ["ist-ayasofya", "ist-yerebatan", "ist-kapalicarsi"],
+};
+
+export default function CityExplorer() {
+  const [language, setLanguage] = useState<Language>("tr");
+  const [activeCityId, setActiveCityId] = useState<string>("denizli");
+  const [sidebarTab, setSidebarTab] = useState<
+    "places" | "dishes" | "history" | "facts" | "transit"
+  >("places");
+  const [activeCategory, setActiveCategory] = useState<CategoryId>("all");
+  const [quickFilter, setQuickFilter] = useState<QuickFilter>("all");
+  const [searchQuery, setSearchQuery] = useState<string>("");
+  const [selectedPlaceId, setSelectedPlaceId] = useState<string | null>(null);
+  const [mobileView, setMobileView] = useState<"list" | "map">("list");
+  const [isRouteDrawerOpen, setIsRouteDrawerOpen] = useState<boolean>(false);
+  const [isCityPickerOpen, setIsCityPickerOpen] = useState<boolean>(false);
+  const [isCurrencyOpen, setIsCurrencyOpen] = useState<boolean>(false);
+
+  // Admin auth session state (server-verified via HttpOnly cookie)
+  const [isAdmin, setIsAdmin] = useState<boolean>(false);
+  const [isAdminModalOpen, setIsAdminModalOpen] = useState<boolean>(false);
+
+  // Native / Web GPS live user location & nearest-first sorting
+  const [userLocation, setUserLocation] = useState<{
+    lat: number;
+    lng: number;
+  } | null>(null);
+  const [isLocating, setIsLocating] = useState<boolean>(false);
+  const [sortByNearest, setSortByNearest] = useState<boolean>(false);
+  const [locationNotice, setLocationNotice] = useState<string | null>(null);
+
+  // City list state (allows updating custom city cartoon cover permanently)
+  const [citiesState, setCitiesState] = useState(CITIES);
+  const [isUploadingCover, setIsUploadingCover] = useState(false);
+
+  // Places state backed by src/data/places.json via /api/places
+  const [allPlaces, setAllPlaces] = useState<Place[]>(PLACES);
+  const [isManagingPlaces, setIsManagingPlaces] = useState(false);
+  const [placeFormMode, setPlaceFormMode] = useState<"closed" | "add" | "edit">(
+    "closed"
+  );
+  const [editingPlace, setEditingPlace] = useState<Place | null>(null);
+  const [isPickingLocation, setIsPickingLocation] = useState(false);
+  const [pickedCoords, setPickedCoords] = useState<[number, number] | null>(
+    null
+  );
+  const [isSavingPlace, setIsSavingPlace] = useState(false);
+  const [placeSaveStatus, setPlaceSaveStatus] = useState<
+    "idle" | "saved" | "error"
+  >("idle");
+
+  // City history state backed by src/data/city-histories.json via /api/history
+  const [histories, setHistories] = useState<Record<string, CityHistory>>(
+    initialHistoriesData as Record<string, CityHistory>
+  );
+  const [isSavingHistory, setIsSavingHistory] = useState(false);
+  const [historySaveStatus, setHistorySaveStatus] = useState<
+    "idle" | "saved" | "error"
+  >("idle");
+
+  // City fun facts ("Ortam Bilgisi") state backed by src/data/city-facts.json via /api/facts
+  const [factsByCity, setFactsByCity] = useState<Record<string, LocalFact[]>>(
+    initialFactsData as Record<string, LocalFact[]>
+  );
+  const [isSavingFacts, setIsSavingFacts] = useState(false);
+  const [factsSaveStatus, setFactsSaveStatus] = useState<
+    "idle" | "saved" | "error"
+  >("idle");
+
+  // City transit card state backed by src/data/city-transit.json via /api/transit
+  const [transitByCity, setTransitByCity] = useState<
+    Record<string, CityTransitCard>
+  >(initialTransitData as Record<string, CityTransitCard>);
+  const [isSavingTransit, setIsSavingTransit] = useState(false);
+  const [transitSaveStatus, setTransitSaveStatus] = useState<
+    "idle" | "saved" | "error"
+  >("idle");
+
+  // City famous dishes ("Ne Yenir") state backed by src/data/city-dishes.json via /api/dishes
+  const [dishesByCity, setDishesByCity] = useState<Record<string, LocalDish[]>>(
+    initialDishesData as Record<string, LocalDish[]>
+  );
+  const [isSavingDishes, setIsSavingDishes] = useState(false);
+  const [dishesSaveStatus, setDishesSaveStatus] = useState<
+    "idle" | "saved" | "error"
+  >("idle");
+
+  // Persisted favorites & per-city routes
+  const [favorites, setFavorites] = useState<string[]>([]);
+  const [routesByCity, setRoutesByCity] =
+    useState<Record<string, string[]>>(DEFAULT_ROUTES);
+
+  // Read initial ?city=... and ?tab=... from URL for shareable city links
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const cityParam = params.get("city");
+    if (cityParam && CITIES.some((c) => c.id === cityParam)) {
+      setActiveCityId(cityParam);
+    }
+    const tabParam = params.get("tab");
+    if (
+      tabParam === "places" ||
+      tabParam === "dishes" ||
+      tabParam === "history" ||
+      tabParam === "facts" ||
+      tabParam === "transit"
+    ) {
+      setSidebarTab(tabParam);
+    }
+  }, []);
+
+  // Keep browser URL synced cleanly with selected city & tab
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const url = new URL(window.location.href);
+    url.searchParams.set("city", activeCityId);
+    if (sidebarTab !== "places") {
+      url.searchParams.set("tab", sidebarTab);
+    } else {
+      url.searchParams.delete("tab");
+    }
+    window.history.replaceState({}, "", url.pathname + url.search);
+  }, [activeCityId, sidebarTab]);
+
+  // Sync admin status & latest data from disk APIs on mount (skipped cleanly in offline native mode)
+  useEffect(() => {
+    const sync = async (
+      endpoint: string,
+      apply: (data: unknown) => void
+    ) => {
+      const url = getApiUrl(endpoint);
+      if (!url) return;
+      try {
+        const res = await fetch(url);
+        if (res.ok) apply(await res.json());
+      } catch {
+        // Keep bundled offline data
+      }
+    };
+
+    sync("/api/admin", (d) => {
+      if (d && typeof (d as { isAdmin?: unknown }).isAdmin === "boolean") {
+        setIsAdmin((d as { isAdmin: boolean }).isAdmin);
+      }
+    });
+    sync("/api/places", (d) => {
+      if (Array.isArray(d)) setAllPlaces(d as Place[]);
+    });
+    sync("/api/dishes", (d) => {
+      if (d && typeof d === "object")
+        setDishesByCity(d as Record<string, LocalDish[]>);
+    });
+    sync("/api/history", (d) => {
+      if (d && typeof d === "object")
+        setHistories(d as Record<string, CityHistory>);
+    });
+    sync("/api/facts", (d) => {
+      if (d && typeof d === "object")
+        setFactsByCity(d as Record<string, LocalFact[]>);
+    });
+    sync("/api/transit", (d) => {
+      if (d && typeof d === "object")
+        setTransitByCity(d as Record<string, CityTransitCard>);
+    });
+  }, []);
+
+  // Load saved state from localStorage on mount
+  useEffect(() => {
+    try {
+      const savedFavs =
+        localStorage.getItem("trustyourlocal_favorites_v1") ??
+        localStorage.getItem("findyourlocal_favorites_v1") ??
+        localStorage.getItem("rotamap_favorites_v1");
+      if (savedFavs) {
+        const parsed = JSON.parse(savedFavs);
+        if (Array.isArray(parsed)) setFavorites(parsed);
+      }
+      const savedRoutes =
+        localStorage.getItem("trustyourlocal_routes_v1") ??
+        localStorage.getItem("findyourlocal_routes_v1") ??
+        localStorage.getItem("rotamap_routes_v1");
+      if (savedRoutes) {
+        const parsed = JSON.parse(savedRoutes);
+        if (parsed && typeof parsed === "object") {
+          setRoutesByCity({ ...DEFAULT_ROUTES, ...parsed });
+        }
+      }
+    } catch {
+      // Ignore storage read errors
+    }
+  }, []);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(
+        "trustyourlocal_favorites_v1",
+        JSON.stringify(favorites)
+      );
+    } catch {
+      // Ignore storage write errors
+    }
+  }, [favorites]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(
+        "trustyourlocal_routes_v1",
+        JSON.stringify(routesByCity)
+      );
+    } catch {
+      // Ignore storage write errors
+    }
+  }, [routesByCity]);
+
+  const activeCity = useMemo(
+    () => citiesState.find((c) => c.id === activeCityId) ?? citiesState[0],
+    [citiesState, activeCityId]
+  );
+
+  const handleAdminLogout = async () => {
+    try {
+      await fetch("/api/admin", { method: "DELETE" });
+    } finally {
+      setIsAdmin(false);
+      setIsManagingPlaces(false);
+      setPlaceFormMode("closed");
+      setEditingPlace(null);
+      setIsPickingLocation(false);
+      setPickedCoords(null);
+    }
+  };
+
+  const handleCityCoverUpload = async (
+    e: React.ChangeEvent<HTMLInputElement>
+  ) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    setIsUploadingCover(true);
+    try {
+      const fd = new FormData();
+      fd.append("file", file);
+      fd.append("cityId", activeCity.id);
+      const res = await fetch("/api/city-cover", { method: "POST", body: fd });
+      const data = await res.json();
+      if (res.ok && data.heroImage) {
+        setCitiesState((prev) =>
+          prev.map((c) =>
+            c.id === activeCity.id ? { ...c, heroImage: data.heroImage } : c
+          )
+        );
+      }
+    } finally {
+      setIsUploadingCover(false);
+      e.target.value = "";
+    }
+  };
+
+  const placeCountsByCity = useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const p of allPlaces) {
+      counts[p.cityId] = (counts[p.cityId] ?? 0) + 1;
+    }
+    return counts;
+  }, [allPlaces]);
+
+  const activeCityHistory = useMemo<CityHistory>(() => {
+    return (
+      histories[activeCity.id] ?? {
+        cityId: activeCity.id,
+        foundedNote: {
+          tr: `${activeCity.name.tr} Tarihçesi`,
+          en: `History of ${activeCity.name.en}`,
+        },
+        intro: {
+          tr: `${activeCity.name.tr} tarihine dair notları buradan ekleyebilirsiniz.`,
+          en: `Add historical notes for ${activeCity.name.en} here.`,
+        },
+        eras: [],
+      }
+    );
+  }, [histories, activeCity]);
+
+  const activeCityDishes = useMemo<LocalDish[]>(
+    () => dishesByCity[activeCity.id] ?? [],
+    [dishesByCity, activeCity.id]
+  );
+
+  const handleSaveCityDishes = async (updatedDishes: LocalDish[]) => {
+    setIsSavingDishes(true);
+    setDishesSaveStatus("idle");
+    setDishesByCity((prev) => ({ ...prev, [activeCity.id]: updatedDishes }));
+
+    try {
+      const res = await fetch("/api/dishes", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ cityId: activeCity.id, dishes: updatedDishes }),
+      });
+      if (!res.ok) throw new Error("Save dishes failed");
+      setDishesSaveStatus("saved");
+      setTimeout(() => setDishesSaveStatus("idle"), 2800);
+    } catch {
+      setDishesSaveStatus("error");
+    } finally {
+      setIsSavingDishes(false);
+    }
+  };
+
+  const activeCityTransit = useMemo<CityTransitCard>(() => {
+    return (
+      transitByCity[activeCity.id] ?? {
+        cityId: activeCity.id,
+        cardName: `${activeCity.name.tr} Ulaşım Kartı`,
+        hasOfficialApp: false,
+        contactlessBankCard: true,
+        cashOnMinibus: true,
+        whereToBuy: {
+          tr: `${activeCity.name.tr} Otogarı ve şehir merkezindeki yetkili bayiler`,
+          en: `${activeCity.name.en} Bus Terminal and downtown kiosks`,
+        },
+        howToGetSteps: {
+          tr: [
+            "Şehir içi otobüslerde temassız banka kartı veya yerel ulaşım kartı kullanabilirsiniz.",
+            "Minibüs ve dolmuşlarda nakit TL geçerlidir.",
+          ],
+          en: [
+            "Use a contactless bank card or local transit card on city buses.",
+            "Cash (TRY) is accepted on local minibuses.",
+          ],
+        },
+        touristTip: activeCity.transportTip,
+      }
+    );
+  }, [transitByCity, activeCity]);
+
+  const handleSaveCityTransit = async (updated: CityTransitCard) => {
+    setIsSavingTransit(true);
+    setTransitSaveStatus("idle");
+    setTransitByCity((prev) => ({ ...prev, [activeCity.id]: updated }));
+
+    try {
+      const res = await fetch("/api/transit", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ cityId: activeCity.id, transit: updated }),
+      });
+      if (!res.ok) throw new Error("Save transit failed");
+      setTransitSaveStatus("saved");
+      setTimeout(() => setTransitSaveStatus("idle"), 2800);
+    } catch {
+      setTransitSaveStatus("error");
+    } finally {
+      setIsSavingTransit(false);
+    }
+  };
+
+  const activeCityFacts = useMemo<LocalFact[]>(
+    () => factsByCity[activeCity.id] ?? [],
+    [factsByCity, activeCity.id]
+  );
+
+  const handleSaveCityFacts = async (updatedFacts: LocalFact[]) => {
+    setIsSavingFacts(true);
+    setFactsSaveStatus("idle");
+    setFactsByCity((prev) => ({ ...prev, [activeCity.id]: updatedFacts }));
+
+    try {
+      const res = await fetch("/api/facts", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ cityId: activeCity.id, facts: updatedFacts }),
+      });
+      if (!res.ok) throw new Error("Save facts failed");
+      setFactsSaveStatus("saved");
+      setTimeout(() => setFactsSaveStatus("idle"), 2800);
+    } catch {
+      setFactsSaveStatus("error");
+    } finally {
+      setIsSavingFacts(false);
+    }
+  };
+
+  const handleSaveCityHistory = async (updated: CityHistory) => {
+    setIsSavingHistory(true);
+    setHistorySaveStatus("idle");
+    setHistories((prev) => ({ ...prev, [activeCity.id]: updated }));
+
+    try {
+      const res = await fetch("/api/history", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ cityId: activeCity.id, history: updated }),
+      });
+      if (!res.ok) throw new Error("Save failed");
+      setHistorySaveStatus("saved");
+      setTimeout(() => setHistorySaveStatus("idle"), 2800);
+    } catch {
+      setHistorySaveStatus("error");
+    } finally {
+      setIsSavingHistory(false);
+    }
+  };
+
+  const cityPlaces = useMemo(
+    () => allPlaces.filter((p) => p.cityId === activeCity.id),
+    [allPlaces, activeCity.id]
+  );
+
+  const handleSavePlace = async (place: Place) => {
+    setIsSavingPlace(true);
+    setPlaceSaveStatus("idle");
+
+    const isAdd = placeFormMode === "add";
+
+    try {
+      const res = await fetch("/api/places", {
+        method: isAdd ? "POST" : "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ place }),
+      });
+      if (!res.ok) throw new Error("Place save failed");
+
+      setAllPlaces((prev) =>
+        isAdd
+          ? [place, ...prev]
+          : prev.map((item) => (item.id === place.id ? place : item))
+      );
+      setPlaceFormMode("closed");
+      setEditingPlace(null);
+      setPickedCoords(null);
+      setIsPickingLocation(false);
+      setSelectedPlaceId(place.id);
+      setPlaceSaveStatus("saved");
+      setTimeout(() => setPlaceSaveStatus("idle"), 2800);
+    } catch {
+      setPlaceSaveStatus("error");
+    } finally {
+      setIsSavingPlace(false);
+    }
+  };
+
+  const handleDeletePlace = async (placeId: string) => {
+    setIsSavingPlace(true);
+    setPlaceSaveStatus("idle");
+
+    try {
+      const res = await fetch(
+        `/api/places?id=${encodeURIComponent(placeId)}`,
+        { method: "DELETE" }
+      );
+      if (!res.ok) throw new Error("Delete failed");
+
+      setAllPlaces((prev) => prev.filter((p) => p.id !== placeId));
+      setFavorites((prev) => prev.filter((id) => id !== placeId));
+      setRoutesByCity((prev) => ({
+        ...prev,
+        [activeCity.id]: (prev[activeCity.id] ?? []).filter(
+          (id) => id !== placeId
+        ),
+      }));
+      if (selectedPlaceId === placeId) {
+        setSelectedPlaceId(null);
+      }
+      setPlaceSaveStatus("saved");
+      setTimeout(() => setPlaceSaveStatus("idle"), 2800);
+    } catch {
+      setPlaceSaveStatus("error");
+    } finally {
+      setIsSavingPlace(false);
+    }
+  };
+
+  const handlePickLocation = useCallback((lat: number, lng: number) => {
+    setPickedCoords([lat, lng]);
+    setIsPickingLocation(false);
+    setMobileView("list");
+  }, []);
+
+  const currentCityRouteIds = useMemo(
+    () => routesByCity[activeCity.id] ?? [],
+    [routesByCity, activeCity.id]
+  );
+
+  const currentCityRouteStops = useMemo(
+    () =>
+      currentCityRouteIds
+        .map((id) => cityPlaces.find((p) => p.id === id))
+        .filter((p): p is Place => Boolean(p)),
+    [currentCityRouteIds, cityPlaces]
+  );
+
+  const handleLocateMe = useCallback(async () => {
+    hapticTap("medium");
+    setIsLocating(true);
+    setLocationNotice(null);
+    try {
+      const coords = await requestUserLocation();
+      setUserLocation(coords);
+      setSortByNearest(true);
+
+      // Find nearest Turkish province automatically
+      let nearest = citiesState[0];
+      let minDist = Infinity;
+      for (const c of citiesState) {
+        const d = haversineDistanceKm(
+          coords.lat,
+          coords.lng,
+          c.center[0],
+          c.center[1]
+        );
+        if (d < minDist) {
+          minDist = d;
+          nearest = c;
+        }
+      }
+
+      if (nearest && minDist < 180 && nearest.id !== activeCityId) {
+        setActiveCityId(nearest.id);
+        setSelectedPlaceId(null);
+        setLocationNotice(
+          language === "tr"
+            ? `Konumun bulundu: ${nearest.name.tr} (${Math.round(minDist)} km)`
+            : `Located near ${nearest.name.en} (${Math.round(minDist)} km)`
+        );
+      } else {
+        setLocationNotice(
+          language === "tr"
+            ? "Konumun haritada işaretlendi, mekanlar mesafeye göre sıralandı."
+            : "Location found — spots sorted by distance."
+        );
+      }
+      setTimeout(() => setLocationNotice(null), 4000);
+    } catch {
+      setLocationNotice(
+        language === "tr"
+          ? "Konum izni verilmedi veya GPS kullanılamıyor."
+          : "Location permission denied or GPS unavailable."
+      );
+      setTimeout(() => setLocationNotice(null), 4000);
+    } finally {
+      setIsLocating(false);
+    }
+  }, [citiesState, activeCityId, language]);
+
+  const filteredPlaces = useMemo(() => {
+    const q = searchQuery.trim().toLocaleLowerCase("tr");
+    const list = cityPlaces.filter((place) => {
+      if (activeCategory !== "all" && place.category !== activeCategory) {
+        return false;
+      }
+      if (quickFilter === "free" && place.priceLevel !== "free") {
+        return false;
+      }
+      if (quickFilter === "mustSee" && !place.mustSee) {
+        return false;
+      }
+      if (quickFilter === "favorites" && !favorites.includes(place.id)) {
+        return false;
+      }
+      if (q) {
+        const haystack = [
+          place.name.tr,
+          place.name.en,
+          place.neighborhood,
+          place.shortDesc.tr,
+          place.shortDesc.en,
+          ...place.tags.tr,
+          ...place.tags.en,
+        ]
+          .join(" ")
+          .toLocaleLowerCase("tr");
+        if (!haystack.includes(q)) return false;
+      }
+      return true;
+    });
+
+    if (sortByNearest && userLocation) {
+      return [...list].sort(
+        (a, b) =>
+          haversineDistanceKm(userLocation.lat, userLocation.lng, a.lat, a.lng) -
+          haversineDistanceKm(userLocation.lat, userLocation.lng, b.lat, b.lng)
+      );
+    }
+    return list;
+  }, [
+    cityPlaces,
+    activeCategory,
+    quickFilter,
+    searchQuery,
+    favorites,
+    sortByNearest,
+    userLocation,
+  ]);
+
+  const selectedPlace = useMemo(
+    () => cityPlaces.find((p) => p.id === selectedPlaceId) ?? null,
+    [cityPlaces, selectedPlaceId]
+  );
+
+  const cityFavoritesCount = useMemo(
+    () => cityPlaces.filter((p) => favorites.includes(p.id)).length,
+    [cityPlaces, favorites]
+  );
+
+  const handleCityChange = useCallback((cityId: string) => {
+    setActiveCityId(cityId);
+    setActiveCategory("all");
+    setQuickFilter("all");
+    setSearchQuery("");
+    setSelectedPlaceId(null);
+    setHistorySaveStatus("idle");
+    setPlaceSaveStatus("idle");
+    setPlaceFormMode("closed");
+    setEditingPlace(null);
+    setIsPickingLocation(false);
+    setPickedCoords(null);
+  }, []);
+
+  const handleSelectPlace = useCallback((place: Place) => {
+    setSelectedPlaceId(place.id);
+    setMobileView("map");
+  }, []);
+
+  const toggleFavorite = (placeId: string) => {
+    setFavorites((prev) =>
+      prev.includes(placeId)
+        ? prev.filter((id) => id !== placeId)
+        : [...prev, placeId]
+    );
+  };
+
+  const toggleRouteStop = (placeId: string) => {
+    setRoutesByCity((prev) => {
+      const current = prev[activeCity.id] ?? [];
+      const updated = current.includes(placeId)
+        ? current.filter((id) => id !== placeId)
+        : [...current, placeId];
+      return { ...prev, [activeCity.id]: updated };
+    });
+  };
+
+  const moveRouteStop = (index: number, direction: "up" | "down") => {
+    setRoutesByCity((prev) => {
+      const current = [...(prev[activeCity.id] ?? [])];
+      const targetIndex = direction === "up" ? index - 1 : index + 1;
+      if (targetIndex < 0 || targetIndex >= current.length) return prev;
+      [current[index], current[targetIndex]] = [
+        current[targetIndex],
+        current[index],
+      ];
+      return { ...prev, [activeCity.id]: current };
+    });
+  };
+
+  const clearCityRoute = () => {
+    setRoutesByCity((prev) => ({ ...prev, [activeCity.id]: [] }));
+  };
+
+  const resetFilters = () => {
+    setActiveCategory("all");
+    setQuickFilter("all");
+    setSearchQuery("");
+  };
+
+  return (
+    <div className="flex h-[100dvh] w-full flex-col overflow-hidden bg-[#FAF8F5]">
+      {/* Top Navigation Header */}
+      <header className="z-[500] shrink-0 border-b border-slate-200/80 bg-white/95 backdrop-blur-md safe-top">
+        <div className="flex h-16 items-center justify-between gap-3 px-4 lg:px-6">
+          {/* Brand Logo */}
+          <div className="flex items-center shrink-0">
+            <img
+              src="/images/logo.png"
+              alt="Trust Your Local"
+              className="h-11 sm:h-12 w-auto object-contain select-none"
+            />
+          </div>
+
+          {/* 81-City Selector Button */}
+          <button
+            type="button"
+            onClick={() => setIsCityPickerOpen(true)}
+            className="inline-flex items-center gap-2 rounded-2xl bg-[#14212E] px-3 sm:px-4 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-[#1f3347] cursor-pointer shrink-0"
+          >
+            <span className="inline-flex h-5 min-w-5 items-center justify-center rounded-md bg-[#D95D39] px-1 text-[10px] font-extrabold text-white">
+              {activeCity.plateCode}
+            </span>
+            <span className="max-w-[110px] sm:max-w-[180px] truncate">
+              {activeCity.name[language]}
+            </span>
+            <span className="hidden sm:inline-flex rounded-full bg-white/15 px-2 py-0.5 text-[10px] font-semibold text-white/90">
+              81 {language === "tr" ? "İl" : "Cities"}
+            </span>
+            <ChevronDown className="w-3.5 h-3.5 text-white/70" />
+          </button>
+
+          {/* Right Action Controls */}
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+            <button
+              type="button"
+              onClick={() => setIsCurrencyOpen(true)}
+              title={
+                language === "tr"
+                  ? "TCMB Günlük Döviz Kurları"
+                  : "Official Central Bank Exchange Rates"
+              }
+              className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-50 px-2.5 sm:px-3 py-2 text-xs font-bold text-emerald-800 ring-1 ring-emerald-200/80 transition hover:bg-emerald-100 cursor-pointer"
+            >
+              <Banknote className="w-4 h-4 text-emerald-700" />
+              <span className="hidden sm:inline">
+                {language === "tr" ? "Döviz" : "FX"}
+              </span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setIsRouteDrawerOpen(true)}
+              className="relative inline-flex items-center gap-1.5 rounded-xl bg-[#FDF0EB] px-3 py-2 text-xs font-bold text-[#B84726] ring-1 ring-[#D95D39]/20 transition hover:bg-[#FBE4DA] cursor-pointer"
+            >
+              <RouteIcon className="w-4 h-4" />
+              <span className="hidden sm:inline">
+                {language === "tr" ? "Rotam" : "My Trip"}
+              </span>
+              {currentCityRouteStops.length > 0 && (
+                <span className="ml-0.5 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-[#D95D39] px-1.5 text-[11px] font-bold text-white">
+                  {currentCityRouteStops.length}
+                </span>
+              )}
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setLanguage((l) => (l === "tr" ? "en" : "tr"))}
+              title="Dil / Language"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200/90 bg-white px-2.5 py-2 text-xs font-bold text-[#14212E] transition hover:border-slate-300 hover:bg-slate-50 cursor-pointer"
+            >
+              <Globe className="w-3.5 h-3.5 text-slate-500" />
+              <span>{language.toUpperCase()}</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setIsAdminModalOpen(true)}
+              title={
+                isAdmin
+                  ? language === "tr"
+                    ? "Admin Modu Aktif (Çıkış için tıklayın)"
+                    : "Admin Mode Active"
+                  : language === "tr"
+                    ? "Admin Girişi"
+                    : "Admin Login"
+              }
+              className={`inline-flex items-center gap-1 rounded-xl px-2.5 py-2 text-xs font-bold transition cursor-pointer ${
+                isAdmin
+                  ? "bg-[#14212E] text-emerald-300 shadow-xs hover:bg-[#1f3347]"
+                  : "border border-slate-200/80 bg-white text-slate-400 hover:border-slate-300 hover:text-[#14212E]"
+              }`}
+            >
+              {isAdmin ? (
+                <>
+                  <ShieldCheck className="w-3.5 h-3.5" />
+                  <span className="hidden md:inline">Admin</span>
+                </>
+              ) : (
+                <Lock className="w-3.5 h-3.5" />
+              )}
+            </button>
+          </div>
+        </div>
+      </header>
+
+      {/* Main Split Workspace */}
+      <main className="relative flex flex-1 min-h-0 overflow-hidden">
+        {/* LEFT SIDEBAR: Editorial Hero + Search + Filters + Place Cards */}
+        <section
+          className={`flex h-full w-full flex-col border-r border-slate-200/80 bg-[#FAF8F5] lg:w-[445px] xl:w-[480px] lg:shrink-0 ${
+            mobileView === "list" ? "flex" : "hidden lg:flex"
+          }`}
+        >
+          <div className="flex-1 overflow-y-auto custom-scroll">
+            {/* Editorial City Hero Banner */}
+            <div
+              className="relative h-48 sm:h-52 w-full overflow-hidden bg-[#14212E]"
+              style={
+                !activeCity.heroImage
+                  ? {
+                      background: `radial-gradient(circle at 85% 20%, ${activeCity.accentColor}cc 0%, #14212E 68%)`,
+                    }
+                  : undefined
+              }
+            >
+              {activeCity.heroImage ? (
+                <img
+                  src={activeCity.heroImage}
+                  alt={activeCity.name[language]}
+                  className="h-full w-full object-cover transition duration-500"
+                />
+              ) : (
+                <div className="pointer-events-none absolute inset-0 overflow-hidden">
+                  <span className="absolute -right-3 -top-5 select-none font-[family-name:var(--font-display)] text-[140px] font-bold leading-none text-white/10">
+                    {activeCity.plateCode}
+                  </span>
+                </div>
+              )}
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0F1A24]/92 via-[#0F1A24]/30 to-transparent" />
+
+              {/* Upload / Change City Cartoon Cover (Admin Only) */}
+              {isAdmin && (
+                <label
+                  title={
+                    language === "tr"
+                      ? "Şehir karikatür/kapak görseli yükle"
+                      : "Upload city cover illustration"
+                  }
+                  className="absolute right-3 top-3 z-10 inline-flex items-center gap-1 rounded-full bg-slate-950/60 backdrop-blur-md px-2.5 py-1 text-[10px] font-bold text-white/95 ring-1 ring-white/20 transition hover:bg-slate-950/85 cursor-pointer"
+                >
+                  <Camera className="w-3 h-3 text-[#F56A00]" />
+                  <span>
+                    {isUploadingCover
+                      ? language === "tr"
+                        ? "Yükleniyor..."
+                        : "Uploading..."
+                      : language === "tr"
+                        ? "Kapak Yükle"
+                        : "Cover"}
+                  </span>
+                  <input
+                    type="file"
+                    accept="image/jpeg,image/png,image/webp"
+                    onChange={handleCityCoverUpload}
+                    disabled={isUploadingCover}
+                    className="hidden"
+                  />
+                </label>
+              )}
+
+              <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5 text-white">
+                <div className="flex items-center gap-2">
+                  <span className="rounded-md bg-[#D95D39] px-1.5 py-0.5 text-[10px] font-extrabold text-white">
+                    {activeCity.plateCode}
+                  </span>
+                  <span className="rounded-full bg-white/20 backdrop-blur-md px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">
+                    {activeCity.region[language]}
+                  </span>
+                  <span className="text-[11px] font-medium text-white/80">
+                    {cityPlaces.length}{" "}
+                    {language === "tr" ? "mekan" : "spots"} •{" "}
+                    {activeCityHistory.eras.length}{" "}
+                    {language === "tr" ? "dönem" : "eras"}
+                  </span>
+                </div>
+                <h1 className="mt-1.5 font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold tracking-tight leading-none">
+                  {activeCity.name[language]}
+                </h1>
+                <p className="mt-1.5 text-xs leading-relaxed text-white/85 line-clamp-2">
+                  {activeCity.tagline[language]}
+                </p>
+              </div>
+            </div>
+
+            {/* Quick Local Practical Info Strip */}
+            <div className="grid grid-cols-1 gap-2 border-b border-slate-200/70 bg-white px-4 py-3 text-[11px] text-slate-600">
+              <div className="flex items-center gap-2">
+                <Calendar className="w-3.5 h-3.5 shrink-0 text-[#D95D39]" />
+                <span>
+                  <strong className="text-[#14212E]">
+                    {language === "tr" ? "En iyi dönem:" : "Best season:"}
+                  </strong>{" "}
+                  {activeCity.bestTime[language]}
+                </span>
+              </div>
+              <div className="flex items-start gap-2">
+                <TrainFront className="w-3.5 h-3.5 shrink-0 text-[#1B6B84] mt-0.5" />
+                <span className="leading-snug">
+                  {activeCity.transportTip[language]}
+                </span>
+              </div>
+            </div>
+
+            {/* Sidebar Section Switcher: Keşfet / Ne Yenir / Tarih / Ortam / Ulaşım */}
+            <div className="border-b border-slate-200/80 bg-white px-2.5 py-2.5">
+              <div className="grid grid-cols-5 gap-1 rounded-xl bg-[#F3F0EB] p-1">
+                <button
+                  type="button"
+                  onClick={() => setSidebarTab("places")}
+                  className={`flex flex-col items-center justify-center gap-0.5 rounded-lg py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
+                    sidebarTab === "places"
+                      ? "bg-white text-[#14212E] shadow-xs"
+                      : "text-slate-600 hover:text-[#14212E]"
+                  }`}
+                >
+                  <Compass className="w-3.5 h-3.5 text-[#D95D39] shrink-0" />
+                  <span className="truncate">
+                    {language === "tr" ? "Keşfet" : "Explore"}
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => setSidebarTab("dishes")}
+                  className={`flex flex-col items-center justify-center gap-0.5 rounded-lg py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
+                    sidebarTab === "dishes"
+                      ? "bg-white text-[#14212E] shadow-xs"
+                      : "text-slate-600 hover:text-[#14212E]"
+                  }`}
+                >
+                  <Utensils className="w-3.5 h-3.5 text-amber-600 shrink-0" />
+                  <span className="truncate">
+                    {language === "tr" ? "Ne Yenir" : "Food"}
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => setSidebarTab("history")}
+                  className={`flex flex-col items-center justify-center gap-0.5 rounded-lg py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
+                    sidebarTab === "history"
+                      ? "bg-white text-[#14212E] shadow-xs"
+                      : "text-slate-600 hover:text-[#14212E]"
+                  }`}
+                >
+                  <BookOpen className="w-3.5 h-3.5 text-[#1B6B84] shrink-0" />
+                  <span className="truncate">
+                    {language === "tr" ? "Tarih" : "History"}
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => setSidebarTab("facts")}
+                  className={`flex flex-col items-center justify-center gap-0.5 rounded-lg py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
+                    sidebarTab === "facts"
+                      ? "bg-white text-[#14212E] shadow-xs"
+                      : "text-slate-600 hover:text-[#14212E]"
+                  }`}
+                >
+                  <Flame className="w-3.5 h-3.5 text-[#F56A00] shrink-0" />
+                  <span className="truncate">
+                    {language === "tr" ? "Ortam" : "Facts"}
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => setSidebarTab("transit")}
+                  className={`flex flex-col items-center justify-center gap-0.5 rounded-lg py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
+                    sidebarTab === "transit"
+                      ? "bg-white text-[#14212E] shadow-xs"
+                      : "text-slate-600 hover:text-[#14212E]"
+                  }`}
+                >
+                  <CreditCard className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                  <span className="truncate">
+                    {language === "tr" ? "Ulaşım" : "Transit"}
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            {sidebarTab === "dishes" ? (
+              <CityDishesPanel
+                key={activeCity.id}
+                city={activeCity}
+                dishes={activeCityDishes}
+                language={language}
+                isAdmin={isAdmin}
+                isSaving={isSavingDishes}
+                saveStatus={dishesSaveStatus}
+                onSaveDishes={handleSaveCityDishes}
+              />
+            ) : sidebarTab === "history" ? (
+              <CityHistoryPanel
+                key={activeCity.id}
+                city={activeCity}
+                history={activeCityHistory}
+                cityPlaces={cityPlaces}
+                language={language}
+                isAdmin={isAdmin}
+                isSaving={isSavingHistory}
+                saveStatus={historySaveStatus}
+                onSaveHistory={handleSaveCityHistory}
+                onSelectPlace={handleSelectPlace}
+              />
+            ) : sidebarTab === "facts" ? (
+              <LocalFactsPanel
+                key={activeCity.id}
+                city={activeCity}
+                facts={activeCityFacts}
+                cityPlaces={cityPlaces}
+                language={language}
+                isAdmin={isAdmin}
+                isSaving={isSavingFacts}
+                saveStatus={factsSaveStatus}
+                onSaveFacts={handleSaveCityFacts}
+                onSelectPlace={handleSelectPlace}
+              />
+            ) : sidebarTab === "transit" ? (
+              <CityTransitPanel
+                key={activeCity.id}
+                city={activeCity}
+                transit={activeCityTransit}
+                language={language}
+                isAdmin={isAdmin}
+                isSaving={isSavingTransit}
+                saveStatus={transitSaveStatus}
+                onSaveTransit={handleSaveCityTransit}
+              />
+            ) : (
+              <>
+                {/* Sticky Search + Filter Controls */}
+                <div className="sticky top-0 z-20 border-b border-slate-200/80 bg-[#FAF8F5]/95 backdrop-blur-md px-4 pt-3.5 pb-3 space-y-2.5">
+              {/* Search Box */}
+              <div className="relative">
+                <Search className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
+                <input
+                  type="text"
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  placeholder={
+                    language === "tr"
+                      ? `${activeCity.name.tr} içinde mekan, semt veya etiket ara...`
+                      : `Search spots, neighborhoods or tags in ${activeCity.name.en}...`
+                  }
+                  className="w-full rounded-xl border border-slate-200/90 bg-white py-2.5 pl-10 pr-9 text-xs font-medium text-[#14212E] placeholder:text-slate-400 shadow-2xs outline-none transition focus:border-[#D95D39] focus:ring-2 focus:ring-[#D95D39]/15"
+                />
+                {searchQuery && (
+                  <button
+                    type="button"
+                    onClick={() => setSearchQuery("")}
+                    className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-full p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-600 cursor-pointer"
+                  >
+                    <X className="w-3.5 h-3.5" />
+                  </button>
+                )}
+              </div>
+
+              {/* Category Filter Chips */}
+              <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+                {CATEGORIES.map((cat) => {
+                  const isActive = activeCategory === cat.id;
+                  const count =
+                    cat.id === "all"
+                      ? cityPlaces.length
+                      : cityPlaces.filter((p) => p.category === cat.id).length;
+
+                  return (
+                    <button
+                      key={cat.id}
+                      type="button"
+                      onClick={() => setActiveCategory(cat.id)}
+                      className={`inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                        isActive
+                          ? "text-white shadow-xs"
+                          : "bg-white text-slate-600 ring-1 ring-slate-200/90 hover:text-[#14212E] hover:ring-slate-300"
+                      }`}
+                      style={
+                        isActive ? { backgroundColor: cat.color } : undefined
+                      }
+                    >
+                      <CategoryIcon category={cat.id} className="w-3.5 h-3.5" />
+                      <span>{cat.label[language]}</span>
+                      <span
+                        className={`text-[10px] ${
+                          isActive ? "text-white/80" : "text-slate-400"
+                        }`}
+                      >
+                        {count}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* Secondary Quick Filters */}
+              <div className="flex items-center justify-between gap-2 pt-0.5">
+                <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+                  <button
+                    type="button"
+                    onClick={handleLocateMe}
+                    disabled={isLocating}
+                    className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
+                      sortByNearest && userLocation
+                        ? "bg-blue-100 text-blue-900 ring-1 ring-blue-300"
+                        : "bg-white/80 text-slate-600 ring-1 ring-slate-200/70 hover:bg-white"
+                    }`}
+                  >
+                    <LocateFixed
+                      className={`w-3 h-3 text-blue-600 ${
+                        isLocating ? "animate-spin" : ""
+                      }`}
+                    />
+                    {language === "tr" ? "Yakınımdaki" : "Nearby"}
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setQuickFilter((f) => (f === "mustSee" ? "all" : "mustSee"))
+                    }
+                    className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
+                      quickFilter === "mustSee"
+                        ? "bg-amber-100 text-amber-900 ring-1 ring-amber-300"
+                        : "bg-white/80 text-slate-600 ring-1 ring-slate-200/70 hover:bg-white"
+                    }`}
+                  >
+                    <Sparkles className="w-3 h-3 text-amber-500" />
+                    {language === "tr" ? "Öne Çıkanlar" : "Must See"}
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setQuickFilter((f) => (f === "free" ? "all" : "free"))
+                    }
+                    className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
+                      quickFilter === "free"
+                        ? "bg-emerald-100 text-emerald-900 ring-1 ring-emerald-300"
+                        : "bg-white/80 text-slate-600 ring-1 ring-slate-200/70 hover:bg-white"
+                    }`}
+                  >
+                    {language === "tr" ? "Ücretsiz Giriş" : "Free Entry"}
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setQuickFilter((f) =>
+                        f === "favorites" ? "all" : "favorites"
+                      )
+                    }
+                    className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
+                      quickFilter === "favorites"
+                        ? "bg-rose-100 text-rose-900 ring-1 ring-rose-300"
+                        : "bg-white/80 text-slate-600 ring-1 ring-slate-200/70 hover:bg-white"
+                    }`}
+                  >
+                    <Heart className="w-3 h-3 text-rose-500" />
+                    {language === "tr" ? "Favoriler" : "Saved"} (
+                    {cityFavoritesCount})
+                  </button>
+                </div>
+
+                <span className="shrink-0 text-[11px] font-semibold text-slate-400">
+                  {filteredPlaces.length}{" "}
+                  {language === "tr" ? "sonuç" : "results"}
+                </span>
+              </div>
+
+              {locationNotice && (
+                <div className="rounded-xl bg-blue-50 border border-blue-200/80 px-3 py-1.5 text-[11px] font-semibold text-blue-900">
+                  {locationNotice}
+                </div>
+              )}
+            </div>
+
+            {/* Place Cards List */}
+            <div className="p-4 pb-24 lg:pb-6 space-y-3">
+              {/* Place Management Bar (Admin Only) */}
+              {isAdmin && (
+                <div className="flex items-center justify-between gap-2">
+                  <div className="flex items-center gap-1.5">
+                    {placeSaveStatus === "saved" && (
+                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-1 text-[11px] font-bold text-emerald-700 ring-1 ring-emerald-200">
+                        <Check className="w-3 h-3" />
+                        {language === "tr" ? "Kaydedildi" : "Saved"}
+                      </span>
+                    )}
+                    {placeSaveStatus === "error" && (
+                      <span className="inline-flex items-center gap-1 rounded-full bg-rose-50 px-2.5 py-1 text-[11px] font-bold text-rose-700">
+                        {language === "tr" ? "Kayıt hatası" : "Save error"}
+                      </span>
+                    )}
+                  </div>
+
+                  <div className="flex items-center gap-1.5">
+                    <button
+                      type="button"
+                      onClick={() => setIsManagingPlaces((v) => !v)}
+                      className={`inline-flex items-center gap-1 rounded-xl px-2.5 py-1.5 text-[11px] font-bold transition cursor-pointer ${
+                        isManagingPlaces
+                          ? "bg-[#14212E] text-white"
+                          : "border border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:text-[#14212E]"
+                      }`}
+                    >
+                      <Edit3 className="w-3.5 h-3.5" />
+                      <span>
+                        {isManagingPlaces
+                          ? language === "tr"
+                            ? "Bitti"
+                            : "Done"
+                          : language === "tr"
+                            ? "Düzenle"
+                            : "Edit"}
+                      </span>
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setEditingPlace(null);
+                        setPickedCoords(null);
+                        setPlaceFormMode("add");
+                        setSelectedPlaceId(null);
+                      }}
+                      className="inline-flex items-center gap-1 rounded-xl bg-[#D95D39] px-3 py-1.5 text-[11px] font-bold text-white shadow-sm shadow-[#D95D39]/25 transition hover:bg-[#c24d2b] cursor-pointer"
+                    >
+                      <Plus className="w-3.5 h-3.5" />
+                      <span>
+                        {language === "tr" ? "Mekan Ekle" : "Add Place"}
+                      </span>
+                    </button>
+                  </div>
+                </div>
+              )}
+
+              {/* Inline Add / Edit Place Form (Admin Only) */}
+              {isAdmin && placeFormMode !== "closed" && (
+                <PlaceEditorForm
+                  key={editingPlace?.id ?? `new-${activeCity.id}`}
+                  mode={placeFormMode}
+                  city={activeCity}
+                  initialPlace={editingPlace}
+                  pickedCoords={pickedCoords}
+                  isPickingLocation={isPickingLocation}
+                  isSaving={isSavingPlace}
+                  language={language}
+                  onStartPickLocation={() => {
+                    setIsPickingLocation(true);
+                    setMobileView("map");
+                  }}
+                  onStopPickLocation={() => setIsPickingLocation(false)}
+                  onSave={handleSavePlace}
+                  onCancel={() => {
+                    setPlaceFormMode("closed");
+                    setEditingPlace(null);
+                    setPickedCoords(null);
+                    setIsPickingLocation(false);
+                  }}
+                />
+              )}
+
+              {filteredPlaces.length === 0 ? (
+                <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center">
+                  <p className="text-sm font-bold text-[#14212E]">
+                    {language === "tr"
+                      ? "Aradığın kriterlere uygun mekan bulunamadı."
+                      : "No matching places found."}
+                  </p>
+                  <p className="mt-1 text-xs text-slate-500">
+                    {language === "tr"
+                      ? "Filtreleri temizleyerek şehrin tüm noktalarını yeniden görebilirsin."
+                      : "Try clearing your filters to explore all curated spots in this city."}
+                  </p>
+                  <button
+                    type="button"
+                    onClick={resetFilters}
+                    className="mt-4 inline-flex items-center rounded-xl bg-[#14212E] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#22364a] cursor-pointer"
+                  >
+                    {language === "tr" ? "Filtreleri Sıfırla" : "Reset Filters"}
+                  </button>
+                </div>
+              ) : (
+                filteredPlaces.map((place) => {
+                  const routeIdx = currentCityRouteIds.indexOf(place.id);
+                  return (
+                    <PlaceCard
+                      key={place.id}
+                      place={place}
+                      language={language}
+                      isSelected={selectedPlaceId === place.id}
+                      isFavorite={favorites.includes(place.id)}
+                      isManageMode={isAdmin && isManagingPlaces}
+                      routeNumber={routeIdx !== -1 ? routeIdx + 1 : null}
+                      distanceKm={
+                        userLocation
+                          ? haversineDistanceKm(
+                              userLocation.lat,
+                              userLocation.lng,
+                              place.lat,
+                              place.lng
+                            )
+                          : null
+                      }
+                      onSelect={() => handleSelectPlace(place)}
+                      onToggleFavorite={(e) => {
+                        e.stopPropagation();
+                        toggleFavorite(place.id);
+                      }}
+                      onToggleRoute={(e) => {
+                        e.stopPropagation();
+                        toggleRouteStop(place.id);
+                      }}
+                      onEdit={(e) => {
+                        e.stopPropagation();
+                        setEditingPlace(place);
+                        setPickedCoords([place.lat, place.lng]);
+                        setPlaceFormMode("edit");
+                        setSelectedPlaceId(null);
+                      }}
+                      onDelete={(e) => {
+                        e.stopPropagation();
+                        handleDeletePlace(place.id);
+                      }}
+                    />
+                  );
+                })
+              )}
+            </div>
+              </>
+            )}
+            {/* Subtle Legal / Brand Footer */}
+            <footer className="border-t border-slate-200/70 px-4 py-4 pb-20 lg:pb-5 text-center text-[11px] text-slate-400 flex items-center justify-between">
+              <span>© {new Date().getFullYear()} Trust Your Local</span>
+              <a
+                href="/privacy"
+                className="font-semibold text-slate-500 hover:text-[#D95D39] transition"
+              >
+                {language === "tr" ? "Gizlilik Politikası" : "Privacy Policy"}
+              </a>
+            </footer>
+          </div>
+        </section>
+
+        {/* RIGHT PANE: Full-Height Interactive Map + Detail Sheet */}
+        <section
+          className={`relative flex-1 h-full min-w-0 ${
+            mobileView === "map" ? "block" : "hidden lg:block"
+          }`}
+        >
+          <InteractiveMap
+            city={activeCity}
+            allCities={CITIES}
+            places={filteredPlaces}
+            selectedPlaceId={selectedPlaceId}
+            routeStopIds={currentCityRouteIds}
+            language={language}
+            isPickingLocation={isPickingLocation}
+            pickedCoords={pickedCoords}
+            userLocation={userLocation}
+            isLocating={isLocating}
+            onSelectPlace={handleSelectPlace}
+            onSelectCity={handleCityChange}
+            onPickLocation={handlePickLocation}
+            onRequestLocation={handleLocateMe}
+          />
+
+          <PlaceDetailSheet
+            place={selectedPlace}
+            language={language}
+            isFavorite={
+              selectedPlace ? favorites.includes(selectedPlace.id) : false
+            }
+            routeNumber={
+              selectedPlace && currentCityRouteIds.includes(selectedPlace.id)
+                ? currentCityRouteIds.indexOf(selectedPlace.id) + 1
+                : null
+            }
+            onClose={() => setSelectedPlaceId(null)}
+            onToggleFavorite={() => {
+              if (selectedPlace) toggleFavorite(selectedPlace.id);
+            }}
+            onToggleRoute={() => {
+              if (selectedPlace) toggleRouteStop(selectedPlace.id);
+            }}
+          />
+        </section>
+
+        {/* Mobile Floating List/Map Toggle Pill */}
+        {!selectedPlace && (
+          <div className="fixed bottom-5 left-1/2 -translate-x-1/2 z-[600] lg:hidden">
+            <button
+              type="button"
+              onClick={() =>
+                setMobileView((v) => (v === "list" ? "map" : "list"))
+              }
+              className="flex items-center gap-2 rounded-full bg-[#14212E] px-5 py-3 text-xs font-bold text-white shadow-xl shadow-slate-950/30 ring-1 ring-white/15 transition active:scale-95 cursor-pointer"
+            >
+              {mobileView === "list" ? (
+                <>
+                  <MapIcon className="w-4 h-4 text-[#F4A261]" />
+                  <span>
+                    {language === "tr" ? "Haritada Gör" : "Show Map"}
+                  </span>
+                </>
+              ) : (
+                <>
+                  <List className="w-4 h-4 text-[#F4A261]" />
+                  <span>
+                    {language === "tr" ? "Listeye Dön" : "Show List"}
+                  </span>
+                </>
+              )}
+            </button>
+          </div>
+        )}
+      </main>
+
+      {/* Route Planner Drawer */}
+      <RouteDrawer
+        isOpen={isRouteDrawerOpen}
+        city={activeCity}
+        stops={currentCityRouteStops}
+        language={language}
+        onClose={() => setIsRouteDrawerOpen(false)}
+        onSelectPlace={handleSelectPlace}
+        onRemoveStop={toggleRouteStop}
+        onMoveStop={moveRouteStop}
+        onClearRoute={clearCityRoute}
+      />
+
+      {/* 81-Province City Picker Modal */}
+      <CityPickerModal
+        isOpen={isCityPickerOpen}
+        cities={CITIES}
+        activeCityId={activeCity.id}
+        histories={histories}
+        placeCounts={placeCountsByCity}
+        language={language}
+        onSelectCity={handleCityChange}
+        onClose={() => setIsCityPickerOpen(false)}
+      />
+
+      {/* TCMB Official Currency & Anti-Scam Drawer */}
+      <CurrencyDrawer
+        isOpen={isCurrencyOpen}
+        language={language}
+        onClose={() => setIsCurrencyOpen(false)}
+      />
+
+      {/* Admin Login / Logout Modal */}
+      <AdminLoginModal
+        isOpen={isAdminModalOpen}
+        isAdmin={isAdmin}
+        language={language}
+        onLoginSuccess={() => setIsAdmin(true)}
+        onLogout={handleAdminLogout}
+        onClose={() => setIsAdminModalOpen(false)}
+      />
+    </div>
+  );
+}

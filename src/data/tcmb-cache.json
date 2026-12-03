@@ -1,0 +1,174 @@
+{
+  "source": "TCMB",
+  "date": "03.12.2026",
+  "bulletinNo": "2026/228",
+  "fetchedAt": "2026-12-03T12:52:45.276Z",
+  "isLive": true,
+  "rates": [
+    {
+      "code": "USD",
+      "symbol": "$",
+      "nameTr": "ABD DOLARI",
+      "nameEn": "US DOLLAR",
+      "unit": 1,
+      "forexBuying": 50.7936,
+      "forexSelling": 50.8851,
+      "banknoteBuying": 50.758,
+      "banknoteSelling": 50.9614
+    },
+    {
+      "code": "EUR",
+      "symbol": "€",
+      "nameTr": "EURO",
+      "nameEn": "EURO",
+      "unit": 1,
+      "forexBuying": 54.9925,
+      "forexSelling": 55.0916,
+      "banknoteBuying": 54.954,
+      "banknoteSelling": 55.1742
+    },
+    {
+      "code": "GBP",
+      "symbol": "£",
+      "nameTr": "İNGİLİZ STERLİNİ",
+      "nameEn": "POUND STERLING",
+      "unit": 1,
+      "forexBuying": 65.7879,
+      "forexSelling": 66.1309,
+      "banknoteBuying": 65.7418,
+      "banknoteSelling": 66.2301
+    },
+    {
+      "code": "CHF",
+      "symbol": "Fr",
+      "nameTr": "İSVİÇRE FRANGI",
+      "nameEn": "SWISS FRANK",
+      "unit": 1,
+      "forexBuying": 59.6325,
+      "forexSelling": 60.0153,
+      "banknoteBuying": 59.543,
+      "banknoteSelling": 60.1054
+    },
+    {
+      "code": "CAD",
+      "symbol": "C$",
+      "nameTr": "KANADA DOLARI",
+      "nameEn": "CANADIAN DOLLAR",
+      "unit": 1,
+      "forexBuying": 35.5578,
+      "forexSelling": 35.7182,
+      "banknoteBuying": 35.4262,
+      "banknoteSelling": 35.8539
+    },
+    {
+      "code": "AUD",
+      "symbol": "A$",
+      "nameTr": "AVUSTRALYA DOLARI",
+      "nameEn": "AUSTRALIAN DOLLAR",
+      "unit": 1,
+      "forexBuying": 33.58,
+      "forexSelling": 33.799,
+      "banknoteBuying": 33.4256,
+      "banknoteSelling": 34.0018
+    },
+    {
+      "code": "SAR",
+      "symbol": "﷼",
+      "nameTr": "SUUDİ ARABİSTAN RİYALİ",
+      "nameEn": "SAUDI RIYAL",
+      "unit": 1,
+      "forexBuying": 13.533,
+      "forexSelling": 13.5574,
+      "banknoteBuying": 13.4315,
+      "banknoteSelling": 13.6591
+    },
+    {
+      "code": "AED",
+      "symbol": "د.إ",
+      "nameTr": "BİRLEŞİK ARAP EMİRLİKLERİ DİRHEMİ",
+      "nameEn": "UNITED ARAB EMIRATES DIRHAM",
+      "unit": 1,
+      "forexBuying": 13.7518,
+      "forexSelling": 13.9318,
+      "banknoteBuying": 13.7518,
+      "banknoteSelling": 13.9318
+    },
+    {
+      "code": "RUB",
+      "symbol": "₽",
+      "nameTr": "RUS RUBLESİ",
+      "nameEn": "RUSSIAN ROUBLE",
+      "unit": 1,
+      "forexBuying": 0.6097,
+      "forexSelling": 0.61768,
+      "banknoteBuying": 0.6097,
+      "banknoteSelling": 0.61768
+    },
+    {
+      "code": "JPY",
+      "symbol": "¥",
+      "nameTr": "JAPON YENİ",
+      "nameEn": "JAPENESE YEN",
+      "unit": 1,
+      "forexBuying": 0.31549499999999997,
+      "forexSelling": 0.31758400000000003,
+      "banknoteBuying": 0.314327,
+      "banknoteSelling": 0.31879
+    },
+    {
+      "code": "CNY",
+      "symbol": "¥",
+      "nameTr": "ÇİN YUANI",
+      "nameEn": "CHINESE RENMINBI",
+      "unit": 1,
+      "forexBuying": 7.5846,
+      "forexSelling": 7.6839,
+      "banknoteBuying": 7.5846,
+      "banknoteSelling": 7.6839
+    },
+    {
+      "code": "SEK",
+      "symbol": "kr",
+      "nameTr": "İSVEÇ KRONU",
+      "nameEn": "SWEDISH KRONA",
+      "unit": 1,
+      "forexBuying": 4.8826,
+      "forexSelling": 4.9332,
+      "banknoteBuying": 4.8792,
+      "banknoteSelling": 4.9445
+    },
+    {
+      "code": "NOK",
+      "symbol": "kr",
+      "nameTr": "NORVEÇ KRONU",
+      "nameEn": "NORWEGIAN KRONE",
+      "unit": 1,
+      "forexBuying": 5.1447,
+      "forexSelling": 5.1793,
+      "banknoteBuying": 5.1411,
+      "banknoteSelling": 5.1912
+    },
+    {
+      "code": "DKK",
+      "symbol": "kr",
+      "nameTr": "DANİMARKA KRONU",
+      "nameEn": "DANISH KRONE",
+      "unit": 1,
+      "forexBuying": 7.347,
+      "forexSelling": 7.3831,
+      "banknoteBuying": 7.3419,
+      "banknoteSelling": 7.4001
+    },
+    {
+      "code": "KWD",
+      "symbol": "KD",
+      "nameTr": "KUVEYT DİNARI",
+      "nameEn": "KUWAITI DINAR",
+      "unit": 1,
+      "forexBuying": 163.1951,
+      "forexSelling": 165.3305,
+      "banknoteBuying": 160.7472,
+      "banknoteSelling": 167.8105
+    }
+  ]
+}

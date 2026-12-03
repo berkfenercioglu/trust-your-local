@@ -1,0 +1,3483 @@
+{
+  "adana": [
+    {
+      "id": "adana-dish-1",
+      "cityId": "adana",
+      "name": {
+        "tr": "Adana Kebabı",
+        "en": "Adana Kebab"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Zırh ile elde çekilmiş kuzu eti, kuyruk yağı ve acı kırmızı toz biberle kömür ateşinde pişen efsane.",
+        "en": "Hand-minced spiced lamb grilled on wide iron skewers over glowing charcoal."
+      },
+      "howToEat": {
+        "tr": "Lavaş, sumaklı soğan salatası, köz domates-biber ve buz gibi acılı şalgamla yenir.",
+        "en": "Hand-minced spiced lamb grilled on wide iron skewers over glowing charcoal."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Adana_Kebap.jpg/960px-Adana_Kebap.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "adana-dish-2",
+      "cityId": "adana",
+      "name": {
+        "tr": "Şalgam Suyu & Bici Bici",
+        "en": "Şalgam & Bici Bici Dessert"
+      },
+      "type": "drink",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Siyah havuçtan fermente edilen şalgam ve yaz sıcağının gül sulu, nişastalı kar tatlısı bici bici.",
+        "en": "Fermented purple carrot drink and Adana's refreshing shaved-ice rosewater dessert."
+      },
+      "howToEat": {
+        "tr": "Kebap yanında şalgam, sıcak yaz akşamlarında ise serinlemek için bici bici tercih edilir.",
+        "en": "Fermented purple carrot drink and Adana's refreshing shaved-ice rosewater dessert."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Yeni3.jpg/960px-Yeni3.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "adiyaman": [
+    {
+      "id": "adiyaman-dish-1",
+      "cityId": "adiyaman",
+      "name": {
+        "tr": "Adıyaman Çiğ Köftesi",
+        "en": "Adıyaman Çiğ Köfte"
+      },
+      "type": "street",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "İnce esmer bulgur, isot, salça ve baharatlarla saatlerce yoğrulan coğrafi işaretli etsiz çiğ köfte.",
+        "en": "Hand-kneaded spiced bulgur specialty with Urfa/Adıyaman isot chili and herbs."
+      },
+      "howToEat": {
+        "tr": "Taze marul yaprağı, nar ekşisi ve bol limonla dürüm yapılarak yenir.",
+        "en": "Hand-kneaded spiced bulgur specialty with Urfa/Adıyaman isot chili and herbs."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Turkish_%C3%A7i%C4%9F_k%C3%B6fte.jpg/960px-Turkish_%C3%A7i%C4%9F_k%C3%B6fte.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "adiyaman-dish-2",
+      "cityId": "adiyaman",
+      "name": {
+        "tr": "Besni Tavası",
+        "en": "Besni Tava"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kuşbaşı kuzu eti, patlıcan, sarımsak ve domatesin taş fırında ağır ağır piştiği nefis güveç tava.",
+        "en": "Wood-fired lamb, eggplant, garlic, and tomato casserole."
+      },
+      "howToEat": {
+        "tr": "Sıcak tırnaklı pideyle tepsinin suyuna bandırarak yenir.",
+        "en": "Wood-fired lamb, eggplant, garlic, and tomato casserole."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Castiron-skillets.jpg/960px-Castiron-skillets.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "afyonkarahisar": [
+    {
+      "id": "afyonkarahisar-dish-1",
+      "cityId": "afyonkarahisar",
+      "name": {
+        "tr": "Afyon Sucuğu & Kaymaklı Ekmek Kadayıfı",
+        "en": "Afyon Sucuk & Kaymak Kadayıf"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Manda sütü kaymağıyla servis edilen vişneli ekmek kadayıfı ve baharatlı coğrafi işaretli Afyon sucuğu.",
+        "en": "Rich water-buffalo clotted cream over syrupy ekmek kadayıfı and spiced cured beef sucuk."
+      },
+      "howToEat": {
+        "tr": "Kahvaltıda sucuklu yumurta, yemek sonrasında mutlaka manda kaymaklı vişneli ekmek kadayıfı deneyin.",
+        "en": "Rich water-buffalo clotted cream over syrupy ekmek kadayıfı and spiced cured beef sucuk."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Vi%C5%9Fneli_ekmek_kaday%C4%B1f%C4%B1_-_Ankara.jpg/960px-Vi%C5%9Fneli_ekmek_kaday%C4%B1f%C4%B1_-_Ankara.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "afyonkarahisar-dish-2",
+      "cityId": "afyonkarahisar",
+      "name": {
+        "tr": "Keşkek & Tandır Çorbası",
+        "en": "Afyon Keşkek"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Dövme buğday ve kemikli etin saatlerce dövülerek sakız kıvamına getirildiği UNESCO miraslı şölen yemeği.",
+        "en": "Slow-pounded wheat and meat ceremonial dish topped with sizzling spiced butter."
+      },
+      "howToEat": {
+        "tr": "Üzerine kızdırılmış kırmızı biberli tereyağı gezdirilerek sıcak servis edilir.",
+        "en": "Slow-pounded wheat and meat ceremonial dish topped with sizzling spiced butter."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tokat_keshkek.jpg/960px-Tokat_keshkek.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "agri": [
+    {
+      "id": "agri-dish-1",
+      "cityId": "agri",
+      "name": {
+        "tr": "Abdigör Köftesi",
+        "en": "Abdigör Köfte"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Doğubayazıt’a özgü, sinirleri alınmış dana etinin taş üstünde tokmakla dövülüp haşlanmasıyla yapılan eşsiz köfte.",
+        "en": "Lean hand-pounded beef meatballs simmered in aromatic broth from Doğubayazıt."
+      },
+      "howToEat": {
+        "tr": "Sade tereyağlı pirinç pilavının üzerinde, sıcak suyuyla birlikte sunulur.",
+        "en": "Lean hand-pounded beef meatballs simmered in aromatic broth from Doğubayazıt."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Sultanahmet_K%C3%B6ftesi.jpg/960px-Sultanahmet_K%C3%B6ftesi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "agri-dish-2",
+      "cityId": "agri",
+      "name": {
+        "tr": "Ağrı Geven Balı & Hangal",
+        "en": "Highland Honey & Hangal"
+      },
+      "type": "breakfast",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Yüksek yayla çiçeklerinden doğal geven balı ve sarımsaklı yoğurtlu yöresel mantı hangal.",
+        "en": "Alpine wildflower honey and garlicky highland pasta."
+      },
+      "howToEat": {
+        "tr": "Sabah yayla kahvaltısında petek balı ve tereyağıyla tadılır.",
+        "en": "Alpine wildflower honey and garlicky highland pasta."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Honey_comb.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "amasya": [
+    {
+      "id": "amasya-dish-1",
+      "cityId": "amasya",
+      "name": {
+        "tr": "Amasya Keşkeği & Baklalı Dolma",
+        "en": "Amasya Keşkek & Broad-Bean Dolma"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Taş fırında güveçte pişen meşhur Amasya keşkeği ve iç baklalı asma yaprağı sarması.",
+        "en": "Oven-baked clay-pot wheat keşkek and vine leaves stuffed with broad beans."
+      },
+      "howToEat": {
+        "tr": "Özellikle hafta sonu öğle sofralarında taze turşu eşliğinde servis edilir.",
+        "en": "Oven-baked clay-pot wheat keşkek and vine leaves stuffed with broad beans."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tokat_keshkek.jpg/960px-Tokat_keshkek.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "amasya-dish-2",
+      "cityId": "amasya",
+      "name": {
+        "tr": "Amasya Çöreği & Misket Elması",
+        "en": "Amasya Walnut Pastry & Apple"
+      },
+      "type": "street",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Cevizli, haşhaşlı kat kat mayalı Amasya çöreği ve kokulu coğrafi işaretli misket elması.",
+        "en": "Flaky walnut-and-poppy-seed pastry alongside fragrant local Amasya apples."
+      },
+      "howToEat": {
+        "tr": "Yeşilırmak kıyısında çay eşliğinde fırından sıcak sıcak yenir.",
+        "en": "Flaky walnut-and-poppy-seed pastry alongside fragrant local Amasya apples."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Corekler.jpg/960px-Corekler.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "ankara": [
+    {
+      "id": "ankara-dish-1",
+      "cityId": "ankara",
+      "name": {
+        "tr": "Ankara Tavası",
+        "en": "Ankara Tava"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Lokum gibi haşlanmış kuzu incik ve et suyuyla fırınlanmış arpa şehriye pilavının efsanevi uyumu.",
+        "en": "Slow-braised lamb shank nestled over toasted orzo baked in rich lamb broth."
+      },
+      "howToEat": {
+        "tr": "Mevsim salatası ve ayranla öğle veya akşam yemeğinde sıcak servis edilir.",
+        "en": "Slow-braised lamb shank nestled over toasted orzo baked in rich lamb broth."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Ankara_tava.jpg/960px-Ankara_tava.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "ankara-dish-2",
+      "cityId": "ankara",
+      "name": {
+        "tr": "Ankara Simidi & Aspava Kültürü",
+        "en": "Ankara Simit & Beypazarı Kurusu"
+      },
+      "type": "street",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Koyu pekmezli, çıtır çıtır Ankara simidi ve tereyağlı-tarçınlı coğrafi işaretli Beypazarı kurusu.",
+        "en": "Dark molasses-dipped crunchy Ankara simit and crispy spiced Beypazarı rusks."
+      },
+      "howToEat": {
+        "tr": "Sabah çayının yanında çıtır Ankara simidi, kahvenin yanında Beypazarı kurusu yenir.",
+        "en": "Dark molasses-dipped crunchy Ankara simit and crispy spiced Beypazarı rusks."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Simit%2C_Istanbul%2C_Turkey_%2849579014147%29.jpg/960px-Simit%2C_Istanbul%2C_Turkey_%2849579014147%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "antalya": [
+    {
+      "id": "antalya-dish-1",
+      "cityId": "antalya",
+      "name": {
+        "tr": "Tahinli Antalya Piyazı",
+        "en": "Antalya Tahini Piyaz"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Sıradan piyazdan tamamen farklı: Çandır fasulyesinin bol tahinli, sirkeli ve sarımsaklı tarator sosuyla buluşması.",
+        "en": "Heirloom white beans drenched in a velvety tahini, garlic, and vinegar sauce."
+      },
+      "howToEat": {
+        "tr": "Genellikle köfte yanında değil, başlı başına ana yemek gibi haşlanmış yumurta ve ekmekle yenir.",
+        "en": "Heirloom white beans drenched in a velvety tahini, garlic, and vinegar sauce."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Piyaz_01.jpg/960px-Piyaz_01.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "antalya-dish-2",
+      "cityId": "antalya",
+      "name": {
+        "tr": "Tahinli Kabak Tatlısı & Yanıksı Dondurma",
+        "en": "Tahini Pumpkin Dessert"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kireçte bekletilip dışı çıtır içi yumuşak pişirilen kabak tatlısı, bol tahin ve kırılmış cevizle.",
+        "en": "Caramelized crisp-tender pumpkin topped with rich sesame tahini and walnuts."
+      },
+      "howToEat": {
+        "tr": "Akşam yemeği sonrası mutlaka bol tahin ve cevizle deneyin.",
+        "en": "Caramelized crisp-tender pumpkin topped with rich sesame tahini and walnuts."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Baked_pumpkin.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "artvin": [
+    {
+      "id": "artvin-dish-1",
+      "cityId": "artvin",
+      "name": {
+        "tr": "Cağ Kebabı & Kuymak",
+        "en": "Artvin Kuymak & Laz Böreği"
+      },
+      "type": "breakfast",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Mısır unu ve uzayan yayla peyniriyle yapılan kuymak ile muhallebili çıtır Laz böreği.",
+        "en": "Stretchy cornmeal-and-cheese fondue and crisp custard-filled Laz böreği pastry."
+      },
+      "howToEat": {
+        "tr": "Yayla kahvaltısında kuymak sıcak yenir, tatlı olarak hafif şerbetli Laz böreği tercih edilir.",
+        "en": "Stretchy cornmeal-and-cheese fondue and crisp custard-filled Laz böreği pastry."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Kuymak%2C_2020.jpg/960px-Kuymak%2C_2020.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "artvin-dish-2",
+      "cityId": "artvin",
+      "name": {
+        "tr": "Hamsili Ekmek & Silor",
+        "en": "Anchovy Cornbread & Silor"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Taze Karadeniz hamsisi, pazı ve mısır unuyla fırınlanan geleneksel Karadeniz lezzeti.",
+        "en": "Savory cornbread baked with fresh Black Sea anchovies and greens."
+      },
+      "howToEat": {
+        "tr": "Yanında süzme yoğurt veya taze soğanla sıcak tüketilir.",
+        "en": "Savory cornbread baked with fresh Black Sea anchovies and greens."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Hamsili_pilav_-_Flickr_-_gulinvardar.jpg/960px-Hamsili_pilav_-_Flickr_-_gulinvardar.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "aydin": [
+    {
+      "id": "aydin-dish-1",
+      "cityId": "aydin",
+      "name": {
+        "tr": "Aydın Çöp Şiş & Kuru İncir",
+        "en": "Aydın Çöp Şiş & Figs"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Küçük doğranmış kuzu etinin ince tahta şişlerde kömür ateşinde piştiği çöp şiş ve dünya lideri Aydın inciri.",
+        "en": "Bite-sized charcoal-grilled lamb skewers and world-famous sweet Aydın figs."
+      },
+      "howToEat": {
+        "tr": "Çöp şiş sıcak lavaş, köz biber ve ayranla; incir ise cevizle birlikte yenir.",
+        "en": "Bite-sized charcoal-grilled lamb skewers and world-famous sweet Aydın figs."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/%C3%87%C3%B6p_%C5%9Fi%C5%9F_%28kuzu%29.jpg/960px-%C3%87%C3%B6p_%C5%9Fi%C5%9F_%28kuzu%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "aydin-dish-2",
+      "cityId": "aydin",
+      "name": {
+        "tr": "Yuvarlama & Paşa Böreği",
+        "en": "Aydın Yuvarlama & Paşa Böreği"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kıymalı nohutlu et suyunda pişen minik köfteler (yuvarlama) ve et sulu yufkalı Paşa böreği.",
+        "en": "Tiny spiced meatballs in savory broth and broth-soaked layered meat pastry."
+      },
+      "howToEat": {
+        "tr": "Üzerine sarımsaklı yoğurt ve kırmızı biberli yağ dökülerek sıcak servis edilir.",
+        "en": "Tiny spiced meatballs in savory broth and broth-soaked layered meat pastry."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Meat_burek_%28GAK_bakery%2C_Belgrade%2C_Serbia%29.jpg/960px-Meat_burek_%28GAK_bakery%2C_Belgrade%2C_Serbia%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "balikesir": [
+    {
+      "id": "balikesir-dish-1",
+      "cityId": "balikesir",
+      "name": {
+        "tr": "Balıkesir Höşmerimi",
+        "en": "Balıkesir Höşmerim"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Taze tuzsuz koyun peyniri, irmik ve şekerle ağır ağır pişirilen altın sarısı coğrafi işaretli tatlı.",
+        "en": "Golden warm dessert made from fresh unsalted sheep cheese, semolina, and sugar."
+      },
+      "howToEat": {
+        "tr": "Ilık veya soğuk olarak, sade ya da bir top dondurmayla servis edilir.",
+        "en": "Golden warm dessert made from fresh unsalted sheep cheese, semolina, and sugar."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/French_School_-_Enjoying_Coffee_-_Google_Art_Project.jpg/960px-French_School_-_Enjoying_Coffee_-_Google_Art_Project.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "balikesir-dish-2",
+      "cityId": "balikesir",
+      "name": {
+        "tr": "Ayvalık Tostu & Tirit",
+        "en": "Ayvalık Toast & Zeytinyağlılar"
+      },
+      "type": "street",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Özel tulum peynirli ve bol malzemeli çıtır Ayvalık tostu ve Kuzey Ege zeytinyağlı ot mezeleri.",
+        "en": "Crispy loaded Ayvalık sandwich and fresh Aegean wild-herb olive oil dishes."
+      },
+      "howToEat": {
+        "tr": "Cunda veya Ayvalık sahilinde gün ortası atıştırmalığı olarak idealdir.",
+        "en": "Crispy loaded Ayvalık sandwich and fresh Aegean wild-herb olive oil dishes."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Ayval%C4%B1k_tostu_in_Ankara_-_2018.jpg/960px-Ayval%C4%B1k_tostu_in_Ankara_-_2018.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "bilecik": [
+    {
+      "id": "bilecik-dish-1",
+      "cityId": "bilecik",
+      "name": {
+        "tr": "Bıldırcın Kebabı & Büzme Tatlısı",
+        "en": "Bilecik Büzme & Ovmaç"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Osmanlı mutfağından miras hamur işleri, nohutlu mantı ve el açması cevizli büzme tatlısı.",
+        "en": "Heritage Ottoman-era chickpea mantı and hand-rolled walnut büzme baklava."
+      },
+      "howToEat": {
+        "tr": "Yöresel ev lokantalarında öğle yemeği sonrası çayla büzme tatlısı önerilir.",
+        "en": "Heritage Ottoman-era chickpea mantı and hand-rolled walnut büzme baklava."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kayseride_bir_restoranda_Kayseri_mant%C4%B1s%C4%B1_%28cropped%29.jpg/960px-Kayseride_bir_restoranda_Kayseri_mant%C4%B1s%C4%B1_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "bilecik-dish-2",
+      "cityId": "bilecik",
+      "name": {
+        "tr": "Pazaryeri Boza & Helvası",
+        "en": "Pazaryeri Boza & Helva"
+      },
+      "type": "drink",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Coğrafi işaretli kıvamlı Pazaryeri bozası ve tahinli helvası.",
+        "en": "Thick fermented millet boza drink and traditional tahini halva."
+      },
+      "howToEat": {
+        "tr": "Üzerine bol tarçın ve sarı leblebi serpilerek soğuk içilir.",
+        "en": "Thick fermented millet boza drink and traditional tahini halva."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/T%C3%B6r%C3%B6kboza.JPG/960px-T%C3%B6r%C3%B6kboza.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "bingol": [
+    {
+      "id": "bingol-dish-1",
+      "cityId": "bingol",
+      "name": {
+        "tr": "Bingöl Kavurması & Gömme (Löl)",
+        "en": "Bingöl Kavurma & Gömme"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Yüksek yaylalarda otlayan hayvanların etinden yapılan tescilli Bingöl kavurması ve sacda pişen kat kat gömme.",
+        "en": "Rich highland slow-cooked lamb kavurma and layered wood-baked flatbread."
+      },
+      "howToEat": {
+        "tr": "Gömme üzerine tereyağı ve ayranla, kavurma ise pilav eşliğinde sıcak yenir.",
+        "en": "Rich highland slow-cooked lamb kavurma and layered wood-baked flatbread."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Kavurma_closeup.jpg/960px-Kavurma_closeup.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "bingol-dish-2",
+      "cityId": "bingol",
+      "name": {
+        "tr": "Bingöl Yayla Balı",
+        "en": "Bingöl Highland Honey"
+      },
+      "type": "breakfast",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Avrupa Birliği coğrafi işaretli, yüzlerce endemik yayla çiçeğinden üretilen ödüllü Bingöl balı.",
+        "en": "EU-protected geographical indication alpine wildflower honey."
+      },
+      "howToEat": {
+        "tr": "Sabah kahvaltısında taze köy tereyağı ve sıcak tandır ekmeğiyle tüketilir.",
+        "en": "EU-protected geographical indication alpine wildflower honey."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Honey_comb.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "bitlis": [
+    {
+      "id": "bitlis-dish-1",
+      "cityId": "bitlis",
+      "name": {
+        "tr": "Bitlis Büryan Kebabı",
+        "en": "Bitlis Büryan Kebab"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "3 metre derinliğindeki tandır kuyusunda buharla saatlerce pişen, kemiksiz lokum gibi kuzu büryan.",
+        "en": "Whole lamb slow-steamed for hours inside a 3-meter deep underground clay tandır pit."
+      },
+      "howToEat": {
+        "tr": "Geleneksel olarak sabah erken saatlerden öğlene kadar sıcak pide ve ayranla yenir.",
+        "en": "Whole lamb slow-steamed for hours inside a 3-meter deep underground clay tandır pit."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Siirt_b%C3%BCryan_kebab%C4%B1_4.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "bitlis-dish-2",
+      "cityId": "bitlis",
+      "name": {
+        "tr": "İçli Köfte (Klorik) & Ciğer Taplaması",
+        "en": "Bitlis Stuffed Bulgur Köfte"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Haşlama usulü ince bulgurlu Bitlis içli köftesi ve şalgam yapraklı yöresel dolmalar.",
+        "en": "Delicate boiled stuffed bulgur dumplings and spiced highland dishes."
+      },
+      "howToEat": {
+        "tr": "Üzerine kızgın tereyağı gezdirilerek sıcak servis edilir.",
+        "en": "Delicate boiled stuffed bulgur dumplings and spiced highland dishes."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Kibbeh3.jpg/960px-Kibbeh3.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "bolu": [
+    {
+      "id": "bolu-dish-1",
+      "cityId": "bolu",
+      "name": {
+        "tr": "Abant Kebabı & Mengen Pilavı",
+        "en": "Mengen Pilaf & Abant Kebab"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Osmanlı saray aşçılarının memleketinden kuzu etli, mantarlı, cevizli Mengen pilavı ve patlıcanlı Abant kebabı.",
+        "en": "Royal chef specialty pilaf with tender lamb, forest mushrooms, walnuts, and dill."
+      },
+      "howToEat": {
+        "tr": "Bolu merkez veya Mengen lokantalarında yanında yayla ayranıyla sıcak yenir.",
+        "en": "Royal chef specialty pilaf with tender lamb, forest mushrooms, walnuts, and dill."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pilaf_of_Turkey_%28as_accompany_dish%29.jpg/960px-Pilaf_of_Turkey_%28as_accompany_dish%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "bolu-dish-2",
+      "cityId": "bolu",
+      "name": {
+        "tr": "Bolçi Çikolata & Saray Helvası",
+        "en": "Bolu Hazelnut Chocolate & Halva"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Fındıklı Bolu çikolatası ve ağızda dağılan tel tel geleneksel saray helvası.",
+        "en": "Local hazelnut praline chocolate and melt-in-the-mouth pulled palace halva."
+      },
+      "howToEat": {
+        "tr": "Kahve yanında ikramlık veya sevdiklerinize hediye olarak alınır.",
+        "en": "Local hazelnut praline chocolate and melt-in-the-mouth pulled palace halva."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pismaniye_1_%28Piotr_Kuczynski%29.jpg/960px-Pismaniye_1_%28Piotr_Kuczynski%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "burdur": [
+    {
+      "id": "burdur-dish-1",
+      "cityId": "burdur",
+      "name": {
+        "tr": "Burdur Şiş",
+        "en": "Burdur Şiş Kebab"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Sadece et ve tuzla hazırlanan, baharatsız doğal aromalı ince uzun şiş köfteler — Burdur’un coğrafi işaretli yıldızı.",
+        "en": "Pure, unspiced minced beef-and-lamb skewer patties grilled over charcoal."
+      },
+      "howToEat": {
+        "tr": "Yağlanmış sıcak pide üzerinde köz biber ve yanında ceviz ezmesiyle yenir.",
+        "en": "Pure, unspiced minced beef-and-lamb skewer patties grilled over charcoal."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Burdur_%C5%9Fi%C5%9F_%2823955085040%29.jpg/960px-Burdur_%C5%9Fi%C5%9F_%2823955085040%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "burdur-dish-2",
+      "cityId": "burdur",
+      "name": {
+        "tr": "Burdur Ceviz Ezmesi",
+        "en": "Burdur Walnut Marzipan"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "İrmik, şeker ve bol yerel cevizle hazırlanan, Burdur’un asırlık coğrafi işaretli tatlısı.",
+        "en": "Traditional sweet paste of crushed local walnuts and semolina."
+      },
+      "howToEat": {
+        "tr": "Burdur şiş yedikten hemen sonra üzerine Türk kahvesiyle harika gider.",
+        "en": "Traditional sweet paste of crushed local walnuts and semolina."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Walnut_Halwa.jpg/960px-Walnut_Halwa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "bursa": [
+    {
+      "id": "bursa-dish-1",
+      "cityId": "bursa",
+      "name": {
+        "tr": "İskender Kebap",
+        "en": "İskender Kebab"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "1867’de Bursa’da doğan efsane: Tırnaklı pide üzerinde ince yaprak döner, domates sosu, süzme yoğurt ve cızırdayan tereyağı.",
+        "en": "Born in Bursa in 1867: shaved lamb döner over warm pide, tomato sauce, yogurt, and sizzling butter."
+      },
+      "howToEat": {
+        "tr": "Yanında mutlaka üzüm şırası içilmesi Bursa’nın asırlık geleneğidir.",
+        "en": "Born in Bursa in 1867: shaved lamb döner over warm pide, tomato sauce, yogurt, and sizzling butter."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%C4%B0skender_Kebap.jpg/960px-%C4%B0skender_Kebap.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "bursa-dish-2",
+      "cityId": "bursa",
+      "name": {
+        "tr": "Kestane Şekeri & Cantık",
+        "en": "Candied Chestnuts & Cantık"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Uludağ kestanelerinden şerbetli kestane şekeri ve taş fırında pişen kuşbaşılı Bursa cantığı.",
+        "en": "Glazed Mount Uludağ candied chestnuts and crispy boat-shaped minced meat pide."
+      },
+      "howToEat": {
+        "tr": "Tarihi çarşıda öğlen cantık yiyip akşam için kestane şekeri alabilirsiniz.",
+        "en": "Glazed Mount Uludağ candied chestnuts and crispy boat-shaped minced meat pide."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Marrons_glac%C3%A9s.jpg/960px-Marrons_glac%C3%A9s.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "canakkale": [
+    {
+      "id": "canakkale-dish-1",
+      "cityId": "canakkale",
+      "name": {
+        "tr": "Çanakkale Peynir Helvası",
+        "en": "Çanakkale Cheese Halva"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Taze koyun peyniri, irmik ve şekerle fırınlanan, dışı hafif kızarmış ılık coğrafi işaretli tatlı.",
+        "en": "Warm oven-baked fresh cheese and semolina halva with a caramelized crust."
+      },
+      "howToEat": {
+        "tr": "Fırınlanmış olarak ılık veya üzerine dondurma eklenerek servis edilir.",
+        "en": "Warm oven-baked fresh cheese and semolina halva with a caramelized crust."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Peynir_helvas%C4%B1.JPG/960px-Peynir_helvas%C4%B1.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "canakkale-dish-2",
+      "cityId": "canakkale",
+      "name": {
+        "tr": "Bozcaada Domates Reçeli & Sardalya",
+        "en": "Sardines & Aegean Seafood"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Asma yaprağında ızgara Gelibolu sardalyası ve Bozcaada’nın meşhur domates reçeli.",
+        "en": "Grilled Dardanelles sardines wrapped in grape leaves and Bozcaada tomato jam."
+      },
+      "howToEat": {
+        "tr": "Boğaz kıyısında gün batımında taze balık ve mezelerle tadılır.",
+        "en": "Grilled Dardanelles sardines wrapped in grape leaves and Bozcaada tomato jam."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Sardalya.jpg/960px-Sardalya.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "cankiri": [
+    {
+      "id": "cankiri-dish-1",
+      "cityId": "cankiri",
+      "name": {
+        "tr": "Çankırı Yaran Güveci & Tutmaca Çorbası",
+        "en": "Yaran Clay-Pot Stew & Tutmaç"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kuzu eti ve sebzelerin toprak güveçte ağır ağır piştiği geleneksel Yaran sofrası klasiği.",
+        "en": "Slow-cooked lamb and vegetable clay-pot stew from traditional Yaran gatherings."
+      },
+      "howToEat": {
+        "tr": "Yanında yoğurtlu erişte çorbası (tutmaç) ile sıcak tüketilir.",
+        "en": "Slow-cooked lamb and vegetable clay-pot stew from traditional Yaran gatherings."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Turkish_Shrimp_Casserole_%28Karides_G%C3%BCve%C3%A7_or_Garlic_Butter_Shrimp%29.jpg/960px-Turkish_Shrimp_Casserole_%28Karides_G%C3%BCve%C3%A7_or_Garlic_Butter_Shrimp%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "cankiri-dish-2",
+      "cityId": "cankiri",
+      "name": {
+        "tr": "Sarımsaklı Et & Höşmerim",
+        "en": "Garlic Braised Lamb"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Bol sarımsakla lokum gibi pişirilen Çankırı usulü kuzu eti ve tereyağlı köy eriştesi.",
+        "en": "Tender lamb slow-braised with whole garlic cloves and village noodles."
+      },
+      "howToEat": {
+        "tr": "Sıcak tırnaklı pideyle servis edilir.",
+        "en": "Tender lamb slow-braised with whole garlic cloves and village noodles."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kuzu_tand%C4%B1r_%282%29.jpg/960px-Kuzu_tand%C4%B1r_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "corum": [
+    {
+      "id": "corum-dish-1",
+      "cityId": "corum",
+      "name": {
+        "tr": "İskilip Dolması",
+        "en": "İskilip Dolma"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Dev bakır kazanlarda etin buharıyla 12 saatte pişen, Anadolu’nun en zahmetli ve özel pilav-et şöleni.",
+        "en": "Ceremonial rice steamed inside a linen sack for 12 hours over slow-simmering meat."
+      },
+      "howToEat": {
+        "tr": "Üzerinde lokum gibi etlerle birlikte yanında sirke salatası ve helva ile sunulur.",
+        "en": "Ceremonial rice steamed inside a linen sack for 12 hours over slow-simmering meat."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%C3%87orum_%C4%B0skilip_Dolmas%C4%B1_-_Kaynak_Ki%C5%9Fi-_Ahmet_G%C3%9CNE%C5%9E_%28Dursun_%C5%9EAH%C4%B0N_2021%29.webm/960px-%C3%87orum_%C4%B0skilip_Dolmas%C4%B1_-_Kaynak_Ki%C5%9Fi-_Ahmet_G%C3%9CNE%C5%9E_%28Dursun_%C5%9EAH%C4%B0N_2021%29.webm.jpg",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "corum-dish-2",
+      "cityId": "corum",
+      "name": {
+        "tr": "Çorum Leblebisi & Kuzu Tandır",
+        "en": "Roasted Çorum Chickpeas"
+      },
+      "type": "street",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Özel taş fırınlarda çift kavrularak çıtırlaşan dünyaca ünlü sıcak Çorum leblebisi.",
+        "en": "Double-roasted crunchy chickpeas—Çorum's most famous artisan snack."
+      },
+      "howToEat": {
+        "tr": "Çarşıdaki kavuruculardan sıcak sıcak alıp gezerken atıştırabilirsiniz.",
+        "en": "Double-roasted crunchy chickpeas—Çorum's most famous artisan snack."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Leblebi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "denizli": [
+    {
+      "id": "denizli-dish-1",
+      "cityId": "denizli",
+      "name": {
+        "tr": "Denizli Tandır Kebabı",
+        "en": "Denizli Tandır Lamb Kebab"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Sakız ağacı odunuyla taş fırında saatlerce kendi yağıyla pişen, ağızda lokum gibi dağılan tescilli kuzu tandır.",
+        "en": "Slow-roasted lamb cooked for hours over aromatic mastic wood until impossibly tender."
+      },
+      "howToEat": {
+        "tr": "Geleneksel olarak çatal-bıçaksız elle, sıcak tırnaklı pide, közlenmiş biber, taze soğan ve bol köpüklü yayık ayranıyla yenir.",
+        "en": "Slow-roasted lamb cooked for hours over aromatic mastic wood until impossibly tender."
+      },
+      "imageUrl": "https://iasbh.tmgrup.com.tr/3e3561/1200/627/0/167/2048/1237?u=https://isbh.tmgrup.com.tr/sbh/2019/05/17/denizli-kebabi-nasil-yapilir-denizli-kebabi-nasil-yenir-1558100749620.jpg"
+    },
+    {
+      "id": "denizli-dish-2",
+      "cityId": "denizli",
+      "name": {
+        "tr": "Kale Biberi Tatarı",
+        "en": "Stuffed Kale Pepper Tatar"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Coğrafi işaretli kurutulmuş Denizli Kale biberinin hafifçe kızartılıp sarımsaklı süzme yoğurtla buluştuğu enfes yöresel lezzet.",
+        "en": "Crispy dried local Kale peppers served over velvety garlicky strained yogurt."
+      },
+      "howToEat": {
+        "tr": "Özellikle kebap öncesi ara sıcak veya akşam sofralarında soğuk meze olarak taze ekmekle tadılır.",
+        "en": "Crispy dried local Kale peppers served over velvety garlicky strained yogurt."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Konya_Usul%C3%BC_Tirit_Yeme%C4%9Fi.jpg/960px-Konya_Usul%C3%BC_Tirit_Yeme%C4%9Fi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "denizli-dish-3",
+      "cityId": "denizli",
+      "name": {
+        "tr": "Yanık Koyun Yoğurdu",
+        "en": "Smoky Burnt-Note Sheep Yogurt"
+      },
+      "type": "breakfast",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Bakır kazanlarda yüksek ateşte kaynatılan koyun sütünden elde edilen, kendine özgü isli aromalı efsanevi Denizli yoğurdu.",
+        "en": "Traditional sheep-milk yogurt caramelized gently in copper cauldrons for a signature smoky aroma."
+      },
+      "howToEat": {
+        "tr": "Tek başına soğuk olarak veya üzerine yerel bal / ceviz gezdirilerek kahvaltı ve yemek yanlarında yenir.",
+        "en": "Traditional sheep-milk yogurt caramelized gently in copper cauldrons for a signature smoky aroma."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Cac%C4%B1k_in_Turkey.jpg/960px-Cac%C4%B1k_in_Turkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "denizli-dish-4",
+      "cityId": "denizli",
+      "name": {
+        "tr": "Zafer Gazozu & Tavas Baklavası",
+        "en": "Zafer Soda & Tavas Walnut Baklava"
+      },
+      "type": "drink",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "1934’ten beri Denizli’nin simgesi olan efsanevi yerel Zafer Gazozu ve ince açılmış cevizli Tavas baklavası.",
+        "en": "Denizli's iconic nostalgic craft soda since 1934 paired with crisp walnut Tavas baklava."
+      },
+      "howToEat": {
+        "tr": "Denizli kebabının ardından buz gibi cam şişe Zafer Gazozu şehrin vazgeçilmez yerel ritüelidir.",
+        "en": "Denizli's iconic nostalgic craft soda since 1934 paired with crisp walnut Tavas baklava."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%C4%B0zmir_Kar%C5%9F%C4%B1yaka_Cevizli_Baklava.jpg/960px-%C4%B0zmir_Kar%C5%9F%C4%B1yaka_Cevizli_Baklava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "diyarbakir": [
+    {
+      "id": "diyarbakir-dish-1",
+      "cityId": "diyarbakir",
+      "name": {
+        "tr": "Diyarbakır Ciğer Kebabı & Kaburga Dolması",
+        "en": "Diyarbakır Liver & Stuffed Ribs"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Sabah kahvaltısında bile yenen közde kuzu ciğer şiş ve bademli iç pilavla doldurulmuş kuzu kaburga.",
+        "en": "Charcoal-grilled lamb liver skewers and slow-braised lamb ribs stuffed with spiced almond rice."
+      },
+      "howToEat": {
+        "tr": "Ciğer sumaklı soğan ve ayranla; kaburga dolması ise akşam ziyafeti olarak yenir.",
+        "en": "Charcoal-grilled lamb liver skewers and slow-braised lamb ribs stuffed with spiced almond rice."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Ci%C4%9Fer_Kebab%C4%B1%2C_Kozan_01.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "diyarbakir-dish-2",
+      "cityId": "diyarbakir",
+      "name": {
+        "tr": "Burma Kadayıf",
+        "en": "Diyarbakır Burma Kadayıf"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Bol Antep fıstıklı, tereyağlı ve çıtır çıtır sarılmış tescilli Diyarbakır burma kadayıfı.",
+        "en": "Crisp, twisted shredded phyllo rolled generously around emerald pistachios."
+      },
+      "howToEat": {
+        "tr": "Ilık şerbetiyle kesildiği anda çıtır çıtır yenir.",
+        "en": "Crisp, twisted shredded phyllo rolled generously around emerald pistachios."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Tel_kaday%C4%B1f_production.jpg/960px-Tel_kaday%C4%B1f_production.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "edirne": [
+    {
+      "id": "edirne-dish-1",
+      "cityId": "edirne",
+      "name": {
+        "tr": "Edirne Tava Ciğeri",
+        "en": "Edirne Crispy Fried Liver"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kağıt gibi ince doğranmış dana ciğerinin yüksek ateşte çıtır çıtır kızartıldığı coğrafi işaretli lezzet.",
+        "en": "Paper-thin sliced beef liver flash-fried to crispy perfection."
+      },
+      "howToEat": {
+        "tr": "Mutlaka Edirne’nin kızartılmış acı Karaağaç kurutulmuş biberi ve cacıkla birlikte yenir.",
+        "en": "Paper-thin sliced beef liver flash-fried to crispy perfection."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Edirne_Tava_Cigeri_Nami_Ciger_Bakirkoy%27de_cekildi-Ekmek_arasi_nefis_edirne_yaprak_cigeri-_2014-04-16_00-30.jpg/960px-Edirne_Tava_Cigeri_Nami_Ciger_Bakirkoy%27de_cekildi-Ekmek_arasi_nefis_edirne_yaprak_cigeri-_2014-04-16_00-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "edirne-dish-2",
+      "cityId": "edirne",
+      "name": {
+        "tr": "Badem Ezmesi & Kavala Kurabiyesi",
+        "en": "Edirne Almond Marzipan"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Osmanlı saray mutfağından miras, saf bademli ve az şekerli Edirne badem ezmesi.",
+        "en": "Ottoman palace-style pure almond marzipan and crescent almond cookies."
+      },
+      "howToEat": {
+        "tr": "Türk kahvesi yanında veya Edirne’den dönerken hediyelik olarak alınır.",
+        "en": "Ottoman palace-style pure almond marzipan and crescent almond cookies."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Bademezmesi.JPG/960px-Bademezmesi.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "elazig": [
+    {
+      "id": "elazig-dish-1",
+      "cityId": "elazig",
+      "name": {
+        "tr": "Harput Köftesi & Gömme",
+        "en": "Harput Bulgur Köfte"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "İnce bulgur, reyhan ve kıymayla yoğrulup salçalı suda pişen mis kokulu Harput köftesi.",
+        "en": "Fragrant purple-basil minced meat and bulgur dumplings simmered in tomato broth."
+      },
+      "howToEat": {
+        "tr": "Sıcak suyuyla derin kaselerde servis edilir.",
+        "en": "Fragrant purple-basil minced meat and bulgur dumplings simmered in tomato broth."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/French_School_-_Enjoying_Coffee_-_Google_Art_Project.jpg/960px-French_School_-_Enjoying_Coffee_-_Google_Art_Project.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "elazig-dish-2",
+      "cityId": "elazig",
+      "name": {
+        "tr": "Orcik (Cevizli Sucuk) & Ağın Leblebisi",
+        "en": "Elazığ Orcik (Walnut Churchkhela)"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Öküzgözü üzüm şırasına batırılmış ipe dizili cevizlerden oluşan doğal enerji tatlısı orcik.",
+        "en": "Walnut strings dipped in thick local Öküzgözü grape must."
+      },
+      "howToEat": {
+        "tr": "Çay yanında veya yayla gezilerinde doğal atıştırmalık olarak tüketilir.",
+        "en": "Walnut strings dipped in thick local Öküzgözü grape must."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%C3%87ur%C3%A7hela.jpg/960px-%C3%87ur%C3%A7hela.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "erzincan": [
+    {
+      "id": "erzincan-dish-1",
+      "cityId": "erzincan",
+      "name": {
+        "tr": "Erzincan Tulum Peyniri & Kemah Tuzu",
+        "en": "Erzincan Tulum Cheese"
+      },
+      "type": "breakfast",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Yüksek yayla sütlerinden deri tulumlarda olgunlaştırılan, kırılgan ve yoğun aromalı tescilli peynir.",
+        "en": "Aged highland sheep cheese prized for its tangy, crumbly richness."
+      },
+      "howToEat": {
+        "tr": "Sıcak lavaş ekmeği, taze tereyağı ve demli çayla kahvaltıda efsanedir.",
+        "en": "Aged highland sheep cheese prized for its tangy, crumbly richness."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/1A5A4830.jpg/960px-1A5A4830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "erzincan-dish-2",
+      "cityId": "erzincan",
+      "name": {
+        "tr": "Erzincan Döneri & Babuko",
+        "en": "Erzincan Yaprak Döner"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Yayla etlerinden katkısız yaprak döner ve sarımsaklı yoğurtlu yöresel hamur yemeği babuko.",
+        "en": "Pure charcoal-roasted leaf döner and garlicky highland flatbread."
+      },
+      "howToEat": {
+        "tr": "Öğle saatlerinde odun ateşinde kesilen döneri sıcak pideyle deneyin.",
+        "en": "Pure charcoal-roasted leaf döner and garlicky highland flatbread."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/D%C3%B6ner_kebab_slicing.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "erzurum": [
+    {
+      "id": "erzurum-dish-1",
+      "cityId": "erzurum",
+      "name": {
+        "tr": "Erzurum Cağ Kebabı",
+        "en": "Erzurum Cağ Kebab"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Oltu usulü odun ateşinde yatay çevrilen kuzu etinin ince 'cağ' şişlere çekilip közlendiği eşsiz lezzet.",
+        "en": "Horizontally spit-roasted marinated lamb sliced onto metal skewers over wood embers."
+      },
+      "howToEat": {
+        "tr": "Lavaş, soğan salatası, köz biber ve süzme yoğurtla kaç şiş yediğinizi saymadan yenir.",
+        "en": "Horizontally spit-roasted marinated lamb sliced onto metal skewers over wood embers."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Ca%C4%9Fkebab%C4%B15.jpg/960px-Ca%C4%9Fkebab%C4%B15.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "erzurum-dish-2",
+      "cityId": "erzurum",
+      "name": {
+        "tr": "Kadayıf Dolması",
+        "en": "Erzurum Kadayıf Dolması"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Cevizli tel kadayıfın sarılıp yumurtaya bulanarak kızartıldığı çıtır coğrafi işaretli tatlı.",
+        "en": "Walnut-stuffed shredded phyllo rolls dipped in egg, fried crisp, and soaked in syrup."
+      },
+      "howToEat": {
+        "tr": "Cağ kebabının hemen ardından sıcak-ılık servis edilir.",
+        "en": "Walnut-stuffed shredded phyllo rolls dipped in egg, fried crisp, and soaked in syrup."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Kaday%C4%B1f_Dolmas%C4%B1.jpg/960px-Kaday%C4%B1f_Dolmas%C4%B1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "eskisehir": [
+    {
+      "id": "eskisehir-dish-1",
+      "cityId": "eskisehir",
+      "name": {
+        "tr": "Eskişehir Çiböreği",
+        "en": "Eskişehir Çibörek"
+      },
+      "type": "street",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kırım Tatar mirası: İncecik açılmış hamurda sulu kıymalı harçla kızgın yağda balon gibi kabaran çıtır börek.",
+        "en": "Crimean Tatar heritage half-moon pastries filled with juicy spiced minced beef, fried golden."
+      },
+      "howToEat": {
+        "tr": "Yanında mutlaka demli çay veya soğuk ayranla sıcak sıcak elle yenir.",
+        "en": "Crimean Tatar heritage half-moon pastries filled with juicy spiced minced beef, fried golden."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Ayran%2B%C3%87ib%C3%B6rek.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "eskisehir-dish-2",
+      "cityId": "eskisehir",
+      "name": {
+        "tr": "Balaban Köfte & Met Helvası",
+        "en": "Balaban Köfte & Met Halva"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Tırnaklı pide, kemik suyu, yoğurt ve tereyağı üzerinde ızgara köfte ile lif lif çekilen Met helvası.",
+        "en": "Grilled meatballs served over broth-soaked pide, yogurt, and browned butter."
+      },
+      "howToEat": {
+        "tr": "Odunpazarı gezisi sonrası öğle yemeği için mükemmel bir klasiktir.",
+        "en": "Grilled meatballs served over broth-soaked pide, yogurt, and browned butter."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Sultanahmet_K%C3%B6ftesi.jpg/960px-Sultanahmet_K%C3%B6ftesi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "gaziantep": [
+    {
+      "id": "gaziantep-dish-1",
+      "cityId": "gaziantep",
+      "name": {
+        "tr": "Gaziantep Baklavası & Katmer",
+        "en": "Gaziantep Pistachio Baklava & Katmer"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "AB tescilli ilk Türk ürünü: 40 kat ince yufka, boz Antep fıstığı ve sade yağ ile gerçek baklava.",
+        "en": "Turkey's first EU-protected dish: 40 paper-thin phyllo layers packed with emerald pistachios."
+      },
+      "howToEat": {
+        "tr": "Sabah kahvaltısında fıstıklı kaymaklı sıcak katmer, gün içinde ise havuç dilimi baklava yenir.",
+        "en": "Turkey's first EU-protected dish: 40 paper-thin phyllo layers packed with emerald pistachios."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Baklava_and_ice_cream.jpg/960px-Baklava_and_ice_cream.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "gaziantep-dish-2",
+      "cityId": "gaziantep",
+      "name": {
+        "tr": "Beyran Çorbası & Ali Nazik",
+        "en": "Beyran Soup & Ali Nazik"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "12 saat kaynamış kuzu gerdan, pirinç, sarımsak ve bol pul biberle sabah içilen şifalı Beyran.",
+        "en": "Fiery, restorative slow-simmered lamb neck and rice soup traditionally eaten at dawn."
+      },
+      "howToEat": {
+        "tr": "Gaziantepliler Beyran’ı sabah 06:00–10:00 arasında limon sıkarak içer!",
+        "en": "Fiery, restorative slow-simmered lamb neck and rice soup traditionally eaten at dawn."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Beyran_again.jpg/960px-Beyran_again.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "giresun": [
+    {
+      "id": "giresun-dish-1",
+      "cityId": "giresun",
+      "name": {
+        "tr": "Giresun Pidesi & Karalahana Çorbası",
+        "en": "Giresun Pide & Black Kale Soup"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Odun fırınında çıtır hamurla yapılan yağlı Giresun pidesi ve mısır yarmalı karalahana çorbası.",
+        "en": "Wood-fired crispy Black Sea pide and hearty dark kale soup with cracked corn."
+      },
+      "howToEat": {
+        "tr": "Pide sıcakken üzerine köy tereyağı gezdirilerek yenir.",
+        "en": "Wood-fired crispy Black Sea pide and hearty dark kale soup with cracked corn."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Pita_Bread.jpg/960px-Pita_Bread.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "giresun-dish-2",
+      "cityId": "giresun",
+      "name": {
+        "tr": "Giresun Tombul Fındığı & Fındıklı Burma",
+        "en": "Giresun Hazelnuts"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Dünyanın en kaliteli yağlı fındığı kabul edilen AB tescilli Giresun tombul fındığı.",
+        "en": "EU-protected plump, aromatic Giresun hazelnuts—the gold standard worldwide."
+      },
+      "howToEat": {
+        "tr": "Taze kavrulmuş fındık veya fındık ezmesi olarak tadılır.",
+        "en": "EU-protected plump, aromatic Giresun hazelnuts—the gold standard worldwide."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Hasselblade.jpg/960px-Hasselblade.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "gumushane": [
+    {
+      "id": "gumushane-dish-1",
+      "cityId": "gumushane",
+      "name": {
+        "tr": "Gümüşhane Pestili & Kömesi",
+        "en": "Gümüşhane Pestil & Köme"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Dut pekmezi, bal, süt ve bol cevizle hazırlanan coğrafi işaretli doğal enerji tatlıları.",
+        "en": "Silky mulberry-and-honey fruit leather and walnut-filled köme rolls."
+      },
+      "howToEat": {
+        "tr": "Çay yanında veya doğa yürüyüşlerinde doğal tatlı olarak tüketilir.",
+        "en": "Silky mulberry-and-honey fruit leather and walnut-filled köme rolls."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Pestil.jpg/960px-Pestil.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "gumushane-dish-2",
+      "cityId": "gumushane",
+      "name": {
+        "tr": "Siron & Kuşburnu Çayı",
+        "en": "Siron Pastry & Rosehip Tea"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Rulo yufkaların sarımsaklı yoğurt ve tereyağıyla buluştuğu siron ile C vitamini deposu kuşburnu çayı.",
+        "en": "Baked phyllo rolls soaked in garlicky yogurt and browned butter alongside wild rosehip tea."
+      },
+      "howToEat": {
+        "tr": "Sıcak siron üzerine kızdırılmış tereyağı dökülerek servis edilir.",
+        "en": "Baked phyllo rolls soaked in garlicky yogurt and browned butter alongside wild rosehip tea."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Divlja_ruza_cvijet_270508.jpg/960px-Divlja_ruza_cvijet_270508.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "hakkari": [
+    {
+      "id": "hakkari-dish-1",
+      "cityId": "hakkari",
+      "name": {
+        "tr": "Doğaba & Kepaye",
+        "en": "Doğaba Soup & Highland Cuisine"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Aşurelik buğday, süzme yoğurt, kemikli kuzu eti ve dağ otlarıyla yapılan doyurucu yayla yemeği.",
+        "en": "Hearty mountain yogurt, wheat, and tender lamb stew perfumed with wild herbs."
+      },
+      "howToEat": {
+        "tr": "Serin dağ akşamlarında sıcak tandır ekmeğiyle servis edilir.",
+        "en": "Hearty mountain yogurt, wheat, and tender lamb stew perfumed with wild herbs."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Yayla_chorba.jpg/960px-Yayla_chorba.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "hakkari-dish-2",
+      "cityId": "hakkari",
+      "name": {
+        "tr": "Şemdinli Balı & Otlu Peynir",
+        "en": "Şemdinli Wildflower Honey"
+      },
+      "type": "breakfast",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Cilo yaylalarının el değmemiş florasından süzülen yoğun aromalı karakovan balı.",
+        "en": "Pure wildflower honeycomb harvested from the pristine Cilo mountains."
+      },
+      "howToEat": {
+        "tr": "Sabah kahvaltısında taze tandır ekmeği ve otlu peynirle yenir.",
+        "en": "Pure wildflower honeycomb harvested from the pristine Cilo mountains."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Honey_comb.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "hatay": [
+    {
+      "id": "hatay-dish-1",
+      "cityId": "hatay",
+      "name": {
+        "tr": "Antakya Künefesi",
+        "en": "Antakya Künefe"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Tuzsuz taze Hatay peynirinin tel kadayıf arasında bakır tepside kömür ateşinde kızartıldığı efsane tatlı.",
+        "en": "Crisp shredded phyllo stuffed with melted unsalted Hatay cheese, baked over embers."
+      },
+      "howToEat": {
+        "tr": "Tepsiden çıktığı saniye peyniri uzarken sıcak sıcak yenir.",
+        "en": "Crisp shredded phyllo stuffed with melted unsalted Hatay cheese, baked over embers."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/K%C3%BCnefe_20230904.jpg/960px-K%C3%BCnefe_20230904.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "hatay-dish-2",
+      "cityId": "hatay",
+      "name": {
+        "tr": "Tepsi Kebabı & Humus",
+        "en": "Hatay Tepsi Kebab & Warm Hummus"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Zırh kıymasının bakır tepside salçalı sosla fırınlandığı tepsi kebabı ve tereyağlı sıcak humus.",
+        "en": "Spiced minced lamb baked flat in copper trays alongside warm butter-topped hummus."
+      },
+      "howToEat": {
+        "tr": "İnce lavaş, nar ekşili zahter salatası ve süzme yoğurtla tam bir Hatay sofrası kurulur.",
+        "en": "Spiced minced lamb baked flat in copper trays alongside warm butter-topped hummus."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Stewart-Humus_face.jpg/960px-Stewart-Humus_face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "isparta": [
+    {
+      "id": "isparta-dish-1",
+      "cityId": "isparta",
+      "name": {
+        "tr": "Isparta Fırın Kebabı",
+        "en": "Isparta Brick-Oven Lamb Kebab"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Meşe odunlu bakır kazan ve taş fırında ağır ağır pişen, lokum gibi kuzu fırın kebabı.",
+        "en": "Oak-fired slow-roasted lamb shoulder famous across the Lakes Region."
+      },
+      "howToEat": {
+        "tr": "Tırnaklı pide, kuru soğan ve yanında taze üzüm şırasıyla yenir.",
+        "en": "Oak-fired slow-roasted lamb shoulder famous across the Lakes Region."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Konya_style_kuzu_tand%C4%B1r.jpg/960px-Konya_style_kuzu_tand%C4%B1r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "isparta-dish-2",
+      "cityId": "isparta",
+      "name": {
+        "tr": "Gül Reçeli & Gül Lokumu",
+        "en": "Isparta Rose Petal Jam"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Mayıs ayında toplanan kokulu Isparta güllerinden yapılan mis kokulu gül reçeli ve lokumu.",
+        "en": "Fragrant preserve made from May-harvested Isparta Damask rose petals."
+      },
+      "howToEat": {
+        "tr": "Kahvaltıda kaymakla veya Türk kahvesinin yanında gül lokumu olarak tadılır.",
+        "en": "Fragrant preserve made from May-harvested Isparta Damask rose petals."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Rose_petals_jam.jpg/960px-Rose_petals_jam.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "mersin": [
+    {
+      "id": "mersin-dish-1",
+      "cityId": "mersin",
+      "name": {
+        "tr": "Mersin Tantunisi",
+        "en": "Mersin Tantuni"
+      },
+      "type": "street",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "İncecik doğranmış dana etinin pamuk yağı, su ve toz biberle özel sacda kavrulup lavaşa sarıldığı sokak lezzeti.",
+        "en": "Finely diced beef sizzled with paprika on a curved pan, wrapped with sumac onions and parsley."
+      },
+      "howToEat": {
+        "tr": "Limon sıkılarak, yanında acı süs biberi turşusu ve soğuk şalgamla yenir.",
+        "en": "Finely diced beef sizzled with paprika on a curved pan, wrapped with sumac onions and parsley."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Tantuni_sokak_yeme%C4%9Fi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "mersin-dish-2",
+      "cityId": "mersin",
+      "name": {
+        "tr": "Mersin Kerebiçi",
+        "en": "Mersin Kerebiç Dessert"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "İçi fıstık/ceviz dolgulu irmik kurabiyesi ve üzerinde çöven kökünden çırpılmış bembeyaz köpük.",
+        "en": "Pistachio-filled semolina cookies served under a cloud of whipped soapwort foam."
+      },
+      "howToEat": {
+        "tr": "Üzerine tarçın serpilip kaşıkla köpüğüne bandırarak yenir.",
+        "en": "Pistachio-filled semolina cookies served under a cloud of whipped soapwort foam."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Kerebi%C3%A7_20250206.jpg/960px-Kerebi%C3%A7_20250206.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "istanbul": [
+    {
+      "id": "istanbul-dish-1",
+      "cityId": "istanbul",
+      "name": {
+        "tr": "Balık Ekmek & Midye Dolma",
+        "en": "Bosphorus Balık Ekmek & Stuffed Mussels"
+      },
+      "type": "street",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Eminönü ve Karaköy kıyısında ızgara uskumru ekmek arası ile baharatlı pirinçli midye dolma.",
+        "en": "Grilled mackerel sandwiches by the Bosphorus and spiced rice-stuffed mussels."
+      },
+      "howToEat": {
+        "tr": "Boğaz esintisinde üzerine bol limon sıkılarak ve yanında turşu suyuyla yenir.",
+        "en": "Grilled mackerel sandwiches by the Bosphorus and spiced rice-stuffed mussels."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Fish_sandwich%2C_Istanbul%2C_Turkey.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "istanbul-dish-2",
+      "cityId": "istanbul",
+      "name": {
+        "tr": "Sultanahmet Köftesi & Islak Hamburger",
+        "en": "Sultanahmet Köfte & Boza"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Asırlık Sultanahmet ızgara köftesi, Taksim’in sarımsaklı ıslak hamburgeri ve Vefa’nın kış klasiği bozası.",
+        "en": "Centuries-old grilled köfte, garlicky steamed Taksim burgers, and historic Vefa boza."
+      },
+      "howToEat": {
+        "tr": "Köfte yanında piyaz ve irmik helvası; kış akşamları ise tarçınlı-leblebili boza denenir.",
+        "en": "Centuries-old grilled köfte, garlicky steamed Taksim burgers, and historic Vefa boza."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Sultanahmet_K%C3%B6ftesi.jpg/960px-Sultanahmet_K%C3%B6ftesi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "istanbul-dish-3",
+      "cityId": "istanbul",
+      "name": {
+        "tr": "Türk Lokumu & Simit-Çay",
+        "en": "Turkish Delight & Ferry Simit"
+      },
+      "type": "dessert",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Kapalıçarşı ve Mısır Çarşısı’nda çifte kavrulmuş fıstıklı lokum ile vapurda martılara eşlik eden çıtır simit.",
+        "en": "Double-roasted pistachio Turkish delight and sesame simit with hot tea on a Bosphorus ferry."
+      },
+      "howToEat": {
+        "tr": "Vapur güvertesinde ince belli bardak çayla çıtır simit İstanbul’un en ucuz ve en keyifli ritüelidir.",
+        "en": "Double-roasted pistachio Turkish delight and sesame simit with hot tea on a Bosphorus ferry."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Turkish_delight_from_Istanbul.jpg/960px-Turkish_delight_from_Istanbul.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "izmir": [
+    {
+      "id": "izmir-dish-1",
+      "cityId": "izmir",
+      "name": {
+        "tr": "İzmir Boyozu & Gevrek",
+        "en": "Izmir Boyoz & Gevrek"
+      },
+      "type": "breakfast",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Sefarad mutfağından miras kat kat çıtır hamur işi boyoz ve pekmezli gevrek.",
+        "en": "Flaky, layered Sephardic-heritage pastry and crisp Izmir-style sesame rings."
+      },
+      "howToEat": {
+        "tr": "Sabah mutlaka fırında pişmiş katı haşlanmış yumurta ve sıcak çayla Kordon’da yenir.",
+        "en": "Flaky, layered Sephardic-heritage pastry and crisp Izmir-style sesame rings."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Boyoz_g%C3%B6sterim.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "izmir-dish-2",
+      "cityId": "izmir",
+      "name": {
+        "tr": "İzmir Kumrusu & Lokma",
+        "en": "Izmir Kumru & Bomba"
+      },
+      "type": "street",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Nohut mayalı susamlı özel ekmekte tulum peynirli veya sucuk-kaşarlı kumru ve içi akışkan çikolatalı İzmir bombası.",
+        "en": "Warm sesame-crusted chickpea-yeast sandwich and molten chocolate-filled bomba cookies."
+      },
+      "howToEat": {
+        "tr": "Alsancak veya Çeşme’de gün ortası kumru, akşamüstü ise çıtır İzmir bombası denenir.",
+        "en": "Warm sesame-crusted chickpea-yeast sandwich and molten chocolate-filled bomba cookies."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Izmir_kumru_sandwich_2.jpg/960px-Izmir_kumru_sandwich_2.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "izmir-dish-3",
+      "cityId": "izmir",
+      "name": {
+        "tr": "Ege Zeytinyağlı Otları & Şevketi Bostan",
+        "en": "Aegean Wild Herbs"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Deniz börülcesi, radika, enginar ve kuzu etli şevketi bostan ile hafif ve taze Ege sofrası.",
+        "en": "Fresh coastal wild greens, sea beans, and tender lamb with blessed thistle."
+      },
+      "howToEat": {
+        "tr": "Sızma Ege zeytinyağı ve taze limon eşliğinde akşam sofralarının yıldızıdır.",
+        "en": "Fresh coastal wild greens, sea beans, and tender lamb with blessed thistle."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Entrantes.jpg/960px-Entrantes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "kars": [
+    {
+      "id": "kars-dish-1",
+      "cityId": "kars",
+      "name": {
+        "tr": "Kars Kaz Eti & Bulgur Pilavı",
+        "en": "Kars Roast Goose"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kış ayazında kurutulup fırınlanan, kendi yağıyla pişmiş bulgur pilavı üzerinde sunulan eşsiz Kars kazı.",
+        "en": "Winter-cured heritage goose roasted crisp and served over goose-broth bulgur pilaf."
+      },
+      "howToEat": {
+        "tr": "Özellikle Kasım–Mart döneminde yanında ev yapımı turşu ve ayranla yenir.",
+        "en": "Winter-cured heritage goose roasted crisp and served over goose-broth bulgur pilaf."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Roastedgoose.jpg/960px-Roastedgoose.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "kars-dish-2",
+      "cityId": "kars",
+      "name": {
+        "tr": "Kars Gravyeri & Eski Kaşarı",
+        "en": "Kars Gruyère & Aged Kaşar"
+      },
+      "type": "breakfast",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "19. yüzyıldan beri yüksek yayla sütlerinden yapılan, fındıksı aromalı dünyaca ünlü Kars gravyeri.",
+        "en": "Alpine cave-aged nutty Gruyère and sharp kaşar cheeses crafted since the 1800s."
+      },
+      "howToEat": {
+        "tr": "Boğatepe köyü veya Kars merkezde çiçek balıyla tadım yapabilirsiniz.",
+        "en": "Alpine cave-aged nutty Gruyère and sharp kaşar cheeses crafted since the 1800s."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Kars_gruyere.jpg/960px-Kars_gruyere.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "kastamonu": [
+    {
+      "id": "kastamonu-dish-1",
+      "cityId": "kastamonu",
+      "name": {
+        "tr": "Kastamonu Etli Ekmeği & Banduma",
+        "en": "Kastamonu Etli Ekmek & Banduma"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Sacda pişen çıtır kıymalı etli ekmek ve hindi suyuyla ıslatılıp cevizle servis edilen banduma.",
+        "en": "Thin griddle-baked minced meat flatbread and walnut-topped turkey broth rolls."
+      },
+      "howToEat": {
+        "tr": "Etli ekmek yanında bol köpüklü ayranla sıcak sıcak rulo yapılarak yenir.",
+        "en": "Thin griddle-baked minced meat flatbread and walnut-topped turkey broth rolls."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Etliekmek.jpg/960px-Etliekmek.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "kastamonu-dish-2",
+      "cityId": "kastamonu",
+      "name": {
+        "tr": "Çekme Helva & Siyez Bulguru",
+        "en": "Kastamonu Pulled Halva"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Elde çekilerek ağızda dağılan kıvama getirilen tescilli Kastamonu çekme helvası.",
+        "en": "Hand-pulled, melt-in-the-mouth butter halva crafted for generations."
+      },
+      "howToEat": {
+        "tr": "Sade, fıstıklı veya çikolata kaplı çeşitleri çay yanında harika gider.",
+        "en": "Hand-pulled, melt-in-the-mouth butter halva crafted for generations."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pismaniye_1_%28Piotr_Kuczynski%29.jpg/960px-Pismaniye_1_%28Piotr_Kuczynski%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "kayseri": [
+    {
+      "id": "kayseri-dish-1",
+      "cityId": "kayseri",
+      "name": {
+        "tr": "Kayseri Mantısı",
+        "en": "Kayseri Mantı"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Bir kaşığa 40 adet sığacak kadar minik kapatılan, sarımsaklı yoğurtlu ve sumaklı efsanevi mantı.",
+        "en": "Pinched dumplings so delicate that 40 fit in a single spoon, served in garlic yogurt and spiced butter."
+      },
+      "howToEat": {
+        "tr": "Üzerine kuru nane, sumak ve kırmızı biberli sos gezdirilerek sıcak yenir.",
+        "en": "Pinched dumplings so delicate that 40 fit in a single spoon, served in garlic yogurt and spiced butter."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Kayseri_Mant%C4%B1s%C4%B1_%286344302909%29.jpg/960px-Kayseri_Mant%C4%B1s%C4%B1_%286344302909%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "kayseri-dish-2",
+      "cityId": "kayseri",
+      "name": {
+        "tr": "Pastırma & Yağlama (Şebit)",
+        "en": "Kayseri Pastırma & Yağlama"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Çemenli coğrafi işaretli Kayseri pastırması ve kat kat kıymalı şebit (yağlama).",
+        "en": "Fenugreek-cured spiced beef pastırma and multi-layered savory minced-meat crepes."
+      },
+      "howToEat": {
+        "tr": "Yağlama, üzerine süzme yoğurt konulup çatala sarılarak sıcak servis edilir.",
+        "en": "Fenugreek-cured spiced beef pastırma and multi-layered savory minced-meat crepes."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Turkish_pastirma_starter.jpg/960px-Turkish_pastirma_starter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "kirklareli": [
+    {
+      "id": "kirklareli-dish-1",
+      "cityId": "kirklareli",
+      "name": {
+        "tr": "Kırklareli Köftesi & Hardaliye",
+        "en": "Kırklareli Köfte & Hardaliye"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Izgarada sulu pişen yöresel köfte ve hardal tohumuyla fermente edilen alkolsüz üzüm içeceği Hardaliye.",
+        "en": "Juicy grilled Thracian meatballs paired with mustard-seed-infused grape elixir Hardaliye."
+      },
+      "howToEat": {
+        "tr": "Mustafa Kemal Atatürk’ün 'milli içecek haline getirin' dediği Hardaliye soğuk içilir.",
+        "en": "Juicy grilled Thracian meatballs paired with mustard-seed-infused grape elixir Hardaliye."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Hardaliye.jpg/960px-Hardaliye.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "kirklareli-dish-2",
+      "cityId": "kirklareli",
+      "name": {
+        "tr": "Peynir Helvası & Kuzu Kapama",
+        "en": "Thracian Lamb Kapama"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Bahar aylarında taze soğan ve nane ile fırınlanan yumuşacık Trakya kuzu kapaması.",
+        "en": "Spring lamb oven-braised with fresh green onions, mint, and rice."
+      },
+      "howToEat": {
+        "tr": "Sıcak güveçten taze köy yoğurduyla servis edilir.",
+        "en": "Spring lamb oven-braised with fresh green onions, mint, and rice."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Kuzu_kapama_with_lamb_shank.jpg/960px-Kuzu_kapama_with_lamb_shank.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "kirsehir": [
+    {
+      "id": "kirsehir-dish-1",
+      "cityId": "kirsehir",
+      "name": {
+        "tr": "Kırşehir Çullaması & Çömlek Paça",
+        "en": "Kırşehir Çullama & Clay-Pot Paça"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kemiksiz tavuk veya etin tereyağlı sosla buluştuğu çullama ve taş fırında ağır pişen çömlek paça.",
+        "en": "Traditional slow-baked clay-pot specialties of Central Anatolia."
+      },
+      "howToEat": {
+        "tr": "Yanında taze yufka ekmeği ve sarımsaklı sirke ile sıcak tüketilir.",
+        "en": "Traditional slow-baked clay-pot specialties of Central Anatolia."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Tongue_soup.jpg/960px-Tongue_soup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "kirsehir-dish-2",
+      "cityId": "kirsehir",
+      "name": {
+        "tr": "Ahi Helvası & Cevizli Köftür",
+        "en": "Ahi Halva & Grape Köftür"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Üzüm şırası ve unla hazırlanan, kurutulmuş lokum kıvamında geleneksel Kırşehir köftürü.",
+        "en": "Chewy sun-dried grape-must sweet cubes unique to Kırşehir."
+      },
+      "howToEat": {
+        "tr": "Kış akşamlarında ceviz eşliğinde çayla tüketilir.",
+        "en": "Chewy sun-dried grape-must sweet cubes unique to Kırşehir."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cevizli_Sucuk%2C_Ni%C4%9Fde_Bor.jpg/960px-Cevizli_Sucuk%2C_Ni%C4%9Fde_Bor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "kocaeli": [
+    {
+      "id": "kocaeli-dish-1",
+      "cityId": "kocaeli",
+      "name": {
+        "tr": "İzmit Pişmaniyesi",
+        "en": "İzmit Pişmaniye"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Un, tereyağı ve şekerin ustalıkla çekilip pamuk gibi incecik tellere dönüştüğü tescilli İzmit klasiği.",
+        "en": "Fluffy spun-sugar and roasted-flour strands that melt instantly on the tongue."
+      },
+      "howToEat": {
+        "tr": "Sade, fıstıklı veya çikolata kaplı olarak kahve yanında tadılır.",
+        "en": "Fluffy spun-sugar and roasted-flour strands that melt instantly on the tongue."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pismaniye_1_%28Piotr_Kuczynski%29.jpg/960px-Pismaniye_1_%28Piotr_Kuczynski%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "kocaeli-dish-2",
+      "cityId": "kocaeli",
+      "name": {
+        "tr": "Kandıra Yoğurdu & Mancarlı Pide",
+        "en": "Kandıra Buffalo Yogurt"
+      },
+      "type": "breakfast",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Manda sütüyle mayalanan kalıp gibi Kandıra yoğurdu ve yöresel otlu mancarlı pide.",
+        "en": "Thick, creamy water-buffalo yogurt and wild-greens baked pide."
+      },
+      "howToEat": {
+        "tr": "Kahvaltıda veya yemek yanında bal ile tüketilir.",
+        "en": "Thick, creamy water-buffalo yogurt and wild-greens baked pide."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Joghurt.jpg/960px-Joghurt.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "konya": [
+    {
+      "id": "konya-dish-1",
+      "cityId": "konya",
+      "name": {
+        "tr": "Konya Etliekmeği & Bıçakarası",
+        "en": "Konya Etliekmek"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Neredeyse 1 metre uzunluğunda, incecik çıtır hamur üzerinde zırh kıymasıyla taş fırında pişen Konya simgesi.",
+        "en": "Nearly meter-long ultra-thin crispy flatbread topped with hand-minced beef and peppers."
+      },
+      "howToEat": {
+        "tr": "Kısa dilimler halinde limon ve taze maydanozla, yanında ayranla yenir.",
+        "en": "Nearly meter-long ultra-thin crispy flatbread topped with hand-minced beef and peppers."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Etliekmek.jpg/960px-Etliekmek.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "konya-dish-2",
+      "cityId": "konya",
+      "name": {
+        "tr": "Fırın Kebabı & Bamya Çorbası",
+        "en": "Konya Fırın Kebab & Okra Soup"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Bakır tencerede kendi yağıyla 6 saat pişen kuzu fırın kebabı ve ekşili minik kurutulmuş bamya çorbası.",
+        "en": "6-hour slow-roasted lamb and tangy miniature dried-okra soup."
+      },
+      "howToEat": {
+        "tr": "Konya düğün ve misafir sofralarının olmazsa olmazı bamya çorbası yemek ortasında bile içilir.",
+        "en": "6-hour slow-roasted lamb and tangy miniature dried-okra soup."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Bamya_%C3%87orbas%C4%B1%2C_Konya.jpg/960px-Bamya_%C3%87orbas%C4%B1%2C_Konya.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "kutahya": [
+    {
+      "id": "kutahya-dish-1",
+      "cityId": "kutahya",
+      "name": {
+        "tr": "Cimcik Mantısı & Tirit",
+        "en": "Kütahya Cimcik Mantı"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Fiyonk şeklinde bükülerek hazırlanan el kesimi cimcik hamuru, sarımsaklı yoğurt ve tereyağlı sosla.",
+        "en": "Hand-pinched bow-shaped pasta topped with garlic yogurt and sizzling spiced butter."
+      },
+      "howToEat": {
+        "tr": "Sıcak servis edilir, yanında ev yapımı tarhana çorbasıyla harika bir öğün olur.",
+        "en": "Hand-pinched bow-shaped pasta topped with garlic yogurt and sizzling spiced butter."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kayseride_bir_restoranda_Kayseri_mant%C4%B1s%C4%B1_%28cropped%29.jpg/960px-Kayseride_bir_restoranda_Kayseri_mant%C4%B1s%C4%B1_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "kutahya-dish-2",
+      "cityId": "kutahya",
+      "name": {
+        "tr": "Sıkıcık Çorbası & Tosunum Böreği",
+        "en": "Sıkıcık Soup & Haşhaşlı Börek"
+      },
+      "type": "street",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Bulgur topları ve tarhanalı sıkıcık çorbası ile bol haşhaşlı çıtır Kütahya bükmesi.",
+        "en": "Hearty bulgur-ball soup and flaky poppy-seed savory pastries."
+      },
+      "howToEat": {
+        "tr": "Fırından sıcak çıkan haşhaşlı bükme sabah çayıyla yenir.",
+        "en": "Hearty bulgur-ball soup and flaky poppy-seed savory pastries."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Meat_burek_%28GAK_bakery%2C_Belgrade%2C_Serbia%29.jpg/960px-Meat_burek_%28GAK_bakery%2C_Belgrade%2C_Serbia%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "malatya": [
+    {
+      "id": "malatya-dish-1",
+      "cityId": "malatya",
+      "name": {
+        "tr": "Analı Kızlı & Kağıt Kebabı",
+        "en": "Analı Kızlı & Paper-Wrapped Lamb"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kıymalı büyük ve minik bulgur köftelerinin nohutlu ekşili çorbası ile yağlı kağıtta lokum gibi pişen kuzu kebabı.",
+        "en": "Stuffed and mini bulgur dumplings in tangy chickpea broth, plus parchment-roasted lamb."
+      },
+      "howToEat": {
+        "tr": "Üzerine naneli tereyağı gezdirilerek sıcak servis edilir.",
+        "en": "Stuffed and mini bulgur dumplings in tangy chickpea broth, plus parchment-roasted lamb."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Anal%C4%B1_K%C4%B1zl%C4%B1_K%C3%B6fte.jpg/960px-Anal%C4%B1_K%C4%B1zl%C4%B1_K%C3%B6fte.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "malatya-dish-2",
+      "cityId": "malatya",
+      "name": {
+        "tr": "Malatya Kayısısı & Kayısı Tatlısı",
+        "en": "Malatya Apricots"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "AB coğrafi işaretli güneş kurusu Malatya kayısısı ve içi ceviz-kaymak dolgulu kayısı tatlısı.",
+        "en": "EU-protected sun-dried Malatya apricots stuffed with clotted cream and walnuts."
+      },
+      "howToEat": {
+        "tr": "Yemek sonrası hafif ve doğal bir tatlı olarak mutlaka deneyin.",
+        "en": "EU-protected sun-dried Malatya apricots stuffed with clotted cream and walnuts."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Apricot_and_cross_section.jpg/960px-Apricot_and_cross_section.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "manisa": [
+    {
+      "id": "manisa-dish-1",
+      "cityId": "manisa",
+      "name": {
+        "tr": "Manisa Kebabı",
+        "en": "Manisa Kebab"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Şişte pişen özel kuzu-dana köftesinin pide, tereyağı, domates sosu, sumaklı soğan ve köz biberle buluşması.",
+        "en": "Charcoal-grilled spiced kebab over warm pide, sizzling butter, tomato sauce, and yogurt."
+      },
+      "howToEat": {
+        "tr": "Közlenmiş yeşil biber ve sumaklı piyaz eşliğinde sıcak yenir.",
+        "en": "Charcoal-grilled spiced kebab over warm pide, sizzling butter, tomato sauce, and yogurt."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Kebab_of_Manisa.jpg/960px-Kebab_of_Manisa.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "manisa-dish-2",
+      "cityId": "manisa",
+      "name": {
+        "tr": "Mesir Macunu & Akhisar Köfte",
+        "en": "Mesir Paste & Akhisar Köfte"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "41 çeşit baharattan oluşan 480 yıllık şifalı Mesir Macunu ve meşhur Akhisar ızgara köftesi.",
+        "en": "480-year-old 41-spice herbal Mesir paste and famed grilled Akhisar meatballs."
+      },
+      "howToEat": {
+        "tr": "Mesir macununu tatlı-baharatlı yerel bir hatıra olarak mutlaka tadın.",
+        "en": "480-year-old 41-spice herbal Mesir paste and famed grilled Akhisar meatballs."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Mesir_Macunu_Festivali_2010_Manisa_Turkey.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "kahramanmaras": [
+    {
+      "id": "kahramanmaras-dish-1",
+      "cityId": "kahramanmaras",
+      "name": {
+        "tr": "Maraş Dövme Dondurması",
+        "en": "Maraş Stretchy Ice Cream"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Keçi sütü ve yabani dağ orkidesi salebiyle dövülerek yapılan, bıçakla kesilen efsanevi dondurma.",
+        "en": "World-famous chewy goat-milk and wild-orchid salep ice cream firm enough to slice with a knife."
+      },
+      "howToEat": {
+        "tr": "Baklava arasında veya külah/tabakta bıçakla keserek yenir.",
+        "en": "World-famous chewy goat-milk and wild-orchid salep ice cream firm enough to slice with a knife."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Dondurma_%285065600007%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "kahramanmaras-dish-2",
+      "cityId": "kahramanmaras",
+      "name": {
+        "tr": "Eli Böğründe & Maraş Tarhanası",
+        "en": "Eli Böğründe & Crispy Tarhana"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kuzu eti, biber, domates ve sarımsağın yan yana taş fırında piştiği tepsi yemeği ile cips gibi çıtır Maraş tarhanası.",
+        "en": "Side-by-side wood-oven lamb tray dish and crispy sun-dried yogurt tarhana chips."
+      },
+      "howToEat": {
+        "tr": "Çıtır Maraş tarhanasını cevizle birlikte atıştırmalık gibi deneyin!",
+        "en": "Side-by-side wood-oven lamb tray dish and crispy sun-dried yogurt tarhana chips."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tarhana_soup_in_Ankara.jpg/960px-Tarhana_soup_in_Ankara.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "mardin": [
+    {
+      "id": "mardin-dish-1",
+      "cityId": "mardin",
+      "name": {
+        "tr": "Kaburga Dolması & İkbebet (İçli Köfte)",
+        "en": "Mardin Stuffed Ribs & İkbebet"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Baharatlı bademli iç pilavlı kuzu kaburga ve incecik haşlama Mardin içli köftesi (ikbebet).",
+        "en": "Aromatic almond-rice stuffed lamb ribs and delicate boiled Mesopotamian bulgur dumplings."
+      },
+      "howToEat": {
+        "tr": "Yanında reyhan şerbeti veya Süryani çöreğiyle taş teraslarda tadılır.",
+        "en": "Aromatic almond-rice stuffed lamb ribs and delicate boiled Mesopotamian bulgur dumplings."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/French_School_-_Enjoying_Coffee_-_Google_Art_Project.jpg/960px-French_School_-_Enjoying_Coffee_-_Google_Art_Project.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "mardin-dish-2",
+      "cityId": "mardin",
+      "name": {
+        "tr": "Mardin Badem Şekeri & Mırra",
+        "en": "Blue Almond Candy & Mırra Coffee"
+      },
+      "type": "drink",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Lahor ağacıyla doğal maviye boyanan tarçınlı badem şekeri ve defalarca demlenen sert Arap kahvesi Mırra.",
+        "en": "Naturally blue-tinted cinnamon almonds and intensely strong twice-brewed Mırra coffee."
+      },
+      "howToEat": {
+        "tr": "Mırra fincanı içildikten sonra masaya bırakılmaz, doğrudan sunana geri verilir!",
+        "en": "Naturally blue-tinted cinnamon almonds and intensely strong twice-brewed Mırra coffee."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Turkish_coffee_in_Abu_Ghosh.jpg/960px-Turkish_coffee_in_Abu_Ghosh.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "mugla": [
+    {
+      "id": "mugla-dish-1",
+      "cityId": "mugla",
+      "name": {
+        "tr": "Çökertme Kebabı",
+        "en": "Bodrum Çökertme Kebab"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kibrit çöpü inceliğinde çıtır patates kızartması, sarımsaklı yoğurt, domates sosu ve jülyen bonfile.",
+        "en": "Matchstick-thin crispy fries topped with garlic yogurt, tomato sauce, and seared beef strips."
+      },
+      "howToEat": {
+        "tr": "Tüm katmanları bir arada çatala alarak sıcak sıcak yenir.",
+        "en": "Matchstick-thin crispy fries topped with garlic yogurt, tomato sauce, and seared beef strips."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/%C3%87%C3%B6kertme_kebab%C4%B1_%28cropped%29.jpg/960px-%C3%87%C3%B6kertme_kebab%C4%B1_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "mugla-dish-2",
+      "cityId": "mugla",
+      "name": {
+        "tr": "Muğla Saraylısı & Kabak Çiçeği Dolması",
+        "en": "Stuffed Zucchini Blossoms"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Sabah gün doğmadan toplanan kabak çiçeklerinin zeytinyağlı pirinçle doldurulması ve cevizli Muğla saraylısı.",
+        "en": "Delicate dawn-picked squash blossoms stuffed with herbed rice and olive oil."
+      },
+      "howToEat": {
+        "tr": "Soğuk Ege mezesi olarak taze limonla servis edilir.",
+        "en": "Delicate dawn-picked squash blossoms stuffed with herbed rice and olive oil."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Kolokythoanthoi_gemistoi_me_giaourti.jpg/960px-Kolokythoanthoi_gemistoi_me_giaourti.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "mus": [
+    {
+      "id": "mus-dish-1",
+      "cityId": "mus",
+      "name": {
+        "tr": "Muş Köftesi (Hafta Direği) & Çorti Aşı",
+        "en": "Muş Stuffed Köfte & Çorti"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Büyük boy baharatlı içli köfte ve salamura lahana turşusuyla pişen yöresel çorti aşı.",
+        "en": "Large spiced highland bulgur dumplings and hearty pickled-cabbage stew."
+      },
+      "howToEat": {
+        "tr": "Sıcak çorba suyu ve süzme yoğurt eşliğinde yenir.",
+        "en": "Large spiced highland bulgur dumplings and hearty pickled-cabbage stew."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Kibbeh3.jpg/960px-Kibbeh3.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "mus-dish-2",
+      "cityId": "mus",
+      "name": {
+        "tr": "Hez Dolması & Yayla Ayranı",
+        "en": "Stuffed Cabbage & Highland Ayran"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Kuzu etli, bulgurlu lahana sarması ve doğal yayık ayranı.",
+        "en": "Savory lamb-and-bulgur cabbage rolls paired with churned ayran."
+      },
+      "howToEat": {
+        "tr": "Kış ve bahar sofralarında sıcak olarak servis edilir.",
+        "en": "Savory lamb-and-bulgur cabbage rolls paired with churned ayran."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Lahana_sarma.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "nevsehir": [
+    {
+      "id": "nevsehir-dish-1",
+      "cityId": "nevsehir",
+      "name": {
+        "tr": "Testi Kebabı",
+        "en": "Cappadocia Clay-Pot Testi Kebab"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Avanos kiliyle yapılmış toprak testide saatlerce ağır ağır pişip masada kırılan efsanevi Kapadokya kebabı.",
+        "en": "Lamb and vegetables slow-cooked in a sealed Avanos clay jug cracked open tableside."
+      },
+      "howToEat": {
+        "tr": "Testinin ağzı servis anında şef tarafından kırılır, yanında pilavla sıcak yenir.",
+        "en": "Lamb and vegetables slow-cooked in a sealed Avanos clay jug cracked open tableside."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/TestiKebabGoreme.jpg/960px-TestiKebabGoreme.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "nevsehir-dish-2",
+      "cityId": "nevsehir",
+      "name": {
+        "tr": "Nevşehir Tava & Köftür",
+        "en": "Nevşehir Tava & Grape Köftür"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Taş fırında kuzu eti, sivri biber ve sarımsakla pişen Nevşehir tava ile üzüm şıralı doğal tatlı köftür.",
+        "en": "Stone-oven roasted lamb and pepper casserole plus local grape-must sweets."
+      },
+      "howToEat": {
+        "tr": "Fırından çıkan sıcak tavanın suyuna köy ekmeği banarak yenir.",
+        "en": "Stone-oven roasted lamb and pepper casserole plus local grape-must sweets."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Turkish_Shrimp_Casserole_%28Karides_G%C3%BCve%C3%A7_or_Garlic_Butter_Shrimp%29.jpg/960px-Turkish_Shrimp_Casserole_%28Karides_G%C3%BCve%C3%A7_or_Garlic_Butter_Shrimp%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "nigde": [
+    {
+      "id": "nigde-dish-1",
+      "cityId": "nigde",
+      "name": {
+        "tr": "Niğde Tavası",
+        "en": "Niğde Tava"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "İri doğranmış kuzu eti, yeşil biber, domates ve kuyruk yağının mahalle taş fırınında ağır ağır pişmiş hali.",
+        "en": "Simple, deeply flavorful stone-oven lamb, green pepper, and tomato tray bake."
+      },
+      "howToEat": {
+        "tr": "Tırnaklı sıcak pide ve buz gibi ayranla servis edilir.",
+        "en": "Simple, deeply flavorful stone-oven lamb, green pepper, and tomato tray bake."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Castiron-skillets.jpg/960px-Castiron-skillets.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "nigde-dish-2",
+      "cityId": "nigde",
+      "name": {
+        "tr": "Niğde Gazozu & Mazaklı Köftesi",
+        "en": "Niğde Soda & Local Dishes"
+      },
+      "type": "drink",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "1962’den beri frambuaz aromasıyla Türkiye’nin en sevilen yerel gazozlarından Niğde Gazozu.",
+        "en": "Turkey's beloved raspberry-scented craft soda bottled in Niğde since 1962."
+      },
+      "howToEat": {
+        "tr": "Yemeklerin yanında buz gibi cam şişeden içilir.",
+        "en": "Turkey's beloved raspberry-scented craft soda bottled in Niğde since 1962."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Cider_%28lemon-lime_drink%29.jpg/960px-Cider_%28lemon-lime_drink%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "ordu": [
+    {
+      "id": "ordu-dish-1",
+      "cityId": "ordu",
+      "name": {
+        "tr": "Ordu Yağlısı (Pide) & Melocan Kavurması",
+        "en": "Ordu Butter Pide & Wild Greens"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "İncecik hamurda bol köy tereyağlı Ordu pidesi ve baharda toplanan yöresel diken ucu (melocan) kavurması.",
+        "en": "Crisp butter-glossed Black Sea pide and sautéed wild spring forest shoots."
+      },
+      "howToEat": {
+        "tr": "Pide masaya geldiğinde üzerine taze yayla tereyağı sürülerek yenir.",
+        "en": "Crisp butter-glossed Black Sea pide and sautéed wild spring forest shoots."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Pita_Bread.jpg/960px-Pita_Bread.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "ordu-dish-2",
+      "cityId": "ordu",
+      "name": {
+        "tr": "Ordu Tostu & Fındık",
+        "en": "Ordu Toast & Hazelnuts"
+      },
+      "type": "street",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Özel bazlama benzeri ekmek, yerel sucuk ve tereyağıyla yapılan tescilli Ordu tostu.",
+        "en": "Pressed spiced-sucuk and melted-cheese toast on signature soft bread."
+      },
+      "howToEat": {
+        "tr": "Sahil yürüyüşünde sıcak çay eşliğinde denenir.",
+        "en": "Pressed spiced-sucuk and melted-cheese toast on signature soft bread."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Grilled_cheese_sandwich.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "rize": [
+    {
+      "id": "rize-dish-1",
+      "cityId": "rize",
+      "name": {
+        "tr": "Muhlama (Kuymak) & Rize Kavurması",
+        "en": "Rize Muhlama & Kavurma"
+      },
+      "type": "breakfast",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kolot peyniri, mısır unu ve mis gibi yayla tereyağının metrelerce uzayan efsanevi sıcak uyumu.",
+        "en": "Bubble-hot stretchy mountain cheese and toasted cornmeal fondue."
+      },
+      "howToEat": {
+        "tr": "Sıcak mısır ekmeğiyle soğumadan tavadan kaşıkla yenir.",
+        "en": "Bubble-hot stretchy mountain cheese and toasted cornmeal fondue."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Kuymak%2C_2020.jpg/960px-Kuymak%2C_2020.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "rize-dish-2",
+      "cityId": "rize",
+      "name": {
+        "tr": "Hamsiköy / Rize Sütlacı & Anzer Balı",
+        "en": "Baked Rice Pudding & Rize Tea"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Üzeri fırında nar gibi kızarmış fındıklı sütlaç ve taze hasat Rize çayı.",
+        "en": "Caramelized oven-baked rice pudding topped with crushed hazelnuts and fresh Rize tea."
+      },
+      "howToEat": {
+        "tr": "Yayla gezisi sonrası sıcak çay eşliğinde tadılır.",
+        "en": "Caramelized oven-baked rice pudding topped with crushed hazelnuts and fresh Rize tea."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/S%C3%BCtla%C3%A7_%28Hamsik%C3%B6y%29.jpg/960px-S%C3%BCtla%C3%A7_%28Hamsik%C3%B6y%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "sakarya": [
+    {
+      "id": "sakarya-dish-1",
+      "cityId": "sakarya",
+      "name": {
+        "tr": "Islama Köfte",
+        "en": "Adapazarı Islama Köfte"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kemik suyu ve kırmızı toz biberli sosa batırılıp ızgarada kızartılan ekmekler üzerinde nefis Adapazarı köftesi.",
+        "en": "Grilled meatballs served over bread slices dipped in spiced beef-bone broth and charred on the grill."
+      },
+      "howToEat": {
+        "tr": "Üzüm şırası, piyaz ve köz biberle birlikte yenir; ardından kabak tatlısı gelir.",
+        "en": "Grilled meatballs served over bread slices dipped in spiced beef-bone broth and charred on the grill."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Islama_k%C3%B6fte.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "sakarya-dish-2",
+      "cityId": "sakarya",
+      "name": {
+        "tr": "Adapazarı Kabak Tatlısı",
+        "en": "Adapazarı Pumpkin Dessert"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Sakarya’nın meşhur beyaz kestane kabağından yapılan, cevizli ve kaymaklı efsane tatlı.",
+        "en": "Velvety caramelized local white pumpkin served with walnuts or clotted cream."
+      },
+      "howToEat": {
+        "tr": "Islama köfte sonrası masanın değişmez finalidir.",
+        "en": "Velvety caramelized local white pumpkin served with walnuts or clotted cream."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Baked_pumpkin.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "samsun": [
+    {
+      "id": "samsun-dish-1",
+      "cityId": "samsun",
+      "name": {
+        "tr": "Bafra & Terme Pidesi",
+        "en": "Bafra & Terme Pide"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kapalı çıtır hamuruyla ünlü Bafra pidesi ve açık, yumuşak kenarlı bol tereyağlı Terme pidesi.",
+        "en": "Crisp closed-crust Bafra pide and open-faced buttered Terme pide."
+      },
+      "howToEat": {
+        "tr": "Pazar sabahlarının vazgeçilmez Samsun geleneğidir; fırından çıkar çıkmaz sıcak yenir.",
+        "en": "Crisp closed-crust Bafra pide and open-faced buttered Terme pide."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Bafra_pidesi.jpg/960px-Bafra_pidesi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "samsun-dish-2",
+      "cityId": "samsun",
+      "name": {
+        "tr": "Bafra Nokulu & Kaz Tiridi",
+        "en": "Bafra Nokul & Goose Tirit"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kuru üzüm, ceviz ve tarçınlı kıvrım çörek Bafra nokulu ile kış klasiği kaz tiridi.",
+        "en": "Swirled walnut-and-raisin pastry nokul and winter braised goose over broth-soaked yufka."
+      },
+      "howToEat": {
+        "tr": "Çay yanında taze Bafra nokulu atıştırmalık olarak harikadır.",
+        "en": "Swirled walnut-and-raisin pastry nokul and winter braised goose over broth-soaked yufka."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Samsun_y%C3%B6resi-Nokul.jpg/960px-Samsun_y%C3%B6resi-Nokul.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "siirt": [
+    {
+      "id": "siirt-dish-1",
+      "cityId": "siirt",
+      "name": {
+        "tr": "Siirt Büryan Kebabı",
+        "en": "Siirt Büryan Kebab"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "3 metrelik kuyu tandırda sabahtan pişen, kemiksiz lokum gibi kuzu eti — Siirt’in dünyaca ünlü lezzeti.",
+        "en": "Pit-steamed tender lamb slow-cooked in a 3-meter deep brick tandır."
+      },
+      "howToEat": {
+        "tr": "Geleneksel olarak sabah erken saatlerde ve öğlen, sıcak pideyle yenir.",
+        "en": "Pit-steamed tender lamb slow-cooked in a 3-meter deep brick tandır."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Siirt_b%C3%BCryan_kebab%C4%B1_4.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "siirt-dish-2",
+      "cityId": "siirt",
+      "name": {
+        "tr": "Perde Pilavı & Siirt Fıstığı",
+        "en": "Perde Pilavı (Veiled Pilaf)"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Bademle süslü çıtır hamur kubbesi içinde tavuklu, kuş üzümlü ve baharatlı şölen pilavı.",
+        "en": "Spiced chicken, currant, and almond rice baked inside a crisp almond-studded pastry dome."
+      },
+      "howToEat": {
+        "tr": "Masada hamur kubbesi kesilerek paylaşılır.",
+        "en": "Spiced chicken, currant, and almond rice baked inside a crisp almond-studded pastry dome."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Perde_pilav.jpg/960px-Perde_pilav.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "sinop": [
+    {
+      "id": "sinop-dish-1",
+      "cityId": "sinop",
+      "name": {
+        "tr": "Sinop Mantısı",
+        "en": "Sinop Mantı"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "İncecik hamurla kulak şeklinde iri kapatılan, yarısı sarımsaklı yoğurtlu yarısı cevizli efsanevi mantı!",
+        "en": "Large ear-shaped handmade dumplings served half with garlic yogurt and half with crushed walnuts!"
+      },
+      "howToEat": {
+        "tr": "Sinop’a özel 'karışık' (yarı yoğurtlu, yarı cevizli-tereyağlı) isteyin.",
+        "en": "Large ear-shaped handmade dumplings served half with garlic yogurt and half with crushed walnuts!"
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Sinop_manti.jpg/960px-Sinop_manti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "sinop-dish-2",
+      "cityId": "sinop",
+      "name": {
+        "tr": "Nokul & Karadeniz Hamsisi",
+        "en": "Sinop Nokul Pastry"
+      },
+      "type": "street",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kıymalı veya üzümlü-cevizli rulo açma çörek Sinop nokulu.",
+        "en": "Flaky rolled pastries filled with either spiced meat or walnuts and raisins."
+      },
+      "howToEat": {
+        "tr": "Kale çevresinde yürürken fırından sıcak nokul alın.",
+        "en": "Flaky rolled pastries filled with either spiced meat or walnuts and raisins."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Samsun_y%C3%B6resi-Nokul.jpg/960px-Samsun_y%C3%B6resi-Nokul.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "sivas": [
+    {
+      "id": "sivas-dish-1",
+      "cityId": "sivas",
+      "name": {
+        "tr": "Sivas Köftesi",
+        "en": "Sivas Köfte"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Ekmek ve baharat eklenmeden sadece dana-kuzu eti ve tuzla yoğrulup kömür ateşinde pişen coğrafi işaretli köfte.",
+        "en": "Pure, juicy charcoal-grilled meatballs made solely from local beef, lamb, and salt—no bread or spices."
+      },
+      "howToEat": {
+        "tr": "Izgarada ısıtılmış tırnaklı pide, köz domates-biber ve ayranla yenir.",
+        "en": "Pure, juicy charcoal-grilled meatballs made solely from local beef, lamb, and salt—no bread or spices."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Izgara_k%C3%B6fte.jpg/960px-Izgara_k%C3%B6fte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "sivas-dish-2",
+      "cityId": "sivas",
+      "name": {
+        "tr": "Sivas Katmeri & Pezik Turşusu",
+        "en": "Sivas Flaky Katmer"
+      },
+      "type": "breakfast",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Tereyağıyla kat kat açılıp sacda çıtır pişirilen, kahvaltıların yıldızı Sivas katmeri.",
+        "en": "Multi-layered buttery griddle-baked flaky flatbread."
+      },
+      "howToEat": {
+        "tr": "Sabah kahvaltısında taze peynir, bal ve demli çayla sıcak tüketilir.",
+        "en": "Multi-layered buttery griddle-baked flaky flatbread."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Katmer_%28Antep%29.jpg/960px-Katmer_%28Antep%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "tekirdag": [
+    {
+      "id": "tekirdag-dish-1",
+      "cityId": "tekirdag",
+      "name": {
+        "tr": "Tekirdağ Köftesi",
+        "en": "Tekirdağ Köfte"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "İrmikli ve baharatlı özel harcıyla elastik dokulu, yanında mutlaka acı kırmızı biber sosuyla gelen klasik.",
+        "en": "Springy, aromatic grilled meatballs famed across Thrace."
+      },
+      "howToEat": {
+        "tr": "Klasik piyaz ve özel acı biber sosuna batırılarak yenir.",
+        "en": "Springy, aromatic grilled meatballs famed across Thrace."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Tekirda%C4%9FKofte.JPG/960px-Tekirda%C4%9FKofte.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "tekirdag-dish-2",
+      "cityId": "tekirdag",
+      "name": {
+        "tr": "Hayrabolu Tatlısı",
+        "en": "Hayrabolu Cheese Dessert"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Tuzsuz peynirli şerbetli tatlı; üzerine bol tahin, fındık ve kaymak eklenerek servis edilir.",
+        "en": "Warm syrupy cheese pastry crowned with tahini, hazelnuts, and clotted cream."
+      },
+      "howToEat": {
+        "tr": "Tekirdağ köftesinin hemen ardından paylaşmalık harika bir tatlıdır.",
+        "en": "Warm syrupy cheese pastry crowned with tahini, hazelnuts, and clotted cream."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Hayrabolu_Dessert.jpg/960px-Hayrabolu_Dessert.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "tokat": [
+    {
+      "id": "tokat-dish-1",
+      "cityId": "tokat",
+      "name": {
+        "tr": "Tokat Kebabı",
+        "en": "Tokat Kebab"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Özel dikey fırında kuzu eti, patlıcan, bütün sarımsak ve domatesin birbirinin yağıyla damlaya damlaya piştiği şölen.",
+        "en": "Vertical-hearth lamb, eggplant, whole garlic, and tomato roasted so juices baste the flatbread below."
+      },
+      "howToEat": {
+        "tr": "Altta yağlanan sıcak lavaşın üzerine tüm malzemeler çekilerek yenir.",
+        "en": "Vertical-hearth lamb, eggplant, whole garlic, and tomato roasted so juices baste the flatbread below."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Tokat_kebap.jpg/960px-Tokat_kebap.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "tokat-dish-2",
+      "cityId": "tokat",
+      "name": {
+        "tr": "Zile Pekmezi & Bat",
+        "en": "Zile White Pekmez & Bat"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Yeşil mercimek, ince bulgur, ceviz ve asma yaprağıyla hazırlanan serinletici 'Bat' ile bembeyaz Zile pekmezi.",
+        "en": "Refreshing chilled lentil-bulgur-walnut dip wrapped in fresh vine leaves."
+      },
+      "howToEat": {
+        "tr": "Bat, taze haşlanmış Tokat asma yaprağına sarılarak kaşıksız yenir.",
+        "en": "Refreshing chilled lentil-bulgur-walnut dip wrapped in fresh vine leaves."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Postna_sarma_%28vegetarian_sarma%2C_Cuisine_of_Serbia%29.jpg/960px-Postna_sarma_%28vegetarian_sarma%2C_Cuisine_of_Serbia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "trabzon": [
+    {
+      "id": "trabzon-dish-1",
+      "cityId": "trabzon",
+      "name": {
+        "tr": "Akçaabat Köftesi & Kuymak",
+        "en": "Akçaabat Köfte & Kuymak"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Sarımsaklı ve sulu coğrafi işaretli Akçaabat köftesi ile uzayan peynirli Karadeniz kuymağı.",
+        "en": "Garlicky, juicy charcoal-grilled Akçaabat meatballs and stretchy cheesy kuymak."
+      },
+      "howToEat": {
+        "tr": "Köfte yanında piyaz ve köz biberle; kuymak ise sabah kahvaltısında yenir.",
+        "en": "Garlicky, juicy charcoal-grilled Akçaabat meatballs and stretchy cheesy kuymak."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Akcaabatkofte.jpg/960px-Akcaabatkofte.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "trabzon-dish-2",
+      "cityId": "trabzon",
+      "name": {
+        "tr": "Hamsiköy Sütlacı & Trabzon Pidesi",
+        "en": "Hamsiköy Baked Rice Pudding"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Zigana yaylası sütünden yapılan, fındıklı ve üzeri fırınlanmış meşhur Hamsiköy sütlacı.",
+        "en": "Creamy alpine-milk rice pudding caramelized in the oven and dusted with hazelnuts."
+      },
+      "howToEat": {
+        "tr": "Sümela veya Zigana dönüşü Hamsiköy’de sıcak/ılık yemek bir klasiktir.",
+        "en": "Creamy alpine-milk rice pudding caramelized in the oven and dusted with hazelnuts."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/S%C3%BCtla%C3%A7_%28Hamsik%C3%B6y%29.jpg/960px-S%C3%BCtla%C3%A7_%28Hamsik%C3%B6y%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "tunceli": [
+    {
+      "id": "tunceli-dish-1",
+      "cityId": "tunceli",
+      "name": {
+        "tr": "Şir (Babuko) & Gulik Kavurması",
+        "en": "Şir Flatbread & Wild Gulik"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Közde pişen hamurun ortasının oyulup sarımsaklı yoğurt ve kızgın tereyağıyla doldurulduğu geleneksel Şir.",
+        "en": "Hearth-baked flatbread filled with garlicky yogurt and sizzling mountain butter."
+      },
+      "howToEat": {
+        "tr": "Munzur’un serin havasında sıcak ve paylaşmalık olarak yenir.",
+        "en": "Hearth-baked flatbread filled with garlicky yogurt and sizzling mountain butter."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Joghurt.jpg/960px-Joghurt.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "tunceli-dish-2",
+      "cityId": "tunceli",
+      "name": {
+        "tr": "Munzur Yayla Balı & Dut",
+        "en": "Munzur Honey & Mulberries"
+      },
+      "type": "breakfast",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Endemik florasıyla ünlü Munzur yaylalarının katkısız balı ve doğal kurutulmuş dutu.",
+        "en": "Wildflower mountain honey from Munzur Valley and sweet sun-dried mulberries."
+      },
+      "howToEat": {
+        "tr": "Sabah kahvaltısında taze köy tereyağıyla tadılır.",
+        "en": "Wildflower mountain honey from Munzur Valley and sweet sun-dried mulberries."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Honey_comb.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "sanliurfa": [
+    {
+      "id": "sanliurfa-dish-1",
+      "cityId": "sanliurfa",
+      "name": {
+        "tr": "Urfa Kebabı & Ciğer Şiş",
+        "en": "Urfa Kebab & Spiced Liver"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Acısız ama yoğun aromalı zırh kıyması Urfa kebabı ve günün her saati közde pişen kuzu ciğer şiş.",
+        "en": "Aromatic non-spicy hand-minced lamb kebab and charcoal-seared lamb liver skewers."
+      },
+      "howToEat": {
+        "tr": "Tırnaklı sıcak pide, isot, köz patlıcan ve bakır tasta köpüklü ayranla yenir.",
+        "en": "Aromatic non-spicy hand-minced lamb kebab and charcoal-seared lamb liver skewers."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ha%C5%9Fha%C5%9F_kebab%C4%B1.jpg/960px-Ha%C5%9Fha%C5%9F_kebab%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "sanliurfa-dish-2",
+      "cityId": "sanliurfa",
+      "name": {
+        "tr": "Şıllık Tatlısı & Çiğ Köfte",
+        "en": "Şıllık Crepe Dessert & Çiğ Köfte"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "İnce krep katları arasında bol ceviz/fıstık ve tereyağlı şerbetle hazırlanan Urfa’nın tescilli tatlısı.",
+        "en": "Thin layered crepes filled with walnuts or pistachios and drizzled with warm butter syrup."
+      },
+      "howToEat": {
+        "tr": "Sıra gecelerinin ve Urfa akşamlarının vazgeçilmez tatlı finalidir.",
+        "en": "Thin layered crepes filled with walnuts or pistachios and drizzled with warm butter syrup."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/%C5%9E%C4%B1ll%C4%B1k_dessert_served_at_Hac%C4%B1baba_in_%C5%9Eanl%C4%B1urfa%2C_full_plate_view.jpg/960px-%C5%9E%C4%B1ll%C4%B1k_dessert_served_at_Hac%C4%B1baba_in_%C5%9Eanl%C4%B1urfa%2C_full_plate_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "usak": [
+    {
+      "id": "usak-dish-1",
+      "cityId": "usak",
+      "name": {
+        "tr": "Uşak Tarhanası",
+        "en": "Uşak Tarhana Soup"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "21 gün fermente edilerek hazırlanan, bol yoğurtlu ve biberli tescilli Uşak tarhana çorbası.",
+        "en": "21-day fermented tangy yogurt, pepper, and wheat soup—Uşak's proudest specialty."
+      },
+      "howToEat": {
+        "tr": "Üzerine kızdırılmış tereyağı ve kuru nane gezdirilerek sıcacık içilir.",
+        "en": "21-day fermented tangy yogurt, pepper, and wheat soup—Uşak's proudest specialty."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tarhana_soup_in_Ankara.jpg/960px-Tarhana_soup_in_Ankara.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "usak-dish-2",
+      "cityId": "usak",
+      "name": {
+        "tr": "Alacatene & Döndürme Böreği",
+        "en": "Uşak Börek & Helva"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "El açması çıtır döndürme böreği ve cevizli yöresel Uşak helvası.",
+        "en": "Hand-rolled spiral savory pastry and walnut halva."
+      },
+      "howToEat": {
+        "tr": "Yöresel esnaf lokantalarında tarhana çorbasının ardından denenir.",
+        "en": "Hand-rolled spiral savory pastry and walnut halva."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Meat_burek_%28GAK_bakery%2C_Belgrade%2C_Serbia%29.jpg/960px-Meat_burek_%28GAK_bakery%2C_Belgrade%2C_Serbia%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "van": [
+    {
+      "id": "van-dish-1",
+      "cityId": "van",
+      "name": {
+        "tr": "Meşhur Van Kahvaltısı",
+        "en": "Famous Van Breakfast"
+      },
+      "type": "breakfast",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Otlu peynir, murtuğa (kavrulmuş un-yumurta), kavut, doğal karakovan balı, manda kaymağı ve sıcak tandır çöreği!",
+        "en": "Guinness-famous feast of herbed cheese, buttery murtuğa, honeycomb, buffalo cream, and warm tandır bread."
+      },
+      "howToEat": {
+        "tr": "Kahvaltı salonlarında semaver çayı eşliğinde acele etmeden en az 1 saat tadını çıkarın.",
+        "en": "Guinness-famous feast of herbed cheese, buttery murtuğa, honeycomb, buffalo cream, and warm tandır bread."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Breakfast_of_Champions_%281973%29_1st_edition_front_cover.jpg/960px-Breakfast_of_Champions_%281973%29_1st_edition_front_cover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "van-dish-2",
+      "cityId": "van",
+      "name": {
+        "tr": "İnci Kefali & Keledoş",
+        "en": "Van Lake Fish & Keledoş"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Van Gölü’ne özgü endemik inci kefali ve kurutulmuş et, nohut, yeşil mercimek ve pancarla pişen Keledoş.",
+        "en": "Endemic Lake Van fish and rich ancient stew of chickpeas, lentils, greens, and dried meat."
+      },
+      "howToEat": {
+        "tr": "Bahar sonunda inci kefalinin tersine göçünü izleyip tandırda pişmiş halini deneyebilirsiniz.",
+        "en": "Endemic Lake Van fish and rich ancient stew of chickpeas, lentils, greens, and dried meat."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/%C4%B0nci_Kefali_Festivali.jpg/960px-%C4%B0nci_Kefali_Festivali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "yozgat": [
+    {
+      "id": "yozgat-dish-1",
+      "cityId": "yozgat",
+      "name": {
+        "tr": "Yozgat Testi Kebabı",
+        "en": "Yozgat Clay-Pot Testi Kebab"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kuzu eti, sarımsak ve domatesin özel toprak testide odun ateşinde piştiği coğrafi işaretli lezzet.",
+        "en": "Slow-cooked lamb and vegetables sealed in a clay jug over wood embers."
+      },
+      "howToEat": {
+        "tr": "Masada testinin boynu kırılarak sıcak pide üzerine dökülüp servis edilir.",
+        "en": "Slow-cooked lamb and vegetables sealed in a clay jug over wood embers."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/TestiKebabGoreme.jpg/960px-TestiKebabGoreme.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "yozgat-dish-2",
+      "cityId": "yozgat",
+      "name": {
+        "tr": "Arabaşı Çorbası & Parmak Çörek",
+        "en": "Arabaşı Soup & Finger Bread"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Acılı tavuk/kaz çorbası ve çiğnenmeden yutulan özel un hamuruyla kış gecelerinin efsanesi Arabaşı.",
+        "en": "Fiery spiced poultry soup eaten by scooping smooth chilled flour-dough diamonds."
+      },
+      "howToEat": {
+        "tr": "Hamur parçası kaşığa alınıp sıcak çorbaya batırılarak çiğnenmeden yutulur!",
+        "en": "Fiery spiced poultry soup eaten by scooping smooth chilled flour-dough diamonds."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Araba%C5%9F%C4%B1_soup.jpg/960px-Araba%C5%9F%C4%B1_soup.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "zonguldak": [
+    {
+      "id": "zonguldak-dish-1",
+      "cityId": "zonguldak",
+      "name": {
+        "tr": "Devrek Simidi & Çaycuma Manda Yoğurdu",
+        "en": "Devrek Simit & Buffalo Yogurt"
+      },
+      "type": "breakfast",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Dut pekmeziyle kazanlarda haşlanıp odun fırınında pişen çıtır Devrek simidi ve kaymaklı manda yoğurdu.",
+        "en": "Mulberry-molasses boiled crunchy wood-oven simit and rich water-buffalo yogurt."
+      },
+      "howToEat": {
+        "tr": "Sabah kahvaltısında taze demli çay ve manda yoğurduyla tadılır.",
+        "en": "Mulberry-molasses boiled crunchy wood-oven simit and rich water-buffalo yogurt."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Simit%2C_Istanbul%2C_Turkey_%2849579014147%29.jpg/960px-Simit%2C_Istanbul%2C_Turkey_%2849579014147%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "zonguldak-dish-2",
+      "cityId": "zonguldak",
+      "name": {
+        "tr": "Ereğli Pidesi & Osmanlı Çileği",
+        "en": "Ereğli Pide & Ottoman Strawberries"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kıymalı-yumurtalı çıtır Karadeniz Ereğli pidesi ve mayıs-haziran aylarında mis kokulu Osmanlı çileği.",
+        "en": "Crispy Black Sea pide and rare, intensely fragrant pink Ottoman strawberries."
+      },
+      "howToEat": {
+        "tr": "Mevsiminde Osmanlı çileği reçelini mutlaka deneyin.",
+        "en": "Crispy Black Sea pide and rare, intensely fragrant pink Ottoman strawberries."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Bafra_pidesi.jpg/960px-Bafra_pidesi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "aksaray": [
+    {
+      "id": "aksaray-dish-1",
+      "cityId": "aksaray",
+      "name": {
+        "tr": "Aksaray Tava & Sıkma",
+        "en": "Aksaray Tava & Sıkma Wraps"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kuzu kaburga ve sarımsağın taş fırında piştiği Aksaray tava ile sacda pişen peynirli-patatesli sıkma.",
+        "en": "Stone-oven lamb casserole and warm griddle flatbreads rolled around village cheese."
+      },
+      "howToEat": {
+        "tr": "Ihlara Vadisi yürüyüşü sonrası dere kenarında sıcak sıkma ve ayran harika gider.",
+        "en": "Stone-oven lamb casserole and warm griddle flatbreads rolled around village cheese."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Yufka-opening_the_dough.jpg/960px-Yufka-opening_the_dough.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "aksaray-dish-2",
+      "cityId": "aksaray",
+      "name": {
+        "tr": "Şerbetli Höşmerim & Tahinli Pide",
+        "en": "Aksaray Tahini Pide"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Taş fırında bol tahin ve cevizle çıtır çıtır pişen sıcak tahinli pide.",
+        "en": "Warm wood-oven pastry glazed generously with sweet sesame tahini."
+      },
+      "howToEat": {
+        "tr": "Öğleden sonra çay yanında ılık olarak tüketilir.",
+        "en": "Warm wood-oven pastry glazed generously with sweet sesame tahini."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bursa_tahinli_pidesi.jpg/960px-Bursa_tahinli_pidesi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "bayburt": [
+    {
+      "id": "bayburt-dish-1",
+      "cityId": "bayburt",
+      "name": {
+        "tr": "Lor Dolması & Tatlı Çorba",
+        "en": "Bayburt Lor Dolması"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Taze lor peyniri, bulgur ve kaymakla sarılıp tereyağında kızartılan pazı sarması (lor dolması).",
+        "en": "Chard leaves stuffed with fresh whey cheese and bulgur, baked in rich mountain butter."
+      },
+      "howToEat": {
+        "tr": "Üzerine yoğurt dökülerek sıcak servis edilir.",
+        "en": "Chard leaves stuffed with fresh whey cheese and bulgur, baked in rich mountain butter."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Vi%C5%9Fneli_Yaprak_Sarma.jpg/960px-Vi%C5%9Fneli_Yaprak_Sarma.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "bayburt-dish-2",
+      "cityId": "bayburt",
+      "name": {
+        "tr": "Galacoş & Ziron",
+        "en": "Galacoş Highland Stew"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Yeşil mercimek, kurut (kurutulmuş yoğurt) ve kavurmanın sıcak ekmek üzerinde buluştuğu doyurucu yemek.",
+        "en": "Savory lentil, dried-yogurt sauce, and braised meat layered over warm bread."
+      },
+      "howToEat": {
+        "tr": "Serin yayla akşamlarında şifa niyetine yenir.",
+        "en": "Savory lentil, dried-yogurt sauce, and braised meat layered over warm bread."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Kavurma_closeup.jpg/960px-Kavurma_closeup.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "karaman": [
+    {
+      "id": "karaman-dish-1",
+      "cityId": "karaman",
+      "name": {
+        "tr": "Calla & Batırık",
+        "en": "Karaman Calla & Batırık"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Toprak güveçte patlıcan ve kuzu etiyle pişen Calla ile tahinli, fıstıklı, sebzeli soğuk bulgur lezzeti Batırık.",
+        "en": "Clay-pot lamb-and-eggplant stew and refreshing tahini-walnut cold bulgur specialty."
+      },
+      "howToEat": {
+        "tr": "Batırık, taze lahana yaprağı veya turşu eşliğinde hem çorba gibi hem köfte gibi yenir.",
+        "en": "Clay-pot lamb-and-eggplant stew and refreshing tahini-walnut cold bulgur specialty."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Bat%C4%B1rma.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "karaman-dish-2",
+      "cityId": "karaman",
+      "name": {
+        "tr": "Divle Obruk Peyniri",
+        "en": "Divle Cave Cheese"
+      },
+      "type": "breakfast",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "36 metre derinliğindeki doğal Divle mağarasında olgunlaşan, dünyanın en özel doğal küflü tulum peynirlerinden biri.",
+        "en": "Rare artisanal sheep-and-goat cheese aged inside a 36-meter deep natural cave."
+      },
+      "howToEat": {
+        "tr": "Kahvaltıda veya gurme peynir tabaklarında cevizle tadılır.",
+        "en": "Rare artisanal sheep-and-goat cheese aged inside a 36-meter deep natural cave."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Obruk_peyniri_%28Obruk_cheese%29.jpg/960px-Obruk_peyniri_%28Obruk_cheese%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "kirikkale": [
+    {
+      "id": "kirikkale-dish-1",
+      "cityId": "kirikkale",
+      "name": {
+        "tr": "Keskin Tava",
+        "en": "Keskin Tava"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kuzu pirzola, kuyruk yağı, domates ve yeşil biberin taş fırında ağır ağır piştiği coğrafi işaretli şölen.",
+        "en": "Slow-baked stone-oven lamb chops, peppers, and tomatoes from Keskin."
+      },
+      "howToEat": {
+        "tr": "Sıcak tırnaklı pideyle tepsiden doğrudan paylaşılır.",
+        "en": "Slow-baked stone-oven lamb chops, peppers, and tomatoes from Keskin."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Castiron-skillets.jpg/960px-Castiron-skillets.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "kirikkale-dish-2",
+      "cityId": "kirikkale",
+      "name": {
+        "tr": "Tuvalak & Sızgıt",
+        "en": "Tuvalak & Traditional Dishes"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Bulgurlu-kıymalı yöresel yemek tuvalak ve tandır ekmeği eşliğinde köy kahvaltıları.",
+        "en": "Traditional Central Anatolian bulgur-and-meat dishes."
+      },
+      "howToEat": {
+        "tr": "Çeşnigir Kanyonu gezisi sonrası yerel lokantalarda sıcak tüketilir.",
+        "en": "Traditional Central Anatolian bulgur-and-meat dishes."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Turkish_Shrimp_Casserole_%28Karides_G%C3%BCve%C3%A7_or_Garlic_Butter_Shrimp%29.jpg/960px-Turkish_Shrimp_Casserole_%28Karides_G%C3%BCve%C3%A7_or_Garlic_Butter_Shrimp%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "batman": [
+    {
+      "id": "batman-dish-1",
+      "cityId": "batman",
+      "name": {
+        "tr": "Şam Böreği & Perde Pilavı",
+        "en": "Batman Şam Böreği"
+      },
+      "type": "street",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "İncecik açılıp baharatlı kıymayla doldurulan ve sacda kızaran çıtır Batman Şam böreği.",
+        "en": "Crisp griddle-baked half-moon savory pastries stuffed with spiced minced lamb and parsley."
+      },
+      "howToEat": {
+        "tr": "Hasankeyf gezisi sonrası sıcak ayranla taze taze yenir.",
+        "en": "Crisp griddle-baked half-moon savory pastries stuffed with spiced minced lamb and parsley."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Meat_burek_%28GAK_bakery%2C_Belgrade%2C_Serbia%29.jpg/960px-Meat_burek_%28GAK_bakery%2C_Belgrade%2C_Serbia%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "batman-dish-2",
+      "cityId": "batman",
+      "name": {
+        "tr": "Kitel (İçli Köfte) & Sason Çileği",
+        "en": "Kitel Dumplings & Sason Strawberries"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Sarımsaklı salçalı suda pişen iri yassı içli köfte (kitel) ve organik dağ çileği.",
+        "en": "Flat spiced bulgur dumplings simmered in broth and fragrant highland strawberries."
+      },
+      "howToEat": {
+        "tr": "Sıcak servis edilir, yanında ev yapımı turşuyla harika gider.",
+        "en": "Flat spiced bulgur dumplings simmered in broth and fragrant highland strawberries."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Kibbeh3.jpg/960px-Kibbeh3.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "sirnak": [
+    {
+      "id": "sirnak-dish-1",
+      "cityId": "sirnak",
+      "name": {
+        "tr": "Kutilk & Perde Pilavı",
+        "en": "Şırnak Kutilk & Perde Pilavı"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Kişniş ve baharatlarla zenginleştirilmiş ince bulgurlu kutilk (içli köfte) ve bademli perde pilavı.",
+        "en": "Fragrant coriander-spiced stuffed bulgur dumplings and festive almond-crusted pilaf."
+      },
+      "howToEat": {
+        "tr": "Cizre’de geleneksel sofralarda ayran eşliğinde sıcak servis edilir.",
+        "en": "Fragrant coriander-spiced stuffed bulgur dumplings and festive almond-crusted pilaf."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Perde_pilav.jpg/960px-Perde_pilav.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "sirnak-dish-2",
+      "cityId": "sirnak",
+      "name": {
+        "tr": "Meyre & Serbidev",
+        "en": "Traditional Cizre Specialties"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Yoğurtlu dövme buğday çorbası ve odun fırınında pişen yerel tandır yemekleri.",
+        "en": "Hearty highland yogurt-wheat soup and wood-oven lamb specialties."
+      },
+      "howToEat": {
+        "tr": "Taze tandır ekmeğiyle birlikte tüketilir.",
+        "en": "Hearty highland yogurt-wheat soup and wood-oven lamb specialties."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tokat_keshkek.jpg/960px-Tokat_keshkek.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "bartin": [
+    {
+      "id": "bartin-dish-1",
+      "cityId": "bartin",
+      "name": {
+        "tr": "Amasra Salatası & Karadeniz Balığı",
+        "en": "Famous Amasra Salad & Fish"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "20’den fazla taze mevsim sebzesi ve ince doğranmış otlarla sanat eseri gibi dizilen efsanevi Amasra salatası!",
+        "en": "A vibrant work of art made from 20+ finely sliced fresh greens and garden vegetables."
+      },
+      "howToEat": {
+        "tr": "Amasra limanında taze mezgit/barbun tavanın yanında masanın baş tacıdır.",
+        "en": "A vibrant work of art made from 20+ finely sliced fresh greens and garden vegetables."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Bira_ve_%C3%A7oban_salata.jpg/960px-Bira_ve_%C3%A7oban_salata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "bartin-dish-2",
+      "cityId": "bartin",
+      "name": {
+        "tr": "Pumpum Çorbası & Pirinçli Mantı",
+        "en": "Pumpum Cornmeal Soup"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kavrulmuş mısır unu ve et suyuyla yapılan kadifemsi Bartın klasiği pumpum çorbası.",
+        "en": "Velvety roasted cornmeal soup enriched with broth and crispy bread cubes."
+      },
+      "howToEat": {
+        "tr": "Üzerine rendelenmiş kaşar ve kıtır ekmek eklenerek sıcak içilir.",
+        "en": "Velvety roasted cornmeal soup enriched with broth and crispy bread cubes."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Asparagus_soup_%28spargelsuppe%29.jpg/960px-Asparagus_soup_%28spargelsuppe%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "ardahan": [
+    {
+      "id": "ardahan-dish-1",
+      "cityId": "ardahan",
+      "name": {
+        "tr": "Ardahan Kaz Eti & Hıngel",
+        "en": "Ardahan Roast Goose & Hingel"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kışın kurutulan nefis Ardahan kazı ve patatesli/kıymalı büyük Kafkas mantısı hıngel.",
+        "en": "Winter-cured roast goose and plump Caucasian-style dumplings topped with caramelized onions."
+      },
+      "howToEat": {
+        "tr": "Çıldır Gölü’nde kızak keyfi sonrası soba başında sıcak hıngel ve sarı balık yenir.",
+        "en": "Winter-cured roast goose and plump Caucasian-style dumplings topped with caramelized onions."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kayseride_bir_restoranda_Kayseri_mant%C4%B1s%C4%B1_%28cropped%29.jpg/960px-Kayseride_bir_restoranda_Kayseri_mant%C4%B1s%C4%B1_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "ardahan-dish-2",
+      "cityId": "ardahan",
+      "name": {
+        "tr": "Çıldır Sarı Balığı & Kafkas Balı",
+        "en": "Lake Çıldır Golden Carp & Honey"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Donmuş Çıldır Gölü’nden buz kırarak çıkarılan sarı balık ve AB tescilli Ardahan çiçek balı.",
+        "en": "Fresh golden carp caught through Lake Çıldır's ice and EU-protected alpine honey."
+      },
+      "howToEat": {
+        "tr": "Göl kıyısındaki balıkçılarda tereyağında kızarmış olarak servis edilir.",
+        "en": "Fresh golden carp caught through Lake Çıldır's ice and EU-protected alpine honey."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Honey_comb.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "igdir": [
+    {
+      "id": "igdir-dish-1",
+      "cityId": "igdir",
+      "name": {
+        "tr": "Bozbaş & Taş Köftesi",
+        "en": "Iğdır Bozbaş & Taş Köfte"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kuzu incik, nohut, safran/zerdeçal ve patatesle pişen sarı renkli nefis Bozbaş ve taşta dövülen Taş Köftesi.",
+        "en": "Saffron-hued lamb, chickpea, and potato stew alongside hand-pounded meatball soup."
+      },
+      "howToEat": {
+        "tr": "Bozbaş’ın suyu önce sıcak lavaş doğranarak, ardından et ve nohutları yenir.",
+        "en": "Saffron-hued lamb, chickpea, and potato stew alongside hand-pounded meatball soup."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Piti_24.11.2013-01.jpg/960px-Piti_24.11.2013-01.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "igdir-dish-2",
+      "cityId": "igdir",
+      "name": {
+        "tr": "Iğdır Kayısısı & Kete",
+        "en": "Iğdır Apricots & Kete Pastry"
+      },
+      "type": "breakfast",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Ağrı Dağı mikroklimasında yetişen sulu Iğdır kayısısı ve tereyağlı içli kete.",
+        "en": "Sweet microclimate apricots and flaky butter-filled kete flatbreads."
+      },
+      "howToEat": {
+        "tr": "Sabah kahvaltısında demli çayla sıcak kete yenir.",
+        "en": "Sweet microclimate apricots and flaky butter-filled kete flatbreads."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Baked_kete_photo.jpg/960px-Baked_kete_photo.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "yalova": [
+    {
+      "id": "yalova-dish-1",
+      "cityId": "yalova",
+      "name": {
+        "tr": "Yalova Sütlüsü",
+        "en": "Yalova Sütlüsü Dessert"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "İncecik yufka, soğuk sütlü şerbet ve bol fındık/cevizle yapılan çok hafif coğrafi işaretli Yalova tatlısı.",
+        "en": "Delicate chilled milk-syrup baklava layered with roasted walnuts and hazelnuts."
+      },
+      "howToEat": {
+        "tr": "Termal gezisi sonrası çay yanında hafif ve ferah bir tatlı olarak tercih edilir.",
+        "en": "Delicate chilled milk-syrup baklava layered with roasted walnuts and hazelnuts."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/G%C3%BClla%C3%A7_with_pomegranate.jpg/960px-G%C3%BClla%C3%A7_with_pomegranate.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "yalova-dish-2",
+      "cityId": "yalova",
+      "name": {
+        "tr": "Termal Böreği & Kivi Reçeli",
+        "en": "Yalova Kiwi Jam & Börek"
+      },
+      "type": "breakfast",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Türkiye’nin kivi başkentinden taze kivi reçeli ve el açması çıtır köy börekleri.",
+        "en": "Bright local kiwi jam and hand-rolled village pastries."
+      },
+      "howToEat": {
+        "tr": "Yalova sahilinde sabah kahvaltılarının özgün lezzetidir.",
+        "en": "Bright local kiwi jam and hand-rolled village pastries."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Kiwi_%28Actinidia_chinensis%29_1_Luc_Viatour.jpg/960px-Kiwi_%28Actinidia_chinensis%29_1_Luc_Viatour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "karabuk": [
+    {
+      "id": "karabuk-dish-1",
+      "cityId": "karabuk",
+      "name": {
+        "tr": "Safranbolu Lokumu & Safranlı Zerde",
+        "en": "Safranbolu Turkish Delight & Saffron Zerde"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Az şekerli, ağızda eriyen tescilli Safranbolu lokumu ve hakiki safranla yapılan altın renkli zerde.",
+        "en": "Light, delicately sweet Turkish delight and golden saffron rice pudding."
+      },
+      "howToEat": {
+        "tr": "Tarihi çarşıda demli Türk kahvesinin yanında safranlı lokum tadımı yapabilirsiniz.",
+        "en": "Light, delicately sweet Turkish delight and golden saffron rice pudding."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Turkish_Delight_lokum.jpg/960px-Turkish_Delight_lokum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "karabuk-dish-2",
+      "cityId": "karabuk",
+      "name": {
+        "tr": "Kuyu Kebabı & Perohi",
+        "en": "Pit-Roasted Lamb & Perohi"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Kuyuda ağır ağır pişen kuzu kebabı ve tulum peynirli-cevizli yöresel mantı Perohi.",
+        "en": "Slow pit-roasted lamb and walnut-and-cheese stuffed Perohi dumplings."
+      },
+      "howToEat": {
+        "tr": "Safranbolu’nun tarihi konak avlularında öğle yemeği için harikadır.",
+        "en": "Slow pit-roasted lamb and walnut-and-cheese stuffed Perohi dumplings."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Siirt_b%C3%BCryan_kebab%C4%B1_4.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "kilis": [
+    {
+      "id": "kilis-dish-1",
+      "cityId": "kilis",
+      "name": {
+        "tr": "Kilis Tavası",
+        "en": "Kilis Tava"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "İnce dilimlenmiş patlıcan yatağı üzerinde zırh kıyması, biber ve domatesle taş fırında pişen efsane.",
+        "en": "Hand-minced spiced lamb baked atop sliced eggplants in a wood-fired stone oven."
+      },
+      "howToEat": {
+        "tr": "Sıcak tırnaklı pide, köz biber ve ayranla fırından çıktığı gibi yenir.",
+        "en": "Hand-minced spiced lamb baked atop sliced eggplants in a wood-fired stone oven."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%C5%9Eanl%C4%B1urfa_tray_kebab_served_with_flatbread%2C_ayran_and_bostana_salad.jpg/960px-%C5%9Eanl%C4%B1urfa_tray_kebab_served_with_flatbread%2C_ayran_and_bostana_salad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "kilis-dish-2",
+      "cityId": "kilis",
+      "name": {
+        "tr": "Cennet Çamuru",
+        "en": "Cennet Çamuru (Heavenly Mud)"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Tel kadayıfın bol Antep fıstığı ve sadeyağla tavada kavrulup kaymakla sunulduğu unutulmaz tatlı!",
+        "en": "Pan-toasted shredded phyllo blended generously with emerald pistachios and topped with clotted cream."
+      },
+      "howToEat": {
+        "tr": "İsmine aldanmayın — sıcak servis edilen en bağımlılık yapan Gaziantep-Kilis tatlısıdır!",
+        "en": "Pan-toasted shredded phyllo blended generously with emerald pistachios and topped with clotted cream."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/K%C3%BCnefe_20230904.jpg/960px-K%C3%BCnefe_20230904.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "osmaniye": [
+    {
+      "id": "osmaniye-dish-1",
+      "cityId": "osmaniye",
+      "name": {
+        "tr": "Osmaniye Yer Fıstığı & Tirşik",
+        "en": "Osmaniye Peanuts & Tirşik"
+      },
+      "type": "street",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Türkiye’nin en lezzetli tescilli yer fıstığı ve mayalanarak hazırlanan şifalı yeşil ot çorbası Tirşik.",
+        "en": "Turkey's prized roasted peanuts and tangy fermented wild-green Tirşik soup."
+      },
+      "howToEat": {
+        "tr": "Taze kavrulmuş yer fıstığı ve fıstık ezmesi şehir merkezindeki dükkanlardan alınır.",
+        "en": "Turkey's prized roasted peanuts and tangy fermented wild-green Tirşik soup."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Peanut_9417.jpg/960px-Peanut_9417.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "osmaniye-dish-2",
+      "cityId": "osmaniye",
+      "name": {
+        "tr": "Toğga Çorbası & Kömbe",
+        "en": "Toğga Soup & Spiced Kömbe"
+      },
+      "type": "main",
+      "geoIndicated": false,
+      "shortDesc": {
+        "tr": "Yoğurtlu dövme buğday çorbası ve mahlepli-susamlı yöresel fırın kurabiyesi kömbe.",
+        "en": "Creamy wheat-and-yogurt soup alongside aromatic sesame-dusted kömbe cookies."
+      },
+      "howToEat": {
+        "tr": "Zorkun Yaylası havasında sıcak toğga çorbası harika gider.",
+        "en": "Creamy wheat-and-yogurt soup alongside aromatic sesame-dusted kömbe cookies."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Yayla_chorba.jpg/960px-Yayla_chorba.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ],
+  "duzce": [
+    {
+      "id": "duzce-dish-1",
+      "cityId": "duzce",
+      "name": {
+        "tr": "Çerkez Tavuğu & Abaza Peyniri",
+        "en": "Circassian Chicken & Abaza Cheese"
+      },
+      "type": "main",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Cevizli, sarımsaklı ve kırmızı biber yağlı nefis Çerkez tavuğu ile tel tel açılan isli Abaza peyniri.",
+        "en": "Velvety shredded chicken in spiced walnut sauce and smoked braided Abaza cheese."
+      },
+      "howToEat": {
+        "tr": "Düzce’nin zengin Kafkas-Karadeniz mutfağında kahvaltı ve akşam sofralarının baş tacıdır.",
+        "en": "Velvety shredded chicken in spiced walnut sauce and smoked braided Abaza cheese."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/CircassianShipsi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "duzce-dish-2",
+      "cityId": "duzce",
+      "name": {
+        "tr": "Melengücceği Tatlısı & Konuralp Pirinci",
+        "en": "Melengücceği Pastry & Konuralp Rice"
+      },
+      "type": "dessert",
+      "geoIndicated": true,
+      "shortDesc": {
+        "tr": "Coğrafi işaretli Konuralp pirincinden pilav ve dondurma/bal ile sunulan çıtır Melengücceği tatlısı.",
+        "en": "Heirloom Konuralp rice pilaf and crisp folded Melengücceği dessert."
+      },
+      "howToEat": {
+        "tr": "Şelale ve yayla gezisi sonrası yerel mutfaklarda mutlaka deneyin.",
+        "en": "Heirloom Konuralp rice pilaf and crisp folded Melengücceği dessert."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pilaf_of_Turkey_%28as_accompany_dish%29.jpg/960px-Pilaf_of_Turkey_%28as_accompany_dish%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
+    }
+  ]
+}
