@@ -52,6 +52,7 @@ import CityHistoryPanel from "./CityHistoryPanel";
 import CityPickerModal from "./CityPickerModal";
 import CityTransitPanel from "./CityTransitPanel";
 import CurrencyDrawer from "./CurrencyDrawer";
+import HomeLanding from "./HomeLanding";
 import LocalFactsPanel from "./LocalFactsPanel";
 import PlaceCard from "./PlaceCard";
 import PlaceDetailSheet from "./PlaceDetailSheet";
@@ -87,6 +88,7 @@ const DEFAULT_ROUTES: Record<string, string[]> = {
 };
 
 export default function CityExplorer() {
+  const [viewMode, setViewMode] = useState<"home" | "city">("home");
   const [language, setLanguage] = useState<Language>("tr");
   const [activeCityId, setActiveCityId] = useState<string>("denizli");
   const [sidebarTab, setSidebarTab] = useState<
@@ -180,29 +182,41 @@ export default function CityExplorer() {
   const [routesByCity, setRoutesByCity] =
     useState<Record<string, string[]>>(DEFAULT_ROUTES);
 
-  // Read initial ?city=... and ?tab=... from URL for shareable city links
+  // Read initial ?city=... and ?tab=... from URL & support browser Back/Forward
   useEffect(() => {
     if (typeof window === "undefined") return;
-    const params = new URLSearchParams(window.location.search);
-    const cityParam = params.get("city");
-    if (cityParam && CITIES.some((c) => c.id === cityParam)) {
-      setActiveCityId(cityParam);
-    }
-    const tabParam = params.get("tab");
-    if (
-      tabParam === "places" ||
-      tabParam === "dishes" ||
-      tabParam === "history" ||
-      tabParam === "facts" ||
-      tabParam === "transit"
-    ) {
-      setSidebarTab(tabParam);
-    }
+
+    const applyUrlState = () => {
+      const params = new URLSearchParams(window.location.search);
+      const cityParam = params.get("city");
+      if (cityParam && CITIES.some((c) => c.id === cityParam)) {
+        setActiveCityId(cityParam);
+        setViewMode("city");
+      } else {
+        setViewMode("home");
+      }
+      const tabParam = params.get("tab");
+      if (
+        tabParam === "places" ||
+        tabParam === "dishes" ||
+        tabParam === "history" ||
+        tabParam === "facts" ||
+        tabParam === "transit"
+      ) {
+        setSidebarTab(tabParam);
+      } else if (!cityParam) {
+        setSidebarTab("places");
+      }
+    };
+
+    applyUrlState();
+    window.addEventListener("popstate", applyUrlState);
+    return () => window.removeEventListener("popstate", applyUrlState);
   }, []);
 
-  // Keep browser URL synced cleanly with selected city & tab
+  // Keep browser URL synced cleanly when browsing a city
   useEffect(() => {
-    if (typeof window === "undefined") return;
+    if (typeof window === "undefined" || viewMode !== "city") return;
     const url = new URL(window.location.href);
     url.searchParams.set("city", activeCityId);
     if (sidebarTab !== "places") {
@@ -211,7 +225,7 @@ export default function CityExplorer() {
       url.searchParams.delete("tab");
     }
     window.history.replaceState({}, "", url.pathname + url.search);
-  }, [activeCityId, sidebarTab]);
+  }, [viewMode, activeCityId, sidebarTab]);
 
   // Sync admin status & latest data from disk APIs on mount (skipped cleanly in offline native mode)
   useEffect(() => {
@@ -368,6 +382,32 @@ export default function CityExplorer() {
     }
     return counts;
   }, [allPlaces]);
+
+  const dishesCountByCity = useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const [cityId, list] of Object.entries(dishesByCity)) {
+      counts[cityId] = Array.isArray(list) ? list.length : 0;
+    }
+    return counts;
+  }, [dishesByCity]);
+
+  const factsCountByCity = useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const [cityId, list] of Object.entries(factsByCity)) {
+      counts[cityId] = Array.isArray(list) ? list.length : 0;
+    }
+    return counts;
+  }, [factsByCity]);
+
+  const totalDishesCount = useMemo(
+    () => Object.values(dishesCountByCity).reduce((sum, n) => sum + n, 0),
+    [dishesCountByCity]
+  );
+
+  const totalFactsCount = useMemo(
+    () => Object.values(factsCountByCity).reduce((sum, n) => sum + n, 0),
+    [factsCountByCity]
+  );
 
   const activeCityHistory = useMemo<CityHistory>(() => {
     return (
@@ -708,18 +748,54 @@ export default function CityExplorer() {
     [cityPlaces, favorites]
   );
 
-  const handleCityChange = useCallback((cityId: string) => {
-    setActiveCityId(cityId);
-    setActiveCategory("all");
-    setQuickFilter("all");
-    setSearchQuery("");
+  const handleCityChange = useCallback(
+    (
+      cityId: string,
+      tab?: "places" | "dishes" | "history" | "facts" | "transit"
+    ) => {
+      const enteringFromHome = viewMode === "home";
+      setActiveCityId(cityId);
+      if (tab) {
+        setSidebarTab(tab);
+      } else if (enteringFromHome) {
+        setSidebarTab("places");
+      }
+      setViewMode("city");
+      setActiveCategory("all");
+      setQuickFilter("all");
+      setSearchQuery("");
+      setSelectedPlaceId(null);
+      setHistorySaveStatus("idle");
+      setPlaceSaveStatus("idle");
+      setPlaceFormMode("closed");
+      setEditingPlace(null);
+      setIsPickingLocation(false);
+      setPickedCoords(null);
+      if (typeof window !== "undefined") {
+        const nextUrl =
+          tab && tab !== "places"
+            ? `/?city=${cityId}&tab=${tab}`
+            : `/?city=${cityId}`;
+        if (enteringFromHome) {
+          window.history.pushState({}, "", nextUrl);
+        } else {
+          window.history.replaceState({}, "", nextUrl);
+        }
+        window.scrollTo({ top: 0, behavior: "instant" });
+      }
+    },
+    [viewMode]
+  );
+
+  const handleGoHome = useCallback(() => {
+    setViewMode("home");
     setSelectedPlaceId(null);
-    setHistorySaveStatus("idle");
-    setPlaceSaveStatus("idle");
-    setPlaceFormMode("closed");
-    setEditingPlace(null);
-    setIsPickingLocation(false);
-    setPickedCoords(null);
+    setIsRouteDrawerOpen(false);
+    setIsCityPickerOpen(false);
+    if (typeof window !== "undefined") {
+      window.history.pushState({}, "", "/");
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
   }, []);
 
   const handleSelectPlace = useCallback((place: Place) => {
@@ -768,19 +844,75 @@ export default function CityExplorer() {
     setSearchQuery("");
   };
 
+  if (viewMode === "home") {
+    return (
+      <>
+        <HomeLanding
+          cities={citiesState}
+          placesCountByCity={placeCountsByCity}
+          dishesCountByCity={dishesCountByCity}
+          factsCountByCity={factsCountByCity}
+          totalPlaces={allPlaces.length}
+          totalDishes={totalDishesCount}
+          totalFacts={totalFactsCount}
+          language={language}
+          onToggleLanguage={() => setLanguage((l) => (l === "tr" ? "en" : "tr"))}
+          onSelectCity={handleCityChange}
+          onOpenCityPicker={() => setIsCityPickerOpen(true)}
+          onOpenCurrency={() => setIsCurrencyOpen(true)}
+          onOpenPrivacySettings={() => setIsPrivacyModalOpen(true)}
+        />
+
+        {/* 81-Province City Picker Modal */}
+        <CityPickerModal
+          isOpen={isCityPickerOpen}
+          cities={citiesState}
+          activeCityId={activeCity.id}
+          histories={histories}
+          placeCounts={placeCountsByCity}
+          language={language}
+          onSelectCity={(id) => handleCityChange(id)}
+          onClose={() => setIsCityPickerOpen(false)}
+        />
+
+        {/* TCMB Official Currency & Anti-Scam Drawer */}
+        <CurrencyDrawer
+          isOpen={isCurrencyOpen}
+          language={language}
+          onClose={() => setIsCurrencyOpen(false)}
+        />
+
+        {/* KVKK & GDPR Consent Banner & Privacy Rights Modal */}
+        <PrivacyConsent
+          language={language}
+          isModalOpen={isPrivacyModalOpen}
+          onOpenModal={() => setIsPrivacyModalOpen(true)}
+          onCloseModal={() => setIsPrivacyModalOpen(false)}
+          onPreferencesChange={handlePrivacyPrefsChange}
+          onDataErased={handlePrivacyDataErased}
+        />
+      </>
+    );
+  }
+
   return (
     <div className="flex h-[100dvh] w-full flex-col overflow-hidden bg-[#FAF8F5]">
       {/* Top Navigation Header */}
       <header className="z-[500] shrink-0 border-b border-slate-200/80 bg-white/95 backdrop-blur-md safe-top">
         <div className="flex h-16 items-center justify-between gap-3 px-4 lg:px-6">
-          {/* Brand Logo */}
-          <div className="flex items-center shrink-0">
+          {/* Brand Logo (click to return to Homepage) */}
+          <button
+            type="button"
+            onClick={handleGoHome}
+            title={language === "tr" ? "Ana Sayfaya Dön" : "Back to Home"}
+            className="flex items-center shrink-0 rounded-xl transition hover:opacity-85 cursor-pointer"
+          >
             <img
               src="/images/logo.png"
               alt="Trust Your Local"
               className="h-11 sm:h-12 w-auto object-contain select-none"
             />
-          </div>
+          </button>
 
           {/* 81-City Selector Button */}
           <button
