@@ -9,6 +9,7 @@
     "cap:sync": "npm run build:mobile && npx cap sync",
     "cap:ios": "npx cap open ios",
     "cap:android": "npx cap open android",
+    "seed:supabase": "node scripts/seed-supabase.mjs",
     "start": "next start",
     "lint": "next lint"
   },

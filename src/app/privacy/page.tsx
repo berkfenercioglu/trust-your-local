@@ -165,6 +165,7 @@ export default function PrivacyPage() {
             </p>
             <ul className="mt-2 list-disc pl-5 space-y-1">
               <li><strong>Vercel Inc. (ABD/AB):</strong> Web sitesi barındırma ve CDN altyapısı.</li>
+              <li><strong>Supabase Inc.:</strong> Kamuya açık şehir rehberi içeriklerinin (mekanlar, yemekler, tarihçe, ulaşım kartları ve görseller) veritabanı ve medya barındırması (ziyaretçiye ait kişisel veri tutulmaz).</li>
               <li><strong>OpenStreetMap Vakfı &amp; Esri:</strong> İnteraktif harita ve uydu görüntüleri.</li>
               <li><strong>Wikimedia Foundation:</strong> Açık lisanslı gerçek mekan ve yemek fotoğrafları.</li>
               <li><strong>T.C. Merkez Bankası (TCMB):</strong> Günlük resmi döviz kurları (sunucu üzerinden çekilir, kullanıcı verisi iletilmez).</li>
@@ -247,11 +248,13 @@ export default function PrivacyPage() {
             </h3>
             <p className="mt-1.5">
               Map tiles (OpenStreetMap / Esri), open-licensed landmark photos
-              (Wikimedia Commons), fonts (Google Fonts), and web hosting
-              (Vercel) may process your IP address under standard internet
-              protocols and Standard Contractual Clauses (SCCs) where
-              applicable. Central Bank of Turkey (TCMB) exchange rates are
-              fetched server-side without sharing user IP addresses.
+              (Wikimedia Commons), guide database &amp; media storage (Supabase —
+              public guide content only, no visitor personal data stored), fonts
+              (Google Fonts), and web hosting (Vercel) may process your IP
+              address under standard internet protocols and Standard Contractual
+              Clauses (SCCs) where applicable. Central Bank of Turkey (TCMB)
+              exchange rates are fetched server-side without sharing user IP
+              addresses.
             </p>
           </div>
 

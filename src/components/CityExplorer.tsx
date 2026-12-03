@@ -248,6 +248,9 @@ export default function CityExplorer() {
         setIsAdmin((d as { isAdmin: boolean }).isAdmin);
       }
     });
+    sync("/api/cities", (d) => {
+      if (Array.isArray(d) && d.length > 0) setCitiesState(d);
+    });
     sync("/api/places", (d) => {
       if (Array.isArray(d)) setAllPlaces(d as Place[]);
     });

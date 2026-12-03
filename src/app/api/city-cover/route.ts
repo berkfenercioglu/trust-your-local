@@ -2,6 +2,11 @@ import { NextResponse } from "next/server";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { requireAdmin } from "@/lib/admin-auth";
+import {
+  isSupabaseWriteConfigured,
+  supabaseRest,
+  supabaseUploadMedia,
+} from "@/lib/supabase-server";
 import { City } from "@/types/guide";
 
 const CITIES_FILE = path.join(
@@ -12,6 +17,12 @@ const CITIES_FILE = path.join(
 );
 const UPLOAD_DIR = path.join(process.cwd(), "public", "images", "cities");
 const ALLOWED_EXT = new Set([".jpg", ".jpeg", ".png", ".webp"]);
+
+function contentTypeFromExt(ext: string): string {
+  if (ext === ".png") return "image/png";
+  if (ext === ".webp") return "image/webp";
+  return "image/jpeg";
+}
 
 export async function POST(request: Request) {
   const denied = await requireAdmin();
@@ -39,13 +50,42 @@ export async function POST(request: Request) {
     const rawExt = path.extname(file.name).toLowerCase() || ".jpg";
     const ext = ALLOWED_EXT.has(rawExt) ? rawExt : ".jpg";
     const fileName = `${safeCityId}-${Date.now()}${ext}`;
+    const bytes = Buffer.from(await file.arrayBuffer());
+
+    if (isSupabaseWriteConfigured()) {
+      const heroImage = await supabaseUploadMedia(
+        `cities/${fileName}`,
+        bytes,
+        file.type || contentTypeFromExt(ext)
+      );
+
+      await supabaseRest(`cities?id=eq.${encodeURIComponent(safeCityId)}`, {
+        method: "PATCH",
+        useWriteKey: true,
+        prefer: "return=minimal",
+        body: {
+          hero_image: heroImage,
+          updated_at: new Date().toISOString(),
+        },
+      });
+
+      return NextResponse.json({ ok: true, cityId: safeCityId, heroImage });
+    }
+
+    if (process.env.NODE_ENV === "production") {
+      return NextResponse.json(
+        {
+          error:
+            "Canlı ortamda kapak yüklemek için SUPABASE_SECRET_KEY tanımlanmalıdır.",
+        },
+        { status: 503 }
+      );
+    }
 
     await fs.mkdir(UPLOAD_DIR, { recursive: true });
-    const bytes = Buffer.from(await file.arrayBuffer());
     await fs.writeFile(path.join(UPLOAD_DIR, fileName), bytes);
 
     const heroImage = `/images/cities/${fileName}`;
-
     const raw = await fs.readFile(CITIES_FILE, "utf-8");
     const cities = JSON.parse(raw) as City[];
     const idx = cities.findIndex((c) => c.id === safeCityId);
