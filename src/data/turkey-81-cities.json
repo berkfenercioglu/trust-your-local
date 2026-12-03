@@ -90,7 +90,8 @@
       "tr": "Afyonkarahisar şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Afyonkarahisar is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#1B6B84"
+    "accentColor": "#1B6B84",
+    "heroImage": "/images/cities/afyonkarahisar.jpg"
   },
   {
     "id": "agri",
@@ -278,7 +279,8 @@
       "tr": "Aydın şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Aydın is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#1B6B84"
+    "accentColor": "#1B6B84",
+    "heroImage": "/images/cities/aydin.jpg"
   },
   {
     "id": "balikesir",
@@ -1336,7 +1338,8 @@
       "tr": "Kütahya şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Kütahya is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#1B6B84"
+    "accentColor": "#1B6B84",
+    "heroImage": "/images/cities/kutahya.jpg"
   },
   {
     "id": "malatya",
@@ -1398,7 +1401,8 @@
       "tr": "Manisa şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Manisa is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#1B6B84"
+    "accentColor": "#1B6B84",
+    "heroImage": "/images/cities/manisa.jpg"
   },
   {
     "id": "kahramanmaras",
@@ -1990,7 +1994,8 @@
       "tr": "Uşak şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Uşak is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#1B6B84"
+    "accentColor": "#1B6B84",
+    "heroImage": "/images/cities/usak.jpg"
   },
   {
     "id": "van",
