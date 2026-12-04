@@ -1251,55 +1251,61 @@
         "en": "Istanbul's Tünel (1875) is the world's second-oldest subterranean urban railway after London!"
       },
       "detail": {
-        "tr": "Karaköy ile Beyoğlu’nu (İstiklal Caddesi) dik yokuşu tırmanmadan 90 saniyede bağlayan tarihi Tünel, 17 Ocak 1875’te açıldı ve 150 yılı aşkın süredir her gün yolcu taşımaya devam ediyor.",
-        "en": "Opened on January 17, 1875, the 573-meter underground funicular linking Karaköy to Beyoğlu whisked commuters up the steep hill in 90 seconds—and still runs daily over 150 years later."
+        "tr": "Karaköy ile Beyoğlu’nu (İstiklal Caddesi) dik yokuşu tırmanmadan 90 saniyede bağlayan tarihi Tünel, 17 Ocak 1875’te açıldı ve 150 yılı aşkın süredir her gün İstanbulkart ile yolcu taşımaya devam ediyor.",
+        "en": "Opened on January 17, 1875, the 573-meter underground funicular linking Karaköy to Beyoğlu whisked commuters up the steep hill in 90 seconds—and still runs daily on Istanbulkart over 150 years later."
       },
-      "relatedPlaceId": "ist-galata"
-    },
-    {
-      "id": "istanbul-fact-4",
-      "cityId": "istanbul",
-      "category": "history",
-      "title": {
-        "tr": "Tünel, Londra’dan Sonra Dünyanın En Eski 2. Metrosu!",
-        "en": "Tünel Is the World's 2nd Oldest Underground Railway!"
-      },
-      "body": {
-        "tr": "Karaköy ile Beyoğlu’nu 90 saniyede bağlayan 573 metrelik Tünel Füniküleri 17 Ocak 1875’te açıldı. Londra metrosundan sonra dünyada hizmete giren ikinci yeraltı toplu taşıma hattıdır ve bugün hâlâ İstanbulkart ile çalışır.",
-        "en": "Opened on January 17, 1875, the 573-meter Tünel funicular linking Karaköy and Beyoğlu is the world's second-oldest subterranean urban railway after London—and still runs daily on Istanbulkart."
-      },
-      "sourceNote": "İETT Tarih Arşivi",
       "relatedPlaceId": "ist-istiklal"
     },
     {
-      "id": "istanbul-fact-5",
+      "id": "ist-fact-4",
       "cityId": "istanbul",
-      "category": "architecture",
-      "title": {
-        "tr": "Süleymaniye Camii’ndeki ‘İs Odası’ Mürekkep Üretiyordu!",
-        "en": "Süleymaniye Mosque Turned Candle Soot Into Calligraphy Ink!"
+      "tag": {
+        "tr": "Mühendislik Sırrı",
+        "en": "Engineering Genius"
       },
-      "body": {
+      "hook": {
+        "tr": "Süleymaniye Camii’ndeki ‘İs Odası’ binlerce kandilin dumanından mürekkep üretiyordu!",
+        "en": "Süleymaniye Mosque turned candle soot into prized calligraphy ink!"
+      },
+      "detail": {
         "tr": "Mimar Sinan, Süleymaniye Camii’ndeki binlerce kandilin dumanının kubbeyi karartmaması için doğal bir hava akımı tasarladı. Tüm is ana kapının üzerindeki özel 'is odasında' toplanır ve buradan yüksek kaliteli hat mürekkebi yapılırdı.",
         "en": "Mimar Sinan engineered natural airflow currents inside Süleymaniye Mosque so soot from thousands of oil lamps drifted into a single chamber above the main entrance, where it was harvested to make prized calligraphy ink."
       },
-      "sourceNote": "Mimar Sinan Mühendislik Kayıtları",
       "relatedPlaceId": "ist-suleymaniye"
     },
     {
-      "id": "istanbul-fact-6",
+      "id": "ist-fact-5",
       "cityId": "istanbul",
-      "category": "culture",
-      "title": {
-        "tr": "İstanbul Boğazı’nda İki Ters Akıntı Üst Üste Akar!",
-        "en": "Two Opposite Currents Flow on Top of Each Other in the Bosphorus!"
+      "tag": {
+        "tr": "Doğa Harikası",
+        "en": "Nature Mystery"
       },
-      "body": {
+      "hook": {
+        "tr": "İstanbul Boğazı’nda üst üste iki ters nehir akar!",
+        "en": "Two opposite currents flow on top of each other in the Bosphorus!"
+      },
+      "detail": {
         "tr": "Karadeniz’in az tuzlu suları yüzeyden Marmara’ya doğru güneye akarken, Akdeniz kökenli daha tuzlu ve ağır sular 40 metre derinden tam ters yönde kuzeye, Karadeniz’e doğru akar. Yani Boğaz aslında üst üste iki ayrı nehirdir.",
         "en": "Less-salty Black Sea water flows southward along the Bosphorus surface, while denser, saltier Mediterranean water flows northward underneath at 40 meters depth—making the strait two stacked rivers flowing in opposite directions."
       },
-      "sourceNote": "Oşinografi Araştırmaları",
       "relatedPlaceId": "ist-kiz-kulesi"
+    },
+    {
+      "id": "ist-fact-6",
+      "cityId": "istanbul",
+      "tag": {
+        "tr": "Tarihi Hikaye",
+        "en": "Legendary Story"
+      },
+      "hook": {
+        "tr": "1632’de Hezarfen Ahmed Çelebi, Galata Kulesi’nden kanat takıp Boğaz’ı geçerek Üsküdar’a uçtu!",
+        "en": "In 1632, Hezarfen Ahmed Çelebi glided across the Bosphorus from Galata Tower to Üsküdar!"
+      },
+      "detail": {
+        "tr": "Evliya Çelebi’nin Seyahatname’sinde anlattığına göre, lodos rüzgarını arkasına alan Hezarfen Ahmed Çelebi kartal kanatlarından esinlenen düzeneğiyle Galata Kulesi’nden kendini bırakıp yaklaşık 3,5 km süzülerek Üsküdar Doğancılar Meydanı’na indi.",
+        "en": "According to 17th-century chronicler Evliya Çelebi, Ottoman polymath Hezarfen Ahmed Çelebi caught a strong southwest wind off Galata Tower using custom wings and glided roughly 3.5 km across the strait to land in Üsküdar."
+      },
+      "relatedPlaceId": "ist-galata"
     }
   ],
   "izmir": [

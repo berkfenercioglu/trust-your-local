@@ -90,11 +90,18 @@ export default function LocalFactsPanel({
     setActiveIndex((prev) => (prev + 1) % facts.length);
   };
 
+  const getFactTag = (fact: LocalFact, lang: Language) =>
+    fact.tag?.[lang] ?? fact.tag?.tr ?? (lang === "tr" ? "Ortam Bilgisi" : "Local Trivia");
+  const getFactHook = (fact: LocalFact, lang: Language) =>
+    fact.hook?.[lang] ?? fact.hook?.tr ?? "";
+  const getFactDetail = (fact: LocalFact, lang: Language) =>
+    fact.detail?.[lang] ?? fact.detail?.tr ?? "";
+
   const handleCopyFact = async (fact: LocalFact) => {
     hapticTap("medium");
     const prefix =
       language === "tr" ? "Biliyor muydun?" : "Did you know?";
-    const text = `${prefix} ${fact.hook[language]}\n\n${fact.detail[language]}\n— Trust Your Local (${city.name[language]})`;
+    const text = `${prefix} ${getFactHook(fact, language)}\n\n${getFactDetail(fact, language)}\n— Trust Your Local (${city.name[language]})`;
     const result = await nativeShare({
       title: `Trust Your Local — ${city.name[language]}`,
       text,
@@ -112,14 +119,20 @@ export default function LocalFactsPanel({
   };
 
   const openEditFact = (fact: LocalFact) => {
+    const tagTr = fact.tag?.tr ?? "";
+    const tagEn = fact.tag?.en ?? "";
+    const hookTr = fact.hook?.tr ?? "";
+    const hookEn = fact.hook?.en ?? "";
+    const detailTr = fact.detail?.tr ?? "";
+    const detailEn = fact.detail?.en ?? "";
     setDraft({
       id: fact.id,
-      tagTr: fact.tag.tr,
-      tagEn: fact.tag.en === fact.tag.tr ? "" : fact.tag.en,
-      hookTr: fact.hook.tr,
-      hookEn: fact.hook.en === fact.hook.tr ? "" : fact.hook.en,
-      detailTr: fact.detail.tr,
-      detailEn: fact.detail.en === fact.detail.tr ? "" : fact.detail.en,
+      tagTr,
+      tagEn: tagEn === tagTr ? "" : tagEn,
+      hookTr,
+      hookEn: hookEn === hookTr ? "" : hookEn,
+      detailTr,
+      detailEn: detailEn === detailTr ? "" : detailEn,
       relatedPlaceId: fact.relatedPlaceId ?? "",
     });
     setShowEnglish(false);
@@ -417,7 +430,7 @@ export default function LocalFactsPanel({
           <div className="relative z-10">
             <div className="flex items-center justify-between gap-2">
               <span className="inline-flex items-center gap-1 rounded-full bg-[#F56A00] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-white">
-                {spotlightFact.tag[language]}
+                {getFactTag(spotlightFact, language)}
               </span>
               <span className="text-[11px] font-bold text-white/60">
                 {safeIndex + 1} / {facts.length}
@@ -425,11 +438,11 @@ export default function LocalFactsPanel({
             </div>
 
             <h3 className="mt-3 font-[family-name:var(--font-display)] text-lg sm:text-xl font-bold leading-snug text-white">
-              “{spotlightFact.hook[language]}”
+              “{getFactHook(spotlightFact, language)}”
             </h3>
 
             <p className="mt-2.5 text-[13px] leading-relaxed text-white/85">
-              {spotlightFact.detail[language]}
+              {getFactDetail(spotlightFact, language)}
             </p>
 
             {/* Spotlight Action Buttons */}
@@ -529,7 +542,7 @@ export default function LocalFactsPanel({
               >
                 <div className="flex items-start justify-between gap-2">
                   <span className="inline-flex items-center rounded-md bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-600">
-                    {fact.tag[language]}
+                    {getFactTag(fact, language)}
                   </span>
 
                   <div className="flex items-center gap-1 shrink-0">
@@ -577,10 +590,10 @@ export default function LocalFactsPanel({
                 </div>
 
                 <h5 className="mt-1.5 text-[13px] font-bold text-[#14212E] leading-snug">
-                  {fact.hook[language]}
+                  {getFactHook(fact, language)}
                 </h5>
                 <p className="mt-1 text-xs leading-relaxed text-slate-600 line-clamp-2">
-                  {fact.detail[language]}
+                  {getFactDetail(fact, language)}
                 </p>
               </article>
             );
