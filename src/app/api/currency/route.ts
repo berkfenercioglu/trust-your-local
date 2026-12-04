@@ -5,9 +5,11 @@ import type { TcmbCurrencyRate, TcmbPayload } from "@/types/guide";
 
 export type { TcmbCurrencyRate, TcmbPayload };
 
+export const dynamic = "force-dynamic";
+
 const TCMB_URL = "https://www.tcmb.gov.tr/kurlar/today.xml";
 const CACHE_FILE = path.join(process.cwd(), "src", "data", "tcmb-cache.json");
-const CACHE_TTL_MS = 6 * 60 * 60 * 1000; // Refresh automatically every 6 hours (daily TCMB updates at 15:30 TR)
+const CACHE_TTL_MS = 30 * 60 * 1000; // Refresh every 30 minutes so 15:30 TR TCMB updates appear immediately
 
 const SYMBOLS: Record<string, string> = {
   USD: "$",
@@ -142,7 +144,9 @@ export async function GET(request: Request) {
     Date.now() - new Date(cached.fetchedAt).getTime() < CACHE_TTL_MS;
 
   if (cacheFresh && cached) {
-    return NextResponse.json(cached);
+    return NextResponse.json(cached, {
+      headers: { "Cache-Control": "no-store, max-age=0" },
+    });
   }
 
   try {
@@ -167,13 +171,18 @@ export async function GET(request: Request) {
     }
 
     await writeCache(payload);
-    return NextResponse.json(payload);
+    return NextResponse.json(payload, {
+      headers: { "Cache-Control": "no-store, max-age=0" },
+    });
   } catch {
     if (cached) {
-      return NextResponse.json({
-        ...cached,
-        isLive: false,
-      });
+      return NextResponse.json(
+        {
+          ...cached,
+          isLive: false,
+        },
+        { headers: { "Cache-Control": "no-store, max-age=0" } }
+      );
     }
     return NextResponse.json(
       { error: "TCMB döviz kurları şu anda alınamadı." },
