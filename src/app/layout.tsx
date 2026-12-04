@@ -11,7 +11,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "https://trust-your-local.vercel.app"
+    process.env.NEXT_PUBLIC_SITE_URL || "https://trustyourlocal.app"
   ),
   title: "Trust Your Local — Türkiye’nin 81 İli İçin Yerel Şehir Rehberi",
   description:
