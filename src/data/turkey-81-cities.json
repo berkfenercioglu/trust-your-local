@@ -660,7 +660,8 @@
       "tr": "Diyarbakır şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Diyarbakır is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#A64B2A"
+    "accentColor": "#A64B2A",
+    "heroImage": "/images/cities/diyarbakir.jpg"
   },
   {
     "id": "edirne",
@@ -816,7 +817,8 @@
       "tr": "Eskişehir şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Eskişehir is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#B97919"
+    "accentColor": "#B97919",
+    "heroImage": "/images/cities/eskisehir.jpg"
   },
   {
     "id": "gaziantep",
@@ -1194,7 +1196,8 @@
       "tr": "Kayseri şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Kayseri is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#B97919"
+    "accentColor": "#B97919",
+    "heroImage": "/images/cities/kayseri.jpg"
   },
   {
     "id": "kirklareli",
@@ -1320,7 +1323,8 @@
       "tr": "Konya şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Konya is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#B97919"
+    "accentColor": "#B97919",
+    "heroImage": "/images/cities/konya.jpg"
   },
   {
     "id": "kutahya",
@@ -1761,7 +1765,8 @@
       "tr": "Siirt şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Siirt is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#A64B2A"
+    "accentColor": "#A64B2A",
+    "heroImage": "/images/cities/siirt.jpg"
   },
   {
     "id": "sinop",
@@ -2261,7 +2266,8 @@
       "tr": "Batman şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Batman is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#A64B2A"
+    "accentColor": "#A64B2A",
+    "heroImage": "/images/cities/batman.jpg"
   },
   {
     "id": "sirnak",
@@ -2292,7 +2298,8 @@
       "tr": "Şırnak şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Şırnak is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#A64B2A"
+    "accentColor": "#A64B2A",
+    "heroImage": "/images/cities/sirnak.jpg"
   },
   {
     "id": "bartin",
@@ -2479,7 +2486,8 @@
       "tr": "Kilis şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
       "en": "Central Kilis is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
     },
-    "accentColor": "#A64B2A"
+    "accentColor": "#A64B2A",
+    "heroImage": "/images/cities/kilis.jpg"
   },
   {
     "id": "osmaniye",
