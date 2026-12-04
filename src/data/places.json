@@ -12356,5 +12356,389 @@
       ]
     },
     "mustSee": true
+  },
+  {
+    "id": "dnz-tripolis",
+    "cityId": "denizli",
+    "name": {
+      "tr": "Tripolis Antik Kenti",
+      "en": "Tripolis on the Meander Ancient City"
+    },
+    "category": "historical",
+    "neighborhood": "Yenicekent, Buldan, Denizli",
+    "lat": 38.0394,
+    "lng": 28.9514,
+    "rating": 4.8,
+    "reviewCount": 4850,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "08:30 – 19:00",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "Lidya, Frigya ve Karia sınırında Büyük Menderes kıyısına kurulu antik ticaret kenti: Sütunlu Cadde, Kemerli Yapı, Agora ve mozaikler.",
+      "en": "A remarkably excavated ancient trading hub at the crossroads of Lydia, Phrygia, and Caria, boasting a grand colonnaded avenue and mosaics."
+    },
+    "description": {
+      "tr": "Pamukkale'ye sadece 30 km uzaklıktaki Tripolis; son yıllardaki titiz kazılarla ayağa kaldırılan Sütunlu Caddesi, 1.800 yıllık Kemerli Yapısı, Taberna dükkanları, hamam kompleksi ve renkli taban mozaikleriyle Denizli'nin yükselen arkeoloji yıldızıdır.",
+      "en": "Just 30 km northwest of Pamukkale along the Meander River, Tripolis dazzles with newly restored marble colonnaded streets, vaulted commercial halls, Roman baths, and vivid geometric mosaics—all with zero crowds."
+    },
+    "insiderTip": {
+      "tr": "Pamukkale kadar kalabalık olmadığı için sütunlu caddede tek başınıza yürüyebilirsiniz; hemen ardından 15 dakika mesafedeki tarihi Buldan çarşısına geçin!",
+      "en": "Far quieter than Pamukkale—stroll the marble colonnaded street almost alone, then drive 15 minutes up to historic Buldan for traditional weaving."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Tripolis_on_the_Meander%2C_Lydia%2C_Turkey_%2819499394805%29.jpg/960px-Tripolis_on_the_Meander%2C_Lydia%2C_Turkey_%2819499394805%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Antik Kent",
+        "Sütunlu Cadde",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Ancient City",
+        "Colonnaded Street",
+        "Free"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "dnz-buldan",
+    "cityId": "denizli",
+    "name": {
+      "tr": "Buldan Tarihi Evleri & Dokuma Çarşısı",
+      "en": "Historic Buldan Ottoman Houses & Weaving Bazaar"
+    },
+    "category": "culture",
+    "neighborhood": "Buldan, Denizli",
+    "lat": 38.0456,
+    "lng": 28.8317,
+    "rating": 4.7,
+    "reviewCount": 7400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "Her gün açık (Çarşı 09:00 – 19:00)",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "14 Mayıs Caddesi boyunca sıralanan 200 yıllık cumbalı Osmanlı evleri, el dokuması Buldan bezi tezgahları ve yöresel çarşı.",
+      "en": "200-year-old bay-windowed Ottoman mansions lining 14 Mayıs Street alongside living shuttle looms weaving famed organic Buldan cotton."
+    },
+    "description": {
+      "tr": "Osmanlı padişahlarının kaftanlarının dokunduğu Buldan; kentsel sit alanı ilan edilen ahşap cumbalı konakları, hâlâ tıkır tıkır çalışan kara tezgahları ve terletmeyen %100 pamuklu Buldan bezi dokumalarıyla Ege'nin saklı kültür hazinesidir.",
+      "en": "Once supplying fine fabrics to Ottoman palace kaftans, hillside Buldan preserves charming Ottoman timber houses and traditional handlooms crafting breathable pure-cotton Buldan textiles."
+    },
+    "insiderTip": {
+      "tr": "Çarşıda dokuma tezgahlarının sesini takip edip doğrudan üretici dükkanlarından peştemal, şal ve gömlek alın; Buldan simidi ve yayık ayranı molası verin.",
+      "en": "Follow the rhythmic clatter of wooden looms to buy authentic peştemal towels directly from weavers, and try local sesame-crusted Buldan simit."
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Buldan1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Buldan Bezi",
+        "Tarihi Evler",
+        "El Dokuması"
+      ],
+      "en": [
+        "Buldan Fabric",
+        "Ottoman Houses",
+        "Handloom"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "dnz-akhan",
+    "cityId": "denizli",
+    "name": {
+      "tr": "Akhan Kervansarayı (1253)",
+      "en": "Akhan Seljuk Caravanserai (1253)"
+    },
+    "category": "historical",
+    "neighborhood": "Akhan, Pamukkale, Denizli",
+    "lat": 37.8131,
+    "lng": 29.1603,
+    "rating": 4.6,
+    "reviewCount": 6200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "09:00 – 20:00",
+    "durationMinutes": 45,
+    "shortDesc": {
+      "tr": "1253'te Selçuklu komutanı Seyfeddin Karasungur tarafından beyaz mermerle yaptırılan, Anadolu'nun en batıdaki Selçuklu kervansarayı.",
+      "en": "Built in 1253 in gleaming white marble, Anatolia's westernmost Seljuk Silk Road caravanserai boasting intricate geometric portal carvings."
+    },
+    "description": {
+      "tr": "Denizli–Afyon yolu üzerinde yükselen 770 yıllık Akhan Kervansarayı; adını aldığı parlak beyaz kesme taşları, taç kapısındaki geyik, kuş ve geometrik taş kabartmaları ve geniş avlusuyla İpek Yolu'nun batı kapısıdır.",
+      "en": "Standing on the historic Silk Road just 7 km from central Denizli, 13th-century Akhan dazzles with white cut-stone masonry, carved Seljuk animal motifs on its grand portal, and a vaulted winter hall."
+    },
+    "insiderTip": {
+      "tr": "Taç kapıdaki zarif geyik ve ejder kabartmalarını yakından inceleyin; Pamukkale veya Kaklık Mağarası dönüşünde 20 dakikalık harika bir kültür molasıdır.",
+      "en": "Look closely at the delicate carved deer and geometric reliefs framing the main marble portal—an effortless 20-minute stop on the way to Kaklık Cave."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Sel%C3%A7uklu_kervansaray%C4%B1_-_Denizli_-_Akhan.jpg/960px-Sel%C3%A7uklu_kervansaray%C4%B1_-_Denizli_-_Akhan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Selçuklu Mirası",
+        "İpek Yolu",
+        "1253"
+      ],
+      "en": [
+        "Seljuk Heritage",
+        "Silk Road",
+        "1253"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "dnz-keloglan",
+    "cityId": "denizli",
+    "name": {
+      "tr": "Keloğlan Mağarası",
+      "en": "Keloğlan Cave"
+    },
+    "category": "nature",
+    "neighborhood": "Dodurgalar, Acıpayam, Denizli",
+    "lat": 37.3925,
+    "lng": 29.4767,
+    "rating": 4.6,
+    "reviewCount": 4100,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Uygun Giriş Ücreti",
+      "en": "Small Entry Fee (~€2)"
+    },
+    "hours": "09:00 – 18:00",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Mallı Dağı yamacında 145 metre uzunluğunda, devasa sütunlar, sarkıtlar ve dikitlerle dolu büyüleyici fosil mağara.",
+      "en": "A 145-meter illuminated limestone cave on Mount Mallı packed with dramatic stalactites, stalagmites, and towering mineral columns."
+    },
+    "description": {
+      "tr": "Acıpayam'ın Dodurgalar Mahallesi'ndeki Keloğlan Mağarası; milyonlarca yılda damlataşların birleşmesiyle oluşan dev sütunları, ahşap yürüyüş yolu ve astım hastalarına iyi geldiğine inanılan serin nemli havasıyla Denizli'nin en güzel mağaralarındandır.",
+      "en": "Carved inside Mount Mallı in Acıpayam, Keloğlan Cave welcomes visitors along a wooden boardwalk winding through a forest of shimmering stalactites, stalagmites, and cool mineral-rich air."
+    },
+    "insiderTip": {
+      "tr": "Mağara içi yazın bile 15–16°C civarında serindir; Antalya–Denizli güzergahında seyahat ediyorsanız rotadan sadece 15 dakika saparak kolayca gezebilirsiniz.",
+      "en": "Inside stays a crisp 16°C even in July—an easy 15-minute detour if you're driving between Denizli and Antalya."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Keloglan_Magarasi_ic_mekan.jpg/960px-Keloglan_Magarasi_ic_mekan.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Mağara",
+        "Sarkıt & Dikit",
+        "Doğa"
+      ],
+      "en": [
+        "Cave",
+        "Stalactites",
+        "Nature"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "dnz-isikli-golu",
+    "cityId": "denizli",
+    "name": {
+      "tr": "Işıklı Gölü & Nilüfer Bahçeleri",
+      "en": "Lake Işıklı & Water Lily Gardens"
+    },
+    "category": "nature",
+    "neighborhood": "Çivril, Denizli",
+    "lat": 38.2219,
+    "lng": 29.9206,
+    "rating": 4.8,
+    "reviewCount": 5600,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Göl Ücretsiz (Nilüfer Tekne Turu Uygun Ücretli)",
+      "en": "Lake Free (Water Lily Boat small fee)"
+    },
+    "hours": "Her gün açık (En iyi dönem: Mayıs – Temmuz)",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "Mayıs–Temmuz arasında göl yüzeyini kaplayan binlerce beyaz-pembe nilüfer çiçeği arasında masalsı kayık turları ve kuş cenneti.",
+      "en": "A serene freshwater sanctuary where wooden boats glide through thousands of blooming white and pink water lilies each May to July."
+    },
+    "description": {
+      "tr": "Çivril ilçesinde Büyük Menderes Nehri'ni besleyen Işıklı Gölü, Türkiye'nin en geniş doğal nilüfer alanlarından biridir. Beydilli ve Sundurlu köylerinden kalkan sessiz kayıklarla çiçek denizinin ortasında unutulmaz fotoğraflar çekebilirsiniz.",
+      "en": "Feeding the Great Meander River in Çivril, Lake Işıklı bursts into one of Turkey's largest natural water lily blooms every late spring, drawing photographers and birdwatchers alike."
+    },
+    "insiderTip": {
+      "tr": "Nilüfer çiçekleri güneş yükselip sıcaklık artınca kapanır — Mayıs–Temmuz döneminde sabah 07:30–10:30 arasında Beydilli iskelesinden tekneye binin!",
+      "en": "Water lilies open in the morning and close by afternoon heat—board a local boat from Beydilli pier between 7:30 and 10:30 AM from May to July!"
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Light_And_Reflection.jpg/960px-Light_And_Reflection.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Nilüfer Çiçekleri",
+        "Tekne Turu",
+        "Fotoğraf"
+      ],
+      "en": [
+        "Water Lilies",
+        "Boat Tour",
+        "Photography"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "dnz-honaz-dagi",
+    "cityId": "denizli",
+    "name": {
+      "tr": "Honaz Dağı Milli Parkı",
+      "en": "Mount Honaz National Park"
+    },
+    "category": "nature",
+    "neighborhood": "Honaz, Denizli",
+    "lat": 37.6806,
+    "lng": 29.2869,
+    "rating": 4.7,
+    "reviewCount": 4900,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Milli Park Girişi (Uygun Ücret)",
+      "en": "National Park Entry (~€1)"
+    },
+    "hours": "08:00 – 20:00",
+    "durationMinutes": 150,
+    "shortDesc": {
+      "tr": "2.571 metre yüksekliğiyle Ege Bölgesi'nin en yüksek zirvesi: Karaçam ormanları, endemik bitki örtüsü ve serin yayla parkurları.",
+      "en": "The Aegean Region's highest peak (2,571 m), blanketed in fragrant black pine forests, endemic wildflowers, and cool mountain trails."
+    },
+    "description": {
+      "tr": "Ege'nin çatısı sayılan 2.571 metrelik Honaz Dağı; 120'den fazla endemik bitki türü, yaban keçileri, Cankurtaran piknik alanları ve Denizli sıcağından kaçıp nefes alabileceğiniz buz gibi çam havasıyla şehrin doğal akciğeridir.",
+      "en": "Crowning the Aegean at 2,571 meters, Mount Honaz National Park shelters over 120 endemic plant species, mountain springs, and crisp pine-scented hiking trails just 20 km from downtown Denizli."
+    },
+    "insiderTip": {
+      "tr": "Yazın Denizli merkez 38°C iken Honaz Dağı etekleri 10 derece daha serindir; dönüşte Honaz'ın meşhur kirazından almayı unutmayın.",
+      "en": "Enjoy air 10°C cooler than downtown Denizli in summer, and stop in Honaz town for world-famous sweet Honaz cherries in June."
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Mount_Honaz_Denizli_Turkey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Ege'nin Zirvesi",
+        "Milli Park",
+        "Doğa Yürüyüşü"
+      ],
+      "en": [
+        "Aegean's Highest",
+        "National Park",
+        "Hiking"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "dnz-guney-selalesi",
+    "cityId": "denizli",
+    "name": {
+      "tr": "Güney Şelalesi Tabiat Anıtı",
+      "en": "Güney Waterfall Natural Monument"
+    },
+    "category": "nature",
+    "neighborhood": "Cindere, Güney, Denizli",
+    "lat": 38.1289,
+    "lng": 29.0642,
+    "rating": 4.5,
+    "reviewCount": 3700,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "Her gün açık",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "Cindere Dağı eteklerinde kireçli kaynak sularının yosunlu kayalardan 20 metre dökülerek traverten basamaklar oluşturduğu tabiat anıtı.",
+      "en": "A mossy limestone waterfall cascading 20 meters down mineral-sculpted rocks into emerald pools along the Büyük Menderes valley."
+    },
+    "description": {
+      "tr": "1994'te Tabiat Anıtı ilan edilen Güney Şelalesi, kireçli suların binlerce yılda ördüğü yosunlu traverten perdesinin altından süzülerek Büyük Menderes Vadisi'ne dökülür; şelalenin arkasında küçük bir Damlataş mağarası da bulunur.",
+      "en": "Protected as a Natural Monument since 1994, Güney Waterfall spills 20 meters over living moss-draped travertine ledges with a small hidden stalactite grotto tucked right behind the cascade."
+    },
+    "insiderTip": {
+      "tr": "İlkbahar aylarında (Nisan–Haziran) su debisi en yüksek halindedir; Buldan veya Tripolis gezisiyle aynı gün kolayca birleştirilebilir.",
+      "en": "Water flow peaks in spring (April–June); pair it effortlessly with Tripolis Ancient City and Buldan on the same day."
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Selale1_Guney_DenizliProvince_Turkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Tabiat Anıtı",
+        "Şelale",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Natural Monument",
+        "Waterfall",
+        "Free"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "dnz-colossae",
+    "cityId": "denizli",
+    "name": {
+      "tr": "Kolossai (Colossae) Antik Kenti",
+      "en": "Colossae Ancient City"
+    },
+    "category": "historical",
+    "neighborhood": "Honaz, Denizli",
+    "lat": 37.7869,
+    "lng": 29.2617,
+    "rating": 4.5,
+    "reviewCount": 1950,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "Her gün açık",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Hierapolis ve Laodikeia ile Lykos Vadisi'nin üç büyük antik kentinden biri: Aziz Pavlus'un Koloselilere Mektubu'nun yazıldığı höyük.",
+      "en": "One of the Lycus Valley's ancient triad alongside Hierapolis and Laodikeia—famed as the destination of St. Paul's Epistle to the Colossians."
+    },
+    "description": {
+      "tr": "Honaz Dağı'nın eteklerinde yükselen Kolossai Höyüğü; antik çağda koyu kırmızı 'colossinus' yünüyle ünlenmiş, Pers Kralı Kserkses'in ordusunu ağırlamış ve Hristiyanlık tarihinde Aziz Pavlus'un mektubuyla dünya çapında tanınmıştır.",
+      "en": "Set at the foot of Mount Honaz, ancient Colossae was celebrated for prized crimson wool, visited by Persian King Xerxes, and immortalized in St. Paul's Letter to the Colossians."
+    },
+    "insiderTip": {
+      "tr": "Höyüğün tepesine çıkıp Honaz Dağı ile tüm Lykos Ovası'nı 360 derece izleyin; hemen yakındaki Akhan Kervansarayı ile aynı rota üzerindedir.",
+      "en": "Climb the ancient tell for sweeping 360-degree views of Mount Honaz and the Lycus Plain, right along the same route as Akhan Caravanserai."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/TR_Colossae_site_asv2020-02_img08.jpg/960px-TR_Colossae_site_asv2020-02_img08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Antik Kent",
+        "Lykos Vadisi",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Ancient City",
+        "Lycus Valley",
+        "Free"
+      ]
+    },
+    "mustSee": false
   }
 ]
