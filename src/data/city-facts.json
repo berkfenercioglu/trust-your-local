@@ -1255,6 +1255,51 @@
         "en": "Opened on January 17, 1875, the 573-meter underground funicular linking Karaköy to Beyoğlu whisked commuters up the steep hill in 90 seconds—and still runs daily over 150 years later."
       },
       "relatedPlaceId": "ist-galata"
+    },
+    {
+      "id": "istanbul-fact-4",
+      "cityId": "istanbul",
+      "category": "history",
+      "title": {
+        "tr": "Tünel, Londra’dan Sonra Dünyanın En Eski 2. Metrosu!",
+        "en": "Tünel Is the World's 2nd Oldest Underground Railway!"
+      },
+      "body": {
+        "tr": "Karaköy ile Beyoğlu’nu 90 saniyede bağlayan 573 metrelik Tünel Füniküleri 17 Ocak 1875’te açıldı. Londra metrosundan sonra dünyada hizmete giren ikinci yeraltı toplu taşıma hattıdır ve bugün hâlâ İstanbulkart ile çalışır.",
+        "en": "Opened on January 17, 1875, the 573-meter Tünel funicular linking Karaköy and Beyoğlu is the world's second-oldest subterranean urban railway after London—and still runs daily on Istanbulkart."
+      },
+      "sourceNote": "İETT Tarih Arşivi",
+      "relatedPlaceId": "ist-istiklal"
+    },
+    {
+      "id": "istanbul-fact-5",
+      "cityId": "istanbul",
+      "category": "architecture",
+      "title": {
+        "tr": "Süleymaniye Camii’ndeki ‘İs Odası’ Mürekkep Üretiyordu!",
+        "en": "Süleymaniye Mosque Turned Candle Soot Into Calligraphy Ink!"
+      },
+      "body": {
+        "tr": "Mimar Sinan, Süleymaniye Camii’ndeki binlerce kandilin dumanının kubbeyi karartmaması için doğal bir hava akımı tasarladı. Tüm is ana kapının üzerindeki özel 'is odasında' toplanır ve buradan yüksek kaliteli hat mürekkebi yapılırdı.",
+        "en": "Mimar Sinan engineered natural airflow currents inside Süleymaniye Mosque so soot from thousands of oil lamps drifted into a single chamber above the main entrance, where it was harvested to make prized calligraphy ink."
+      },
+      "sourceNote": "Mimar Sinan Mühendislik Kayıtları",
+      "relatedPlaceId": "ist-suleymaniye"
+    },
+    {
+      "id": "istanbul-fact-6",
+      "cityId": "istanbul",
+      "category": "culture",
+      "title": {
+        "tr": "İstanbul Boğazı’nda İki Ters Akıntı Üst Üste Akar!",
+        "en": "Two Opposite Currents Flow on Top of Each Other in the Bosphorus!"
+      },
+      "body": {
+        "tr": "Karadeniz’in az tuzlu suları yüzeyden Marmara’ya doğru güneye akarken, Akdeniz kökenli daha tuzlu ve ağır sular 40 metre derinden tam ters yönde kuzeye, Karadeniz’e doğru akar. Yani Boğaz aslında üst üste iki ayrı nehirdir.",
+        "en": "Less-salty Black Sea water flows southward along the Bosphorus surface, while denser, saltier Mediterranean water flows northward underneath at 40 meters depth—making the strait two stacked rivers flowing in opposite directions."
+      },
+      "sourceNote": "Oşinografi Araştırmaları",
+      "relatedPlaceId": "ist-kiz-kulesi"
     }
   ],
   "izmir": [

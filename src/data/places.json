@@ -8878,5 +8878,795 @@
     },
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/G%C3%BCzeldere_%C5%9Eelalesi_-_panoramio.jpg/960px-G%C3%BCzeldere_%C5%9Eelalesi_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "ist-sultanahmet",
+    "cityId": "istanbul",
+    "name": {
+      "tr": "Sultanahmet Camii (Mavi Cami)",
+      "en": "Sultanahmet Mosque (Blue Mosque)"
+    },
+    "category": "historical",
+    "neighborhood": "Sultanahmet / Fatih",
+    "lat": 41.0054,
+    "lng": 28.9768,
+    "rating": 4.9,
+    "reviewCount": 112400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz (İbadet saatleri hariç)",
+      "en": "Free (outside prayer times)"
+    },
+    "hours": "09:00 – 18:00",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "20 bini aşkın İznik çinisi ve altı zarif minaresiyle İstanbul siluetinin kalbi.",
+      "en": "Six slender minarets and over 20,000 hand-painted blue Iznik tiles facing Hagia Sophia."
+    },
+    "description": {
+      "tr": "1609–1616 yılları arasında Sedefkâr Mehmed Ağa tarafından inşa edilen Sultanahmet Camii, iç mekanını süsleyen mavi İznik çinileri nedeniyle dünyada 'Blue Mosque' olarak tanınır. Geniş avlusu ve ışık oyunlarıyla Osmanlı klasik mimarisinin zirvelerindendir.",
+      "en": "Built between 1609 and 1616 by Sedefkâr Mehmed Ağa, the Blue Mosque dazzles visitors with its cascading domes, wide courtyard, and luminous interior lined with 20,000 blue Iznik tiles."
+    },
+    "insiderTip": {
+      "tr": "Öğle kalabalığından kaçmak için sabah 09:00 açılışında gidin; girişte ücretsiz başörtüsü ve ayakkabı poşeti verilir.",
+      "en": "Arrive right at 09:00 to beat tour groups; headscarves and shoe bags are provided free at the visitor entrance."
+    },
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Osmanlı",
+        "İznik Çinisi",
+        "UNESCO",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Ottoman",
+        "Iznik Tiles",
+        "UNESCO",
+        "Free"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Istanbul_%2834223582516%29_%28cropped%29.jpg/1280px-Istanbul_%2834223582516%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ist-suleymaniye",
+    "cityId": "istanbul",
+    "name": {
+      "tr": "Süleymaniye Camii & Külliyesi",
+      "en": "Süleymaniye Mosque Complex"
+    },
+    "category": "historical",
+    "neighborhood": "Süleymaniye / Fatih",
+    "lat": 41.0162,
+    "lng": 28.964,
+    "rating": 4.9,
+    "reviewCount": 68900,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free"
+    },
+    "hours": "09:00 – 18:00",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Mimar Sinan’ın kalfalık eseri ve İstanbul’un en huzurlu Haliç-Boğaz manzaralı avlusu.",
+      "en": "Mimar Sinan’s imperial masterpiece crowning the Third Hill with sweeping Golden Horn views."
+    },
+    "description": {
+      "tr": "Kanuni Sultan Süleyman adına 1557'de tamamlanan Süleymaniye Külliyesi; eşsiz akustiği, is odası mühendisliği ve Haliç’e bakan geniş arka bahçesiyle İstanbul'da mutlaka görülmesi gereken en görkemli yapı topluluğudur.",
+      "en": "Completed in 1557 for Suleiman the Magnificent, this vast imperial complex showcases Mimar Sinan's legendary acoustics, serene gardens, and one of the finest free panoramic terraces in Istanbul."
+    },
+    "insiderTip": {
+      "tr": "Cami avlusundan Haliç’i izledikten sonra hemen karşısındaki tarihi kuru fasulyecilerde öğle yemeği yemek gerçek bir İstanbul klasiğidir.",
+      "en": "After enjoying the Golden Horn panorama from the back garden, walk straight across the street for traditional clay-pot white beans (kuru fasulye)."
+    },
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Mimar Sinan",
+        "Panoramik Manzara",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Mimar Sinan",
+        "Panoramic View",
+        "Free"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/S%C3%BCleymaniyeMosqueIstanbul_%28cropped%29.jpg/1280px-S%C3%BCleymaniyeMosqueIstanbul_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ist-dolmabahce",
+    "cityId": "istanbul",
+    "name": {
+      "tr": "Dolmabahçe Sarayı",
+      "en": "Dolmabahçe Palace"
+    },
+    "category": "museum",
+    "neighborhood": "Beşiktaş / Boğaziçi",
+    "lat": 41.0392,
+    "lng": 29.0005,
+    "rating": 4.8,
+    "reviewCount": 84200,
+    "priceLevel": "upscale",
+    "entryFee": {
+      "tr": "Milli Saraylar Bileti (Pazartesi kapalı)",
+      "en": "National Palaces Ticket (Closed Mon)"
+    },
+    "hours": "09:00 – 17:00 (Pzt kapalı)",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "Boğaz kıyısında 4.5 tonluk kristal avizeli Muayede Salonu ve Atatürk’ün odasıyla görkemli son dönem sarayı.",
+      "en": "Opulent 19th-century Bosphorus palace famed for its 4.5-ton crystal chandelier and Atatürk's final residence."
+    },
+    "description": {
+      "tr": "1856'da tamamlanan Dolmabahçe Sarayı, 285 odası, Barok-Rokoko süslemeleri, Boğaz’a açılan ikonik mermer kapıları ve Mustafa Kemal Atatürk’ün 10 Kasım 1938’de hayata gözlerini yumduğu 71 numaralı odasıyla derin bir tarihe sahiptir.",
+      "en": "Built along the European shore of the Bosphorus in 1856, Dolmabahçe blends Ottoman grandeur with European Baroque design and preserves the solemn room where Mustafa Kemal Atatürk passed away in 1938."
+    },
+    "insiderTip": {
+      "tr": "Pazartesi günleri kapalıdır; bilet kuyruğu uzamadan 09:00–10:00 arasında gidin ve Resim Müzesi bölümünü de mutlaka gezin.",
+      "en": "Closed on Mondays. Arrive before 10:00 to avoid long ticket queues and don't skip the adjacent Painting Museum."
+    },
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Saray",
+        "Boğaziçi",
+        "Atatürk",
+        "Müze"
+      ],
+      "en": [
+        "Palace",
+        "Bosphorus",
+        "Atatürk",
+        "Museum"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Dolmabahce_Istanbul_Turkey.jpg/1280px-Dolmabahce_Istanbul_Turkey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ist-kiz-kulesi",
+    "cityId": "istanbul",
+    "name": {
+      "tr": "Kız Kulesi",
+      "en": "Maiden's Tower"
+    },
+    "category": "historical",
+    "neighborhood": "Salacak / Üsküdar",
+    "lat": 41.0211,
+    "lng": 29.0041,
+    "rating": 4.8,
+    "reviewCount": 95600,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "MüzeKart / Tekne + Giriş Bileti",
+      "en": "Museum Pass / Boat + Entry Ticket"
+    },
+    "hours": "09:00 – 20:00",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Boğaz’ın ortasındaki minik adacıkta 2.500 yıllık efsanelerin simgesi kule.",
+      "en": "Iconic islet tower in the Bosphorus surrounded by 2,500 years of maritime legends."
+    },
+    "description": {
+      "tr": "Antik çağda gümrük ve deniz feneri olarak kurulan, yüzyıllardır İstanbul Boğazı'nın simgesi olan Kız Kulesi, yenilenen müzesi ve 360 derecelik terasıyla Tarihi Yarımada'ya bakan eşsiz bir deneyim sunar.",
+      "en": "Standing on a tiny rock off Üsküdar since classical antiquity, the newly restored Maiden's Tower houses a museum and offers unmatched 360-degree views of the Historic Peninsula."
+    },
+    "insiderTip": {
+      "tr": "Kuleye çıkmasanız bile gün batımında Salacak sahilindeki basamaklarda oturup çay eşliğinde Kız Kulesi'ni izlemek İstanbul'un en güzel ücretsiz ritüelidir.",
+      "en": "Even from the shore, sitting on the Salacak waterfront steps at sunset with a tulip glass of tea is Istanbul's quintessential free evening ritual."
+    },
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Boğaz Simgesi",
+        "Gün Batımı",
+        "Üsküdar"
+      ],
+      "en": [
+        "Bosphorus Icon",
+        "Sunset",
+        "Üsküdar"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Istanbul_K%C4%B1z_Kulesi_%2854511155871%29_%28cropped%29.jpg/1280px-Istanbul_K%C4%B1z_Kulesi_%2854511155871%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ist-misir-carsisi",
+    "cityId": "istanbul",
+    "name": {
+      "tr": "Mısır Çarşısı",
+      "en": "Spice Bazaar (Egyptian Bazaar)"
+    },
+    "category": "culture",
+    "neighborhood": "Eminönü / Fatih",
+    "lat": 41.0165,
+    "lng": 28.9705,
+    "rating": 4.7,
+    "reviewCount": 78500,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "08:00 – 19:30",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Safran, sumak, lokum ve taze çekilmiş Türk kahvesi kokularıyla 1664’ten beri yaşayan çarşı.",
+      "en": "17th-century vaulted market bursting with saffron, sumac, Turkish delight, and freshly roasted coffee."
+    },
+    "description": {
+      "tr": "Yeni Camii Külliyesi’nin parçası olarak 1664 yılında açılan L planlı Mısır Çarşısı, baharatları, bitki çayları ve rengarenk tezgahlarıyla Eminönü'nün en canlı buluşma noktasıdır.",
+      "en": "Opened in 1664 as part of the New Mosque complex, the L-shaped Spice Bazaar fills the air with cardamom, dried fruits, herbal teas, and vibrant spice pyramids."
+    },
+    "insiderTip": {
+      "tr": "Çarşının hemen dışındaki Tahmis Sokak’ta yer alan tarihi Kurukahveci Mehmet Efendi’den taze çekilmiş Türk kahvesi kokusunu takip edin.",
+      "en": "Step just outside the west gate onto Tahmis Street and follow the aroma to historic Kurukahveci Mehmet Efendi for freshly ground Turkish coffee."
+    },
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Baharat",
+        "Eminönü",
+        "Alışveriş",
+        "Tarihi Çarşı"
+      ],
+      "en": [
+        "Spices",
+        "Eminönü",
+        "Shopping",
+        "Historic Market"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Spice_Bazaar_Istanbul_Feb_2020%2C_img_2.jpg/1280px-Spice_Bazaar_Istanbul_Feb_2020%2C_img_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ist-balat-fener",
+    "cityId": "istanbul",
+    "name": {
+      "tr": "Balat & Fener Tarihi Sokakları",
+      "en": "Balat & Fener Historic Streets"
+    },
+    "category": "culture",
+    "neighborhood": "Balat / Fener, Fatih",
+    "lat": 41.0292,
+    "lng": 28.949,
+    "rating": 4.7,
+    "reviewCount": 41200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free"
+    },
+    "hours": "Her gün açık",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "Rengarenk cumbalı evler, Fener Rum Lisesi, antikacılar ve üçüncü dalga kahvecilerle Haliç'in kalbi.",
+      "en": "Rainbow-painted bay-window houses, the red-brick Phanar Greek College, antique shops, and cozy cafés."
+    },
+    "description": {
+      "tr": "UNESCO korumasındaki Balat ve Fener semtleri; dik yokuşları, görkemli kırmızı tuğlalı Fener Rum Erkek Lisesi, tarihi sinagog ve kiliseleri, Merdivenli Yokuş evleri ve nostaljik mezatlarıyla fotoğraf tutkunlarının gözdesidir.",
+      "en": "Perched along the Golden Horn, historic Fener and Balat weave together centuries of multicultural heritage, striking red-brick architecture, lively antique auctions, and photogenic pastel streets."
+    },
+    "insiderTip": {
+      "tr": "Eminönü’nden T5 Haliç Tramvayı ile 10 dakikada Balat durağında inebilir; Kiremit Caddesi ve Merdivenli Yokuş’u sabah sakinliğinde gezebilirsiniz.",
+      "en": "Take the scenic T5 Golden Horn Tram from Eminönü directly to Balat stop and explore Kiremit Street before noon for the best light."
+    },
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Fotoğraf",
+        "Renkli Evler",
+        "Haliç",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Photography",
+        "Colorful Houses",
+        "Golden Horn",
+        "Free"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Balat_houses.jpg/1280px-Balat_houses.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ist-ortakoy",
+    "cityId": "istanbul",
+    "name": {
+      "tr": "Ortaköy Meydanı & Büyük Mecidiye Camii",
+      "en": "Ortaköy Square & Mosque"
+    },
+    "category": "nature",
+    "neighborhood": "Ortaköy / Beşiktaş",
+    "lat": 41.0474,
+    "lng": 29.027,
+    "rating": 4.8,
+    "reviewCount": 89400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free"
+    },
+    "hours": "Her gün açık",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Neo-Barok Ortaköy Camii, 15 Temmuz Şehitler Köprüsü kartpostalı ve sahilde kumpir keyfi.",
+      "en": "Neo-Baroque waterfront mosque framed by the Bosphorus Bridge, artisan stalls, and lively cafés."
+    },
+    "description": {
+      "tr": "Balyan ailesi tarafından 1854’te inşa edilen zarif Büyük Mecidiye (Ortaköy) Camii, arkasında yükselen Boğaz Köprüsü ile İstanbul’un dünyaca ünlü en ikonik fotoğraf karesini oluşturur.",
+      "en": "Built in 1854 right at the water's edge, the ornate Neo-Baroque Ortaköy Mosque framed against the Bosphorus Bridge is Istanbul's most recognizable postcard vista."
+    },
+    "insiderTip": {
+      "tr": "Hafta sonu Ortaköy trafiğine takılmamak için Beşiktaş’tan vapur veya yürüyüşle gelin; gün batımından hemen sonra köprü ışıkları yandığında fotoğraf çekin.",
+      "en": "Skip weekend traffic by walking from Beşiktaş along Çırağan Street; stay just past dusk when the bridge lights illuminate the water."
+    },
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Boğaz Köprüsü",
+        "Kartpostal",
+        "Sahil",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Bosphorus Bridge",
+        "Postcard View",
+        "Waterfront",
+        "Free"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Istanbul_asv2020-02_img60_Ortak%C3%B6y_Mosque.jpg/1280px-Istanbul_asv2020-02_img60_Ortak%C3%B6y_Mosque.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ist-arkeoloji",
+    "cityId": "istanbul",
+    "name": {
+      "tr": "İstanbul Arkeoloji Müzeleri",
+      "en": "Istanbul Archaeology Museums"
+    },
+    "category": "museum",
+    "neighborhood": "Gülhane / Fatih",
+    "lat": 41.0117,
+    "lng": 28.9813,
+    "rating": 4.8,
+    "reviewCount": 36400,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€15",
+      "en": "Museum Pass / Foreign ~€15"
+    },
+    "hours": "09:00 – 19:00",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "İskender Lahdi, Kadeş Antlaşması tableti ve Babil İştar Kapısı ile dünyanın en zengin arkeoloji müzelerinden.",
+      "en": "Home to the Alexander Sarcophagus, the Kadesh Peace Treaty tablet, and Babylon's glazed Ishtar Gate lions."
+    },
+    "description": {
+      "tr": "Osman Hamdi Bey tarafından 1891'de kurulan üç görkemli binadan oluşan müze kompleksi; Mezopotamya, Anadolu, Yunan ve Roma medeniyetlerinden bir milyonu aşkın eşsiz esere ev sahipliği yapar.",
+      "en": "Founded by Osman Hamdi Bey in 1891 right next to Topkapı Palace, this three-building complex displays over a million artifacts spanning Mesopotamia, Anatolia, Greece, and Rome."
+    },
+    "insiderTip": {
+      "tr": "Eski Şark Eserleri bölümünde tarihin bilinen ilk yazılı barış antlaşması olan Kadeş Tableti'ni ve Çinili Köşk'ü görmeyi unutmayın.",
+      "en": "Don't miss the Treaty of Kadesh—humanity's oldest known peace treaty—in the Museum of the Ancient Orient and the 1472 Tiled Pavilion."
+    },
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Arkeoloji",
+        "İskender Lahdi",
+        "MüzeKart"
+      ],
+      "en": [
+        "Archaeology",
+        "Alexander Sarcophagus",
+        "Museum"
+      ]
+    },
+    "mustSee": false,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Istanbularcheology.jpg/1280px-Istanbularcheology.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ist-rumeli-hisari",
+    "cityId": "istanbul",
+    "name": {
+      "tr": "Rumeli Hisarı",
+      "en": "Rumeli Fortress"
+    },
+    "category": "historical",
+    "neighborhood": "Sarıyer / Boğaziçi",
+    "lat": 41.0848,
+    "lng": 29.0567,
+    "rating": 4.6,
+    "reviewCount": 31800,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart / Giriş Bileti",
+      "en": "Museum Pass / Entry Ticket"
+    },
+    "hours": "09:00 – 18:00 (Çrş kapalı)",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Fatih Sultan Mehmet’in 1452’de yalnızca 4 ayda yaptırdığı, Boğaz’ın en dar noktasına hakim görkemli kale.",
+      "en": "Built in just four months in 1452 by Mehmed the Conqueror at the narrowest point of the Bosphorus."
+    },
+    "description": {
+      "tr": "İstanbul'un fethinden hemen önce Boğaz geçişini kontrol etmek için inşa edilen Rumeli Hisarı, dev silindirik burçları ve Fatih Sultan Mehmet Köprüsü manzarasıyla Boğaziçi'nin en etkileyici tarihi yapılarındandır.",
+      "en": "Constructed in 1452 ahead of the conquest of Constantinople, Rumeli Fortress commands the narrowest choke point of the Bosphorus with massive stone towers and dramatic strait views."
+    },
+    "insiderTip": {
+      "tr": "Bebek'ten Rumeli Hisarı'na doğru Boğaz kenarından yürümek İstanbul'un en keyifli sabah rotalarından biridir.",
+      "en": "Combine your visit with a flat, breezy waterfront walk along the Bosphorus from Bebek to the fortress."
+    },
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Kale",
+        "Boğaziçi",
+        "1452",
+        "Manzara"
+      ],
+      "en": [
+        "Fortress",
+        "Bosphorus",
+        "1452",
+        "Views"
+      ]
+    },
+    "mustSee": false,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Istanbul%2C_Turkey_-_53686764072.jpg/1280px-Istanbul%2C_Turkey_-_53686764072.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ist-istiklal",
+    "cityId": "istanbul",
+    "name": {
+      "tr": "İstiklal Caddesi & Nostaljik Tramvay",
+      "en": "İstiklal Avenue & Historic Tram"
+    },
+    "category": "culture",
+    "neighborhood": "Beyoğlu / Taksim",
+    "lat": 41.0336,
+    "lng": 28.9779,
+    "rating": 4.7,
+    "reviewCount": 128000,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz (Tramvay İstanbulkart)",
+      "en": "Free (Tram via Istanbulkart)"
+    },
+    "hours": "7/24 canlı",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "Kırmızı nostaljik tramvayı, Art Nouveau pasajları, St. Antuan Kilisesi ve tarihi sinemalarıyla Beyoğlu’nun kalbi.",
+      "en": "Pedestrian boulevard famous for its red vintage tram, 19th-century arcades, St. Anthony's Basilica, and bookshops."
+    },
+    "description": {
+      "tr": "Taksim Meydanı'ndan Tünel'e kadar uzanan 1.4 kilometrelik İstiklal Caddesi; Çiçek Pasajı, Atlas ve Hazzo Pulo pasajları, Mısır Apartmanı ve görkemli St. Antuan Katolik Kilisesi ile 19. yüzyıl İstanbul'unu günümüze taşır.",
+      "en": "Stretching 1.4 km from Taksim Square to historic Tünel, İstiklal Avenue brims with Belle Époque arcades, the neo-Gothic St. Anthony of Padua Basilica, galleries, and iconic patisseries."
+    },
+    "insiderTip": {
+      "tr": "Tünel’den (1875) Karaköy’e inen dünyanın en eski ikinci yeraltı fünikülerine binerek rotayı Galata Köprüsü’ne bağlayabilirsiniz.",
+      "en": "End your stroll by riding Tünel (opened in 1875)—the world's second-oldest subterranean funicular—straight down to Karaköy."
+    },
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Beyoğlu",
+        "Tramvay",
+        "Pasajlar",
+        "Mimari"
+      ],
+      "en": [
+        "Beyoğlu",
+        "Vintage Tram",
+        "Arcades",
+        "Architecture"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Istiklal_Avenue_in_Istanbul_-_Turkey.jpg/1280px-Istiklal_Avenue_in_Istanbul_-_Turkey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ist-kadikoy-moda",
+    "cityId": "istanbul",
+    "name": {
+      "tr": "Kadıköy Çarşısı & Moda Sahili",
+      "en": "Kadıköy Market & Moda Coast"
+    },
+    "category": "culture",
+    "neighborhood": "Kadıköy / Anadolu Yakası",
+    "lat": 40.9854,
+    "lng": 29.0267,
+    "rating": 4.8,
+    "reviewCount": 64300,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free"
+    },
+    "hours": "Her gün canlı",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "Anadolu Yakası’nın enerjik çarşısı, plakçılar, Moda tramvayı ve Tarihi Yarımada’ya bakan gün batımı çimleri.",
+      "en": "Vibrant Asian-side food market, vinyl shops, vintage loop tram, and sunset lawns facing the Old City."
+    },
+    "description": {
+      "tr": "Karaköy veya Eminönü’nden 20 dakikalık keyifli bir vapur yolculuğuyla ulaşılan Kadıköy; hareketli balık pazarı, Bahariye Caddesi, Barış Manço Evi ve gün batımında gençlerin toplandığı Moda Sahili ile İstanbul'un en samimi yüzüdür.",
+      "en": "Just a 20-minute Bosphorus ferry ride from Eminönü or Karaköy, Kadıköy pairs bustling produce markets and indie record stores with the breezy seaside park and historic pier of Moda."
+    },
+    "insiderTip": {
+      "tr": "Mutlaka Şehir Hatları vapurunun açık üst güvertesinde yolculuk yapın; Moda İskelesi’nde kitap kafe atmosferinde mola verin.",
+      "en": "Take the public Şehir Hatları ferry on the open upper deck for epic skyline views, then relax at the restored historic Moda Pier."
+    },
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Anadolu Yakası",
+        "Vapur",
+        "Gün Batımı",
+        "Lokal Yaşam"
+      ],
+      "en": [
+        "Asian Side",
+        "Ferry",
+        "Sunset",
+        "Local Life"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Moda_IMAGE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "ist-pierre-loti",
+    "cityId": "istanbul",
+    "name": {
+      "tr": "Pierre Loti Tepesi & Teleferik",
+      "en": "Pierre Loti Hill & Cable Car"
+    },
+    "category": "nature",
+    "neighborhood": "Eyüpsultan / Haliç",
+    "lat": 41.0539,
+    "lng": 28.9336,
+    "rating": 4.6,
+    "reviewCount": 52100,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz (Teleferik İstanbulkart)",
+      "en": "Free (Cable car via Istanbulkart)"
+    },
+    "hours": "08:00 – 23:00",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Haliç’in tüm kıvrımlarını tepeden gören tarihi kahvehane ve Eyüpsultan teleferik keyfi.",
+      "en": "Historic hillside tea terrace reached by cable car with sweeping views down the length of the Golden Horn."
+    },
+    "description": {
+      "tr": "Adını İstanbul aşığı Fransız yazar Pierre Loti'den alan bu tarihi tepe, Eyüpsultan'dan kalkan kısa teleferik yolculuğuyla çıkılan ve tüm Haliç siluetini ayaklarınızın altına seren klasik bir seyir noktasıdır.",
+      "en": "Named after French novelist Pierre Loti who frequented its wooden coffeehouse, this hilltop vantage point overlooks the entire curve of the Golden Horn from Eyüpsultan."
+    },
+    "insiderTip": {
+      "tr": "Teleferikle yukarı çıkıp dönüşte tarihi servilerin arasından yürüyerek Eyüpsultan Meydanı’na inmek çok daha keyiflidir.",
+      "en": "Ride the TF2 cable car up using your Istanbulkart, then stroll downhill through the atmospheric cypress lanes back to Eyüpsultan Square."
+    },
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Haliç Manzarası",
+        "Teleferik",
+        "Tarihi Kahve"
+      ],
+      "en": [
+        "Golden Horn View",
+        "Cable Car",
+        "Historic Tea Garden"
+      ]
+    },
+    "mustSee": false,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Istanbul_-_Pierre_Loti_Cafe_-_01.jpg/1280px-Istanbul_-_Pierre_Loti_Cafe_-_01.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ist-buyukada",
+    "cityId": "istanbul",
+    "name": {
+      "tr": "Büyükada (Prens Adaları)",
+      "en": "Büyükada (Princes' Islands)"
+    },
+    "category": "nature",
+    "neighborhood": "Adalar / Marmara",
+    "lat": 40.8697,
+    "lng": 29.1277,
+    "rating": 4.7,
+    "reviewCount": 47800,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Ücretsiz (Vapur İstanbulkart)",
+      "en": "Free (Ferry via Istanbulkart)"
+    },
+    "hours": "Her gün (Vapur seferleriyle)",
+    "durationMinutes": 240,
+    "shortDesc": {
+      "tr": "Motorlu araçsız çam kokulu yolları, tarihi ahşap köşkleri ve Aya Yorgi tepesiyle Marmara’da bir ada kaçamağı.",
+      "en": "Car-free island retreat of pine forests, ornate Victorian wooden mansions, and hilltop Aya Yorgi views."
+    },
+    "description": {
+      "tr": "Prens Adaları’nın en büyüğü olan Büyükada; çam ormanlarıyla çevrili bisiklet parkurları, 19. yüzyıl ahşap köşkleri, mimari şaheser Prinkipo Rum Yetimhanesi ve panoramik Aya Yorgi Tepesi ile şehrin karmaşasından uzaklaşmak için eşsizdir.",
+      "en": "The largest of Istanbul's car-free Princes' Islands, Büyükada enchants travelers with pine-shaded cycling lanes, ornate timber mansions, and sweeping Marmara Sea vistas from Aya Yorgi Hill."
+    },
+    "insiderTip": {
+      "tr": "Kabataş, Eminönü veya Bostancı’dan sabah erken vapuruna binin; adada elektrikli minibüs (Adabüs) veya bisikletle büyük tur yapabilirsiniz.",
+      "en": "Catch an early ferry from Kabataş or Bostancı and rent a bicycle—or hop on the electric island shuttle—to loop past the historic mansions."
+    },
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Ada",
+        "Bisiklet",
+        "Köşkler",
+        "Doğa"
+      ],
+      "en": [
+        "Island",
+        "Cycling",
+        "Historic Mansions",
+        "Nature"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/BuyukadaMainSquare.jpg/1280px-BuyukadaMainSquare.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ist-gulhane",
+    "cityId": "istanbul",
+    "name": {
+      "tr": "Gülhane Parkı",
+      "en": "Gülhane Park"
+    },
+    "category": "nature",
+    "neighborhood": "Sirkeci / Fatih",
+    "lat": 41.0133,
+    "lng": 28.9815,
+    "rating": 4.7,
+    "reviewCount": 54900,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free"
+    },
+    "hours": "06:00 – 22:30",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Topkapı Sarayı’nın tarihi dış bahçesi, asırlık çınarlar, Nisan lale bahçeleri ve Sarayburnu çay bahçesi.",
+      "en": "Former imperial garden of Topkapı Palace with century-old plane trees, spring tulips, and a Bosphorus tea terrace."
+    },
+    "description": {
+      "tr": "1839 Tanzimat Fermanı'nın okunduğu Gülhane Parkı, Sultanahmet gezinizin ortasında dev çınarların gölgesinde nefes almak, İslam Bilim ve Teknoloji Tarihi Müzesi'ni gezmek ve Sarayburnu ucundan Boğaz'ı seyretmek için idealdir.",
+      "en": "Once the outer royal garden of Topkapı Palace and site of the 1839 Tanzimat reforms, Gülhane Park offers shaded plane-tree walks, spring tulip displays, and a peaceful cliffside tea garden."
+    },
+    "insiderTip": {
+      "tr": "Parkın en sonuna (Sarayburnu yönüne) kadar yürüyün; surların üzerindeki Setüstü Çay Bahçesi’nden Boğaz ve Kız Kulesi manzarası harikadır.",
+      "en": "Walk all the way to the far northern tip of the park to reach the Setüstü Tea Garden overlooking the Bosphorus entrance."
+    },
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Park",
+        "Laleler",
+        "Tarihi Yarımada",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Park",
+        "Tulips",
+        "Old City",
+        "Free"
+      ]
+    },
+    "mustSee": false,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/G%C3%BClhane_Park%2C_Istanbul.jpg/1280px-G%C3%BClhane_Park%2C_Istanbul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ist-rahmi-koc",
+    "cityId": "istanbul",
+    "name": {
+      "tr": "Rahmi M. Koç Müzesi",
+      "en": "Rahmi M. Koç Museum"
+    },
+    "category": "museum",
+    "neighborhood": "Hasköy / Haliç",
+    "lat": 41.0422,
+    "lng": 28.9491,
+    "rating": 4.8,
+    "reviewCount": 42300,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "Müze Bileti (Pazartesi kapalı)",
+      "en": "Museum Ticket (Closed Mon)"
+    },
+    "hours": "09:30 – 17:00 (Pzt kapalı)",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "Haliç kıyısındaki tarihi tersanede klasik otomobiller, uçaklar, buharlı trenler ve gerçek bir denizaltı!",
+      "en": "Hands-on industrial museum on the Golden Horn featuring vintage cars, aircraft, locomotives, and a real submarine."
+    },
+    "description": {
+      "tr": "Osmanlı döneminden kalma Lengerhane ve Hasköy Tersanesi binalarına kurulu Rahmi M. Koç Müzesi; ulaşım, sanayi ve iletişim tarihine adanmış Türkiye'nin en büyük koleksiyonuyla hem yetişkinler hem çocuklar için büyüleyicidir.",
+      "en": "Set inside historic Ottoman shipyard buildings on the Golden Horn, this celebrated museum showcases vintage automobiles, steamships, aircraft, scientific instruments, and a walk-through submarine."
+    },
+    "insiderTip": {
+      "tr": "Eminönü’nden Haliç vapuruyla Hasköy iskelesinde inerek müzenin hemen kapısına ulaşabilirsiniz.",
+      "en": "Arrive in style by taking the Golden Horn ferry from Eminönü directly to Hasköy pier right beside the museum."
+    },
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Sanayi Müzesi",
+        "Aile Dostu",
+        "Haliç",
+        "Denizaltı"
+      ],
+      "en": [
+        "Transport Museum",
+        "Family Friendly",
+        "Golden Horn",
+        "Submarine"
+      ]
+    },
+    "mustSee": false,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Istanbul_asv2021-11_img14_Rahmi_Ko%C3%A7_Museum.jpg/1280px-Istanbul_asv2021-11_img14_Rahmi_Ko%C3%A7_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ist-pera-muzesi",
+    "cityId": "istanbul",
+    "name": {
+      "tr": "Pera Müzesi",
+      "en": "Pera Museum"
+    },
+    "category": "museum",
+    "neighborhood": "Tepebaşı / Beyoğlu",
+    "lat": 41.0318,
+    "lng": 28.9751,
+    "rating": 4.7,
+    "reviewCount": 24800,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Giriş Bileti (Cuma 18–22 ücretsiz)",
+      "en": "Ticket (Free Fri 18:00–22:00)"
+    },
+    "hours": "10:00 – 19:00 (Pzt kapalı)",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "Osman Hamdi Bey’in dünyaca ünlü ‘Kaplumbağa Terbiyecisi’ tablosu ve Kütahya çinilerine ev sahipliği yapan sanat müzesi.",
+      "en": "Elegant art museum housing Osman Hamdi Bey’s iconic 'The Tortoise Trainer' and Ottoman orientalist paintings."
+    },
+    "description": {
+      "tr": "1893 tarihli görkemli Bristol Oteli binasında yer alan Pera Müzesi; Oryantalist Resim, Anadolu Ağırlık ve Ölçüleri ve Kütahya Çini-Seramikleri kalıcı koleksiyonlarının yanı sıra uluslararası çağdaş sergilere ev sahipliği yapar.",
+      "en": "Housed inside the restored 1893 Hotel Bristol in Beyoğlu, Pera Museum displays prized Orientalist paintings—including 'The Tortoise Trainer'—alongside rotating international art exhibitions."
+    },
+    "insiderTip": {
+      "tr": "Her Cuma akşamı 18:00–22:00 arasında 'Uzun Cuma' kapsamında giriş tamamen ücretsizdir!",
+      "en": "Visit during 'Long Friday' (every Friday 18:00–22:00) for completely free admission!"
+    },
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Sanat",
+        "Kaplumbağa Terbiyecisi",
+        "Beyoğlu"
+      ],
+      "en": [
+        "Art",
+        "Tortoise Trainer",
+        "Beyoğlu"
+      ]
+    },
+    "mustSee": false,
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Pera_Museum_Logo.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   }
 ]
