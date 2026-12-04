@@ -1,0 +1,17 @@
+# Native mobile projects & build outputs (not needed for Vercel web deploy)
+android/
+ios/
+out/
+store-assets/
+resources/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Local build & env files
+.next/
+node_modules/
+.env.local
+.env*.local
+.api-backup-mobile-build/
