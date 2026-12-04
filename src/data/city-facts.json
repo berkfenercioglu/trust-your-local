@@ -249,6 +249,57 @@
         "en": "When walking through Hadrian's Gate (130 AD), look straight down through the glass walkway—you're standing over deep stone grooves worn down by centuries of Roman chariots entering the walled harbor."
       },
       "relatedPlaceId": "ant-hadrian"
+    },
+    {
+      "id": "ant-fact-3",
+      "cityId": "antalya",
+      "tag": {
+        "tr": "Sayılarla Şaşırt",
+        "en": "Mind-Blowing Tech"
+      },
+      "hook": {
+        "tr": "Aspendos Tiyatrosu'nda sahneye düşen tek bir madeni paranın sesi en üst sıradan duyulur!",
+        "en": "Drop a single coin on Aspendos Theater's stage and you can hear it clearly from the very top row!"
+      },
+      "detail": {
+        "tr": "Mimar Zenon, MS 2. yüzyılda 15.000 kişilik tiyatroyu mikrofonsuz her koltuğa eşit ses ulaşacak eğimde ve kireçtaşı akustik duvarla tasarladı. Efsaneye göre kral, yarışmayı kazanan Zenon'a kızını verdi.",
+        "en": "Roman architect Zenon angled the limestone seating bowls and tall stage wall with such precision that whispers travel cleanly across 15,000 seats without amplification—winning him the king's daughter in local legend."
+      },
+      "relatedPlaceId": "ant-aspendos"
+    },
+    {
+      "id": "ant-fact-4",
+      "cityId": "antalya",
+      "tag": {
+        "tr": "Doğa Kimyası",
+        "en": "Natural Mystery"
+      },
+      "hook": {
+        "tr": "Olympos yakınındaki Yanartaş kayaları en az 2.500 yıldır hiç sönmeden kendiliğinden yanıyor!",
+        "en": "The rocks of Mount Chimaera near Olympos have been burning naturally non-stop for over 2,500 years!"
+      },
+      "detail": {
+        "tr": "Yeraltındaki kayaların çatlaklarından sızan doğal metan gazı havayla buluşunca sürekli alev alıyor. Antik denizciler bu alevleri doğal deniz feneri olarak kullanmış; Yunan mitolojisindeki ateş püskürten Khimaira canavarı efsanesi de buradan doğmuş!",
+        "en": "Natural methane gas seeping through rocky vents ignites on contact with air, creating eternal flames that once guided ancient sailors and inspired the Greek myth of the fire-breathing Chimaera."
+      },
+      "relatedPlaceId": "ant-olympos"
+    },
+    {
+      "id": "ant-fact-5",
+      "cityId": "antalya",
+      "tag": {
+        "tr": "Dünya Tarihi",
+        "en": "World History"
+      },
+      "hook": {
+        "tr": "Noel Baba (Aziz Nikolaos) aslında Kuzey Kutbu'nda değil, Antalya'nın Demre ilçesinde yaşadı!",
+        "en": "The real Santa Claus (Saint Nicholas) lived in sunny Demre, Antalya—not the North Pole!"
+      },
+      "detail": {
+        "tr": "MS 3. yüzyılda Antalya'nın Patara kentinde doğup Demre'de (antik Myra) piskoposluk yapan Aziz Nikolaos, yoksul çocuklara gizlice hediye ve altın bırakmasıyla ünlendi; yüzyıllar içinde dünyadaki 'Santa Claus' efsanesine dönüştü.",
+        "en": "Born in Patara and serving as Bishop of Myra (modern Demre) in the 4th century, Saint Nicholas became famous for secretly gifting coins to families in need—evolving over centuries into Santa Claus."
+      },
+      "relatedPlaceId": "ant-kas"
     }
   ],
   "artvin": [
@@ -1342,6 +1393,57 @@
         "en": "In 1907, after his friend fractured his leg on the steep 155-step staircase linking Karataş to the cliffside quarter, philanthropist Nesim Levi imported bricks from Marseille to build a public elevator tower."
       },
       "relatedPlaceId": "izm-asansor"
+    },
+    {
+      "id": "izm-fact-3",
+      "cityId": "izmir",
+      "tag": {
+        "tr": "Kelime Kökeni",
+        "en": "Word Origin"
+      },
+      "hook": {
+        "tr": "Dünyadaki 'parşömen' (parchment) kelimesi İzmir'in Bergama (Pergamon) ilçesinden geliyor!",
+        "en": "The English word 'parchment' literally comes from Pergamon (Bergama) in İzmir!"
+      },
+      "detail": {
+        "tr": "MÖ 2. yüzyılda Mısır, Bergama Kütüphanesi'nin İskenderiye'yi geçmesini engellemek için papirüs ihracatını yasakladı. Bergamalı bilginler bunun üzerine koyun ve keçi derisinden iki yüzüne de yazılabilen 'Pergamena' (parşömen) kağıdını icat etti!",
+        "en": "In the 2nd century BC, Egypt cut off papyrus exports to stop Pergamon's library from rivaling Alexandria's. Pergamon scholars responded by perfecting animal-skin 'charta pergamena'—giving the world both books and the word 'parchment'!"
+      },
+      "relatedPlaceId": "izm-bergama"
+    },
+    {
+      "id": "izm-fact-4",
+      "cityId": "izmir",
+      "tag": {
+        "tr": "Antik Sır",
+        "en": "Ancient Secret"
+      },
+      "hook": {
+        "tr": "Efes'te 2.000 yıl önce bile dünyanın ilk 'sokak tabelalı reklamı' mermer taşa kazınmıştı!",
+        "en": "Ancient Ephesus carved one of the world's oldest street advertisements straight into marble!"
+      },
+      "detail": {
+        "tr": "Efes'in Mermer Caddesi'nde yürürken yere dikkatli bakın: Bir ayak izi, kalp, kadın portresi ve madeni para sembolü oyulmuştur. Arkeologlara göre bu taş işaret, denizcileri kütüphanenin karşısındaki aşk evine yönlendiren 2.000 yıllık bir reklam tabelasıydı.",
+        "en": "Look down along Ephesus's Marble Road and you'll spot a carved footprint, heart, portrait, and coin—an ancient 2,000-year-old directional billboard pointing visiting sailors straight across from the Library of Celsus."
+      },
+      "relatedPlaceId": "izm-efes"
+    },
+    {
+      "id": "izm-fact-5",
+      "cityId": "izmir",
+      "tag": {
+        "tr": "Dünya Tarihi",
+        "en": "World History"
+      },
+      "hook": {
+        "tr": "Fransa'nın ikinci büyük şehri Marsilya'yı 2.600 yıl önce İzmir'in Foça'sından giden denizciler kurdu!",
+        "en": "France's second-largest city, Marseille, was founded 2,600 years ago by sailors from Foça in İzmir!"
+      },
+      "detail": {
+        "tr": "MÖ 600'de Eski Foça'dan (antik Phokaia) yelken açan Ege denizcileri, Akdeniz'i boydan boya geçip bugünkü Marsilya'yı ('Massalia') kurdu. Marsilya limanındaki bronz plakette bugün hâlâ 'Bu şehir Phokaialılar tarafından kuruldu' yazar.",
+        "en": "Around 600 BC, intrepid seafarers from ancient Phocaea (modern Foça) sailed across the Mediterranean to found Massalia—modern Marseille, where a harbor plaque still honors its Anatolian founders."
+      },
+      "relatedPlaceId": "izm-foca"
     }
   ],
   "kars": [
@@ -1776,6 +1878,57 @@
         "en": "Muğla bacalı geleneksel evleri ve Halikarnas Balıkçısı’nın başlattığı 'Mavi Yolculuk' geleneğiyle bugün Akdeniz ve Ege’nin en sevilen yelken ve kültür rotasıdır. (14. Yüzyıl – Günümüz)"
       },
       "relatedPlaceId": "mugla-spot-2"
+    },
+    {
+      "id": "mug-fact-3",
+      "cityId": "mugla",
+      "tag": {
+        "tr": "Kelime Kökeni",
+        "en": "Word Origin"
+      },
+      "hook": {
+        "tr": "Dünyadaki tüm dillerdeki 'mozole' (mausoleum) kelimesi Bodrum'dan doğdu!",
+        "en": "The word 'mausoleum' in every language comes directly from Bodrum!"
+      },
+      "detail": {
+        "tr": "Karia Kralı Mausolos için MÖ 350'de Bodrum'da (Halikarnassos) yapılan 45 metrelik dev anıt mezar o kadar görkemliydi ki, Antik Dünyanın Yedi Harikası'na girdi ve kralın adı tüm anıt mezarların ortak ismine ('mozole') dönüştü.",
+        "en": "Built around 350 BC for King Mausolus of Caria, the 45-meter Tomb at Halicarnassus became one of the Seven Wonders of the Ancient World—and turned the king's name into the word 'mausoleum'."
+      },
+      "relatedPlaceId": "mug-bodrum-halikarnas"
+    },
+    {
+      "id": "mug-fact-4",
+      "cityId": "mugla",
+      "tag": {
+        "tr": "Sayılarla Şaşırt",
+        "en": "Geography Record"
+      },
+      "hook": {
+        "tr": "Muğla, 1.480 km'lik kıyı şeridiyle Türkiye'nin en uzun sahiline sahip ilidir!",
+        "en": "Muğla has Turkey's longest coastline—1,480 km of coves, peninsulas, and islands!"
+      },
+      "detail": {
+        "tr": "Bodrum, Datça, Marmaris, Gökova, Köyceğiz ve Fethiye'nin sayısız girintili koyu sayesinde Muğla'nın kıyı uzunluğu tek başına pek çok Avrupa ülkesinin toplam deniz kıyısından bile daha uzundur.",
+        "en": "Thanks to the jagged coves of Bodrum, Datça, Marmaris, Gökova, and Fethiye, Muğla's 1,480 km shoreline is longer than the entire coastline of many European nations."
+      },
+      "relatedPlaceId": "mug-datca-knidos"
+    },
+    {
+      "id": "mug-fact-5",
+      "cityId": "mugla",
+      "tag": {
+        "tr": "Doğa Mucizesi",
+        "en": "Nature Wonder"
+      },
+      "hook": {
+        "tr": "Sedir Adası'ndaki Kleopatra Plajı'nın kumları aslında taş değil, mikroskobik inci taneleri gibi yuvarlak kalsit!",
+        "en": "Cleopatra Beach's legendary sands on Sedir Island aren't ordinary rock—they're microscopic calcite pearls!"
+      },
+      "detail": {
+        "tr": "Efsaneye göre Marcus Antonius'un Mısır'dan getirttiği bu özel ooid kumlar ateşle yaklaşınca kıvılcım bile çıkarır ve dünyada sadece birkaç noktada doğal olarak oluşur; bu yüzden adadan tek bir avuç kum çıkarmak bile yasaktır.",
+        "en": "Known scientifically as ooids, these perfectly spherical golden calcite grains form only in rare warm mineral waters—explaining both the Cleopatra legend and the strict protection of every grain."
+      },
+      "relatedPlaceId": "mug-sedir-adasi"
     }
   ],
   "mus": [

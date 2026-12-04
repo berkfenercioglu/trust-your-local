@@ -9668,5 +9668,1349 @@
     },
     "mustSee": false,
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Pera_Museum_Logo.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "izm-efes",
+    "cityId": "izmir",
+    "name": {
+      "tr": "Efes Antik Kenti & Celsus Kütüphanesi",
+      "en": "Ephesus Ancient City & Library of Celsus"
+    },
+    "category": "historical",
+    "neighborhood": "Selçuk, İzmir",
+    "lat": 37.9391,
+    "lng": 27.3408,
+    "rating": 4.9,
+    "reviewCount": 78500,
+    "priceLevel": "expensive",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€40",
+      "en": "Foreign Visitors ~€40 (MuseumPass valid)"
+    },
+    "hours": "08:00 – 19:00",
+    "durationMinutes": 180,
+    "shortDesc": {
+      "tr": "UNESCO Dünya Mirası Listesi'ndeki antik metropol, görkemli Celsus Kütüphanesi ve 25.000 kişilik Büyük Tiyatro.",
+      "en": "A UNESCO World Heritage ancient metropolis famed for the towering Library of Celsus and 25,000-seat Grand Theater."
+    },
+    "description": {
+      "tr": "Roma İmparatorluğu'nun Asya eyaletinin başkenti olan Efes; mermer Kuretler Caddesi, 12.000 rulo kapasiteli Celsus Kütüphanesi, Yamaç Evler mozaikleri ve antik dünyanın yedi harikasından Artemis Tapınağı'nın kalıntılarıyla Akdeniz'in en iyi korunmuş antik kentidir.",
+      "en": "Once the Roman capital of Asia Minor, Ephesus dazzles visitors with its marble Curetes Street, the two-story facade of the Library of Celsus, frescoed Terrace Houses, and the monumental Great Theater."
+    },
+    "insiderTip": {
+      "tr": "Üst (Magnesia) kapısından girip yokuş aşağı yürüyerek alt kapıdan çıkın — hem güneş altında tırmanmazsınız hem de Celsus Kütüphanesi karşınıza en dramatik açıdan çıkar!",
+      "en": "Enter via the Upper (Magnesia) Gate and walk downhill toward the Lower Gate—you'll avoid climbing in the sun and approach the Library of Celsus from its most dramatic angle."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ephesus_Celsus_Library_Fa%C3%A7ade.jpg/960px-Ephesus_Celsus_Library_Fa%C3%A7ade.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "UNESCO Mirası",
+        "Antik Kent",
+        "Mutlaka Gör"
+      ],
+      "en": [
+        "UNESCO Heritage",
+        "Ancient City",
+        "Must-See"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "izm-sirince",
+    "cityId": "izmir",
+    "name": {
+      "tr": "Şirince Köyü",
+      "en": "Şirince Historic Hill Village"
+    },
+    "category": "culture",
+    "neighborhood": "Selçuk, İzmir",
+    "lat": 37.9438,
+    "lng": 27.4357,
+    "rating": 4.7,
+    "reviewCount": 24300,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Köy Girişi Ücretsiz",
+      "en": "Free Village Entry"
+    },
+    "hours": "Her gün açık (09:00 – 21:00)",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "Zeytinlikler ve şeftali bahçeleri arasında beyaz badanalı Rum taş evleri, arnavut kaldırımlı sokaklar ve meyve şarapları.",
+      "en": "Whitewashed Greek-style stone houses nestled among olive groves, cobbled alleys, local fruit wines, and panoramic hill cafes."
+    },
+    "description": {
+      "tr": "Efes'e sadece 8 km uzaklıktaki Şirince, 19. yüzyıldan kalma iki katlı beyaz taş konakları, St. John Baptist Kilisesi, kumda Türk kahvesi ve yöresel meyve şaraplarıyla Ege'nin en fotojenik dağ köylerinden biridir.",
+      "en": "Just 8 km uphill from Ephesus, Şirince charms travelers with 19th-century hilltop houses, historic churches, sand-brewed Turkish coffee, and artisan olive oils and fruit wines."
+    },
+    "insiderTip": {
+      "tr": "Hafta sonu öğle kalabalığından kaçmak için sabah 09:30'da gidip köy kahvaltısı yapın; St. John Kilisesi'nin bahçesinden vadi manzarasını kaçırmayın.",
+      "en": "Arrive around 9:30 AM for a quiet village breakfast before tour buses arrive, and stroll up to St. John's Church for sweeping valley views."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Sirince_Overview_2012.jpg/960px-Sirince_Overview_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Tarihi Köy",
+        "Kahvaltı",
+        "Fotoğraf"
+      ],
+      "en": [
+        "Historic Village",
+        "Breakfast",
+        "Photography"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "izm-bergama",
+    "cityId": "izmir",
+    "name": {
+      "tr": "Pergamon (Bergama) Akropolisi & Antik Tiyatrosu",
+      "en": "Pergamon Acropolis & Steepest Ancient Theater"
+    },
+    "category": "historical",
+    "neighborhood": "Bergama, İzmir",
+    "lat": 39.1325,
+    "lng": 27.1842,
+    "rating": 4.8,
+    "reviewCount": 16200,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€15 (+ Teleferik)",
+      "en": "Foreign Visitors ~€15 (+ Cable Car)"
+    },
+    "hours": "08:30 – 19:00",
+    "durationMinutes": 150,
+    "shortDesc": {
+      "tr": "UNESCO Dünya Mirası zirvesi: Dünyanın en dik antik tiyatrosu, Trajan Tapınağı ve parşömenin doğduğu kütüphane.",
+      "en": "A UNESCO hilltop acropolis crowned by the ancient world's steepest theater, Trajan Temple, and the birthplace of parchment."
+    },
+    "description": {
+      "tr": "330 metre yükseklikteki kayalık tepeye kurulu Pergamon Akropolisi; 10.000 kişilik baş döndürücü dik tiyatrosu, 200.000 ciltlik antik kütüphanesi ve alt şehirdeki Asklepion şifa merkeziyle Helenistik çağın başyapıtıdır.",
+      "en": "Perched 330 meters above the Bakırçay plain, Pergamon's Hellenistic acropolis amazes with its vertiginous 10,000-seat theater, white marble Trajan Temple, and the famed Asklepion healing sanctuary below."
+    },
+    "insiderTip": {
+      "tr": "Akropolis'e teleferikle çıkıp gün batımına yakın saatlerde gezerseniz sütunların altın rengi ışığı ve vadi rüzgarı unutulmaz olur.",
+      "en": "Take the cable car up in the late afternoon—golden hour light on the marble columns and cool ridge breezes make the steep theater unforgettable."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Acropolis_-_Bergama_%28Pergamon%29_-_Turkey_-_10_%285747249729%29.jpg/960px-Acropolis_-_Bergama_%28Pergamon%29_-_Turkey_-_10_%285747249729%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "UNESCO Mirası",
+        "Antik Tiyatro",
+        "Teleferik"
+      ],
+      "en": [
+        "UNESCO Heritage",
+        "Ancient Theater",
+        "Cable Car"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "izm-alacati",
+    "cityId": "izmir",
+    "name": {
+      "tr": "Alaçatı Taş Sokakları & Yel Değirmenleri",
+      "en": "Alaçatı Stone Streets & Windmills"
+    },
+    "category": "culture",
+    "neighborhood": "Çeşme, İzmir",
+    "lat": 38.2837,
+    "lng": 26.3777,
+    "rating": 4.7,
+    "reviewCount": 41200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz (Sokak & Çarşı)",
+      "en": "Free Entry"
+    },
+    "hours": "24 saat açık (Dükkanlar 10:00 – 00:00)",
+    "durationMinutes": 150,
+    "shortDesc": {
+      "tr": "Begonvillerle süslü mavi panjurlu taş evler, tarihi yel değirmenleri, rüzgar sörfü ve Ege gastronomisi.",
+      "en": "Bougainvillea-draped stone houses, historic windmills, world-class windsurfing bays, and lively Aegean dining."
+    },
+    "description": {
+      "tr": "19. yüzyıl taş mimarisi, begonvil kaplı dar sokakları, Cumartesi günleri kurulan dev Alaçatı Pazarı ve hemen güneyindeki rüzgar sörfü koyuyla Alaçatı, Ege'nin en ikonik tatil ve tasarım kasabasıdır.",
+      "en": "Famous for its restored 19th-century stone mansions, cobalt shutters, boutique cafes, Saturday farmers' market, and steady windsurfing breezes, Alaçatı blends Aegean heritage with vibrant coastal energy."
+    },
+    "insiderTip": {
+      "tr": "Kemalpaşa Caddesi'ni kalabalık olmadan fotoğraflamak için sabah 08:30–10:00 arası yürüyün; damla sakızlı dondurma ve kumru molası verin.",
+      "en": "Stroll Kemalpaşa Street between 8:30 and 10:00 AM for crowd-free photos, then sample local mastic ice cream (damla sakızlı dondurma)."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Alacati_Streets.jpg/960px-Alacati_Streets.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Taş Evler",
+        "Rüzgar Sörfü",
+        "Gastronomi"
+      ],
+      "en": [
+        "Stone Houses",
+        "Windsurfing",
+        "Dining"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "izm-cesme-kalesi",
+    "cityId": "izmir",
+    "name": {
+      "tr": "Çeşme Kalesi & Müzesi",
+      "en": "Çeşme Castle & Museum"
+    },
+    "category": "historical",
+    "neighborhood": "Çeşme Merkez, İzmir",
+    "lat": 38.3237,
+    "lng": 26.3033,
+    "rating": 4.6,
+    "reviewCount": 14800,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€6",
+      "en": "Foreign Visitors ~€6 (MuseumPass valid)"
+    },
+    "hours": "08:30 – 19:00",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "1508'de II. Bayezid tarafından yaptırılan 6 kuleli Osmanlı kalesi, Sakız Adası manzarası ve arkeoloji müzesi.",
+      "en": "A six-towered 1508 Ottoman fortress overlooking the marina and Chios strait, housing Erythrai archaeological treasures."
+    },
+    "description": {
+      "tr": "Çeşme Marina'nın hemen üstünde yükselen 500 yıllık kale; kalın surları, 1770 Çeşme Deniz Savaşı anıtı ve Erythrai antik kentinden çıkan eserlerin sergilendiği müzesiyle yarımadanın en güzel seyir noktasıdır.",
+      "en": "Built in 1508 by Sultan Bayezid II, Çeşme Castle commands sweeping views over the Aegean toward Chios Island and displays artifacts from ancient Erythrai plus Ottoman naval history."
+    },
+    "insiderTip": {
+      "tr": "Kale gezisinin ardından hemen 10 dakika mesafedeki termal su kaynaklı turkuaz Ilıca Plajı'nda yüzme molası verin.",
+      "en": "Pair your castle visit with a swim at nearby Ilıca Beach (10 minutes away), where warm thermal springs bubble straight into shallow turquoise water."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Cesme_Castle%2C_Turkey_-_panoramio.jpg/960px-Cesme_Castle%2C_Turkey_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Osmanlı Kalesi",
+        "Deniz Manzarası",
+        "Müze"
+      ],
+      "en": [
+        "Ottoman Castle",
+        "Sea View",
+        "Museum"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "izm-foca",
+    "cityId": "izmir",
+    "name": {
+      "tr": "Eski Foça Limanı & Beşkapılar Kalesi",
+      "en": "Old Foça Harbor & Beşkapılar Fortress"
+    },
+    "category": "nature",
+    "neighborhood": "Foça, İzmir",
+    "lat": 38.6703,
+    "lng": 26.7564,
+    "rating": 4.7,
+    "reviewCount": 18400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "24 saat açık",
+    "durationMinutes": 150,
+    "shortDesc": {
+      "tr": "Akdeniz foklarının yuvası antik Phokaia, balıkçı tekneleriyle dolu sakin koy ve gün batımı taş evleri.",
+      "en": "Ancient Phocaea—sanctuary of rare Mediterranean monk seals—with wooden fishing boats, stone lanes, and glowing sunsets."
+    },
+    "description": {
+      "tr": "Marsilya'yı kuran antik Phokaia denizcilerinin memleketi Eski Foça; Beşkapılar surları, Küçükdeniz ve Büyükdeniz koyları, Siren Kayalıkları ve sakin Ege ruhuyla İzmir'in en huzurlu kaçış noktasıdır.",
+      "en": "Homeland of the ancient Phocaean sailors who founded Marseille, Old Foça enchants with twin crescent bays, medieval Beşkapılar fortress walls, and relaxed waterfront tavernas."
+    },
+    "insiderTip": {
+      "tr": "Yazın Konak veya Karşıyaka'dan İZDENİZ vapuruyla doğrudan Foça'ya geçebilir, limandan kalkan küçük teknelerle Siren Kayalıkları koylarını gezebilirsiniz.",
+      "en": "In summer, catch the scenic İZDENİZ ferry directly from Izmir to Foça, then hop on a local boat tour around the dramatic Siren Rocks."
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Fo%C3%A7a_pictures_6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Balıkçı Kasabası",
+        "Gün Batımı",
+        "Antik Liman"
+      ],
+      "en": [
+        "Harbor Town",
+        "Sunset",
+        "Ancient Port"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "izm-urla",
+    "cityId": "izmir",
+    "name": {
+      "tr": "Urla Sanat Sokağı & İskele",
+      "en": "Urla Art Street & Historic Pier"
+    },
+    "category": "culture",
+    "neighborhood": "Urla, İzmir",
+    "lat": 38.3228,
+    "lng": 26.7647,
+    "rating": 4.7,
+    "reviewCount": 15600,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free Entry"
+    },
+    "hours": "10:00 – 23:00",
+    "durationMinutes": 150,
+    "shortDesc": {
+      "tr": "Bağımsız sanat galerileri, Michelin rehberine giren şef restoranları, Bağ Yolu ve Klazomenai antik zeytinyağı işliği.",
+      "en": "Independent craft galleries, Michelin-featured farm-to-table restaurants, the Urla Wine Route, and ancient olive presses."
+    },
+    "description": {
+      "tr": "Türkiye'nin yeni gastronomi başkenti haline gelen Urla; seramik atölyeleriyle dolu Sanat Sokağı, 2.600 yıllık Klazomenai zeytinyağı işliği, Urla Bağ Yolu ve deniz kenarındaki İskele mahallesiyle benzersiz bir Ege deneyimi sunar.",
+      "en": "Turkey's rising culinary capital combines the bohemian Sanat Sokağı art alley, 2,600-year-old Klazomenai olive oil workshop, boutique vineyards, and breezy waterfront cafes at Urla İskele."
+    },
+    "insiderTip": {
+      "tr": "Sanat Sokağı'nda kahve içtikten sonra İskele'deki Klazomenai Zeytinyağı İşliği'ni ve hemen yanındaki Karantina Adası yürüyüş yolunu görün.",
+      "en": "After browsing Sanat Sokağı, head down to Urla İskele to inspect the reconstructed 6th-century BC Klazomenai olive oil press and coastal promenade."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%C4%B0zmir_Urla_%C4%B0skele.jpg/960px-%C4%B0zmir_Urla_%C4%B0skele.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Gastronomi",
+        "Sanat Sokağı",
+        "Bağ Yolu"
+      ],
+      "en": [
+        "Gastronomy",
+        "Art Street",
+        "Wine Route"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "izm-sigacik",
+    "cityId": "izmir",
+    "name": {
+      "tr": "Sığacık Kaleiçi & Cittaslow Pazarı",
+      "en": "Sığacık Walled Harbor & Cittaslow Market"
+    },
+    "category": "culture",
+    "neighborhood": "Seferihisar, İzmir",
+    "lat": 38.1947,
+    "lng": 26.7847,
+    "rating": 4.7,
+    "reviewCount": 21500,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "Her gün açık (Üretici Pazarı: Pazar günleri)",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "Türkiye'nin ilk 'Sakin Şehir' (Cittaslow) kalesi, çiçekli dar sokaklar ve Pazar günleri açılan ev yapımı üretici pazarı.",
+      "en": "Turkey's first Cittaslow fortress town with flower-lined lanes, calm harbor, and a famed Sunday local producers' market."
+    },
+    "description": {
+      "tr": "Kanuni Sultan Süleyman döneminde 1522'de inşa edilen Sığacık Kalesi'nin surları içine kurulu bu şirin mahalle; Pazar günleri ev hanımlarının kendi elleriyle açtığı börekler, zeytinyağlı sarmalar ve 5 dakika mesafedeki Teos Antik Kenti ile ünlüdür.",
+      "en": "Tucked inside a 1522 Ottoman fortress built by Suleiman the Magnificent, Sığacık delights visitors with pastel alleys, Teos ancient ruins nearby, and a vibrant Sunday market run by local residents."
+    },
+    "insiderTip": {
+      "tr": "Pazar günü gidecekseniz sabah 10:00'dan önce varın; Kaleiçi'nden 10 dakikalık sürüşle Teos Antik Kenti'ndeki 2.000 yıllık zeytin ağacını da mutlaka görün.",
+      "en": "Arrive before 10 AM on Sundays for fresh homemade börek and stuffed vine leaves, then drive 5 minutes to nearby Teos Ancient City."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/S%C4%B1%C4%9Fac%C4%B1k_02.jpg/960px-S%C4%B1%C4%9Fac%C4%B1k_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Sakin Şehir",
+        "Kaleiçi",
+        "Üretici Pazarı"
+      ],
+      "en": [
+        "Cittaslow",
+        "Old Fortress",
+        "Sunday Market"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "izm-kadifekale",
+    "cityId": "izmir",
+    "name": {
+      "tr": "Kadifekale & İzmir Körfezi Panoraması",
+      "en": "Kadifekale (Mount Pagos) Citadel"
+    },
+    "category": "historical",
+    "neighborhood": "Konak, İzmir",
+    "lat": 38.4144,
+    "lng": 27.1458,
+    "rating": 4.4,
+    "reviewCount": 9800,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "08:30 – 19:30",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Büyük İskender'in rüyası üzerine Pagos Tepesi'ne kurulan antik kale ve 360 derecelik İzmir Körfezi manzarası.",
+      "en": "The hilltop fortress founded after Alexander the Great's dream on Mount Pagos, boasting 360-degree views of Izmir Bay."
+    },
+    "description": {
+      "tr": "MÖ 4. yüzyılda Büyük İskender'in komutanı Lysimakhos tarafından 186 metre rakımlı Pagos Tepesi'ne inşa edilen Kadifekale; Bizans sarnıcı, antik sur kalıntıları ve tüm İzmir Körfezi'ni kucaklayan eşsiz terasıyla kentin en eski seyir noktasıdır.",
+      "en": "Built in the 4th century BC by Alexander the Great's general Lysimachus atop Mount Pagos, Kadifekale offers ancient stone ramparts, Byzantine cisterns, and the widest panoramic view over Izmir Bay."
+    },
+    "insiderTip": {
+      "tr": "Gündüz saatlerinde taksi veya 33 numaralı ESHOT otobüsüyle çıkıp surların kuzey köşesinden tüm körfez ve Karşıyaka panoramasını fotoğraflayın.",
+      "en": "Visit during daylight hours by taxi or bus #33, and walk to the north bastion for crisp wide-angle views across the entire gulf."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Kadifekale_IzmirTurkey_EUnluBlogspot.jpg/960px-Kadifekale_IzmirTurkey_EUnluBlogspot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Antik Kale",
+        "Panorama",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Ancient Fortress",
+        "Panorama",
+        "Free"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "ant-aspendos",
+    "cityId": "antalya",
+    "name": {
+      "tr": "Aspendos Antik Tiyatrosu & Su Kemerleri",
+      "en": "Aspendos Roman Theater & Aqueducts"
+    },
+    "category": "historical",
+    "neighborhood": "Serik, Antalya",
+    "lat": 36.9389,
+    "lng": 31.1722,
+    "rating": 4.8,
+    "reviewCount": 36400,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€15",
+      "en": "Foreign Visitors ~€15 (MuseumPass valid)"
+    },
+    "hours": "08:00 – 19:00",
+    "durationMinutes": 100,
+    "shortDesc": {
+      "tr": "MS 2. yüzyıldan bugüne sahnesi dahil eksiksiz ulaşan, dünyanın en iyi korunmuş ve en mükemmel akustikli Roma tiyatrosu.",
+      "en": "The best-preserved Roman theater in the world (2nd c. AD), celebrated for its intact stage building and flawless acoustics."
+    },
+    "description": {
+      "tr": "İmparator Marcus Aurelius döneminde mimar Zenon tarafından yapılan 15.000 kişilik Aspendos Tiyatrosu, iki katlı görkemli sahne duvarı ve üst kemer galerisiyle 1.850 yıldır dimdik ayaktadır; bugün bile uluslararası opera ve bale festivaline ev sahipliği yapar.",
+      "en": "Designed by architect Zenon under Emperor Marcus Aurelius, this 15,000-seat theater retains its towering two-story stage facade and colonnaded gallery—still hosting live opera and ballet concerts today."
+    },
+    "insiderTip": {
+      "tr": "En üst sıraya çıkıp sahnede fısıldayan veya bozuk para düşüren birini dinleyin — 1.850 yıllık akustik mühendisliği hâlâ kusursuz çalışıyor!",
+      "en": "Climb to the top gallery and listen as someone speaks softly from center stage—the ancient acoustics carry a whisper crystal clear."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Aspendos_Basilica_4728.jpg/960px-Aspendos_Basilica_4728.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Roma Tiyatrosu",
+        "Kusursuz Akustik",
+        "Mutlaka Gör"
+      ],
+      "en": [
+        "Roman Theater",
+        "Acoustics",
+        "Must-See"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "ant-perge",
+    "cityId": "antalya",
+    "name": {
+      "tr": "Perge Antik Kenti",
+      "en": "Perge Ancient City"
+    },
+    "category": "historical",
+    "neighborhood": "Aksu, Antalya",
+    "lat": 36.9608,
+    "lng": 30.8535,
+    "rating": 4.7,
+    "reviewCount": 15900,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€11",
+      "en": "Foreign Visitors ~€11 (MuseumPass valid)"
+    },
+    "hours": "08:00 – 19:00",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "Pamfilya'nın başkenti: İki görkemli Helenistik kule, ortasından su kanalı geçen sütunlu cadde ve dev Roma stadyumu.",
+      "en": "Capital of ancient Pamphylia featuring twin Hellenistic gate towers, a colonnaded canal avenue, and a vast Roman stadium."
+    },
+    "description": {
+      "tr": "Antalya merkeze sadece 18 km uzaklıktaki Perge; 12.000 kişilik stadyumu, Roma hamamları, Nymphaeum çeşmesi ve Antalya Arkeoloji Müzesi'ndeki dünyaca ünlü heykellerin çıktığı muazzam sütunlu caddesiyle antik şehir planlamasının zirvesidir.",
+      "en": "Just 18 km east of central Antalya, Perge showcases a 12,000-seat Roman stadium, monumental Hellenistic towers, bath complexes, and the grand colonnaded avenue where Antalya Museum's famed statues stood."
+    },
+    "insiderTip": {
+      "tr": "Perge'yi gezdikten sonra Antalya Arkeoloji Müzesi'ne giderseniz buradaki caddelerde yer alan mermer tanrı ve imparator heykellerini birebir görebilirsiniz.",
+      "en": "Combine Perge with the Antalya Archaeological Museum—the museum's Hall of Emperors displays the actual marble statues unearthed along Perge's main street."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Perge_city_overview.jpg/960px-Perge_city_overview.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Antik Kent",
+        "Stadyum",
+        "Pamfilya"
+      ],
+      "en": [
+        "Ancient City",
+        "Stadium",
+        "Pamphylia"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "ant-side",
+    "cityId": "antalya",
+    "name": {
+      "tr": "Side Antik Kenti & Apollon Tapınağı",
+      "en": "Side Ancient City & Temple of Apollo"
+    },
+    "category": "historical",
+    "neighborhood": "Manavgat, Antalya",
+    "lat": 36.7636,
+    "lng": 31.3853,
+    "rating": 4.8,
+    "reviewCount": 44100,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Tapınak & Yarımada Ücretsiz (Müze/Tiyatro Ücretli)",
+      "en": "Temple & Peninsula Free (Theater/Museum ticketed)"
+    },
+    "hours": "24 saat açık (Müze/Tiyatro 08:30 – 19:00)",
+    "durationMinutes": 150,
+    "shortDesc": {
+      "tr": "Akdeniz'in hemen kıyısında yükselen ikonik Apollon Tapınağı sütunları, antik tiyatro ve gün batımı yarımadası.",
+      "en": "Iconic marble columns of the Temple of Apollo standing right on the Mediterranean shore, framed by sunset skies."
+    },
+    "description": {
+      "tr": "Anadolu dilinde 'nar' anlamına gelen antik liman kenti Side; denize sıfır Korint başlıklı Apollon ve Athena tapınakları, 15.000 kişilik tiyatrosu, antik hamam müzesi ve cam yürüyüş yollarıyla tarih ile denizi birleştirir.",
+      "en": "Named after the ancient Anatolian word for pomegranate, seaside Side blends a grand Roman theater, open-air ruins beneath glass walkways, and the world-famous Temple of Apollo overlooking the waves."
+    },
+    "insiderTip": {
+      "tr": "Gün batımından 30 dakika önce Apollon Tapınağı'nın önünde yerinizi alın — güneş sütunların arasından Akdeniz'e inerken Türkiye'nin en güzel karelerinden biri çıkar.",
+      "en": "Reach the Temple of Apollo 30 minutes before sunset—watching the sun dip into the Mediterranean through the white Corinthian columns is pure magic."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Sunrise_apollo_side.jpg/960px-Sunrise_apollo_side.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Apollon Tapınağı",
+        "Gün Batımı",
+        "Antik Liman"
+      ],
+      "en": [
+        "Temple of Apollo",
+        "Sunset",
+        "Ancient Harbor"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "ant-manavgat",
+    "cityId": "antalya",
+    "name": {
+      "tr": "Manavgat Şelalesi",
+      "en": "Manavgat Waterfall"
+    },
+    "category": "nature",
+    "neighborhood": "Manavgat, Antalya",
+    "lat": 36.8136,
+    "lng": 31.4547,
+    "rating": 4.5,
+    "reviewCount": 47200,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Belediye Girişi (Uygun Ücret)",
+      "en": "Small Municipal Entry Fee (~€2)"
+    },
+    "hours": "08:00 – 20:00",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Alçak ama çok geniş ve gürül gürül akan, zümrüt yeşili sularıyla Akdeniz sıcağında serinleme durağı.",
+      "en": "A wide, powerful foaming cascade of emerald river water surrounded by shady tea gardens."
+    },
+    "description": {
+      "tr": "Toros Dağları'ndan doğan Manavgat Nehri'nin yaklaşık 40 metre genişlikten bembeyaz köpüklerle döküldüğü şelale, yazın bunaltıcı sıcağında buz gibi su serpintisi ve nehir kıyısındaki çay bahçeleriyle Side rotasının vazgeçilmez molasıdır.",
+      "en": "Fed by Taurus Mountain springs, the broad foaming cascade of Manavgat Waterfall cools the surrounding riverside gardens even at the height of summer—an effortless side trip from Side."
+    },
+    "insiderTip": {
+      "tr": "Side Antik Kenti'ne sadece 15 dakika mesafededir; öğle sıcağında şelale serinliğinde mola verip gün batımında Side'ye geçebilirsiniz.",
+      "en": "Only 15 minutes from Side—visit during the midday heat for refreshing mist and shade before heading to Side for sunset."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Manavgat_River_5.jpg/960px-Manavgat_River_5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Şelale",
+        "Doğa",
+        "Serin Mola"
+      ],
+      "en": [
+        "Waterfall",
+        "Nature",
+        "Shady Oasis"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "ant-kursunlu",
+    "cityId": "antalya",
+    "name": {
+      "tr": "Kurşunlu Şelalesi Tabiat Parkı",
+      "en": "Kurşunlu Waterfall Nature Park"
+    },
+    "category": "nature",
+    "neighborhood": "Aksu, Antalya",
+    "lat": 37.0033,
+    "lng": 30.8206,
+    "rating": 4.6,
+    "reviewCount": 28600,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Tabiat Parkı Girişi (Uygun Ücret)",
+      "en": "Nature Park Entry (~€2)"
+    },
+    "hours": "08:00 – 19:00",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "Kızılçam ormanı içinde 18 metre yüksekten 7 küçük gölete dökülen şelale, ahşap köprüler ve su kaplumbağaları.",
+      "en": "An 18-meter waterfall tumbling into seven turquoise forest pools linked by wooden walkways inside a lush pine canyon."
+    },
+    "description": {
+      "tr": "Antalya şehir merkezine 20 dakika mesafede, 2 kilometrelik yemyeşil kanyonun içine gizlenmiş Kurşunlu Şelalesi; 18 metrelik ana şelalesi, birbirine bağlı 7 göleti, tarihi su değirmeni ve zengin bitki örtüsüyle tam bir gizli cennettir.",
+      "en": "Hidden in a 2-kilometer pine canyon just 20 minutes from Antalya, Kurşunlu cascades 18 meters into emerald pools alive with turtles and fish, connected by shaded forest trails and an old watermill."
+    },
+    "insiderTip": {
+      "tr": "Perge Antik Kenti ile arası sadece 10 dakikadır; sabah Perge'yi gezip öğlen Kurşunlu'nun serin orman gölgesinde yürüyüş yapın.",
+      "en": "Only 10 minutes from Perge Ancient City—pair both in one morning and enjoy Kurşunlu's cool pine canopy right around midday."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Eingang_Wasserfall_Kursunlu.JPG/960px-Eingang_Wasserfall_Kursunlu.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Tabiat Parkı",
+        "Şelale",
+        "Yürüyüş"
+      ],
+      "en": [
+        "Nature Park",
+        "Waterfall",
+        "Forest Trail"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "ant-kaputas",
+    "cityId": "antalya",
+    "name": {
+      "tr": "Kaputaş Plajı",
+      "en": "Kaputaş Beach"
+    },
+    "category": "nature",
+    "neighborhood": "Kaş – Kalkan, Antalya",
+    "lat": 36.2292,
+    "lng": 29.4489,
+    "rating": 4.8,
+    "reviewCount": 39800,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Plaj Girişi Ücretsiz (Şezlong Ücretli)",
+      "en": "Free Beach Access (Sunbeds optional)"
+    },
+    "hours": "Her gün açık (08:00 – 20:00)",
+    "durationMinutes": 150,
+    "shortDesc": {
+      "tr": "Sarp kanyon ağzında 187 merdivenle inilen, yeraltı kaynak sularıyla parlayan Türkiye'nin en ikonik turkuaz koyu.",
+      "en": "Turkey's postcard turquoise cove framed by sheer canyon cliffs, reached via 187 dramatic seaside steps."
+    },
+    "description": {
+      "tr": "Kaş ile Kalkan arasındaki sahil yolunun hemen altında yer alan Kaputaş, dağlardan süzülen yeraltı kaynak sularının Akdeniz'le buluşması sayesinde benzersiz bir neon turkuaz renge sahiptir ve dünyanın en güzel plajları arasında gösterilir.",
+      "en": "Carved into the mouth of a dramatic coastal gorge between Kaş and Kalkan, Kaputaş glows electric turquoise where cool mountain spring water meets the Mediterranean surf."
+    },
+    "insiderTip": {
+      "tr": "Otopark çok sınırlıdır — sabah 09:00'dan önce gidin ya da Kaş/Kalkan merkezden 15 dakikada bir kalkan minibüslerle zahmetsizce inin!",
+      "en": "Roadside parking fills early—arrive before 9 AM or take the frequent dolmuş minibus from Kaş or Kalkan directly to the staircase."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Turkiye_Antalya_Kaputa%C5%9F_Plaj%C4%B1.jpg/960px-Turkiye_Antalya_Kaputa%C5%9F_Plaj%C4%B1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Turkuaz Deniz",
+        "Kanyon Plajı",
+        "Mutlaka Gör"
+      ],
+      "en": [
+        "Turquoise Cove",
+        "Canyon Beach",
+        "Must-See"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "ant-kas",
+    "cityId": "antalya",
+    "name": {
+      "tr": "Kaş Merkez & Antiphellos Antik Tiyatrosu",
+      "en": "Kaş Harbor & Antiphellos Ancient Theater"
+    },
+    "category": "culture",
+    "neighborhood": "Kaş, Antalya",
+    "lat": 36.2018,
+    "lng": 29.6377,
+    "rating": 4.9,
+    "reviewCount": 31200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "24 saat açık",
+    "durationMinutes": 180,
+    "shortDesc": {
+      "tr": "Begonvilli Uzun Çarşı, MÖ 4. yüzyıldan Kral Mezarı, denize bakan antik tiyatro ve Türkiye'nin dalış başkenti.",
+      "en": "Bougainvillea-draped Uzun Çarşı, an intact Lycian sarcophagus in town, a sea-facing ancient theater, and world-class diving."
+    },
+    "description": {
+      "tr": "Meis Adası'nın tam karşısında kurulu Kaş; Likya döneminden kalma Uzun Çarşı lahdi, gün batımında gençlerin toplandığı denize bakan Antiphellos Tiyatrosu, berrak dalış noktaları ve samimi bohem ruhuyla Akdeniz'in incisi sayılır.",
+      "en": "Facing Greek Kastellorizo across sparkling blue water, Kaş combines an ancient Lycian tomb at the top of Uzun Çarşı, a cliffside sunset theater, crystal-clear diving reefs, and laid-back cafes."
+    },
+    "insiderTip": {
+      "tr": "Gün batımında içeceğinizi alıp Antiphellos Antik Tiyatrosu'nun taş basamaklarına oturun; ertesi gün Kekova Batık Şehir tekne turuna çıkın.",
+      "en": "Bring a cold drink to the stone seats of Antiphellos Theater at sunset, and book a next-day boat trip to Kekova Sunken City."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/View_Kas.jpg/960px-View_Kas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Dalış Başkenti",
+        "Likya Yolu",
+        "Gün Batımı"
+      ],
+      "en": [
+        "Diving Hub",
+        "Lycian Way",
+        "Sunset"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "ant-olympos",
+    "cityId": "antalya",
+    "name": {
+      "tr": "Olympos Antik Kenti & Çıralı Sahili",
+      "en": "Olympos Ancient Ruins & Çıralı Beach"
+    },
+    "category": "historical",
+    "neighborhood": "Kumluca, Antalya",
+    "lat": 36.3958,
+    "lng": 30.4744,
+    "rating": 4.8,
+    "reviewCount": 27400,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€10",
+      "en": "Foreign Visitors ~€10 (MuseumPass valid)"
+    },
+    "hours": "08:00 – 19:00",
+    "durationMinutes": 180,
+    "shortDesc": {
+      "tr": "Defne ormanı içine gizlenmiş antik Likya liman kenti, caretta caretta sahili ve hemen tepesinde binlerce yıldır yanan Yanartaş.",
+      "en": "Jungle-veiled Lycian ruins opening onto a loggerhead turtle beach, minutes from the eternal flames of Mount Chimaera."
+    },
+    "description": {
+      "tr": "Bir zamanlar korsanların sığınağı olan Olympos; sarmaşıklarla kaplı lahitleri, taş köprüleri ve ağaç evleriyle ünlüdür. Hemen bitişiğindeki Çıralı'da gün batımından sonra 30 dakikalık yürüyüşle kayalardan doğal alev çıkan Yanartaş (Chimaera) görülebilir.",
+      "en": "Shaded by wild bay laurels, ancient Olympos opens onto a dramatic pebble beach shared with endangered Caretta caretta sea turtles—and after dusk, hike up nearby Mount Chimaera to see natural methane flames flickering from the rocks."
+    },
+    "insiderTip": {
+      "tr": "Yanartaş'a gün batımından hemen sonra el feneriyle çıkın; karanlıkta kayalardan çıkan doğal alevler çok daha etkileyici görünür!",
+      "en": "Hike up to Yanartaş (Chimaera) right at dusk with a flashlight—the eternal natural flames glowing against the night sky are unforgettable."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Aerial_View_of_Olympus_%28Lycia%29_from_the_west.jpg/960px-Aerial_View_of_Olympus_%28Lycia%29_from_the_west.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Likya",
+        "Caretta Caretta",
+        "Yanartaş"
+      ],
+      "en": [
+        "Lycia",
+        "Sea Turtles",
+        "Eternal Flames"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "ant-alanya-kalesi",
+    "cityId": "antalya",
+    "name": {
+      "tr": "Alanya Kalesi, Kızıl Kule & Teleferik",
+      "en": "Alanya Castle, Red Tower & Cable Car"
+    },
+    "category": "historical",
+    "neighborhood": "Alanya, Antalya",
+    "lat": 36.5335,
+    "lng": 31.9912,
+    "rating": 4.8,
+    "reviewCount": 41900,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "MüzeKart / İç Kale ~€12 (+ Teleferik)",
+      "en": "Inner Castle ~€12 (MuseumPass valid)"
+    },
+    "hours": "08:30 – 19:00",
+    "durationMinutes": 150,
+    "shortDesc": {
+      "tr": "6,5 km uzunluğunda Selçuklu surları, sekizgen Kızıl Kule, Tarihi Tersane ve Kleopatra Plajı'ndan kalkan teleferik.",
+      "en": "A 6.5 km Seljuk cliffside fortress crowned by the octagonal Red Tower, historic shipyard, and Kleopatra Beach cable car."
+    },
+    "description": {
+      "tr": "1221'de Alaeddin Keykubad tarafından Selçukluların kışlık başkenti yapılan Alanya Kalesi; 250 metrelik yarımadayı saran 6,5 km surları, Süleymaniye Camii, Ehmedek burçları ve limandaki ikonik Kızıl Kule ile Akdeniz'in en görkemli orta çağ kalesidir.",
+      "en": "Transformed into the Seljuk winter capital by Sultan Alaeddin Keykubad in 1221, Alanya's 250-meter rocky peninsula hosts 6.5 km of medieval walls, the iconic Red Tower, and sweeping views over Cleopatra Beach."
+    },
+    "insiderTip": {
+      "tr": "Damlataş / Kleopatra Plajı'ndan Alanya Teleferik ile yukarı çıkıp İç Kale'yi gezin; dönüşte surların içinden yürüyerek Kızıl Kule'ye inin.",
+      "en": "Ride the Alanya Teleferik up from Cleopatra Beach for aerial views, explore the hilltop Inner Castle, then stroll downhill toward the Red Tower."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Alanya_Castle.jpeg/960px-Alanya_Castle.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Selçuklu Kalesi",
+        "Teleferik",
+        "Kızıl Kule"
+      ],
+      "en": [
+        "Seljuk Castle",
+        "Cable Car",
+        "Red Tower"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "mug-bodrum-halikarnas",
+    "cityId": "mugla",
+    "name": {
+      "tr": "Halikarnas Mozolesi & Bodrum Antik Tiyatrosu",
+      "en": "Mausoleum at Halicarnassus & Bodrum Theater"
+    },
+    "category": "historical",
+    "neighborhood": "Bodrum Merkez, Muğla",
+    "lat": 37.0379,
+    "lng": 27.4241,
+    "rating": 4.6,
+    "reviewCount": 18900,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€5 (Tiyatro Ücretsiz)",
+      "en": "Mausoleum ~€5 (Theater Free)"
+    },
+    "hours": "08:30 – 19:00",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "Antik Dünyanın Yedi Harikası'ndan biri olan Kral Mausolos'un anıt mezarı ve Bodrum Kalesi'ne bakan 13.000 kişilik antik tiyatro.",
+      "en": "Site of one of the Seven Wonders of the Ancient World plus the hillside 13,000-seat theater overlooking Bodrum Castle."
+    },
+    "description": {
+      "tr": "Tüm dünya dillerindeki 'mozole' kelimesinin doğduğu Halikarnas Mozolesi'nin temellerini ve rölyef modelini gezdikten sonra, 10 dakika yürüme mesafesindeki Bodrum Antik Tiyatrosu'ndan tüm Bodrum Körfezi'ni izleyebilirsiniz.",
+      "en": "Walk the foundations of King Mausolus's tomb—the very monument that gave the world the word 'mausoleum'—then climb 10 minutes to the classical Bodrum Theater for sunset views over the harbor and castle."
+    },
+    "insiderTip": {
+      "tr": "Bodrum Kalesi'nin sur taşlarının büyük kısmı 15. yüzyılda yıkılan bu mozolenin mermer bloklarından alınmıştır — kaleye bakarken yeşilimsi antik taşları fark edebilirsiniz!",
+      "en": "Look closely at Bodrum Castle's walls later—the Knights of St. John reused green volcanic blocks straight from this collapsed Mausoleum."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Sunset_over_Bodrum_I.jpg/960px-Sunset_over_Bodrum_I.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Yedi Harika",
+        "Antik Tiyatro",
+        "Bodrum"
+      ],
+      "en": [
+        "Seven Wonders",
+        "Ancient Theater",
+        "Bodrum"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "mug-dalyan-kaunos",
+    "cityId": "mugla",
+    "name": {
+      "tr": "Dalyan Kanalı, Kaunos Kaya Mezarları & İztuzu Plajı",
+      "en": "Dalyan River, Kaunos Rock Tombs & İztuzu Beach"
+    },
+    "category": "historical",
+    "neighborhood": "Dalyan, Ortaca, Muğla",
+    "lat": 36.8256,
+    "lng": 28.6228,
+    "rating": 4.9,
+    "reviewCount": 29400,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "Tekne Dolmuş + Kaunos MüzeKart (~€6)",
+      "en": "River Boat + Kaunos Ruins ~€6"
+    },
+    "hours": "08:00 – 20:00",
+    "durationMinutes": 240,
+    "shortDesc": {
+      "tr": "Sazlık labirentinde tekne turu, sarp kayalara oyulmuş 2.400 yıllık kral mezarları ve caretta caretta cenneti İztuzu Kumsalı.",
+      "en": "Reed-lined river boat rides past 2,400-year-old cliff-carved Lycian tombs leading to golden İztuzu Turtle Beach."
+    },
+    "description": {
+      "tr": "Köyceğiz Gölü'nü Akdeniz'e bağlayan Dalyan Kanalı, dünyanın en benzersiz doğa-tarih koridorudur: Bir yanında dik kayalara oyulmuş Kaunos Kral Mezarları, diğer ucunda bir tarafı tatlı su bir tarafı tuzlu deniz olan 4,5 km'lik İztuzu Plajı uzanır.",
+      "en": "Winding through lush reeds between Lake Köyceğiz and the Mediterranean, Dalyan pairs monumental cliffside Kaunos temple tombs with 4.5 km İztuzu Beach—one of the Mediterranean's last major Caretta caretta nesting sanctuaries."
+    },
+    "insiderTip": {
+      "tr": "Dalyan merkez iskelesinden belediye kooperatifinin uygun fiyatlı dolmuş tekneleriyle İztuzu Plajı'na geçin; akşam ışıklandığında kaya mezarlarını nehir kenarından izleyin.",
+      "en": "Board the affordable public cooperative riverboats from Dalyan pier to İztuzu Beach, and linger by the riverside at dusk when the cliff tombs glow golden."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/DALYAN-KAUNOS_-_panoramio.jpg/960px-DALYAN-KAUNOS_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Kaya Mezarları",
+        "Caretta Caretta",
+        "Tekne Turu"
+      ],
+      "en": [
+        "Rock Tombs",
+        "Sea Turtles",
+        "River Boat"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "mug-akyaka",
+    "cityId": "mugla",
+    "name": {
+      "tr": "Akyaka & Kadın Azmağı Nehri",
+      "en": "Akyaka & Crystal-Clear Azmak River"
+    },
+    "category": "nature",
+    "neighborhood": "Ula (Gökova), Muğla",
+    "lat": 37.0545,
+    "lng": 28.3272,
+    "rating": 4.8,
+    "reviewCount": 34500,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz (Azmak Tekne Turu Uygun Ücretli)",
+      "en": "Free Entry (Short River Boat ~€4)"
+    },
+    "hours": "24 saat açık",
+    "durationMinutes": 150,
+    "shortDesc": {
+      "tr": "Nail Çakırhan ahşap mimarili Cittaslow kasabası, cam gibi buzlu Azmak Nehri ve Akçapınar kitesurf sahili.",
+      "en": "An award-winning Cittaslow village of wooden Ula architecture, glass-clear icy Azmak springs, and Gökova kitesurfing."
+    },
+    "description": {
+      "tr": "Gökova Körfezi'nin ucunda, çam ormanlarının denize kavuştuğu Akyaka; tek tip ahşap oymalı Muğla evleri, tabanındaki su bitkileri ve balıkların akvaryum gibi göründüğü buz gibi Azmak Nehri ve sığ kumsalıyla huzurun adresidir.",
+      "en": "Set where pine mountains meet Gökova Gulf, Akyaka is celebrated for its Aga Khan Award-winning wooden architecture, spring-fed aquarium-clear Azmak River boat rides, and world-famous kitesurfing winds."
+    },
+    "insiderTip": {
+      "tr": "Azmak Nehri'ndeki 25 dakikalık kısa tekne turuna sabah güneş dik değilken binin; nehir dibindeki sualtı ormanı ve ördekler inanılmaz net görünür.",
+      "en": "Take the 25-minute Azmak riverboat ride in mid-morning light when the submerged underwater forest sparkles like a natural aquarium."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/G%C3%96KOVA_GULF.jpg/960px-G%C3%96KOVA_GULF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Sakin Şehir",
+        "Azmak Nehri",
+        "Kitesurf"
+      ],
+      "en": [
+        "Cittaslow",
+        "Azmak River",
+        "Kitesurfing"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "mug-saklikent",
+    "cityId": "mugla",
+    "name": {
+      "tr": "Saklıkent Kanyonu Milli Parkı",
+      "en": "Saklıkent Gorge National Park"
+    },
+    "category": "nature",
+    "neighborhood": "Seydikemer / Fethiye, Muğla",
+    "lat": 36.4754,
+    "lng": 29.4036,
+    "rating": 4.7,
+    "reviewCount": 38200,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Milli Park Girişi (Uygun Ücret)",
+      "en": "National Park Entry (~€2)"
+    },
+    "hours": "08:30 – 19:00",
+    "durationMinutes": 150,
+    "shortDesc": {
+      "tr": "300 metre derinliğinde, 18 km uzunluğunda Avrupa'nın en derin kanyonlarından biri ve buz gibi kaynak suları.",
+      "en": "One of Europe's deepest gorges—300-meter sheer limestone walls towering above rushing ice-cold mountain spring water."
+    },
+    "description": {
+      "tr": "Yazın 40 derece sıcağında bile içine adım attığınız anda serinleyeceğiniz Saklıkent Kanyonu; kayalara asılı ahşap yürüyüş platformları, serin akan kanyon içi yürüyüş parkuru ve nehir üstü köşk restoranlarıyla Fethiye'nin en heyecanlı doğa macerasıdır.",
+      "en": "Carved over millennia into soaring 300-meter limestone cliffs, Saklıkent lets you cross suspended boardwalks and wade straight into crystal-clear icy canyon waters—a thrilling cool escape from summer heat."
+    },
+    "insiderTip": {
+      "tr": "Kaymayan deniz/kanyon ayakkabısı (girişte de kiralanabiliyor) ve su geçirmez telefon kılıfı alın; ilk akıntıyı ip yardımıyla geçince kanyonun en büyüleyici dar koridoru başlar!",
+      "en": "Wear grippy water shoes (available to rent at the gate) and bring a waterproof phone pouch—wading past the first swift crossing unlocks the narrowest, most dramatic gorge corridor."
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Sakl%C4%B1kent_Kanyonu_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Kanyon",
+        "Doğa Yürüyüşü",
+        "Serin Kaçış"
+      ],
+      "en": [
+        "Canyon",
+        "Gorge Walk",
+        "Adventure"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "mug-kelebekler",
+    "cityId": "mugla",
+    "name": {
+      "tr": "Kelebekler Vadisi (Faralya)",
+      "en": "Butterfly Valley (Kelebekler Vadisi)"
+    },
+    "category": "nature",
+    "neighborhood": "Fethiye, Muğla",
+    "lat": 36.4964,
+    "lng": 29.1279,
+    "rating": 4.8,
+    "reviewCount": 25600,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Seyir Terası Ücretsiz (Ölüdeniz'den Tekneyle Ulaşım)",
+      "en": "Clifftop Overlook Free (Beach via Ölüdeniz Boat)"
+    },
+    "hours": "Her gün açık (Tekneler 10:00 – 18:00)",
+    "durationMinutes": 180,
+    "shortDesc": {
+      "tr": "Babadağ eteklerinde 350 metrelik dik duvarlar arasına gizlenmiş bakir kanyon plajı, şelale ve 80'den fazla kelebek türü.",
+      "en": "A dramatic hidden canyon beach enclosed by 350-meter cliffs at the foot of Babadağ, home to Jersey Tiger butterflies."
+    },
+    "description": {
+      "tr": "1. Derece Doğal Sit Alanı olan Kelebekler Vadisi, özellikle Haziran–Eylül arası görülen Kaplan Kelebeği kolonileri, kristal berraklığında turkuaz koyu ve Faralya köyünden bakıldığında nefes kesen kuşbakışı kanyon manzarasıyla Fethiye'nin simgesidir.",
+      "en": "Protected as a first-degree natural sanctuary, Butterfly Valley shelters over 80 butterfly species, a hidden waterfall trail, and an iconic turquoise cove framed by towering sheer rock walls."
+    },
+    "insiderTip": {
+      "tr": "Vadiye Faralya'dan inen patika çok dik ve tehlikelidir; kumsala inmek için Ölüdeniz'den kalkan tekneleri kullanın, Faralya'daki üst seyir noktasından ise efsane fotoğrafı çekin!",
+      "en": "Skip the treacherous cliff descent from Faralya—snap the iconic aerial photo from the clifftop overlook, then take a safe shuttle boat from Ölüdeniz to swim in the cove."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kelebekler_Vadisi_%281%29.jpg/960px-Kelebekler_Vadisi_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Bakir Koy",
+        "Kanyon Manzarası",
+        "Mutlaka Gör"
+      ],
+      "en": [
+        "Hidden Cove",
+        "Clifftop View",
+        "Must-See"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "mug-datca-knidos",
+    "cityId": "mugla",
+    "name": {
+      "tr": "Eski Datça & Knidos Antik Kenti",
+      "en": "Old Datça & Knidos Ancient City"
+    },
+    "category": "historical",
+    "neighborhood": "Datça Yarımadası, Muğla",
+    "lat": 36.6869,
+    "lng": 27.3752,
+    "rating": 4.8,
+    "reviewCount": 19700,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€6 (Eski Datça Ücretsiz)",
+      "en": "Knidos ~€6 (Old Datça Free)"
+    },
+    "hours": "08:30 – 19:30",
+    "durationMinutes": 180,
+    "shortDesc": {
+      "tr": "Ege ile Akdeniz'in birleştiği burundaki antik bilim ve sanat kenti Knidos ile Can Yücel'in begonvilli Eski Datça sokakları.",
+      "en": "Ancient Knidos perched where the Aegean meets the Mediterranean, paired with poet Can Yücel's bougainvillea-filled Old Datça."
+    },
+    "description": {
+      "tr": "İskenderiye Feneri'nin mimarı Sostratos'un ve ünlü astronom Eudoksos'un kenti Knidos; biri Ege'ye biri Akdeniz'e bakan ikiz antik limanı, güneş saati ve gün batımı tiyatrosuyla büyüler. Dönüşte badem kahvesi için Eski Datça'ya mutlaka uğrayın.",
+      "en": "At the dramatic tip of the Datça Peninsula, ancient Knidos boasts twin harbors straddling the Aegean and Mediterranean, a waterfront theater, and ruins of Aphrodite's round temple—perfectly paired with stone-paved Old Datça."
+    },
+    "insiderTip": {
+      "tr": "Knidos'a gün batımından 2 saat önce varın, antik fener burnunda Ege ve Akdeniz'in buluştuğu noktada güneşi batırın; yolda Palamutbükü'nde yüzme molası verebilirsiniz.",
+      "en": "Arrive at Knidos two hours before sunset to watch the sky ignite over the lighthouse cape, stopping at crystal-clear Palamutbükü along the scenic peninsula road."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Knidos-H%C3%A4fen.jpg/960px-Knidos-H%C3%A4fen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Antik Kent",
+        "Ege & Akdeniz",
+        "Eski Datça"
+      ],
+      "en": [
+        "Ancient City",
+        "Two Seas",
+        "Old Datça"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "mug-marmaris-kalesi",
+    "cityId": "mugla",
+    "name": {
+      "tr": "Marmaris Kalesi, Arkeoloji Müzesi & Eski Çarşı",
+      "en": "Marmaris Castle, Museum & Old Quarter"
+    },
+    "category": "historical",
+    "neighborhood": "Marmaris Merkez, Muğla",
+    "lat": 36.8511,
+    "lng": 28.2753,
+    "rating": 4.6,
+    "reviewCount": 16400,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€6",
+      "en": "Foreign Visitors ~€6 (MuseumPass valid)"
+    },
+    "hours": "08:30 – 19:00",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "1522 Rodos Seferi'nde Kanuni'nin yenilettiği liman kalesi, begonvilli beyaz eski Marmaris sokakları ve marina manzarası.",
+      "en": "Suleiman the Magnificent's 1522 harbor citadel surrounded by whitewashed car-free Old Marmaris alleys and sweeping marina views."
+    },
+    "description": {
+      "tr": "Karia döneminden kalma surlar üzerine 1522'de Kanuni Sultan Süleyman tarafından yeniden inşa edilen Marmaris Kalesi; Knidos ve Burgaz'dan çıkan eserlerin sergilendiği müzesi ve etrafını saran çiçekli taş evleriyle Marmaris'in en otantik köşesidir.",
+      "en": "Rebuilt by Suleiman the Magnificent in 1522 for his Rhodes campaign, Marmaris Castle overlooks the entire yacht marina and sits atop a maze of tranquil whitewashed lanes filled with bougainvillea."
+    },
+    "insiderTip": {
+      "tr": "Kaleye çıkarken yat limanı arkasındaki dar merdivenli eski ev sokaklarından geçin; sur terasından tüm Marmaris Körfezi ayaklarınızın altında olacak.",
+      "en": "Climb up via the narrow flowered staircases behind the yacht marina—it feels worlds away from the resort strip below."
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Marmaris_Castle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Osmanlı Kalesi",
+        "Eski Mahalle",
+        "Marina"
+      ],
+      "en": [
+        "Ottoman Castle",
+        "Old Quarter",
+        "Marina"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "mug-sedir-adasi",
+    "cityId": "mugla",
+    "name": {
+      "tr": "Sedir Adası (Kleopatra Plajı) & Kedrai",
+      "en": "Sedir Island (Cleopatra Beach) & Ancient Cedrae"
+    },
+    "category": "nature",
+    "neighborhood": "Gökova Körfezi, Marmaris, Muğla",
+    "lat": 36.9936,
+    "lng": 28.2064,
+    "rating": 4.8,
+    "reviewCount": 14200,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€15 (+ Çamlı Teknesi)",
+      "en": "Island Entry ~€15 (+ Boat from Çamlı)"
+    },
+    "hours": "08:30 – 19:00",
+    "durationMinutes": 180,
+    "shortDesc": {
+      "tr": "Altın inci tanesi şeklindeki koruma altındaki eşsiz kumları, turkuaz lagünü ve antik Kedrai tiyatrosuyla efsanevi ada.",
+      "en": "A protected island sanctuary famed for ultra-rare golden ooid sands, glowing turquoise water, and ancient Cedrae theater ruins."
+    },
+    "description": {
+      "tr": "Efsaneye göre Marcus Antonius'un Kleopatra için Mısır'dan gemilerle getirttiği (jeolojik olarak özel kalsit oluşumu) inci gibi yuvarlak kumlarıyla ünlü Sedir Adası, koruma altındaki plajının yanı sıra antik Kedrai tiyatrosu ve Apollon tapınağı kalıntılarını barındırır.",
+      "en": "Legend claims Mark Antony shipped these silky pearl-shaped golden sands from Egypt for Cleopatra. Beyond the strictly protected turquoise bay, shaded paths lead to ancient Cedrae's olive-shaded theater and city walls."
+    },
+    "insiderTip": {
+      "tr": "Adanın özel kumları koruma altında olduğu için havlu sermek ve kum götürmek yasaktır; Çamlı köyü iskelesinden 20 dakikalık tekneyle sabah erken geçin.",
+      "en": "Catch an early morning ferry from Çamlı pier (20 min) before tour boats arrive—remember no towels or sand removal are allowed on the protected beach."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Sedir_-_panoramio.jpg/960px-Sedir_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Kleopatra Plajı",
+        "Ada",
+        "Antik Kalıntı"
+      ],
+      "en": [
+        "Cleopatra Beach",
+        "Island",
+        "Ancient Ruins"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "mug-amintas",
+    "cityId": "mugla",
+    "name": {
+      "tr": "Amintas Kaya Mezarları (Telmessos)",
+      "en": "Tomb of Amyntas (Lycian Rock Tombs)"
+    },
+    "category": "historical",
+    "neighborhood": "Fethiye Merkez, Muğla",
+    "lat": 36.6186,
+    "lng": 29.1173,
+    "rating": 4.7,
+    "reviewCount": 15100,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€3",
+      "en": "Foreign Visitors ~€3 (MuseumPass valid)"
+    },
+    "hours": "08:30 – 19:00",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "MÖ 350'de Fethiye'ye hakim sarp kayaya tapınak cephesi şeklinde oyulmuş anıtsal Likya kral mezarı ve körfez manzarası.",
+      "en": "A colossal 4th-century BC Ionic temple-facade tomb carved straight into Fethiye's sheer cliffside above the bay."
+    },
+    "description": {
+      "tr": "Antik Telmessos kentinin en görkemli mirası olan Amintas Kaya Mezarı, tek parça ana kayanın içine İyon tapınağı şeklinde oyulmuştur. 150 basamakla ulaşılan terasından tüm Fethiye Körfezi ve Şövalye Adası kuşbakışı izlenir.",
+      "en": "Carved directly into living limestone around 350 BC for 'Amyntas, son of Hermapias', this Ionic temple-fronted rock tomb rewards a short 150-step climb with sweeping views across Fethiye Bay."
+    },
+    "insiderTip": {
+      "tr": "Gün batımından 45 dakika önce çıkın; altın ışık kayanın üzerindeki 2.375 yıllık Yunanca yazıtı ve Fethiye Körfezi'ni muhteşem aydınlatır.",
+      "en": "Climb up 45 minutes before sunset when warm golden light illuminates the 2,375-year-old Greek inscription and Fethiye Harbor below."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Tomb_of_Amyntas_2020-03-15-2.jpg/960px-Tomb_of_Amyntas_2020-03-15-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Likya Mezarı",
+        "Kaya Anıtı",
+        "Manzara"
+      ],
+      "en": [
+        "Lycian Tomb",
+        "Cliff Monument",
+        "Bay View"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "mug-gumusluk",
+    "cityId": "mugla",
+    "name": {
+      "tr": "Gümüşlük & Tavşan Adası (Antik Myndos)",
+      "en": "Gümüşlük & Rabbit Island (Ancient Myndos)"
+    },
+    "category": "culture",
+    "neighborhood": "Bodrum, Muğla",
+    "lat": 37.0531,
+    "lng": 27.2292,
+    "rating": 4.7,
+    "reviewCount": 22100,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "24 saat açık",
+    "durationMinutes": 150,
+    "shortDesc": {
+      "tr": "Diz boyu suyun içindeki 2.500 yıllık Kral Yolu'ndan yürüyerek geçilen Tavşan Adası, su kabağı lambaları ve gün batımı balıkçıları.",
+      "en": "Wade across a submerged 2,500-year-old King's Road to Rabbit Island, then dine beneath glowing gourd lamps at sunset."
+    },
+    "description": {
+      "tr": "Antik Myndos kentinin üzerine kurulu Gümüşlük, Bodrum Yarımadası'nın en bohem ve sakin sahil köyüdür. Sığ deniz altındaki antik taş yoldan yürüyerek Tavşan Adası'na çıkabilir, akşam su kabağı lambaları altında gün batımını izleyebilirsiniz.",
+      "en": "Built over ancient sunken Myndos, bohemian Gümüşlük lets you wade ankle-deep along an ancient submerged causeway to Rabbit Island before dining right by the waves under glowing handmade gourd lanterns."
+    },
+    "insiderTip": {
+      "tr": "Tavşan Adası'na yürürken deniz ayakkabısı giyin — suyun altındaki antik taşlar kaygan olabilir; sahildeki küçük el sanatları tezgahlarına mutlaka göz atın.",
+      "en": "Wear water shoes when walking across the submerged ancient stones to Rabbit Island, and browse the local artisan stalls along the waterfront at dusk."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Koyunbaba%2C_48970_G%C3%BCm%C3%BC%C5%9Fl%C3%BCk-Bodrum-Mu%C4%9Fla%2C_Turkey_-_panoramio_%287%29.jpg/960px-Koyunbaba%2C_48970_G%C3%BCm%C3%BC%C5%9Fl%C3%BCk-Bodrum-Mu%C4%9Fla%2C_Turkey_-_panoramio_%287%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Antik Kral Yolu",
+        "Gün Batımı",
+        "Bohem Sahil"
+      ],
+      "en": [
+        "Sunken Road",
+        "Sunset Dining",
+        "Bohemian Bay"
+      ]
+    },
+    "mustSee": false
   }
 ]
