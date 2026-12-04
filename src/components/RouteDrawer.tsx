@@ -1,17 +1,21 @@
 "use client";
 
+import { useState } from "react";
 import {
   ArrowDown,
   ArrowUp,
+  Check,
   Clock,
   ExternalLink,
   Footprints,
   Route as RouteIcon,
+  Share2,
   Trash2,
   X,
 } from "lucide-react";
 import { CATEGORY_MAP } from "@/data/cities";
 import { calculateRouteStats, getGoogleMapsMultiStopUrl } from "@/lib/geo";
+import { hapticTap, nativeShare } from "@/lib/native";
 import { City, Language, Place } from "@/types/guide";
 
 interface RouteDrawerProps {
@@ -37,10 +41,40 @@ export default function RouteDrawer({
   onMoveStop,
   onClearRoute,
 }: RouteDrawerProps) {
+  const [sharedStatus, setSharedStatus] = useState(false);
+
   if (!isOpen) return null;
 
   const stats = calculateRouteStats(stops);
   const totalHours = (stats.totalVisitMinutes / 60).toFixed(1);
+
+  const handleShareRoute = async () => {
+    if (stops.length === 0) return;
+    hapticTap("medium");
+    const origin =
+      typeof window !== "undefined" &&
+      window.location.origin.startsWith("http")
+        ? window.location.origin
+        : "https://trustyourlocal.app";
+    const shareUrl = `${origin}/?city=${encodeURIComponent(city.id)}&route=${encodeURIComponent(
+      stops.map((s) => s.id).join(",")
+    )}`;
+    const stopNames = stops
+      .map((s, i) => `${i + 1}. ${s.name[language]}`)
+      .join("\n");
+    const result = await nativeShare({
+      title:
+        language === "tr"
+          ? `${city.name.tr} Gezi Rotam — Trust Your Local`
+          : `My ${city.name.en} Route — Trust Your Local`,
+      text: `${city.name[language]} (${stops.length} ${language === "tr" ? "durak" : "stops"}):\n${stopNames}\n${shareUrl}`,
+      url: shareUrl,
+    });
+    if (result === "copied" || result === "shared") {
+      setSharedStatus(true);
+      setTimeout(() => setSharedStatus(false), 2500);
+    }
+  };
 
   return (
     <div className="fixed inset-0 z-[900] flex justify-end">
@@ -211,6 +245,32 @@ export default function RouteDrawer({
         {/* Footer CTA */}
         {stops.length > 0 && (
           <div className="border-t border-slate-200/80 bg-white p-4 space-y-2">
+            <button
+              type="button"
+              onClick={handleShareRoute}
+              className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#FDF0EB] px-4 py-2.5 text-xs font-bold text-[#B84726] ring-1 ring-[#D95D39]/25 transition hover:bg-[#FBE4DA] cursor-pointer"
+            >
+              {sharedStatus ? (
+                <>
+                  <Check className="w-4 h-4 text-emerald-600" />
+                  <span className="text-emerald-700">
+                    {language === "tr"
+                      ? "Rota Linki Kopyalandı!"
+                      : "Route Link Copied!"}
+                  </span>
+                </>
+              ) : (
+                <>
+                  <Share2 className="w-4 h-4" />
+                  <span>
+                    {language === "tr"
+                      ? "Rotayı Paylaş / Başka Cihazda Aç"
+                      : "Share Route / Open on Another Device"}
+                  </span>
+                </>
+              )}
+            </button>
+
             <a
               href={getGoogleMapsMultiStopUrl(stops)}
               target="_blank"
@@ -225,10 +285,16 @@ export default function RouteDrawer({
               </span>
             </a>
 
+            <p className="text-center text-[10.5px] leading-snug text-slate-400 px-1 pt-0.5">
+              {language === "tr"
+                ? "Rotan bu cihazda saklanır — başka telefonda veya PC'de açmak için paylaşım linkini kendine gönderebilirsin."
+                : "Saved on this device — send yourself the share link to open this route on any phone or computer."}
+            </p>
+
             <button
               type="button"
               onClick={onClearRoute}
-              className="w-full rounded-xl py-2 text-xs font-semibold text-slate-500 transition hover:bg-rose-50 hover:text-rose-600 cursor-pointer"
+              className="w-full rounded-xl py-1.5 text-xs font-semibold text-slate-500 transition hover:bg-rose-50 hover:text-rose-600 cursor-pointer"
             >
               {language === "tr" ? "Bu Şehrin Rotasını Temizle" : "Clear Route"}
             </button>

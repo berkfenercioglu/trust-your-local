@@ -196,8 +196,28 @@ export default function CityExplorer() {
       if (cityParam && CITIES.some((c) => c.id === cityParam)) {
         setActiveCityId(cityParam);
         setViewMode("city");
+        const routeParam = params.get("route");
+        if (routeParam) {
+          const sharedStopIds = routeParam
+            .split(",")
+            .map((s) => s.trim())
+            .filter(Boolean);
+          if (sharedStopIds.length > 0) {
+            setRoutesByCity((prev) => ({
+              ...prev,
+              [cityParam]: sharedStopIds,
+            }));
+            setIsRouteDrawerOpen(true);
+          }
+        }
       } else {
         setViewMode("home");
+      }
+      if (
+        params.get("admin") === "1" &&
+        process.env.NEXT_PUBLIC_IS_NATIVE_BUILD !== "1"
+      ) {
+        setIsAdminModalOpen(true);
       }
       const tabParam = params.get("tab");
       if (
@@ -899,6 +919,16 @@ export default function CityExplorer() {
           onClose={() => setIsCurrencyOpen(false)}
         />
 
+        {/* Admin Login / Logout Modal */}
+        <AdminLoginModal
+          isOpen={isAdminModalOpen}
+          isAdmin={isAdmin}
+          language={language}
+          onLoginSuccess={() => setIsAdmin(true)}
+          onLogout={handleAdminLogout}
+          onClose={() => setIsAdminModalOpen(false)}
+        />
+
         {/* KVKK & GDPR Consent Banner & Privacy Rights Modal */}
         <PrivacyConsent
           language={language}
@@ -916,7 +946,7 @@ export default function CityExplorer() {
     <div className="flex h-[100dvh] w-full flex-col overflow-hidden bg-[#FAF8F5]">
       {/* Top Navigation Header */}
       <header className="z-[500] shrink-0 border-b border-slate-200/80 bg-white safe-top">
-        <div className="flex h-16 items-center justify-between gap-3 px-4 lg:px-6">
+        <div className="flex h-16 items-center justify-between gap-1.5 sm:gap-3 px-2.5 sm:px-4 lg:px-6">
           {/* Brand Logo (click to return to Homepage) */}
           <button
             type="button"
@@ -927,7 +957,7 @@ export default function CityExplorer() {
             <img
               src="/images/logo.png"
               alt="Trust Your Local"
-              className="h-11 sm:h-12 w-auto object-contain select-none"
+              className="h-9 sm:h-11 lg:h-12 w-auto object-contain select-none"
             />
           </button>
 
@@ -935,22 +965,22 @@ export default function CityExplorer() {
           <button
             type="button"
             onClick={() => setIsCityPickerOpen(true)}
-            className="inline-flex items-center gap-2 rounded-2xl bg-[#14212E] px-3 sm:px-4 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-[#1f3347] cursor-pointer shrink-0"
+            className="inline-flex min-w-0 flex-1 sm:flex-none items-center gap-1.5 sm:gap-2 rounded-2xl bg-[#14212E] px-2.5 sm:px-4 py-1.5 sm:py-2 text-xs font-bold text-white shadow-sm transition hover:bg-[#1f3347] cursor-pointer"
           >
-            <span className="inline-flex h-5 min-w-5 items-center justify-center rounded-md bg-[#D95D39] px-1 text-[10px] font-extrabold text-white">
+            <span className="inline-flex h-5 min-w-5 shrink-0 items-center justify-center rounded-md bg-[#D95D39] px-1 text-[10px] font-extrabold text-white">
               {activeCity.plateCode}
             </span>
-            <span className="max-w-[110px] sm:max-w-[180px] truncate">
+            <span className="min-w-0 flex-1 sm:flex-none sm:max-w-[180px] truncate text-left">
               {activeCity.name[language]}
             </span>
-            <span className="hidden sm:inline-flex rounded-full bg-white/15 px-2 py-0.5 text-[10px] font-semibold text-white/90">
+            <span className="hidden sm:inline-flex shrink-0 rounded-full bg-white/15 px-2 py-0.5 text-[10px] font-semibold text-white/90">
               81 {language === "tr" ? "İl" : "Cities"}
             </span>
-            <ChevronDown className="w-3.5 h-3.5 text-white/70" />
+            <ChevronDown className="w-3.5 h-3.5 shrink-0 text-white/70" />
           </button>
 
           {/* Right Action Controls */}
-          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <div className="flex items-center gap-1 sm:gap-2 shrink-0">
             <button
               type="button"
               onClick={() => setIsCurrencyOpen(true)}
@@ -959,7 +989,7 @@ export default function CityExplorer() {
                   ? "TCMB Günlük Döviz Kurları"
                   : "Official Central Bank Exchange Rates"
               }
-              className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-50 px-2.5 sm:px-3 py-2 text-xs font-bold text-emerald-800 ring-1 ring-emerald-200/80 transition hover:bg-emerald-100 cursor-pointer"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-50 px-2 sm:px-3 py-1.5 sm:py-2 text-xs font-bold text-emerald-800 ring-1 ring-emerald-200/80 transition hover:bg-emerald-100 cursor-pointer"
             >
               <Banknote className="w-4 h-4 text-emerald-700" />
               <span className="hidden sm:inline">
@@ -970,14 +1000,14 @@ export default function CityExplorer() {
             <button
               type="button"
               onClick={() => setIsRouteDrawerOpen(true)}
-              className="relative inline-flex items-center gap-1.5 rounded-xl bg-[#FDF0EB] px-3 py-2 text-xs font-bold text-[#B84726] ring-1 ring-[#D95D39]/20 transition hover:bg-[#FBE4DA] cursor-pointer"
+              className="relative inline-flex items-center gap-1 sm:gap-1.5 rounded-xl bg-[#FDF0EB] px-2 sm:px-3 py-1.5 sm:py-2 text-xs font-bold text-[#B84726] ring-1 ring-[#D95D39]/20 transition hover:bg-[#FBE4DA] cursor-pointer"
             >
               <RouteIcon className="w-4 h-4" />
               <span className="hidden sm:inline">
                 {language === "tr" ? "Rotam" : "My Trip"}
               </span>
               {currentCityRouteStops.length > 0 && (
-                <span className="ml-0.5 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-[#D95D39] px-1.5 text-[11px] font-bold text-white">
+                <span className="ml-0.5 inline-flex h-4.5 min-w-4.5 sm:h-5 sm:min-w-5 items-center justify-center rounded-full bg-[#D95D39] px-1 sm:px-1.5 text-[10px] sm:text-[11px] font-bold text-white">
                   {currentCityRouteStops.length}
                 </span>
               )}
@@ -987,39 +1017,25 @@ export default function CityExplorer() {
               type="button"
               onClick={() => setLanguage((l) => (l === "tr" ? "en" : "tr"))}
               title="Dil / Language"
-              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200/90 bg-white px-2.5 py-2 text-xs font-bold text-[#14212E] transition hover:border-slate-300 hover:bg-slate-50 cursor-pointer"
+              className="inline-flex items-center gap-1 rounded-xl border border-slate-200/90 bg-white px-2 sm:px-2.5 py-1.5 sm:py-2 text-xs font-bold text-[#14212E] transition hover:border-slate-300 hover:bg-slate-50 cursor-pointer"
             >
               <Globe className="w-3.5 h-3.5 text-slate-500" />
               <span>{language.toUpperCase()}</span>
             </button>
 
-            {process.env.NEXT_PUBLIC_IS_NATIVE_BUILD !== "1" && (
+            {process.env.NEXT_PUBLIC_IS_NATIVE_BUILD !== "1" && isAdmin && (
               <button
                 type="button"
                 onClick={() => setIsAdminModalOpen(true)}
                 title={
-                  isAdmin
-                    ? language === "tr"
-                      ? "Admin Modu Aktif (Çıkış için tıklayın)"
-                      : "Admin Mode Active"
-                    : language === "tr"
-                      ? "Admin Girişi"
-                      : "Admin Login"
+                  language === "tr"
+                    ? "Admin Modu Aktif (Çıkış için tıklayın)"
+                    : "Admin Mode Active"
                 }
-                className={`inline-flex items-center gap-1 rounded-xl px-2.5 py-2 text-xs font-bold transition cursor-pointer ${
-                  isAdmin
-                    ? "bg-[#14212E] text-emerald-300 shadow-xs hover:bg-[#1f3347]"
-                    : "border border-slate-200/80 bg-white text-slate-400 hover:border-slate-300 hover:text-[#14212E]"
-                }`}
+                className="inline-flex items-center gap-1 rounded-xl bg-[#14212E] px-2 sm:px-2.5 py-1.5 sm:py-2 text-xs font-bold text-emerald-300 shadow-xs transition hover:bg-[#1f3347] cursor-pointer"
               >
-                {isAdmin ? (
-                  <>
-                    <ShieldCheck className="w-3.5 h-3.5" />
-                    <span className="hidden md:inline">Admin</span>
-                  </>
-                ) : (
-                  <Lock className="w-3.5 h-3.5" />
-                )}
+                <ShieldCheck className="w-3.5 h-3.5" />
+                <span className="hidden md:inline">Admin</span>
               </button>
             )}
           </div>
@@ -1580,6 +1596,21 @@ export default function CityExplorer() {
                 >
                   {language === "tr" ? "KVKK / GDPR" : "Privacy Notice"}
                 </a>
+                {process.env.NEXT_PUBLIC_IS_NATIVE_BUILD !== "1" && (
+                  <button
+                    type="button"
+                    onClick={() => setIsAdminModalOpen(true)}
+                    title={isAdmin ? "Admin Modu" : "Yönetici"}
+                    aria-label="Admin"
+                    className="inline-flex items-center text-slate-300 hover:text-slate-500 transition cursor-pointer"
+                  >
+                    {isAdmin ? (
+                      <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
+                    ) : (
+                      <Lock className="w-3 h-3" />
+                    )}
+                  </button>
+                )}
               </div>
             </footer>
           </div>
