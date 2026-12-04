@@ -213,6 +213,57 @@
         "en": "23 Nisan 1920’de TBMM’nin açılması ve 13 Ekim 1923’te başkent ilan edilmesiyle Ankara, modern Türkiye Cumhuriyeti’nin simgesi ve kültür başkenti oldu. (1920 – Günümüz)"
       },
       "relatedPlaceId": "ankara-spot-2"
+    },
+    {
+      "id": "ank-fact-3",
+      "cityId": "ankara",
+      "tag": {
+        "tr": "Dünya Tarihi",
+        "en": "World History"
+      },
+      "hook": {
+        "tr": "Roma İmparatoru Augustus'un tüm dünyada eksiksiz kalan tek taş vasiyetnamesi Ankara Ulus'ta!",
+        "en": "The world's only complete surviving copy of Emperor Augustus's political testament sits on a wall in Ankara!"
+      },
+      "detail": {
+        "tr": "İmparator Augustus'un ölmeden önce Roma'daki mozolesine kazıttığı 'Res Gestae' metni Roma'da yok oldu; ama 2.000 yıl önce Ankara'daki Augustus Tapınağı'nın duvarına Latince ve Yunanca kopyası kazındığı için bugün tarihçiler Roma tarihini Ankara'dan okuyor!",
+        "en": "Augustus's original bronze tablets in Rome vanished centuries ago—historians only know his full autobiography ('Res Gestae') because a complete Latin-and-Greek copy survived carved into Ankara's Temple of Augustus."
+      },
+      "relatedPlaceId": "ank-haci-bayram"
+    },
+    {
+      "id": "ank-fact-4",
+      "cityId": "ankara",
+      "tag": {
+        "tr": "Tarihi Efsane",
+        "en": "Ancient Legend"
+      },
+      "hook": {
+        "tr": "Ünlü 'Gordion Düğümü' ve Kral Midas'ın başkenti Ankara'nın Polatlı ilçesindedir!",
+        "en": "Both King Midas's capital and Alexander the Great's famous 'Gordian Knot' happened in Ankara!"
+      },
+      "detail": {
+        "tr": "Efsaneye göre Gordion'daki çözülemez düğümü çözen tüm Asya'ya hükmedecekti; MÖ 333'te şehre gelen Büyük İskender düğümü çözmeye uğraşmak yerine kılıcıyla tek hamlede kesti. Gordion 2023'te UNESCO Dünya Mirası oldu.",
+        "en": "Legend foretold that whoever untied Gordion's impossible knot would rule Asia; in 333 BC, Alexander the Great simply sliced it with his sword. Today Gordion is a UNESCO World Heritage Site just west of Ankara."
+      },
+      "relatedPlaceId": "ank-gordion"
+    },
+    {
+      "id": "ank-fact-5",
+      "cityId": "ankara",
+      "tag": {
+        "tr": "Kelime Kökeni",
+        "en": "Word Origin"
+      },
+      "hook": {
+        "tr": "Dünyanın en pahalı yünlerinden 'Angora' ve 'Mohair' adları doğrudan Ankara'dan geliyor!",
+        "en": "The luxury textiles 'Angora' and famous Angora cats & goats are named directly after Ankara!"
+      },
+      "detail": {
+        "tr": "Ankara'nın eski adı 'Angora'dır. Yüzyıllarca sadece Ankara çevresinde yetişen uzun ipeksi tüylü Ankara keçisi (tiftik), Ankara tavşanı ve tek gözü mavi tek gözü kehribar Ankara kedisi şehrin adını tüm dünyaya duyurdu.",
+        "en": "Historically called 'Angora', Ankara gave its name to the silky-fleeced Angora goat (mohair), Angora rabbit, and iconic odd-eyed Angora cat cherished worldwide."
+      },
+      "relatedPlaceId": "ank-beypazari"
     }
   ],
   "antalya": [
@@ -607,6 +658,57 @@
         "en": "Ulu Camii, Yeşil Türbe, Koza Han ve 700 yıllık Cumalıkızık köyüyle UNESCO Dünya Mirası olan Bursa, aynı zamanda kaplıcaları ve gastronomisiyle öne çıkar. (1326 – Günümüz)"
       },
       "relatedPlaceId": "bursa-spot-2"
+    },
+    {
+      "id": "bur-fact-3",
+      "cityId": "bursa",
+      "tag": {
+        "tr": "Dünyada 4 Tane",
+        "en": "4 in the World"
+      },
+      "hook": {
+        "tr": "Bursa'daki 1442 tarihli Irgandı Köprüsü, dünyada üzerinde çarşı bulunan sadece 4 tarihi köprüden biridir!",
+        "en": "Bursa's 1442 Irgandı Bridge is one of only four historic shop-lined bridges left on Earth!"
+      },
+      "detail": {
+        "tr": "Floransa'daki Ponte Vecchio, Venedik'teki Rialto ve Bulgaristan'daki Lofça köprüleriyle aynı nadir kulüpte yer alan Irgandı Köprüsü, üstelik hepsinden daha eski bir çarşılı köprü geleneğini 580 yılı aşkın süredir yaşatıyor.",
+        "en": "Sharing an elite club of four with Florence's Ponte Vecchio, Venice's Rialto, and Bulgaria's Lovech Bridge, Bursa's 1442 Irgandı Bridge has hosted artisan shops above Gökdere stream for nearly six centuries."
+      },
+      "relatedPlaceId": "bur-irgandi"
+    },
+    {
+      "id": "bur-fact-4",
+      "cityId": "bursa",
+      "tag": {
+        "tr": "Gastronomi Tarihi",
+        "en": "Food History"
+      },
+      "hook": {
+        "tr": "Dünyaca ünlü 'İskender Kebap' 1867'de Bursa'da dönerin dikey şişe çevrilmesiyle icat edildi!",
+        "en": "World-famous İskender Kebab was invented in Bursa in 1867 when a chef flipped the kebab skewer vertically!"
+      },
+      "detail": {
+        "tr": "1867'de Kayhan Çarşısı'nda İskender Efendi, o güne kadar yatay pişirilen kuzu etini dikey şişe takıp odun ateşinin karşısında çevirerek modern dönerin ve tereyağlı-domates soslu İskender Kebabı'nın temelini attı.",
+        "en": "In 1867 in Bursa's Kayhan Bazaar, Master İskender turned the traditional horizontal lamb spit upright beside oak embers—giving birth to modern döner and butter-drenched İskender Kebab."
+      },
+      "relatedPlaceId": "bursa-spot-1"
+    },
+    {
+      "id": "bur-fact-5",
+      "cityId": "bursa",
+      "tag": {
+        "tr": "Mimari Sır",
+        "en": "Hidden Detail"
+      },
+      "hook": {
+        "tr": "Bursa Ulu Camii'nin ceviz ağacından minberinde güneş sistemi ve gezegen yörüngeleri oyuludur!",
+        "en": "Carved into Bursa Grand Mosque's 1399 walnut pulpit is a geometric map of the Solar System!"
+      },
+      "detail": {
+        "tr": "1399'da hiç çivi ve tutkal kullanılmadan 6.666 parça ceviz ağacından kündekari tekniğiyle yapılan minberin yan yüzlerinde Güneş, gezegenler ve yörünge oranları Galileo'dan 200 yıl önce geometrik olarak işlenmiştir.",
+        "en": "Assembled in 1399 from 6,666 interlocking walnut pieces without a single nail or drop of glue, the minbar features geometric carvings depicting the Sun and planetary orbits two centuries before Galileo."
+      },
+      "relatedPlaceId": "bursa-spot-1"
     }
   ],
   "canakkale": [
@@ -1054,6 +1156,57 @@
         "en": "Kurtuluş Savaşı’ndaki kahramanca savunmasıyla 'Gazi' unvanını alan şehir, baklavası, katmeri ve 400’ü aşkın yöresel yemeğiyle 2015’te UNESCO Gastronomi Ağı’na girdi. (1921 – Günümüz)"
       },
       "relatedPlaceId": "gaziantep-spot-2"
+    },
+    {
+      "id": "gaz-fact-3",
+      "cityId": "gaziantep",
+      "tag": {
+        "tr": "Dünya Rekoru",
+        "en": "World Record"
+      },
+      "hook": {
+        "tr": "Gaziantep'in UNESCO Gastronomi listesine giren mutfağında tek başına 400'den fazla kayıtlı yöresel yemek var!",
+        "en": "Gaziantep's UNESCO-listed cuisine boasts over 400 documented local dishes—including 30+ types of kebab!"
+      },
+      "detail": {
+        "tr": "2015'te Türkiye'nin ilk UNESCO Yaratıcı Şehirler Ağı Gastronomi Şehri seçilen Gaziantep'te sadece kebap değil, yuvalama, beyran, ali nazik, katmer ve 40 kat yufkalı baklavaya kadar yüzlerce tescilli tarif yüzyıllardır ustadan çırağa aktarılıyor.",
+        "en": "Named Turkey's first UNESCO City of Gastronomy in 2015, Gaziantep preserves hundreds of centuries-old recipes from dawn beyran lamb soup and yuvalama to flaky pistachio katmer and 40-layer baklava."
+      },
+      "relatedPlaceId": "gaz-zincirli-bedesten"
+    },
+    {
+      "id": "gaz-fact-4",
+      "cityId": "gaziantep",
+      "tag": {
+        "tr": "Sanat Sırrı",
+        "en": "Art Secret"
+      },
+      "hook": {
+        "tr": "Zeugma'daki 'Çingene Kızı' mozaiği nereye yürürseniz yürüyün gözleriyle sizi takip eder!",
+        "en": "The famous 'Gypsy Girl' mosaic in Zeugma follows you with her eyes from every angle in the room!"
+      },
+      "detail": {
+        "tr": "Antik Romalı mozaik ustasının 'üç çeyrek bakış' tekniğiyle yerleştirdiği taşlar sayesinde, karanlık sergi odasında hangi köşeye giderseniz gidin Çingene Kızı'nın hüzünlü gözleri doğrudan size bakıyormuş gibi hissedersiniz — tıpkı Mona Lisa gibi!",
+        "en": "Thanks to the Roman mosaicist's masterful 'three-quarter gaze' technique, the Gypsy Girl's haunting eyes seem to follow visitors across the darkened gallery—earning her the nickname 'Mona Lisa of Antiquity'."
+      },
+      "relatedPlaceId": "gaziantep-spot-1"
+    },
+    {
+      "id": "gaz-fact-5",
+      "cityId": "gaziantep",
+      "tag": {
+        "tr": "Tarihi Mekan",
+        "en": "Living History"
+      },
+      "hook": {
+        "tr": "Tahmis Kahvesi 1635'ten beri — yani neredeyse 400 yıldır — aynı yerde kahve pişiriyor!",
+        "en": "Gaziantep's Tahmis Coffeehouse has been brewing coffee in the same building since 1635!"
+      },
+      "detail": {
+        "tr": "Osmanlı Padişahı IV. Murad'ın Bağdat Seferi'ne giderken dinlendiği rivayet edilen Tahmis Kahvesi, bugün hâlâ kavrulmuş yabani fıstıktan (menengiç) yapılan kafeinsiz ve sütlü efsane kahvesiyle misafirlerini ağırlıyor.",
+        "en": "Said to have hosted Ottoman Sultan Murad IV en route to Baghdad, Tahmis still serves its signature caffeine-free creamy menengiç coffee nearly four centuries later."
+      },
+      "relatedPlaceId": "gaz-tahmis-kahvesi"
     }
   ],
   "giresun": [
@@ -2001,6 +2154,40 @@
         "en": "Volcanic pastures here bred horses so swift and prized that ancient Assyrian and Persian kings famously collected tribute from the region in horses rather than gold."
       },
       "relatedPlaceId": "kap-ask-vadisi"
+    },
+    {
+      "id": "kap-fact-3",
+      "cityId": "nevsehir",
+      "tag": {
+        "tr": "Sayılarla Şaşırt",
+        "en": "Mind-Blowing Scale"
+      },
+      "hook": {
+        "tr": "Derinkuyu Yeraltı Şehri 1963'te bir ev sahibinin bodrum duvarını yıkarken tesadüfen bulundu!",
+        "en": "Derinkuyu Underground City was rediscovered in 1963 when a homeowner knocked down his basement wall!"
+      },
+      "detail": {
+        "tr": "Evindeki tavukların sürekli duvar boşluğundan kaybolduğunu fark eden bir köylü duvarı kırınca, yerin 85 metre altına inen ve bir zamanlar 20.000 kişinin ahırları, şapelleri ve okuluyla yaşadığı 8 katlı dev yeraltı şehri ortaya çıktı!",
+        "en": "While renovating his home in 1963, a local man knocked down a basement wall and stumbled upon a hidden corridor leading 85 meters down into an 8-story subterranean metropolis built for 20,000 people."
+      },
+      "relatedPlaceId": "kap-derinkuyu"
+    },
+    {
+      "id": "kap-fact-5",
+      "cityId": "nevsehir",
+      "tag": {
+        "tr": "Doğa Mühendisliği",
+        "en": "Natural Science"
+      },
+      "hook": {
+        "tr": "Kapadokya'nın peribacaları aslında 10 milyon yıllık üç yanardağın patlamasıyla oluştu!",
+        "en": "Cappadocia's fairy chimneys were sculpted from ash erupted by three ancient volcanoes 10 million years ago!"
+      },
+      "detail": {
+        "tr": "Erciyes, Hasan Dağı ve Göllüdağ'ın püskürttüğü yumuşak tüf tabakasının üstünü sert bazalt kapladı. Milyonlarca yıl boyunca rüzgar ve yağmur alttaki yumuşak tüfü aşındırırken tepedeki sert 'şapka' kayalar alttaki sütunu koruyarak peribacalarını yarattı.",
+        "en": "Eruptions from Mount Erciyes, Hasan Dağı, and Göllüdağ blanketed the plateau in soft tuff topped by hard basalt; erosion carved away the soft ash while hard capstones shielded the columns beneath."
+      },
+      "relatedPlaceId": "kap-devrent"
     }
   ],
   "nigde": [

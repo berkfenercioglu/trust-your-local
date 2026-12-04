@@ -11012,5 +11012,1349 @@
       ]
     },
     "mustSee": false
+  },
+  {
+    "id": "gaz-rumkale",
+    "cityId": "gaziantep",
+    "name": {
+      "tr": "Rumkale & Fırat Kanyonu",
+      "en": "Rumkale Fortress & Euphrates Canyon"
+    },
+    "category": "historical",
+    "neighborhood": "Yavuzeli, Gaziantep",
+    "lat": 37.2712,
+    "lng": 37.8375,
+    "rating": 4.8,
+    "reviewCount": 16400,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Kale Ücretsiz (Tekne Turu & Cam Teras Uygun Ücretli)",
+      "en": "Fortress Free (Boat & Glass Terrace small fee)"
+    },
+    "hours": "08:30 – 19:00",
+    "durationMinutes": 150,
+    "shortDesc": {
+      "tr": "Fırat Nehri ve Merzimen Çayı'nın birleştiği dik yarımadada yükselen antik kale, Aziz Nerses Kilisesi ve cam seyir terası.",
+      "en": "A dramatic cliff-perched fortress above the emerald Euphrates canyon with medieval churches and a panoramic glass skywalk."
+    },
+    "description": {
+      "tr": "Antik çağdan Orta Çağ'a uzanan Rumkale; üç yanı Fırat sularıyla çevrili sarp kayalık üzerinde Barşavma Manastırı, Aziz Nerses Kilisesi ve 8 metrelik su kuyusuyla benzersizdir. Cam terastan kuşbakışı izleyip tekneyle Fırat kanyonunu gezebilirsiniz.",
+      "en": "Rising on a sheer peninsula surrounded by turquoise Euphrates waters, Rumkale preserves medieval ramparts, St. Nerses Church, and Barşavma Monastery—best experienced via riverboat and the clifftop glass terrace."
+    },
+    "insiderTip": {
+      "tr": "Kasaba köyünden kalkan teknelerle hem Rumkale'yi hem de batık Halfeti minaresini tek turda görebilir, dönüşte cam terasta gün batımını yakalayabilirsiniz.",
+      "en": "Take a boat from Kasaba pier to combine Rumkale and sunken Halfeti in one trip, then catch golden hour on the glass terrace."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/The_Euphrates_River_in_Turkey%2C_Rumkale_%2852031477798%29.jpg/960px-The_Euphrates_River_in_Turkey%2C_Rumkale_%2852031477798%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Fırat Nehri",
+        "Tekne Turu",
+        "Cam Teras"
+      ],
+      "en": [
+        "Euphrates",
+        "Boat Tour",
+        "Glass Terrace"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "gaz-yesemek",
+    "cityId": "gaziantep",
+    "name": {
+      "tr": "Yesemek Taş Ocağı ve Heykel Atölyesi",
+      "en": "Yesemek Open-Air Sculpture Workshop"
+    },
+    "category": "historical",
+    "neighborhood": "İslahiye, Gaziantep",
+    "lat": 36.8939,
+    "lng": 36.7436,
+    "rating": 4.7,
+    "reviewCount": 4200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "08:30 – 18:30",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "Hitit döneminden kalma, 300'den fazla bazalt aslan, sfenks ve dağ tanrısı taslağıyla Antik Yakın Doğu'nun en büyük açık hava heykel atölyesi.",
+      "en": "The largest ancient sculpture workshop in the Near East, dotted with over 300 unfinished Hittite basalt lions and sphinxes."
+    },
+    "description": {
+      "tr": "UNESCO Dünya Mirası Geçici Listesi'ndeki Yesemek, MÖ 2. binde Hitit İmparatoru I. Şuppiluliuma döneminden itibaren işletilmiş dev bir bazalt heykel fabrikasıdır. Yamaç boyunca sıralanan yüzlerce kapı aslanı ve sfenks taslağı tarihin canlı laboratuvarıdır.",
+      "en": "On the UNESCO Tentative List, Yesemek was a massive Hittite-era basalt quarry and studio where artisans carved hundreds of guardian lions, sphinxes, and mountain gods still resting across the hillside."
+    },
+    "insiderTip": {
+      "tr": "Özellikle bahar aylarında yemyeşil doğanın içinde koyu bazalt heykeller harika görünür; sabah ışığında kabartma detayları çok daha net seçilir.",
+      "en": "Visit in morning light when low-angle sun reveals the chiselled relief details on the dark basalt sphinxes."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Yesemekgesamt.jpg/960px-Yesemekgesamt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Hitit Mirası",
+        "Açık Hava Müzesi",
+        "UNESCO Adayı"
+      ],
+      "en": [
+        "Hittite Heritage",
+        "Open-Air Museum",
+        "Sculpture"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "gaz-zincirli-bedesten",
+    "cityId": "gaziantep",
+    "name": {
+      "tr": "Zincirli Bedesten & Elmacı Pazarı",
+      "en": "Zincirli Bedesten & Spice Market"
+    },
+    "category": "culture",
+    "neighborhood": "Şahinbey, Gaziantep",
+    "lat": 37.0647,
+    "lng": 37.3822,
+    "rating": 4.7,
+    "reviewCount": 22800,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "08:30 – 19:30",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "1718'den kalma taş kubbeli tarihi kapalı çarşı: Antep fıstığı, isot, baharatlar, yemeni ayakkabılar ve kutnu kumaşı.",
+      "en": "A vaulted 1718 stone bazaar brimming with Antep pistachios, sun-dried spices, hand-stitched yemeni shoes, and silk kutnu fabric."
+    },
+    "description": {
+      "tr": "Hüseyin Paşa tarafından 1718'de yaptırılan Zincirli Bedesten ve hemen bitişiğindeki Elmacı Pazarı; kurutulmuş patlıcan-biber dizileri, taze boz Antep fıstığı, baharat kokuları ve el işçiliği kutnu dokumalarıyla Gaziantep'in kalbidir.",
+      "en": "Built in 1718, Zincirli Bedesten and neighboring Almacı Bazaar immerse visitors in fragrant pyramids of sumac and red pepper, emerald pistachios, dried dolma garlands, and traditional crafts."
+    },
+    "insiderTip": {
+      "tr": "Antep fıstığı alırken özellikle erken hasat 'boz fıstık' ve ev yapımı nar ekşisi tadımı isteyin; hemen yan sokaktaki Bakırcılar Çarşısı ile tek turda gezilir.",
+      "en": "Ask to sample early-harvest emerald 'boz fıstık' pistachios and artisan pomegranate molasses—then step right into adjacent Coppersmiths' Bazaar."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Zincirli_Bedesten_Gaziantep_T%C3%9CRK%C4%B0YE_-_panoramio.jpg/960px-Zincirli_Bedesten_Gaziantep_T%C3%9CRK%C4%B0YE_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Tarihi Çarşı",
+        "Baharat & Fıstık",
+        "El Sanatları"
+      ],
+      "en": [
+        "Historic Bazaar",
+        "Spices & Pistachio",
+        "Crafts"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "gaz-tahmis-kahvesi",
+    "cityId": "gaziantep",
+    "name": {
+      "tr": "Tarihi Tahmis Kahvesi (1635)",
+      "en": "Historic Tahmis Coffeehouse (Est. 1635)"
+    },
+    "category": "culture",
+    "neighborhood": "Şahinbey, Gaziantep",
+    "lat": 37.0642,
+    "lng": 37.3811,
+    "rating": 4.7,
+    "reviewCount": 31500,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Giriş Ücretsiz (Kahve/İçecek Ücretli)",
+      "en": "Free Entry (Cafe prices)"
+    },
+    "hours": "08:00 – 23:30",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "IV. Murad döneminden beri 390 yıldır kesintisiz açık olan tarihi kahvehane ve efsanevi sütlü menengiç kahvesi.",
+      "en": "Operating continuously since 1635, serving roasted wild-pistachio menengiç coffee and zahter herbal tea under timber beams."
+    },
+    "description": {
+      "tr": "1635 yılında Tekke'ye gelir sağlamak amacıyla kurulan Tahmis Kahvesi, Türkiye'nin en eski aktif kahvehanelerinden biridir. Çarşı yorgunluğunu ahşap sedirlerde sıcak menengiç kahvesi ve fıstık ikramıyla atmak tam bir Gaziantep ritüelidir.",
+      "en": "Founded in 1635, Tahmis is one of Turkey's oldest continuously operating coffeehouses. Relax on carved wooden benches with creamy caffeine-free menengiç coffee, roasted pistachios, and live folk music."
+    },
+    "insiderTip": {
+      "tr": "Klasik Türk kahvesi yerine mutlaka kavrulmuş yabani fıstıktan yapılan sütlü Menengiç Kahvesi veya sıcak Zahter Çayı sipariş edin!",
+      "en": "Skip regular coffee and order their signature creamy Menengiç coffee made from roasted wild terebinth berries, or fragrant Zahter thyme tea."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/TAHMIS_GENIS_ACI_01_%2818%29.jpg/960px-TAHMIS_GENIS_ACI_01_%2818%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "390 Yıllık Mekan",
+        "Menengiç Kahvesi",
+        "Tarihi"
+      ],
+      "en": [
+        "Est. 1635",
+        "Menengiç Coffee",
+        "Heritage"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "gaz-karkamis",
+    "cityId": "gaziantep",
+    "name": {
+      "tr": "Karkamış & Dülük (Doliche) Antik Mirası",
+      "en": "Carchemish & Ancient Doliche Heritage"
+    },
+    "category": "historical",
+    "neighborhood": "Karkamış / Şehitkamil, Gaziantep",
+    "lat": 37.1476,
+    "lng": 37.3672,
+    "rating": 4.6,
+    "reviewCount": 3800,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "09:00 – 17:30",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "Dünyanın en eski yerleşimlerinden Dülük Kaya Mezarları, Mithras Yeraltı Tapınağı ve Geç Hitit başkenti Karkamış mirası.",
+      "en": "One of Anatolia's oldest inhabited sites featuring the underground Temple of Mithras, rock-cut tombs, and Hittite Carchemish heritage."
+    },
+    "description": {
+      "tr": "Gaziantep şehir merkezinin hemen kuzeyindeki Dülük (Doliche), 600.000 yıllık Paleolitik taş aletlerden Roma döneminin Anadolu'daki en büyük yeraltı Mithras Tapınağı'na uzanan olağanüstü bir arkeoloji katmanıdır.",
+      "en": "Just north of central Gaziantep, ancient Doliche (Dülük) spans from Paleolithic flint workshops to Anatolia's largest subterranean Roman Mithras sanctuary and rock-cut necropolis."
+    },
+    "insiderTip": {
+      "tr": "Karkamış kazılarından çıkan anıtsal Hitit kabartmalarının büyük bölümü Gaziantep Arkeoloji Müzesi ve Ankara Anadolu Medeniyetleri Müzesi'nde de sergilenmektedir.",
+      "en": "Pair a visit to Dülük's subterranean Mithras sanctuary with the Gaziantep Archaeology Museum for stunning Hittite reliefs."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Museum_of_Anatolian_Civilizations091.jpg/960px-Museum_of_Anatolian_Civilizations091.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Mithras Tapınağı",
+        "Antik Tarih",
+        "Hitit"
+      ],
+      "en": [
+        "Mithras Temple",
+        "Ancient History",
+        "Hittite"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "gaz-panorama",
+    "cityId": "gaziantep",
+    "name": {
+      "tr": "Gaziantep Kalesi & 25 Aralık Savunma Panorama Müzesi",
+      "en": "Gaziantep Fortress & Defense Panorama Museum"
+    },
+    "category": "museum",
+    "neighborhood": "Şahinbey, Gaziantep",
+    "lat": 37.0662,
+    "lng": 37.3833,
+    "rating": 4.8,
+    "reviewCount": 26900,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Uygun Müze Girişi",
+      "en": "Small Museum Fee (~€2)"
+    },
+    "hours": "08:30 – 17:30",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "6.000 yıllık höyük üzerindeki 12 burçlu kale ve şehre 'Gazi' unvanını kazandıran 1920–1921 savunmasını canlandıran 360° panorama.",
+      "en": "A 12-bastion fortress atop a 6,000-year-old mound and a 360-degree museum chronicling the heroic 1921 defense that earned the city its 'Gazi' title."
+    },
+    "description": {
+      "tr": "Roma döneminde gözlem kulesi olarak başlayan ve Bizans İmparatoru Justinianus zamanında bugünkü halini alan kale ile hemen yakınındaki 25 Aralık Panorama Müzesi, Antep savunmasının destansı hikayesini etkileyici dioramalarla anlatır.",
+      "en": "Crowning a prehistoric mound in the city center, the fortress and nearby 25 December Panorama Museum tell the inspiring story of Gaziantep's 11-month defense with monumental circular murals and exhibits."
+    },
+    "insiderTip": {
+      "tr": "Kale çevresindeki tarihi sokaklardan yürüyerek 5 dakikada Zincirli Bedesten, Tahmis Kahvesi ve Bakırcılar Çarşısı'na bağlanabilirsiniz.",
+      "en": "Everything in Old Gaziantep is walkable—from the castle, it's a 5-minute stroll to Zincirli Bedesten, Tahmis Coffeehouse, and the Coppersmiths' Bazaar."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Gaziantep%2C_Turkey_-_panoramio_%288%29.jpg/960px-Gaziantep%2C_Turkey_-_panoramio_%288%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Kale",
+        "Panorama Müzesi",
+        "Tarih"
+      ],
+      "en": [
+        "Fortress",
+        "Panorama Museum",
+        "History"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "ank-hamamonu",
+    "cityId": "ankara",
+    "name": {
+      "tr": "Tarihi Hamamönü & Mehmet Akif Ersoy Evi",
+      "en": "Historic Hamamönü & Mehmet Akif Ersoy House"
+    },
+    "category": "culture",
+    "neighborhood": "Altındağ, Ankara",
+    "lat": 39.9333,
+    "lng": 32.8694,
+    "rating": 4.7,
+    "reviewCount": 28400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "Her gün açık (Müze Evi 09:00 – 17:00)",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "Restore edilmiş 19. yüzyıl Ankara konakları, İstiklal Marşı'nın yazıldığı Taceddin Dergahı ve el sanatları sokağı.",
+      "en": "Restored 19th-century Ottoman timber mansions, craft alleys, and Taceddin Dergahı where Turkey's National Anthem was written."
+    },
+    "description": {
+      "tr": "Avrupalı Seçkin Destinasyonlar (EDEN) ödüllü Hamamönü; cumbalı tarihi Ankara evleri, sanat sokağı, kumda kahvecileri ve Mehmet Akif Ersoy'un 1921'de İstiklal Marşı'nı kaleme aldığı Taceddin Dergahı ile başkentin en sıcak tarih durağıdır.",
+      "en": "Winner of the European Destinations of Excellence award, Hamamönü preserves cobbled lanes of 19th-century bay-windowed houses, artisan workshops, and the peaceful house-museum where poet Mehmet Akif Ersoy penned the National Anthem."
+    },
+    "insiderTip": {
+      "tr": "Taceddin Dergahı'ndaki Mehmet Akif Ersoy Müze Evi'ni ücretsiz gezdikten sonra Sanat Sokağı'nda kumda kahve molası verin.",
+      "en": "Visit the free Mehmet Akif Ersoy House inside peaceful Taceddin Park, then enjoy sand-brewed coffee along Sanat Sokağı."
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hamam%C3%B6n%C3%BC_%289663854025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Tarihi Mahalle",
+        "İstiklal Marşı",
+        "Kültür"
+      ],
+      "en": [
+        "Old Quarter",
+        "National Anthem",
+        "Culture"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "ank-rahmi-koc",
+    "cityId": "ankara",
+    "name": {
+      "tr": "Çengelhan Rahmi M. Koç Müzesi",
+      "en": "Çengelhan Rahmi M. Koç Museum"
+    },
+    "category": "museum",
+    "neighborhood": "Kale / Altındağ, Ankara",
+    "lat": 39.9378,
+    "lng": 32.8633,
+    "rating": 4.8,
+    "reviewCount": 19200,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Biletli Giriş (Öğrenci İndirimli)",
+      "en": "Ticketed Entry (~€5)"
+    },
+    "hours": "10:00 – 17:00 (Pazartesi kapalı)",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "1522'den kalma tarihi Çengelhan ve Safranhan kervansaraylarında kurulu klasik otomobil, denizcilik, havacılık ve bilim müzesi.",
+      "en": "Classic cars, vintage aircraft, scientific instruments, and miniature dioramas housed inside two atmospheric 16th-century Ottoman caravanserais."
+    },
+    "description": {
+      "tr": "Ankara Kalesi'nin tam kapısındaki 500 yıllık Çengelhan ve Safranhan'da yer alan müze; nostaljik otomobillerden eski dükkan canlandırmalarına, Atatürk bölümünden astronomi koleksiyonuna kadar her yaştan ziyaretçiyi büyüler.",
+      "en": "Right outside Ankara Castle's main gate, this museum fills two restored 1522 caravanserais with antique cars, vintage shops, maritime models, and early industrial marvels."
+    },
+    "insiderTip": {
+      "tr": "Anadolu Medeniyetleri Müzesi ile arası sadece 2 dakika yürüme mesafesindedir; iki müzeyi ve Ankara Kalesi'ni aynı yarım günde gezebilirsiniz.",
+      "en": "Just a 2-minute walk from the Museum of Anatolian Civilizations—pair both museums and Ankara Castle in one unforgettable morning."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rahmi_M._Ko%C3%A7_Museum%2C_Ankara.jpg/960px-Rahmi_M._Ko%C3%A7_Museum%2C_Ankara.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Sanayi Müzesi",
+        "Tarihi Han",
+        "Aile Dostu"
+      ],
+      "en": [
+        "Industrial Museum",
+        "Caravanserai",
+        "Family"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "ank-haci-bayram",
+    "cityId": "ankara",
+    "name": {
+      "tr": "Hacı Bayram-ı Veli Camii & Augustus Tapınağı",
+      "en": "Hacı Bayram Mosque & Temple of Augustus"
+    },
+    "category": "historical",
+    "neighborhood": "Ulus, Ankara",
+    "lat": 39.9442,
+    "lng": 32.8581,
+    "rating": 4.8,
+    "reviewCount": 41600,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "Her gün açık",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "15. yüzyıl Osmanlı camii ile hemen duvarına bitişik 2.000 yıllık Roma Augustus Tapınağı'nın eşsiz tarihsel birlikteliği.",
+      "en": "A 15th-century Ottoman mosque standing literally wall-to-wall with the 2,000-year-old Roman Temple of Augustus and its famed Res Gestae inscription."
+    },
+    "description": {
+      "tr": "Dünyada çok az yerde görülebilecek bu karede; 1427 tarihli Hacı Bayram-ı Veli Camii ve türbesi, İmparator Augustus'un tüm dünyada eksiksiz kalan tek siyasi vasiyetnamesi ('Monumentum Ancyranum') kazılı Roma tapınağıyla omuz omuza yükselir.",
+      "en": "Few places on Earth showcase history like Ulus: the 1427 Hacı Bayram Mosque shares a wall with the Temple of Augustus, whose marble slabs carry the world's only complete surviving copy of Emperor Augustus's political testament."
+    },
+    "insiderTip": {
+      "tr": "Tapınak duvarındaki Latince ve Yunanca 'Res Gestae Divi Augusti' yazıtlarına yakından bakın — Roma tarihinin en önemli taş belgesidir!",
+      "en": "Inspect the bilingual Latin and Greek 'Res Gestae' inscriptions carved onto the temple walls—one of the most important surviving texts of the Roman Empire."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Haci_Bayram_Mosque_02.jpg/960px-Haci_Bayram_Mosque_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Roma & Osmanlı",
+        "Ücretsiz",
+        "Ulus"
+      ],
+      "en": [
+        "Roman & Ottoman",
+        "Free",
+        "Historic Ulus"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "ank-ulucanlar",
+    "cityId": "ankara",
+    "name": {
+      "tr": "Ulucanlar Cezaevi Müzesi",
+      "en": "Ulucanlar Prison Museum"
+    },
+    "category": "museum",
+    "neighborhood": "Altındağ, Ankara",
+    "lat": 39.9369,
+    "lng": 32.8744,
+    "rating": 4.7,
+    "reviewCount": 23500,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Uygun Müze Girişi",
+      "en": "Small Museum Fee (~€2)"
+    },
+    "hours": "10:00 – 17:00 (Pazartesi kapalı)",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "1925–2006 arasında Türk siyasi ve edebiyat tarihine tanıklık eden tarihi cezaevinin etkileyici hafıza müzesi.",
+      "en": "A deeply moving historical museum inside the former 1925–2006 prison where famed Turkish poets, journalists, and politicians were held."
+    },
+    "description": {
+      "tr": "Nazım Hikmet'ten Yılmaz Güney'e, Bülent Ecevit'ten Deniz Gezmiş'e kadar yakın Türkiye tarihine damga vurmuş pek çok ismin kaldığı Ulucanlar Cezaevi, özgün koğuşları, tecrit hücreleri ve kişisel eşya sergileriyle unutulmaz bir hafıza mekanıdır.",
+      "en": "Preserved exactly as it stood until closing in 2006, Ulucanlar lets visitors walk through historic wards, solitary cells, and courtyards tied to Turkey's 20th-century literary and political history."
+    },
+    "insiderTip": {
+      "tr": "Hamamönü'ne yürüyerek 7 dakika mesafededir; sakin bir atmosfer için hafta içi sabah saatlerinde ziyaret edin.",
+      "en": "Just a 7-minute walk from Hamamönü—visit on a weekday morning for a quiet, reflective experience."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Ankara%2C_Turkey_-_panoramio_%28223%29.jpg/960px-Ankara%2C_Turkey_-_panoramio_%28223%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Yakın Tarih",
+        "Hafıza Müzesi",
+        "Altındağ"
+      ],
+      "en": [
+        "Modern History",
+        "Museum",
+        "Altındağ"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "ank-etnografya",
+    "cityId": "ankara",
+    "name": {
+      "tr": "Ankara Etnografya Müzesi",
+      "en": "Ethnography Museum of Ankara"
+    },
+    "category": "museum",
+    "neighborhood": "Namazgah Tepesi, Altındağ, Ankara",
+    "lat": 39.9329,
+    "lng": 32.8554,
+    "rating": 4.6,
+    "reviewCount": 11400,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€3",
+      "en": "Foreign Visitors ~€3 (MuseumPass valid)"
+    },
+    "hours": "08:30 – 17:30",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Cumhuriyet'in ilk müze binası: 1938–1953 arasında Atatürk'ün geçici kabrine ev sahipliği yapan yapı ve Anadolu halk sanatı hazinesi.",
+      "en": "The Republic's first purpose-built museum (1930), which served as Atatürk's resting place until 1953 and showcases Anatolian folk arts."
+    },
+    "description": {
+      "tr": "Mimar Arif Hikmet Koyunoğlu'nun Birinci Ulusal Mimarlık Akımı şaheseri olan müze, Anıtkabir tamamlanana dek 15 yıl boyunca Mustafa Kemal Atatürk'ün geçici istirahatgahı oldu. Selçuklu ahşap oymaları, Osmanlı dokumaları ve halılarıyla zengindir.",
+      "en": "Designed by Arif Hikmet Koyunoğlu, this landmark neo-Ottoman museum housed Atatürk's sarcophagus for 15 years before Anıtkabir opened, and displays exquisite Seljuk woodwork, carpets, and Anatolian costumes."
+    },
+    "insiderTip": {
+      "tr": "Hemen yanındaki tarihi Devlet Resim ve Heykel Müzesi'ni de aynı tepede tek seferde gezebilirsiniz.",
+      "en": "Right next door stands the magnificent State Art and Sculpture Museum—visit both together on Namazgah Hill."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ankara_asv2021-10_img62_Ethnography_Museum.jpg/960px-Ankara_asv2021-10_img62_Ethnography_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Cumhuriyet Mirası",
+        "Etnografya",
+        "Mimari"
+      ],
+      "en": [
+        "Republican Heritage",
+        "Ethnography",
+        "Architecture"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "ank-atakule",
+    "cityId": "ankara",
+    "name": {
+      "tr": "Atakule & Çankaya Botanik Parkı",
+      "en": "Atakule Tower & Botanical Park"
+    },
+    "category": "nature",
+    "neighborhood": "Çankaya, Ankara",
+    "lat": 39.8861,
+    "lng": 32.8561,
+    "rating": 4.6,
+    "reviewCount": 38900,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Park Ücretsiz (Seyir Terası Biletli)",
+      "en": "Park Free (Observation Deck ticketed)"
+    },
+    "hours": "10:00 – 22:00",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "125 metrelik Ankara siluetinin ikonik kulesi, 360° şehir seyir terası ve hemen dibindeki yemyeşil Botanik Parkı.",
+      "en": "Ankara's iconic 125-meter skyline tower offering 360-degree views above lush Çankaya Botanical Park."
+    },
+    "description": {
+      "tr": "1989'da açılan ve yenilenen mimarisiyle modern Ankara'nın simgesi olan Atakule, 125 metre yüksekten başkenti kuşbakışı izleme imkanı sunar. Hemen altındaki Botanik Parkı yürüyüş ve kahve molası için harikadır.",
+      "en": "Opened in 1989 and gleaming after renovation, 125-meter Atakule crowns Çankaya with a panoramic observation deck, dining, and serene green paths in the Botanical Park directly below."
+    },
+    "insiderTip": {
+      "tr": "Gün batımından hemen önce seyir terasına çıkıp hem gündüz Ankara'sını hem de şehir ışıkları yanarken gece manzarasını tek bilette görün.",
+      "en": "Head up to the observation deck just before sunset to catch both daylight views and the twinkling city lights after dusk."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Ankara_asv2021-10_img15_Atakule.jpg/960px-Ankara_asv2021-10_img15_Atakule.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Şehir Simgesi",
+        "Panorama",
+        "Park"
+      ],
+      "en": [
+        "Landmark Tower",
+        "City View",
+        "Park"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "ank-beypazari",
+    "cityId": "ankara",
+    "name": {
+      "tr": "Beypazarı Tarihi Evleri & Alaaddin Sokak",
+      "en": "Beypazarı Ottoman Mansions & Silver Bazaar"
+    },
+    "category": "culture",
+    "neighborhood": "Beypazarı, Ankara",
+    "lat": 40.1675,
+    "lng": 31.9211,
+    "rating": 4.7,
+    "reviewCount": 24700,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz (Yaşayan Müze Biletli)",
+      "en": "Town Free (Living Museum small fee)"
+    },
+    "hours": "Her gün açık (09:00 – 20:00)",
+    "durationMinutes": 180,
+    "shortDesc": {
+      "tr": "UNESCO Geçici Listesi'ndeki 200 yıllık beyaz Osmanlı konakları, telkari gümüş ustalığı, 80 katlı baklava ve Beypazarı kurusu.",
+      "en": "200-year-old whitewashed Ottoman timber houses, filigree silver workshops, Yaşayan Müze, and famous crispy Beypazarı rusks."
+    },
+    "description": {
+      "tr": "Ankara'ya 100 km uzaklıktaki tarihi İpek Yolu kasabası Beypazarı; 3.000'e yakın korunmuş ahşap konağı, Yaşayan Müze'si, telkari gümüş çarşısı, havuç lokumu ve 80 katlı ev baklavasıyla harika bir günübirlik kaçamaktır.",
+      "en": "An historic Silk Road town 100 km west of Ankara, Beypazarı enchants day-trippers with thousands of preserved Ottoman mansions, silver filigree ateliers, Yaşayan Müze, and carrot-infused local treats."
+    },
+    "insiderTip": {
+      "tr": "Alaaddin Sokak'ta gezerken taze Beypazarı kurusu ve 80 katlı ev baklavası tadın; hemen yakındaki İnözü Vadisi'nde kuş sesleri eşliğinde çay molası verin.",
+      "en": "Sample warm Beypazarı kurusu and 80-layer homemade baklava along Alaaddin Street, then stop by scenic İnözü Valley nearby."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Beypazar%C4%B1ndan_G%C3%B6r%C3%BCn%C3%BCm2.jpg/960px-Beypazar%C4%B1ndan_G%C3%B6r%C3%BCn%C3%BCm2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Osmanlı Konakları",
+        "Telkari",
+        "Günübirlik"
+      ],
+      "en": [
+        "Ottoman Mansions",
+        "Silver Craft",
+        "Day Trip"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "ank-gordion",
+    "cityId": "ankara",
+    "name": {
+      "tr": "Gordion Antik Kenti & Kral Midas Tümülüsü (UNESCO)",
+      "en": "Gordion Ancient City & King Midas Mound (UNESCO)"
+    },
+    "category": "historical",
+    "neighborhood": "Yassıhöyük, Polatlı, Ankara",
+    "lat": 39.6542,
+    "lng": 31.9814,
+    "rating": 4.7,
+    "reviewCount": 7600,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€3",
+      "en": "Foreign Visitors ~€3 (MuseumPass valid)"
+    },
+    "hours": "08:30 – 17:30",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "2023'te UNESCO Dünya Mirası seçilen Frigya başkenti: Dünyanın en eski ayakta duran ahşap mezar odası ve 'Gordion Düğümü' efsanesi.",
+      "en": "A UNESCO World Heritage Phrygian capital home to the world's oldest standing wooden tomb chamber and the legendary Gordian Knot."
+    },
+    "description": {
+      "tr": "Dokunduğu her şeyi altına çeviren Kral Midas'ın başkenti Gordion, 2023'te UNESCO Dünya Mirası Listesi'ne girdi. 53 metre yüksekliğindeki dev tümülüsün 70 metrelik tünelinden yürüyerek MÖ 740'tan kalma bozulmamış ardıç ağacı mezar odasını görebilirsiniz.",
+      "en": "Inscribed by UNESCO in 2023, ancient Gordion was the capital of legendary King Midas and site of Alexander the Great's Gordian Knot. Walk 70 meters inside the 53-meter Great Tumulus to see its intact 740 BC juniper wood burial chamber."
+    },
+    "insiderTip": {
+      "tr": "Tümülüs tünelinin içi yazın bile oldukça serindir; tümülüsten sonra hemen yolun karşısındaki Gordion Müzesi'nde MÖ 9. yüzyıldan kalma dünyanın en eski çakıl taşı mozaiğini görün.",
+      "en": "The burial tunnel stays cool even in summer; afterward cross the road to Gordion Museum to see one of the world's earliest pebble mosaics."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gordion_Early_Phrygian_East_Gate.jpg/960px-Gordion_Early_Phrygian_East_Gate.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "UNESCO Mirası",
+        "Kral Midas",
+        "Frigya"
+      ],
+      "en": [
+        "UNESCO Heritage",
+        "King Midas",
+        "Phrygia"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "kap-derinkuyu",
+    "cityId": "nevsehir",
+    "name": {
+      "tr": "Derinkuyu Yeraltı Şehri",
+      "en": "Derinkuyu Underground City"
+    },
+    "category": "historical",
+    "neighborhood": "Derinkuyu, Nevşehir",
+    "lat": 38.3736,
+    "lng": 34.735,
+    "rating": 4.7,
+    "reviewCount": 34600,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€13",
+      "en": "Foreign Visitors ~€13 (MuseumPass valid)"
+    },
+    "hours": "08:00 – 19:00",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "Yerin 85 metre altına inen 8 katlı dev yeraltı metropolü: 20.000 kişilik sığınak, havalandırma bacaları, şarap mahzeni ve misyoner okulu.",
+      "en": "An astonishing 8-level subterranean city plunging 85 meters underground—once sheltering up to 20,000 people with ventilation shafts and rolling stone doors."
+    },
+    "description": {
+      "tr": "Kapadokya'nın en derin ve en büyük ziyarete açık yeraltı şehri Derinkuyu; 55 metrelik havalandırma bacası, içeriden kapanabilen dev değirmen taşı kapıları, ahırları, şapeli ve okuluyla antik mühendisliğin mucizesidir.",
+      "en": "Cappadocia's deepest excavated underground city descends 85 meters across eight levels, complete with 55-meter ventilation shafts, massive rolling millstone doors, wineries, stables, and a vaulted mission school."
+    },
+    "insiderTip": {
+      "tr": "Tur otobüslerinden önce sabah 08:15'te girin — dar tünellerde sıra beklemeden rahatça inersiniz; içerisi yazın bile serin olduğundan ince bir hırka alın.",
+      "en": "Arrive right at 8:15 AM before tour buses clog the narrow tunnels, and bring a light jacket—it stays cool underground year-round."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Derinkuyu_Underground_City_9910_Nevit.jpg/960px-Derinkuyu_Underground_City_9910_Nevit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Yeraltı Şehri",
+        "85 Metre Derinlik",
+        "Mutlaka Gör"
+      ],
+      "en": [
+        "Underground City",
+        "85m Deep",
+        "Must-See"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "kap-kaymakli",
+    "cityId": "nevsehir",
+    "name": {
+      "tr": "Kaymaklı Yeraltı Şehri",
+      "en": "Kaymaklı Underground City"
+    },
+    "category": "historical",
+    "neighborhood": "Kaymaklı, Nevşehir",
+    "lat": 38.4597,
+    "lng": 34.7519,
+    "rating": 4.7,
+    "reviewCount": 26800,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€13",
+      "en": "Foreign Visitors ~€13 (MuseumPass valid)"
+    },
+    "hours": "08:00 – 19:00",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Kapadokya'nın en geniş alana yayılan 4 katlı yeraltı labirenti: Tandır mutfakları, erzak depoları ve bakır işleme taşı.",
+      "en": "Cappadocia's widest subterranean labyrinth with four open floors of communal kitchens, wine presses, and copper-working stones."
+    },
+    "description": {
+      "tr": "Derinkuyu'dan daha geniş koridorlara ve odalara sahip olan Kaymaklı Yeraltı Şehri, kırmızı (iniş) ve mavi (çıkış) oklarla işaretlenmiş 4 katı, ortak mutfakları, tandır izleri ve dev sürgü taşlarıyla yeraltı yaşamını en canlı şekilde gösterir.",
+      "en": "Spreading wider than Derinkuyu with easier passages, Kaymaklı's four illuminated levels reveal ancient ventilation shafts, blackened communal kitchens, storage cellars, and an underground church."
+    },
+    "insiderTip": {
+      "tr": "Kapalı alan hassasiyetiniz varsa Derinkuyu yerine tünelleri biraz daha geniş olan Kaymaklı'yı tercih etmek daha konforlu olabilir.",
+      "en": "If you prefer slightly wider chambers than Derinkuyu, Kaymaklı is the more comfortable underground city to explore."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Kaymakl%C4%B1_Underground_City_large_room.JPG/960px-Kaymakl%C4%B1_Underground_City_large_room.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Yeraltı Şehri",
+        "UNESCO Mirası",
+        "Labirent"
+      ],
+      "en": [
+        "Underground City",
+        "UNESCO Heritage",
+        "Labyrinth"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "kap-devrent",
+    "cityId": "nevsehir",
+    "name": {
+      "tr": "Devrent (Hayal) Vadisi",
+      "en": "Devrent (Imagination) Valley"
+    },
+    "category": "nature",
+    "neighborhood": "Avanos, Nevşehir",
+    "lat": 38.6708,
+    "lng": 34.8886,
+    "rating": 4.7,
+    "reviewCount": 22100,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "24 saat açık",
+    "durationMinutes": 45,
+    "shortDesc": {
+      "tr": "Ünlü deve şeklindeki peribacası ve ay yüzeyini andıran pembe-kızıl doğa heykelleriyle Kapadokya'nın hayal gücü vadisi.",
+      "en": "A surreal lunar landscape of pink-tinted fairy chimneys sculpted by wind into camels, seals, and fantastical natural statues."
+    },
+    "description": {
+      "tr": "Kapadokya'nın diğer vadilerinden farklı olarak hiç insan yerleşimi görmemiş olan Devrent (Hayal) Vadisi, rüzgar ve yağmurun şekillendirdiği meşhur 'Deve Kayası' ve hayvan figürlü peribacalarıyla doğanın açık hava heykel galerisidir.",
+      "en": "Unlike other valleys, Devrent was never inhabited—instead, nature sculpted its rose-hued tuff into whimsical shapes led by the iconic Camel Rock."
+    },
+    "insiderTip": {
+      "tr": "Paşabağları ve Zelve'ye sadece 5 dakika mesafededir; öğleden sonra geç saatte kayalar pembeye dönerken fotoğraf çekin.",
+      "en": "Only 5 minutes from Paşabağ and Zelve—visit in late afternoon when the rock formations glow warm rose-gold."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Hayal_Vadisi.JPG/960px-Hayal_Vadisi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Deve Kayası",
+        "Peribacası",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Camel Rock",
+        "Fairy Chimneys",
+        "Free"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "kap-zelve",
+    "cityId": "nevsehir",
+    "name": {
+      "tr": "Zelve Açık Hava Müzesi",
+      "en": "Zelve Open-Air Museum"
+    },
+    "category": "historical",
+    "neighborhood": "Avanos, Nevşehir",
+    "lat": 38.6694,
+    "lng": 34.8644,
+    "rating": 4.8,
+    "reviewCount": 15900,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "MüzeKart / Yabancı ~€12 (Paşabağ ile Ortak)",
+      "en": "Foreign Visitors ~€12 (Combined w/ Paşabağ)"
+    },
+    "hours": "08:00 – 19:00",
+    "durationMinutes": 100,
+    "shortDesc": {
+      "tr": "Üç gizemli vadiye oyulmuş eski mağara köyü: 1952'ye kadar yaşam süren kaya evleri, manastırlar, değirmen ve kaya camii.",
+      "en": "A haunting abandoned cave village carved into three dramatic valleys—featuring rock-cut churches, a tunnel, mill, and cliffside mosque."
+    },
+    "description": {
+      "tr": "Göreme'den çok daha sakin ve vahşi bir atmosfere sahip Zelve; 9.–13. yüzyıllar arasında önemli bir Hristiyan merkezi, 1952'ye kadar ise Türk köyü olarak kullanılmış üç birbirine bağlı vadideki kaya yerleşimlerini barındırır.",
+      "en": "Quieter and more dramatic than Göreme, Zelve spreads across three interconnected canyons where monks and villagers lived side by side in carved cliff dwellings until 1952."
+    },
+    "insiderTip": {
+      "tr": "Paşabağları bileti Zelve'de de geçerlidir! İkinci ve üçüncü vadiyi bağlayan kısa kaya tünelinden geçip kaya oyma camiyi ve şapelleri mutlaka görün.",
+      "en": "Your Paşabağ ticket also covers Zelve—walk through the short carved rock tunnel linking Valleys 2 and 3 to discover the cliffside mosque and dovecotes."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Zelve_Cappadocia.JPG/960px-Zelve_Cappadocia.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Mağara Köyü",
+        "Üç Vadi",
+        "Açık Hava Müzesi"
+      ],
+      "en": [
+        "Cave Village",
+        "Three Valleys",
+        "Open-Air Museum"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "kap-ortahisar",
+    "cityId": "nevsehir",
+    "name": {
+      "tr": "Ortahisar Kalesi & Tarihi Taş Sokakları",
+      "en": "Ortahisar Rock Castle & Old Town"
+    },
+    "category": "historical",
+    "neighborhood": "Ortahisar, Ürgüp, Nevşehir",
+    "lat": 38.6203,
+    "lng": 34.8647,
+    "rating": 4.7,
+    "reviewCount": 14300,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Kale Girişi Uygun Ücret (~€2)",
+      "en": "Castle Entry (~€2)"
+    },
+    "hours": "08:00 – 19:30",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "86 metrelik dev kaya kalesi, Göreme'den daha otantik taş mahalle, doğal limon depoları ve Erciyes Dağı panoraması.",
+      "en": "An 86-meter volcanic rock citadel rising above Cappadocia's most authentic stone village, with panoramic views toward Mount Erciyes."
+    },
+    "description": {
+      "tr": "Hititlerden Bizans'a stratejik kale olarak kullanılan 86 metrelik Ortahisar Kalesi, etrafındaki bozulmamış taş konakları ve Akdeniz'den getirilen limonların saklandığı serin kaya depolarıyla Kapadokya'nın en sahici kasabasıdır.",
+      "en": "Towering 86 meters over stone alleys far calmer than Göreme, Ortahisar Castle rewards a steep climb with sweeping views of Red Valley, rock-cut citrus storage caves, and snow-capped Mount Erciyes."
+    },
+    "insiderTip": {
+      "tr": "Kaleye çıktıktan sonra hemen karşısındaki tepe seyir terasından kaleyi Erciyes Dağı arka planıyla tek karede fotoğraflayın!",
+      "en": "After climbing the castle, walk to the opposite panorama hill to capture Ortahisar Citadel framed by Mount Erciyes."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Cappadocia_March_2006.jpg/960px-Cappadocia_March_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Kaya Kalesi",
+        "Otantik Kasaba",
+        "Manzara"
+      ],
+      "en": [
+        "Rock Citadel",
+        "Authentic Village",
+        "Panorama"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "kap-guvercinlik",
+    "cityId": "nevsehir",
+    "name": {
+      "tr": "Güvercinlik Vadisi & Nazar Boncuklu Seyir Noktası",
+      "en": "Pigeon Valley (Güvercinlik) & Evil-Eye Overlook"
+    },
+    "category": "nature",
+    "neighborhood": "Uçhisar – Göreme, Nevşehir",
+    "lat": 38.6347,
+    "lng": 34.8125,
+    "rating": 4.8,
+    "reviewCount": 29400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "24 saat açık",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "Uçhisar'dan Göreme'ye uzanan 4 km'lik yürüyüş vadisi, kayalara oyulmuş binlerce tarihi güvercinlik ve ikonik nazar boncuklu ağaç.",
+      "en": "A scenic 4 km canyon trail linking Uçhisar to Göreme lined with thousands of carved dovecotes and the iconic evil-eye tree overlook."
+    },
+    "description": {
+      "tr": "Kapadokyalı üzüm üreticilerinin doğal gübre elde etmek için yüzyıllar boyu kayalara oyduğu binlerce güvercin yuvasından adını alan vadi, hem Uçhisar Kalesi manzarası hem de 4 km'lik kolay doğa yürüyüşüyle ünlüdür.",
+      "en": "Named for the thousands of dovecotes carved into soft tuff cliffs to harvest rich fertilizer for vineyards, Pigeon Valley offers an easy 4 km trail with postcard views of Uçhisar Castle."
+    },
+    "insiderTip": {
+      "tr": "Yürüyüşü Uçhisar'dan Göreme'ye doğru yaparsanız neredeyse tamamen hafif yokuş aşağı yürürsünüz; gün doğumunda balonlar tam vadinin üzerinden yükselir!",
+      "en": "Hike downhill from Uçhisar toward Göreme for an effortless trek—or visit at sunrise as hot air balloons drift right over the canyon."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Pigeon_Valley_%28Cappadocia%29_isolated_valley_halfway_1761.jpg/960px-Pigeon_Valley_%28Cappadocia%29_isolated_valley_halfway_1761.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Yürüyüş Vadisi",
+        "Balon Manzarası",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Hiking Canyon",
+        "Balloon View",
+        "Free"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "bur-yesil-turbe",
+    "cityId": "bursa",
+    "name": {
+      "tr": "Yeşil Türbe & Yeşil Camii (UNESCO)",
+      "en": "Green Tomb & Green Mosque (UNESCO)"
+    },
+    "category": "historical",
+    "neighborhood": "Yeşil, Yıldırım, Bursa",
+    "lat": 40.1815,
+    "lng": 29.0749,
+    "rating": 4.8,
+    "reviewCount": 43200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "08:30 – 19:00",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Çelebi Mehmed'in 1421 tarihli turkuaz çinili sekizgen türbesi ve erken Osmanlı mimarisinin zirvesi Yeşil Camii.",
+      "en": "Sultan Mehmed I's 1421 octagonal mausoleum clad in luminous turquoise Iznik tiles, paired with the exquisite Green Mosque."
+    },
+    "description": {
+      "tr": "Bursa'nın tüm şehir siluetinden seçilen ikonik Yeşil Türbe ve hemen karşısındaki Yeşil Camii, UNESCO Dünya Mirası Listesi'ndedir. İç mekandaki altın yaldızlı turkuaz çiniler ve mermer taş işçiliği Osmanlı sanatının başyapıtıdır.",
+      "en": "A UNESCO World Heritage icon visible across Bursa, the Green Tomb and adjacent Green Mosque (1419–1421) showcase breathtaking turquoise tiles, carved marble portals, and early Ottoman splendor."
+    },
+    "insiderTip": {
+      "tr": "Türbe ve cami gezisinin ardından hemen yan sokaktaki tarihi Yeşil Çınar altında Türk kahvesi içip Bursa manzarasını izleyin.",
+      "en": "After admiring the turquoise tilework, take a Turkish coffee break under the historic plane trees right across the square."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Ye%C5%9Fil_T%C3%BCrbe_01.jpg/960px-Ye%C5%9Fil_T%C3%BCrbe_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "UNESCO Mirası",
+        "İznik Çinisi",
+        "Mutlaka Gör"
+      ],
+      "en": [
+        "UNESCO Heritage",
+        "Turquoise Tiles",
+        "Must-See"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "bur-uludag",
+    "cityId": "bursa",
+    "name": {
+      "tr": "Uludağ Milli Parkı & Bursa Teleferik",
+      "en": "Uludağ National Park & Cable Car"
+    },
+    "category": "nature",
+    "neighborhood": "Osmangazi, Bursa",
+    "lat": 40.0706,
+    "lng": 29.2217,
+    "rating": 4.8,
+    "reviewCount": 46500,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "Teleferik / Milli Park Biletli",
+      "en": "Cable Car / National Park Ticket"
+    },
+    "hours": "09:00 – 19:00",
+    "durationMinutes": 240,
+    "shortDesc": {
+      "tr": "9 km uzunluğuyla dünyanın en uzun tek hatlı teleferiklerinden biriyle çam ormanları üzerinden 2.543 metrelik antik Mysia Olympos'una çıkış.",
+      "en": "Glide 9 km above pine forests on one of the world's longest cable cars up to Turkey's premier ski and alpine hiking mountain."
+    },
+    "description": {
+      "tr": "Antik çağda 'Mysia Olympos'u olarak anılan 2.543 metrelik Uludağ; kışın Türkiye'nin en popüler kayak merkezi, yazın ise Sarıalan, Çobankaya ve buzul gölleriyle serin bir yayla cennetidir.",
+      "en": "Known in antiquity as Mysian Olympus, 2,543-meter Uludağ transforms from Turkey's favorite winter ski resort into a cool alpine pine retreat of meadows and glacial lakes in summer."
+    },
+    "insiderTip": {
+      "tr": "Teferrüç istasyonundan teleferiğe binip Sarıalan'da inerek orman içinde yürüyüş yapın ve odun ateşinde sucuk-ekmek molası verin.",
+      "en": "Board the Bursa Teleferik at Teferrüç station for unforgettable 25-minute forest views up to Sarıalan and Kurbağakaya."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Uluda%C4%9F_-_Olympos_Misios.jpg/960px-Uluda%C4%9F_-_Olympos_Misios.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Teleferik",
+        "Kayak & Doğa",
+        "Milli Park"
+      ],
+      "en": [
+        "Cable Car",
+        "Ski & Alpine",
+        "National Park"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "bur-tophane",
+    "cityId": "bursa",
+    "name": {
+      "tr": "Tophane Saat Kulesi, Osman Gazi & Orhan Gazi Türbeleri",
+      "en": "Tophane Clock Tower & Ottoman Founders' Tombs"
+    },
+    "category": "historical",
+    "neighborhood": "Tophane, Osmangazi, Bursa",
+    "lat": 40.1869,
+    "lng": 29.0575,
+    "rating": 4.8,
+    "reviewCount": 31200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "Her gün açık (Türbeler 08:30 – 18:00)",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Osmanlı İmparatorluğu'nun kurucuları Osman Gazi ve Orhan Gazi'nin türbeleri, 1905 Saat Kulesi ve tüm Bursa ovası manzarası.",
+      "en": "Final resting place of Ottoman founders Osman I and Orhan Gazi beside the 1905 Clock Tower overlooking all of Bursa."
+    },
+    "description": {
+      "tr": "Bursa'nın eski Hisar surlarının üzerinde yükselen Tophane Parkı; Osmanlı Devleti'nin kurucusu Osman Gazi ile Bursa'yı fetheden Orhan Gazi'nin türbeleri, 6 katlı Saat Kulesi ve şehre hakim çay bahçeleriyle tarihin başlangıç noktasıdır.",
+      "en": "Perched on Bursa's ancient citadel ramparts, Tophane Park unites the tombs of Empire founders Osman and Orhan Gazi, the six-story 1905 Clock Tower, and panoramic tea gardens overlooking the city."
+    },
+    "insiderTip": {
+      "tr": "Tophane'den aşağı yürüyerek tarihi Saltanat Kapısı'ndan geçip 10 dakikada Ulu Camii ve Koza Han'a inebilirsiniz.",
+      "en": "After taking in the skyline from Tophane, walk 10 minutes downhill through the historic Saltanat Gate straight to Ulu Camii and Koza Han."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/View_of_Bursa_Tophane_clock_tower.jpg/960px-View_of_Bursa_Tophane_clock_tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Kuruluş Mirası",
+        "Saat Kulesi",
+        "Manzara"
+      ],
+      "en": [
+        "Ottoman Founders",
+        "Clock Tower",
+        "City View"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "bur-golyazi",
+    "cityId": "bursa",
+    "name": {
+      "tr": "Gölyazı Yarımadası & Ağlayan Çınar",
+      "en": "Gölyazı Lake Island & Weeping Plane Tree"
+    },
+    "category": "nature",
+    "neighborhood": "Nilüfer, Bursa",
+    "lat": 40.1686,
+    "lng": 28.6789,
+    "rating": 4.7,
+    "reviewCount": 29800,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş (Sandal Turu Uygun Ücretli)",
+      "en": "Free Entry (Lake Boat small fee)"
+    },
+    "hours": "24 saat açık",
+    "durationMinutes": 150,
+    "shortDesc": {
+      "tr": "Uluabat Gölü'nün ortasındaki 2.600 yıllık antik balıkçı adası, 750 yıllık Ağlayan Çınar ve nilüfer çiçekli sandal turları.",
+      "en": "A 2,600-year-old fishing island in Lake Uluabat crowned by a 750-year-old plane tree and peaceful rowboat tours."
+    },
+    "description": {
+      "tr": "Antik Apollonia ad Rhyndacum kentinin üzerine kurulu Gölyazı, incecik taş köprüyle karaya bağlanan masalsı bir göl adasıdır. Özellikle bahar aylarında göl suları yükseldiğinde sokakların kıyıya değdiği manzarasıyla 'Türkiye'nin küçük Venedik'i' anılır.",
+      "en": "Linked to the shore by a slender bridge across Lake Uluabat, ancient Apollonia (Gölyazı) delights visitors with cobblestone alleys, a 750-year-old Weeping Plane Tree, and wooden rowboats gliding past lotus beds."
+    },
+    "insiderTip": {
+      "tr": "Gün batımında Zambak Tepe'ye çıkıp adayı ve gölü kuşbakışı fotoğraflayın; dönüşte Ağlayan Çınar'ın altında göl kenarında çay için.",
+      "en": "Walk up to Zambak Hill before sunset for the iconic aerial island photo, then sip tea beneath the 750-year-old Weeping Plane Tree."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Uluabat_from_Sky.jpg/960px-Uluabat_from_Sky.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Göl Adası",
+        "Ağlayan Çınar",
+        "Gün Batımı"
+      ],
+      "en": [
+        "Lake Island",
+        "Ancient Tree",
+        "Sunset"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "bur-iznik",
+    "cityId": "bursa",
+    "name": {
+      "tr": "İznik (Nicaea) Ayasofya, Surlar & İznik Gölü",
+      "en": "İznik (Ancient Nicaea), Walls & Lake"
+    },
+    "category": "historical",
+    "neighborhood": "İznik, Bursa",
+    "lat": 40.4292,
+    "lng": 29.7211,
+    "rating": 4.8,
+    "reviewCount": 21400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş (Müze Biletli)",
+      "en": "Town & Lake Free (Museum ticketed)"
+    },
+    "hours": "Her gün açık",
+    "durationMinutes": 180,
+    "shortDesc": {
+      "tr": "Roma, Bizans, Selçuklu ve Osmanlı'ya başkentlik yapmış 4 medeniyetin sur içi kenti: İznik çinisi, Ayasofya, Lefke Kapı ve Batık Bazilika.",
+      "en": "Four-time imperial capital famed for world-renowned Iznik ceramics, 5 km Roman walls, Hagia Sophia, and the sunken lakeside basilica."
+    },
+    "description": {
+      "tr": "325 ve 787 Konsillerine ev sahipliği yapan antik Nicaea (İznik); 5 kilometrelik anıtsal surları, çini atölyeleri, Yeşil Camii, göl suları altında keşfedilen 4. yüzyıl Batık Bazilikası ve eşsiz gün batımı sahiliyle gerçek bir açık hava müzesidir.",
+      "en": "Site of the historic Nicene Councils, walled İznik dazzles with monumental Roman gates, living Iznik tile workshops, Hagia Sophia, and an extraordinary 4th-century basilica visible beneath Lake İznik's waters."
+    },
+    "insiderTip": {
+      "tr": "Çini atölyelerini gezip göl kenarındaki Batık Bazilika seyir noktasını mutlaka görün; gün batımında İznik Gölü sahilinde yürüyüş yapın.",
+      "en": "Visit an artisan Iznik tile workshop, view the sunken lakeside basilica from the shore, and stay for the fiery sunset over Lake İznik."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%C4%B0znik_ve_surlar.JPG/960px-%C4%B0znik_ve_surlar.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "4 Medeniyet Başkenti",
+        "İznik Çinisi",
+        "Batık Bazilika"
+      ],
+      "en": [
+        "Ancient Nicaea",
+        "Iznik Tiles",
+        "Sunken Basilica"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "bur-muradiye",
+    "cityId": "bursa",
+    "name": {
+      "tr": "Muradiye Külliyesi (UNESCO)",
+      "en": "Muradiye Complex (UNESCO)"
+    },
+    "category": "historical",
+    "neighborhood": "Muradiye, Osmangazi, Bursa",
+    "lat": 40.1904,
+    "lng": 29.0456,
+    "rating": 4.8,
+    "reviewCount": 16800,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "09:00 – 17:30",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "II. Murad tarafından 1426'da yaptırılan, çınar ağaçları altındaki huzurlu bahçede 12 Osmanlı şehzade ve sultan türbesi.",
+      "en": "A serene UNESCO garden complex from 1426 sheltering 12 jewel-box tombs of Ottoman sultans and princes beneath giant plane trees."
+    },
+    "description": {
+      "tr": "Osmanlı padişahlarının Bursa'da yaptırdığı son büyük külliye olan Muradiye; II. Murad, Cem Sultan ve Şehzade Mustafa'nın olağanüstü kalem işleri ve çinilerle bezeli türbelerini sessiz, yemyeşil bir avlu içinde buluşturur.",
+      "en": "The last imperial complex built by Ottoman sultans in Bursa, Muradiye gathers the richly tiled and frescoed tombs of Sultan Murad II, Cem Sultan, and Prince Mustafa inside a tranquil tree-shaded sanctuary."
+    },
+    "insiderTip": {
+      "tr": "II. Murad Türbesi'nin kubbesinin ortası özellikle yağmur yağsın diye açık bırakılmıştır — vasiyeti gereği! Hemen karşısındaki 17. yüzyıl Osmanlı Evi Müzesi'ne de uğrayın.",
+      "en": "Notice the open oculus in Sultan Murad II's tomb dome—left open by his will so rain could fall directly onto his grave."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Muradiye_Complex_01.jpg/960px-Muradiye_Complex_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "UNESCO Mirası",
+        "Osmanlı Türbeleri",
+        "Huzurlu Bahçe"
+      ],
+      "en": [
+        "UNESCO Heritage",
+        "Royal Tombs",
+        "Tranquil"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "bur-tirilye",
+    "cityId": "bursa",
+    "name": {
+      "tr": "Tirilye (Zeytinbağı) Tarihi Rum Evleri & Taş Mektep",
+      "en": "Tirilye Historic Coastal Village & Stone School"
+    },
+    "category": "culture",
+    "neighborhood": "Mudanya, Bursa",
+    "lat": 40.3944,
+    "lng": 28.7953,
+    "rating": 4.7,
+    "reviewCount": 23400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "24 saat açık",
+    "durationMinutes": 150,
+    "shortDesc": {
+      "tr": "Marmara kıyısında zeytin ağaçları arasında cumbalı Rum evleri, 1909 tarihli görkemli Taş Mektep ve Kemerli Kilise.",
+      "en": "A charming Marmara fishing village of timber bay-windowed houses, olive groves, the grand 1909 Stone School, and Byzantine churches."
+    },
+    "description": {
+      "tr": "Mudanya'ya sadece 11 km uzaklıktaki Tirilye; ahşap cumbalı dar sokakları, restore edilen 1909 tarihli Taş Mektep'i, 8. yüzyıldan kalma Fatih Camii (eski Hagios Stephanos Kilisesi) ve ödüllü zeytinleriyle Bursa'nın en sevilen sahil kaçamağıdır.",
+      "en": "Just 11 km from Mudanya, Tirilye charms visitors with historic wooden mansions, the newly restored 1909 Stone School, an 8th-century Byzantine church-mosque, and olive-oil cafes along the waterfront."
+    },
+    "insiderTip": {
+      "tr": "Sabah Mudanya feribotuyla İstanbul'dan bile günübirlik gelinebilir; Çamlı Kahve'den Marmara Denizi manzarası eşliğinde çay içmeden dönmeyin.",
+      "en": "Easily reachable as a day trip from Bursa or via the Mudanya ferry—stop at hillside Çamlı Kahve for breezy Marmara Sea views."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Tirilye_mudanya_bursa_2015_-_panoramio_%2813%29_%28cropped%29.jpg/960px-Tirilye_mudanya_bursa_2015_-_panoramio_%2813%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Sahil Kasabası",
+        "Taş Mektep",
+        "Zeytin"
+      ],
+      "en": [
+        "Coastal Village",
+        "Historic School",
+        "Olives"
+      ]
+    },
+    "mustSee": false
+  },
+  {
+    "id": "bur-irgandi",
+    "cityId": "bursa",
+    "name": {
+      "tr": "Tarihi Irgandı Çarşılı Köprüsü (1442)",
+      "en": "Historic Irgandı Artisan Bridge (1442)"
+    },
+    "category": "culture",
+    "neighborhood": "Osmangazi / Yıldırım, Bursa",
+    "lat": 40.1817,
+    "lng": 29.0706,
+    "rating": 4.7,
+    "reviewCount": 19600,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry"
+    },
+    "hours": "09:00 – 20:00",
+    "durationMinutes": 45,
+    "shortDesc": {
+      "tr": "Dünyada üzerinde çarşı bulunan sadece 4 köprüden biri (Floransa Ponte Vecchio ve Venedik Rialto'nun kardeşi) — 1442'den bugüne zanaat atölyeleri.",
+      "en": "One of only four historic shop-lined bridges on Earth (alongside Florence's Ponte Vecchio and Venice's Rialto), built in 1442."
+    },
+    "description": {
+      "tr": "1442 yılında Hoca Muslihiddin tarafından Gökdere üzerine yaptırılan Irgandı Köprüsü, dünyanın en eski çarşılı köprüsüdür. Bugün köprü üzerindeki küçük dükkanlarda çini, sedef, ebru ve hat ustalarını çalışırken izleyebilirsiniz.",
+      "en": "Built in 1442 over Gökdere stream, Irgandı is the world's oldest surviving bazaar bridge—now lined with cozy artisan studios practicing calligraphy, marbling (ebru), and Iznik ceramics."
+    },
+    "insiderTip": {
+      "tr": "Yeşil Türbe ile Ulu Camii arasındaki tam yürüyüş güzergahındadır; iki durak arasında mutlaka bu köprüden geçip sanat atölyelerine uğrayın!",
+      "en": "Located right along the scenic walk between Ulu Camii and the Green Tomb—cross it on foot and browse the tiny craft workshops."
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/BURSA-IRGANDI_K%C3%96PR%C3%9CS%C3%9C_2007_-_panoramio.jpg/960px-BURSA-IRGANDI_K%C3%96PR%C3%9CS%C3%9C_2007_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons",
+    "tags": {
+      "tr": [
+        "Dünyada 4 Tane",
+        "Çarşılı Köprü",
+        "El Sanatları"
+      ],
+      "en": [
+        "4 in the World",
+        "Bazaar Bridge",
+        "Artisans"
+      ]
+    },
+    "mustSee": true
   }
 ]
