@@ -4,25 +4,68 @@ import "./globals.css";
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  maximumScale: 1,
   viewportFit: "cover",
   themeColor: "#0F2233",
 };
 
+const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
+  "https://trustyourlocal.app";
+
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "https://trustyourlocal.app"
-  ),
-  title: "Trust Your Local — Türkiye’nin 81 İli İçin Yerel Şehir Rehberi",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default:
+      "Trust Your Local — Türkiye’nin 81 İli İçin Yerel Şehir Rehberi | Turkey Travel Guide",
+    template: "%s | Trust Your Local",
+  },
   description:
-    "Denizli başta olmak üzere Türkiye'nin tüm 81 ili için interaktif harita, yerel mekanlar, yöresel yemekler, şehir tarihçeleri, ortam bilgileri, ulaşım kartları ve TCMB döviz kalkanı.",
+    "Türkiye'nin 81 ili için 7 dilde (TR, EN, DE, PL, RU, NL, LT) interaktif harita, yerel mekanlar, yöresel yemekler, şehir tarihçeleri, ortam bilgileri, ulaşım kartları ve TCMB döviz kalkanı.",
+  keywords: [
+    "Türkiye şehir rehberi",
+    "Turkey travel guide",
+    "Türkei Reiseführer",
+    "przewodnik po Turcji",
+    "путеводитель по Турции",
+    "Turkije reisgids",
+    "Turkijos kelionių gidas",
+    "Denizli gezi rehberi",
+    "Pamukkale",
+    "İstanbul gezi rehberi",
+    "Antalya travel guide",
+    "Kapadokya",
+    "yöresel yemekler",
+    "ulaşım kartları",
+    "TCMB döviz kurları",
+    "Trust Your Local",
+  ],
+  authors: [{ name: "Trust Your Local" }],
+  creator: "Trust Your Local",
+  publisher: "Trust Your Local",
+  alternates: {
+    canonical: SITE_URL,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   manifest: "/manifest.json",
   openGraph: {
     title: "Trust Your Local — Türkiye’nin 81 İli İçin Yerel Şehir Rehberi",
     description:
-      "81 ilde yerel mekanlar, ne yenir rehberi, kronolojik tarihçe, ortam bilgileri, şehir içi ulaşım kartları ve resmi TCMB döviz kalkanı.",
+      "81 ilde yerel mekanlar, ne yenir rehberi, kronolojik tarihçe, ortam bilgileri, şehir içi ulaşım kartları ve resmi TCMB döviz kalkanı. 7 dilde destek.",
+    url: SITE_URL,
+    siteName: "Trust Your Local",
     type: "website",
     locale: "tr_TR",
+    alternateLocale: ["en_US", "de_DE", "pl_PL", "ru_RU", "nl_NL", "lt_LT"],
     images: [
       {
         url: "/images/cities/denizli.jpg",
@@ -34,7 +77,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Trust Your Local — Türkiye Şehir Rehberi",
+    title: "Trust Your Local — Türkiye 81 İl Yerel Şehir Rehberi",
     description:
       "81 ilde yerel mekanlar, ne yenir, şehir tarihçeleri, ortam bilgileri, ulaşım kartları ve TCMB döviz kalkanı.",
     images: ["/images/cities/denizli.jpg"],
@@ -44,6 +87,32 @@ export const metadata: Metadata = {
     statusBarStyle: "default",
     title: "Trust Your Local",
   },
+};
+
+const JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      name: "Trust Your Local",
+      url: SITE_URL,
+      inLanguage: ["tr", "en", "de", "pl", "ru", "nl", "lt"],
+      description:
+        "Independent local city guide covering all 81 provinces of Turkey with interactive maps, curated landmarks, regional food, transit cards, and live Central Bank FX rates.",
+      potentialAction: {
+        "@type": "SearchAction",
+        target: `${SITE_URL}/?city={search_term_string}`,
+        "query-input": "required name=search_term_string",
+      },
+    },
+    {
+      "@type": "Organization",
+      name: "Trust Your Local",
+      url: SITE_URL,
+      logo: `${SITE_URL}/images/logo.png`,
+      email: "info@trustyourlocal.app",
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -63,6 +132,10 @@ export default function RootLayout({
         <link
           href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
           rel="stylesheet"
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
         />
       </head>
       <body className="font-sans antialiased">{children}</body>
