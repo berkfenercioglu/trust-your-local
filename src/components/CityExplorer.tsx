@@ -46,20 +46,31 @@ import {
   LocalFact,
   Place,
 } from "@/types/guide";
-import AdminLoginModal from "./AdminLoginModal";
 import { CategoryIcon } from "./CategoryIcon";
 import CityDishesPanel from "./CityDishesPanel";
 import CityHistoryPanel from "./CityHistoryPanel";
-import CityPickerModal from "./CityPickerModal";
 import CityTransitPanel from "./CityTransitPanel";
-import CurrencyDrawer from "./CurrencyDrawer";
 import HomeLanding from "./HomeLanding";
 import LocalFactsPanel from "./LocalFactsPanel";
 import PlaceCard from "./PlaceCard";
 import PlaceDetailSheet from "./PlaceDetailSheet";
-import PlaceEditorForm from "./PlaceEditorForm";
 import PrivacyConsent from "./PrivacyConsent";
-import RouteDrawer from "./RouteDrawer";
+
+const AdminLoginModal = dynamic(() => import("./AdminLoginModal"), {
+  ssr: false,
+});
+const CityPickerModal = dynamic(() => import("./CityPickerModal"), {
+  ssr: false,
+});
+const CurrencyDrawer = dynamic(() => import("./CurrencyDrawer"), {
+  ssr: false,
+});
+const PlaceEditorForm = dynamic(() => import("./PlaceEditorForm"), {
+  ssr: false,
+});
+const RouteDrawer = dynamic(() => import("./RouteDrawer"), {
+  ssr: false,
+});
 
 const InteractiveMap = dynamic(() => import("./InteractiveMap"), {
   ssr: false,
