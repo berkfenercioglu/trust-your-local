@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import { REGIONS } from "@/data/cities";
 import { City, Language, RegionId } from "@/types/guide";
+import { t } from "@/lib/i18n";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 
 type SidebarTab = "places" | "dishes" | "history" | "facts" | "transit";
@@ -151,7 +152,12 @@ export default function HomeLanding({
             >
               <Banknote className="w-4 h-4 text-emerald-700" />
               <span className="hidden sm:inline">
-                {language === "tr" ? "TCMB Döviz" : "Official FX"}
+                {t(language, {
+                  tr: "TCMB Döviz",
+                  en: "Official FX",
+                  de: "Wechselkurse",
+                  pl: "Kursy walut",
+                })}
               </span>
             </button>
 
@@ -161,7 +167,14 @@ export default function HomeLanding({
               className="inline-flex items-center gap-1.5 rounded-xl bg-[#14212E] px-3 sm:px-3.5 py-2 text-xs font-bold text-white shadow-xs transition hover:bg-[#1f3347] cursor-pointer"
             >
               <Compass className="w-3.5 h-3.5 text-[#F56A00]" />
-              <span>{language === "tr" ? "81 İl" : "81 Cities"}</span>
+              <span>
+                {t(language, {
+                  tr: "81 İl",
+                  en: "81 Cities",
+                  de: "81 Städte",
+                  pl: "81 miast",
+                })}
+              </span>
             </button>
 
             <LanguageSwitcher lang={language} onChange={onChangeLanguage} />
@@ -184,9 +197,12 @@ export default function HomeLanding({
                 <div className="inline-flex items-center gap-2 rounded-full border border-[#D95D39]/25 bg-[#FDF0EB] px-3.5 py-1.5 text-xs font-bold text-[#B84726]">
                   <Sparkles className="w-3.5 h-3.5" />
                   <span>
-                    {language === "tr"
-                      ? "Türkiye’nin 81 İli • %100 Yerel Rehber"
-                      : "All 81 Provinces of Turkey • 100% Local Guide"}
+                    {t(language, {
+                      tr: "Türkiye’nin 81 İli • %100 Yerel Rehber",
+                      en: "All 81 Provinces of Turkey • 100% Local Guide",
+                      de: "Alle 81 Provinzen der Türkei • 100 % Lokaler Guide",
+                      pl: "Wszystkie 81 prowincji Turcji • 100% lokalny przewodnik",
+                    })}
                   </span>
                 </div>
 
@@ -196,6 +212,18 @@ export default function HomeLanding({
                       Türkiye’yi turist gibi değil,{" "}
                       <span className="text-[#D95D39]">yerlisi gibi</span>{" "}
                       keşfet.
+                    </>
+                  ) : language === "de" ? (
+                    <>
+                      Entdecke die Türkei{" "}
+                      <span className="text-[#D95D39]">wie ein Einheimischer</span>,
+                      nicht wie ein Tourist.
+                    </>
+                  ) : language === "pl" ? (
+                    <>
+                      Odkrywaj Turcję{" "}
+                      <span className="text-[#D95D39]">jak lokalny mieszkaniec</span>,
+                      nie jak turysta.
                     </>
                   ) : (
                     <>
@@ -207,9 +235,12 @@ export default function HomeLanding({
                 </h1>
 
                 <p className="max-w-xl text-sm sm:text-base leading-relaxed text-slate-600">
-                  {language === "tr"
-                    ? "81 il için interaktif harita, gerçek fotoğraf ve yerel tüyolarla seçilmiş mekanlar, yöresel lezzetler, şehir tarihçeleri, ortam bilgileri, toplu ulaşım kartları ve TCMB resmi döviz kalkanı tek ekranda."
-                    : "Interactive maps across all 81 provinces, real-photo curated landmarks, local dishes, chronological histories, conversation-starter facts, public transit cards, and an official Central Bank FX scam shield."}
+                  {t(language, {
+                    tr: "81 il için interaktif harita, gerçek fotoğraf ve yerel tüyolarla seçilmiş mekanlar, yöresel lezzetler, şehir tarihçeleri, ortam bilgileri, toplu ulaşım kartları ve TCMB resmi döviz kalkanı tek ekranda.",
+                    en: "Interactive maps across all 81 provinces, real-photo curated landmarks, local dishes, chronological histories, conversation-starter facts, public transit cards, and an official Central Bank FX scam shield.",
+                    de: "Interaktive Karten für alle 81 Provinzen, handverlesene Orte mit echten Fotos, regionale Spezialitäten, Stadtgeschichten, Insider-Fakten, ÖPNV-Karten und offizieller Wechselkurs-Schutz der Zentralbank.",
+                    pl: "Interaktywne mapy wszystkich 81 prowincji, wyselekcjonowane miejsca z prawdziwymi zdjęciami, lokalna kuchnia, historia miast, ciekawostki, karty komunikacji miejskiej i oficjalna tarcza kursów walut.",
+                  })}
                 </p>
 
                 {/* Instant City Search Box */}
@@ -227,11 +258,12 @@ export default function HomeLanding({
                         setTimeout(() => setIsSearchFocused(false), 180)
                       }
                       onChange={(e) => setSearchQuery(e.target.value)}
-                      placeholder={
-                        language === "tr"
-                          ? "Şehir, plaka veya bölge ara (ör. Denizli, 20, Kapadokya...)"
-                          : "Search city, plate code, or place (e.g. Denizli, Istanbul, Cappadocia...)"
-                      }
+                      placeholder={t(language, {
+                        tr: "Şehir, plaka veya bölge ara (ör. Denizli, 20, Kapadokya...)",
+                        en: "Search city, plate code, or place (e.g. Denizli, Istanbul, Cappadocia...)",
+                        de: "Stadt, Kennzeichen oder Region suchen (z. B. Denizli, Istanbul, Kappadokien...)",
+                        pl: "Szukaj miasta, kodu lub regionu (np. Denizli, Stambuł, Kapadocja...)",
+                      })}
                       className="w-full bg-transparent px-3 py-2.5 text-sm text-[#14212E] placeholder:text-slate-400 focus:outline-none"
                     />
                     {searchQuery && (
@@ -247,7 +279,14 @@ export default function HomeLanding({
                       type="submit"
                       className="inline-flex items-center gap-1.5 rounded-xl bg-[#D95D39] px-4 py-2.5 text-xs sm:text-sm font-bold text-white shadow-xs transition hover:bg-[#c24f2d] shrink-0 cursor-pointer"
                     >
-                      <span>{language === "tr" ? "Keşfet" : "Explore"}</span>
+                      <span>
+                        {t(language, {
+                          tr: "Keşfet",
+                          en: "Explore",
+                          de: "Entdecken",
+                          pl: "Odkryj",
+                        })}
+                      </span>
                       <ArrowRight className="w-4 h-4" />
                     </button>
                   </div>
@@ -283,7 +322,12 @@ export default function HomeLanding({
                                 </div>
                                 <span className="shrink-0 rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-semibold text-slate-600">
                                   {placesCountByCity[city.id] ?? 0}{" "}
-                                  {language === "tr" ? "mekan" : "spots"}
+                                  {t(language, {
+                                    tr: "mekan",
+                                    en: "spots",
+                                    de: "Orte",
+                                    pl: "miejsc",
+                                  })}
                                 </span>
                               </button>
                             </li>
@@ -291,9 +335,12 @@ export default function HomeLanding({
                         </ul>
                       ) : (
                         <div className="px-4 py-4 text-xs text-slate-500 text-center">
-                          {language === "tr"
-                            ? "Eşleşen il bulunamadı. 81 ilin tamamına göz atabilirsiniz."
-                            : "No matching province found. Browse all 81 provinces below."}
+                          {t(language, {
+                            tr: "Eşleşen il bulunamadı. 81 ilin tamamına göz atabilirsiniz.",
+                            en: "No matching province found. Browse all 81 provinces below.",
+                            de: "Keine passende Provinz gefunden. Unten findest du alle 81 Provinzen.",
+                            pl: "Nie znaleziono prowincji. Przeglądaj wszystkie 81 prowincji poniżej.",
+                          })}
                         </div>
                       )}
                     </div>
@@ -303,7 +350,12 @@ export default function HomeLanding({
                 {/* Quick Jump Chips */}
                 <div className="flex flex-wrap items-center gap-2 pt-1">
                   <span className="text-xs font-semibold text-slate-500 mr-1">
-                    {language === "tr" ? "Hızlı Başla:" : "Quick Jump:"}
+                    {t(language, {
+                      tr: "Hızlı Başla:",
+                      en: "Quick Jump:",
+                      de: "Schnellstart:",
+                      pl: "Szybki wybór:",
+                    })}
                   </span>
                   {featuredCities.slice(0, 6).map((city) => (
                     <button
@@ -341,9 +393,12 @@ export default function HomeLanding({
                         20
                       </span>
                       <span>
-                        {language === "tr"
-                          ? "Başlangıç Şehri • Denizli"
-                          : "Featured Start • Denizli"}
+                        {t(language, {
+                          tr: "Başlangıç Şehri • Denizli",
+                          en: "Featured Start • Denizli",
+                          de: "Empfohlener Start • Denizli",
+                          pl: "Polecany start • Denizli",
+                        })}
                       </span>
                     </div>
                     <div className="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-2 text-white">
@@ -353,9 +408,19 @@ export default function HomeLanding({
                         </div>
                         <div className="mt-0.5 text-xs text-white/80">
                           {placesCountByCity["denizli"] ?? 0}{" "}
-                          {language === "tr" ? "mekan" : "places"} •{" "}
-                          {dishesCountByCity["denizli"] ?? 0}{" "}
-                          {language === "tr" ? "yöresel yemek" : "local dishes"}
+                          {t(language, {
+                            tr: "mekan",
+                            en: "places",
+                            de: "Orte",
+                            pl: "miejsc",
+                          })}{" "}
+                          • {dishesCountByCity["denizli"] ?? 0}{" "}
+                          {t(language, {
+                            tr: "yöresel yemek",
+                            en: "local dishes",
+                            de: "lokale Gerichte",
+                            pl: "lokalne dania",
+                          })}
                         </div>
                       </div>
                       <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#D95D39] text-white shadow-sm transition group-hover:translate-x-0.5">
@@ -371,7 +436,12 @@ export default function HomeLanding({
                         81
                       </div>
                       <div className="text-[11px] font-semibold text-slate-500">
-                        {language === "tr" ? "İl Rehberi" : "Provinces"}
+                        {t(language, {
+                          tr: "İl Rehberi",
+                          en: "Provinces",
+                          de: "Provinzen",
+                          pl: "Prowincji",
+                        })}
                       </div>
                     </div>
                     <div className="rounded-2xl bg-[#FAF8F5] px-3 py-2.5 text-center border border-slate-100">
@@ -379,7 +449,12 @@ export default function HomeLanding({
                         {totalPlaces}
                       </div>
                       <div className="text-[11px] font-semibold text-slate-500">
-                        {language === "tr" ? "Yerel Mekan" : "Curated Spots"}
+                        {t(language, {
+                          tr: "Yerel Mekan",
+                          en: "Curated Spots",
+                          de: "Ausgewählte Orte",
+                          pl: "Wybrane miejsca",
+                        })}
                       </div>
                     </div>
                     <div className="rounded-2xl bg-[#FAF8F5] px-3 py-2.5 text-center border border-slate-100">
@@ -387,7 +462,12 @@ export default function HomeLanding({
                         {totalDishes}
                       </div>
                       <div className="text-[11px] font-semibold text-slate-500">
-                        {language === "tr" ? "Yöresel Tat" : "Local Dishes"}
+                        {t(language, {
+                          tr: "Yöresel Tat",
+                          en: "Local Dishes",
+                          de: "Lokale Gerichte",
+                          pl: "Lokalne dania",
+                        })}
                       </div>
                     </div>
                   </div>
@@ -402,14 +482,20 @@ export default function HomeLanding({
           <div className="flex flex-wrap items-end justify-between gap-4 mb-6">
             <div>
               <h2 className="font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold text-[#0F2233]">
-                {language === "tr"
-                  ? "Öne Çıkan Rotalar"
-                  : "Featured Destinations"}
+                {t(language, {
+                  tr: "Öne Çıkan Rotalar",
+                  en: "Featured Destinations",
+                  de: "Beliebte Reiseziele",
+                  pl: "Polecane kierunki",
+                })}
               </h2>
               <p className="mt-1 text-sm text-slate-600">
-                {language === "tr"
-                  ? "Bir şehir seç, interaktif harita ve yerel rehber anında açılsın."
-                  : "Pick a city to launch its interactive map, local food guide, and transit tips."}
+                {t(language, {
+                  tr: "Bir şehir seç, interaktif harita ve yerel rehber anında açılsın.",
+                  en: "Pick a city to launch its interactive map, local food guide, and transit tips.",
+                  de: "Wähle eine Stadt für die interaktive Karte, lokale Küche und ÖPNV-Tipps.",
+                  pl: "Wybierz miasto, aby otworzyć interaktywną mapę, lokalną kuchnię i porady o transporcie.",
+                })}
               </p>
             </div>
             <button
@@ -418,9 +504,12 @@ export default function HomeLanding({
               className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-bold text-[#14212E] shadow-2xs transition hover:border-[#D95D39]/50 hover:text-[#D95D39] cursor-pointer"
             >
               <span>
-                {language === "tr"
-                  ? "81 İlin Tamamını Ara"
-                  : "Search All 81 Provinces"}
+                {t(language, {
+                  tr: "81 İlin Tamamını Ara",
+                  en: "Search All 81 Provinces",
+                  de: "Alle 81 Provinzen durchsuchen",
+                  pl: "Przeszukaj wszystkie 81 prowincji",
+                })}
               </span>
               <ArrowRight className="w-3.5 h-3.5" />
             </button>
@@ -466,8 +555,20 @@ export default function HomeLanding({
                     </p>
                     <div className="mt-3 flex items-center justify-between border-t border-slate-100 pt-2.5 text-[11px] font-semibold text-slate-500">
                       <span>
-                        {pCount} {language === "tr" ? "mekan" : "spots"} •{" "}
-                        {dCount} {language === "tr" ? "yemek" : "dishes"}
+                        {pCount}{" "}
+                        {t(language, {
+                          tr: "mekan",
+                          en: "spots",
+                          de: "Orte",
+                          pl: "miejsc",
+                        })}{" "}
+                        • {dCount}{" "}
+                        {t(language, {
+                          tr: "yemek",
+                          en: "dishes",
+                          de: "Gerichte",
+                          pl: "dań",
+                        })}
                         {fCount > 0 ? ` • ${fCount}` : ""}
                       </span>
                       <ArrowRight className="w-3.5 h-3.5 text-[#D95D39] transition group-hover:translate-x-0.5" />
@@ -484,14 +585,20 @@ export default function HomeLanding({
           <div className="mx-auto max-w-6xl px-4 sm:px-6 py-12">
             <div className="max-w-2xl mb-8">
               <h2 className="font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold text-[#0F2233]">
-                {language === "tr"
-                  ? "Bir Gezginin İhtiyacı Olan Her Şey Tek Yerde"
-                  : "Everything a Traveler Needs in One Place"}
+                {t(language, {
+                  tr: "Bir Gezginin İhtiyacı Olan Her Şey Tek Yerde",
+                  en: "Everything a Traveler Needs in One Place",
+                  de: "Alles, was Reisende brauchen – an einem Ort",
+                  pl: "Wszystko, czego potrzebuje podróżnik, w jednym miejscu",
+                })}
               </h2>
               <p className="mt-1.5 text-sm text-slate-600">
-                {language === "tr"
-                  ? "Üyelik zorunluluğu yok, reklam çerezi yok — sadece gerçek yerel bilgi."
-                  : "No sign-up wall, no ad tracking — just honest local guidance."}
+                {t(language, {
+                  tr: "Üyelik zorunluluğu yok, reklam çerezi yok — sadece gerçek yerel bilgi.",
+                  en: "No sign-up wall, no ad tracking — just honest local guidance.",
+                  de: "Keine Registrierungspflicht, kein Werbe-Tracking – nur ehrliche lokale Tipps.",
+                  pl: "Bez obowiązku rejestracji i bez śledzenia reklamowego – tylko rzetelne lokalne wskazówki.",
+                })}
               </p>
             </div>
 
@@ -505,14 +612,20 @@ export default function HomeLanding({
                   <MapPin className="w-5 h-5" />
                 </div>
                 <h3 className="mt-3.5 text-sm font-bold text-[#0F2233]">
-                  {language === "tr"
-                    ? "İnteraktif Harita & Rota Planlayıcı"
-                    : "Interactive Map & Route Planner"}
+                  {t(language, {
+                    tr: "İnteraktif Harita & Rota Planlayıcı",
+                    en: "Interactive Map & Route Planner",
+                    de: "Interaktive Karte & Routenplaner",
+                    pl: "Interaktywna mapa i planer trasy",
+                  })}
                 </h3>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
-                  {language === "tr"
-                    ? "OpenStreetMap ve uydu görünümü, canlı GPS konumu, yürüyüş/araç süreleri ve tek tıkla rota oluşturma."
-                    : "OpenStreetMap & satellite toggle, live GPS location, walking/driving ETAs, and one-tap route planning."}
+                  {t(language, {
+                    tr: "OpenStreetMap ve uydu görünümü, canlı GPS konumu, yürüyüş/araç süreleri ve tek tıkla rota oluşturma.",
+                    en: "OpenStreetMap & satellite toggle, live GPS location, walking/driving ETAs, and one-tap route planning.",
+                    de: "OpenStreetMap & Satellitenansicht, Live-GPS, Geh-/Fahrzeiten und Routenplanung mit einem Klick.",
+                    pl: "OpenStreetMap i widok satelitarny, lokalizacja GPS na żywo, czasy przejścia/dojazdu i szybkie planowanie trasy.",
+                  })}
                 </p>
               </button>
 
@@ -525,14 +638,20 @@ export default function HomeLanding({
                   <Utensils className="w-5 h-5" />
                 </div>
                 <h3 className="mt-3.5 text-sm font-bold text-[#0F2233]">
-                  {language === "tr"
-                    ? `Ne Yenir? (${totalDishes} Yöresel Lezzet)`
-                    : `Local Food (${totalDishes} Regional Dishes)`}
+                  {t(language, {
+                    tr: `Ne Yenir? (${totalDishes} Yöresel Lezzet)`,
+                    en: `Local Food (${totalDishes} Regional Dishes)`,
+                    de: `Lokale Küche (${totalDishes} Spezialitäten)`,
+                    pl: `Lokalna kuchnia (${totalDishes} dań regionalnych)`,
+                  })}
                 </h3>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
-                  {language === "tr"
-                    ? "Sponsorlu restoran listesi yerine her ilin gerçek coğrafi işaretli yemekleri ve 'Nasıl yenir?' tüyoları."
-                    : "Skip tourist traps: discover authentic regional dishes with real photos and local eating tips."}
+                  {t(language, {
+                    tr: "Sponsorlu restoran listesi yerine her ilin gerçek coğrafi işaretli yemekleri ve 'Nasıl yenir?' tüyoları.",
+                    en: "Skip tourist traps: discover authentic regional dishes with real photos and local eating tips.",
+                    de: "Keine Touristenfallen: authentische regionale Gerichte mit echten Fotos und lokalen Genusstipps.",
+                    pl: "Bez pułapek na turystów: autentyczne dania regionalne z prawdziwymi zdjęciami i lokalnymi poradami.",
+                  })}
                 </p>
               </button>
 
@@ -545,14 +664,20 @@ export default function HomeLanding({
                   <BookOpen className="w-5 h-5" />
                 </div>
                 <h3 className="mt-3.5 text-sm font-bold text-[#0F2233]">
-                  {language === "tr"
-                    ? "Kronolojik Şehir Tarihçesi"
-                    : "Chronological City History"}
+                  {t(language, {
+                    tr: "Kronolojik Şehir Tarihçesi",
+                    en: "Chronological City History",
+                    de: "Chronologische Stadtgeschichte",
+                    pl: "Chronologiczna historia miast",
+                  })}
                 </h3>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
-                  {language === "tr"
-                    ? "Antik çağlardan günümüze şehirlerin hikayesini dönem dönem oku, ilgili kalıntıyı haritada gör."
-                    : "Read each city's timeline from antiquity to today and jump straight to its landmarks on the map."}
+                  {t(language, {
+                    tr: "Antik çağlardan günümüze şehirlerin hikayesini dönem dönem oku, ilgili kalıntıyı haritada gör.",
+                    en: "Read each city's timeline from antiquity to today and jump straight to its landmarks on the map.",
+                    de: "Lies die Geschichte jeder Stadt von der Antike bis heute und spring direkt zu den Orten auf der Karte.",
+                    pl: "Poznaj historię każdego miasta od starożytności po dziś i przejdź od razu do zabytków na mapie.",
+                  })}
                 </p>
               </button>
 
@@ -565,14 +690,20 @@ export default function HomeLanding({
                   <Flame className="w-5 h-5" />
                 </div>
                 <h3 className="mt-3.5 text-sm font-bold text-[#0F2233]">
-                  {language === "tr"
-                    ? `Ortam Bilgisi (${totalFacts} Yerel Gerçek)`
-                    : `Fun Facts (${totalFacts} Local Secrets)`}
+                  {t(language, {
+                    tr: `Ortam Bilgisi (${totalFacts} Yerel Gerçek)`,
+                    en: `Fun Facts (${totalFacts} Local Secrets)`,
+                    de: `Insider-Fakten (${totalFacts} lokale Geheimnisse)`,
+                    pl: `Ciekawostki (${totalFacts} lokalnych faktów)`,
+                  })}
                 </h3>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
-                  {language === "tr"
-                    ? "Gezerken arkadaşlarına anlatabileceğin şaşırtıcı yerel bilgiler, karıştır kartı ve paylaşım desteği."
-                    : "Surprising conversation-starter facts you can shuffle, share, and pinpoint on the city map."}
+                  {t(language, {
+                    tr: "Gezerken arkadaşlarına anlatabileceğin şaşırtıcı yerel bilgiler, karıştır kartı ve paylaşım desteği.",
+                    en: "Surprising conversation-starter facts you can shuffle, share, and pinpoint on the city map.",
+                    de: "Überraschende lokale Fakten zum Mischen, Teilen und direkten Anzeigen auf der Stadtkarte.",
+                    pl: "Zaskakujące lokalne fakty, które możesz losować, udostępniać i odnaleźć na mapie miasta.",
+                  })}
                 </p>
               </button>
 
@@ -585,14 +716,20 @@ export default function HomeLanding({
                   <TrainFront className="w-5 h-5" />
                 </div>
                 <h3 className="mt-3.5 text-sm font-bold text-[#0F2233]">
-                  {language === "tr"
-                    ? "81 İl Ulaşım Kartları"
-                    : "81-Province Transit Cards"}
+                  {t(language, {
+                    tr: "81 İl Ulaşım Kartları",
+                    en: "81-Province Transit Cards",
+                    de: "ÖPNV-Karten für alle 81 Provinzen",
+                    pl: "Karty komunikacji dla 81 prowincji",
+                  })}
                 </h3>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
-                  {language === "tr"
-                    ? "Her ilin toplu taşıma kartı, temassız kredi kartı durumu, resmi mobil uygulamaları ve dolmuş/nakit rehberi."
-                    : "Every province's transit card name, contactless card support, official app links, and cash instructions."}
+                  {t(language, {
+                    tr: "Her ilin toplu taşıma kartı, temassız kredi kartı durumu, resmi mobil uygulamaları ve dolmuş/nakit rehberi.",
+                    en: "Every province's transit card name, contactless card support, official app links, and cash instructions.",
+                    de: "ÖPNV-Karte jeder Provinz, kontaktloses Bezahlen, offizielle Apps und Hinweise zu Dolmuş & Bargeld.",
+                    pl: "Nazwa karty miejskiej każdej prowincji, płatności zbliżeniowe, oficjalne aplikacje i wskazówki o gotówce.",
+                  })}
                 </p>
               </button>
 
@@ -605,14 +742,20 @@ export default function HomeLanding({
                   <Banknote className="w-5 h-5" />
                 </div>
                 <h3 className="mt-3.5 text-sm font-bold text-[#0F2233]">
-                  {language === "tr"
-                    ? "TCMB Döviz & Dolandırıcılık Kalkanı"
-                    : "Central Bank FX & Scam Shield"}
+                  {t(language, {
+                    tr: "TCMB Döviz & Dolandırıcılık Kalkanı",
+                    en: "Central Bank FX & Scam Shield",
+                    de: "Zentralbank-Kurse & Abzock-Schutz",
+                    pl: "Kursy Banku Centralnego i ochrona przed zawyżaniem",
+                  })}
                 </h3>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
-                  {language === "tr"
-                    ? "Canlı T.C. Merkez Bankası kurlarıyla döviz bürosunun verdiği teklifin adil olup olmadığını anında kontrol et."
-                    : "Compare any exchange booth quote against live Turkish Central Bank rates to avoid tourist markups."}
+                  {t(language, {
+                    tr: "Canlı T.C. Merkez Bankası kurlarıyla döviz bürosunun verdiği teklifin adil olup olmadığını anında kontrol et.",
+                    en: "Compare any exchange booth quote against live Turkish Central Bank rates to avoid tourist markups.",
+                    de: "Vergleiche Wechselstuben-Kurse sofort mit den Live-Kursen der türkischen Zentralbank.",
+                    pl: "Porównuj oferty kantorów z oficjalnymi kursami Banku Centralnego Turcji, aby uniknąć przepłacania.",
+                  })}
                 </p>
               </button>
             </div>
@@ -624,14 +767,20 @@ export default function HomeLanding({
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
             <div>
               <h2 className="font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold text-[#0F2233]">
-                {language === "tr"
-                  ? "Türkiye’nin 81 İli"
-                  : "All 81 Provinces of Turkey"}
+                {t(language, {
+                  tr: "Türkiye’nin 81 İli",
+                  en: "All 81 Provinces of Turkey",
+                  de: "Alle 81 Provinzen der Türkei",
+                  pl: "Wszystkie 81 prowincji Turcji",
+                })}
               </h2>
               <p className="mt-1 text-sm text-slate-600">
-                {language === "tr"
-                  ? "Bölgeye göre filtrele, 01 Adana’dan 81 Düzce’ye dilediğin şehri aç."
-                  : "Filter by region and jump into any province from 01 Adana to 81 Düzce."}
+                {t(language, {
+                  tr: "Bölgeye göre filtrele, 01 Adana’dan 81 Düzce’ye dilediğin şehri aç.",
+                  en: "Filter by region and jump into any province from 01 Adana to 81 Düzce.",
+                  de: "Nach Region filtern und jede Provinz von 01 Adana bis 81 Düzce öffnen.",
+                  pl: "Filtruj według regionu i otwórz dowolną prowincję od 01 Adana po 81 Düzce.",
+                })}
               </p>
             </div>
           </div>
@@ -699,9 +848,12 @@ export default function HomeLanding({
             />
             <span className="hidden sm:inline text-slate-300">|</span>
             <span>
-              {language === "tr"
-                ? "81 İl İçin Bağımsız Yerel Şehir Rehberi"
-                : "Independent Local City Guide for All 81 Provinces"}
+              {t(language, {
+                tr: "81 İl İçin Bağımsız Yerel Şehir Rehberi",
+                en: "Independent Local City Guide for All 81 Provinces",
+                de: "Unabhängiger lokaler Stadtführer für alle 81 Provinzen",
+                pl: "Niezależny lokalny przewodnik po wszystkich 81 prowincjach",
+              })}
             </span>
           </div>
 
@@ -713,16 +865,24 @@ export default function HomeLanding({
             >
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
               <span>
-                {language === "tr" ? "Gizlilik Ayarları" : "Privacy Settings"}
+                {t(language, {
+                  tr: "Gizlilik Ayarları",
+                  en: "Privacy Settings",
+                  de: "Datenschutzeinstellungen",
+                  pl: "Ustawienia prywatności",
+                })}
               </span>
             </button>
             <Link
               href="/privacy"
               className="text-slate-600 hover:text-[#D95D39] hover:underline"
             >
-              {language === "tr"
-                ? "KVKK & GDPR Aydınlatma Metni"
-                : "KVKK & GDPR Privacy Policy"}
+              {t(language, {
+                tr: "KVKK & GDPR Aydınlatma Metni",
+                en: "KVKK & GDPR Privacy Policy",
+                de: "Datenschutzerklärung (DSGVO)",
+                pl: "Polityka prywatności (RODO)",
+              })}
             </Link>
           </div>
         </div>
