@@ -29,6 +29,7 @@ import {
   X,
 } from "lucide-react";
 import { CATEGORIES, CITIES, PLACES } from "@/data/cities";
+import LanguageSwitcher from "@/components/LanguageSwitcher";
 import initialDishesData from "@/data/city-dishes.json";
 import initialFactsData from "@/data/city-facts.json";
 import initialHistoriesData from "@/data/city-histories.json";
@@ -904,7 +905,7 @@ export default function CityExplorer() {
           totalDishes={totalDishesCount}
           totalFacts={totalFactsCount}
           language={language}
-          onToggleLanguage={() => setLanguage((l) => (l === "tr" ? "en" : "tr"))}
+          onChangeLanguage={setLanguage}
           onSelectCity={handleCityChange}
           onOpenCityPicker={() => setIsCityPickerOpen(true)}
           onOpenCurrency={() => setIsCurrencyOpen(true)}
@@ -1024,15 +1025,7 @@ export default function CityExplorer() {
               )}
             </button>
 
-            <button
-              type="button"
-              onClick={() => setLanguage((l) => (l === "tr" ? "en" : "tr"))}
-              title="Dil / Language"
-              className="inline-flex items-center gap-1 rounded-xl border border-slate-200/90 bg-white px-2 sm:px-2.5 py-1.5 sm:py-2 text-xs font-bold text-[#14212E] transition hover:border-slate-300 hover:bg-slate-50 cursor-pointer"
-            >
-              <Globe className="w-3.5 h-3.5 text-slate-500" />
-              <span>{language.toUpperCase()}</span>
-            </button>
+            <LanguageSwitcher lang={language} onChange={setLanguage} />
 
             {process.env.NEXT_PUBLIC_IS_NATIVE_BUILD !== "1" && isAdmin && (
               <button

@@ -1,4 +1,4 @@
-export type Language = "tr" | "en";
+export type Language = "tr" | "en" | "de" | "pl";
 
 export type CategoryId =
   | "all"
@@ -10,6 +10,8 @@ export type CategoryId =
 export interface LocalizedText {
   tr: string;
   en: string;
+  de?: string;
+  pl?: string;
 }
 
 export interface Place {
@@ -34,6 +36,8 @@ export interface Place {
   tags: {
     tr: string[];
     en: string[];
+    de?: string[];
+    pl?: string[];
   };
   mustSee?: boolean;
 }
@@ -108,6 +112,8 @@ export interface CityTransitCard {
   howToGetSteps: {
     tr: string[];
     en: string[];
+    de?: string[];
+    pl?: string[];
   };
   touristTip: LocalizedText;
 }

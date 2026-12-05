@@ -4,16 +4,22 @@
     "plateCode": "01",
     "name": {
       "tr": "Adana",
-      "en": "Adana"
+      "en": "Adana",
+      "de": "Adana",
+      "pl": "Adana"
     },
     "regionId": "akdeniz",
     "region": {
       "tr": "Akdeniz",
-      "en": "Mediterranean"
+      "en": "Mediterranean",
+      "de": "Mittelmeerraum",
+      "pl": "Śródziemnomorski"
     },
     "tagline": {
       "tr": "Taşköprü’nün gölgesinde Çukurova bereketi, Seyhan esintisi ve efsanevi mutfak kültürü.",
-      "en": "Fertile Çukurova heritage, the Roman Stone Bridge over Seyhan, and Turkey's boldest kebab cuisine."
+      "en": "Fertile Çukurova heritage, the Roman Stone Bridge over Seyhan, and Turkey's boldest kebab cuisine.",
+      "de": "Das reiche Erbe der Çukurova, die römische Steinbrücke über den Seyhan und die kühne Kebab-Küche der Türkei.",
+      "pl": "Żyzne dziedzictwo regionu Çukurova, rzymski kamienny most nad rzeką Seyhan oraz najśmielsza kuchnia kebabowa w Turcji."
     },
     "center": [
       37,
@@ -22,11 +28,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Adana şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Adana is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Adana is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Adana lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Adany można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#0E7490",
     "heroImage": "/images/cities/adana.jpg"
@@ -36,16 +46,22 @@
     "plateCode": "02",
     "name": {
       "tr": "Adıyaman",
-      "en": "Adıyaman"
+      "en": "Adıyaman",
+      "de": "Adıyaman",
+      "pl": "Adıyaman"
     },
     "regionId": "guneydogu-anadolu",
     "region": {
       "tr": "Güneydoğu Anadolu",
-      "en": "Southeastern Anatolia"
+      "en": "Southeastern Anatolia",
+      "de": "Südostanatolien",
+      "pl": "Południowo-wschodnia Anatolia"
     },
     "tagline": {
       "tr": "Nemrut Dağı’nın dev tanrı heykellerinde gün doğumu ve antik Kommagene uygarlığı.",
-      "en": "Colossal hilltop statues of Mount Nemrut at sunrise and the enigmatic Kingdom of Commagene."
+      "en": "Colossal hilltop statues of Mount Nemrut at sunrise and the enigmatic Kingdom of Commagene.",
+      "de": "Die gigantischen Statuen auf dem Gipfel des Nemrut bei Sonnenaufgang und das geheimnisvolle Königreich Kommagene.",
+      "pl": "Ogromne posągi na szczycie góry Nemrut o wschodzie słońca oraz tajemnicze Królestwo Kommagene."
     },
     "center": [
       37.7648,
@@ -54,11 +70,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Mayıs & Eylül – Kasım",
-      "en": "Apr – May & Sep – Nov"
+      "en": "Apr – May & Sep – Nov",
+      "de": "April – Mai & September – November",
+      "pl": "kwiecień – maj oraz wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Adıyaman şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Adıyaman is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Adıyaman is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Adıyaman lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Adıyamanu można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#A64B2A",
     "heroImage": "/images/cities/adiyaman.jpg"
@@ -68,16 +88,22 @@
     "plateCode": "03",
     "name": {
       "tr": "Afyonkarahisar",
-      "en": "Afyonkarahisar"
+      "en": "Afyonkarahisar",
+      "de": "Afyonkarahisar",
+      "pl": "Afyonkarahisar"
     },
     "regionId": "ege",
     "region": {
       "tr": "Ege",
-      "en": "Aegean"
+      "en": "Aegean",
+      "de": "Ägäis",
+      "pl": "Morze Egejskie"
     },
     "tagline": {
       "tr": "226 metrelik volkanik kaya kalesi, Frig Vadisi, termal şifa ve UNESCO gastronomi kenti.",
-      "en": "Towering volcanic fortress, ancient Phrygian Valley, thermal spas, and UNESCO City of Gastronomy."
+      "en": "Towering volcanic fortress, ancient Phrygian Valley, thermal spas, and UNESCO City of Gastronomy.",
+      "de": "Eine hoch aufragende vulkanische Festung, das uralte phrygische Tal, Thermalbäder und eine UNESCO-Stadt der Gastronomie.",
+      "pl": "Wysoka forteca wulkaniczna, starożytna Dolina Frygijska, uzdrowiska termalne oraz miasto wpisane na listę UNESCO jako „Miasto Gastronomii”."
     },
     "center": [
       38.7507,
@@ -86,11 +112,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Ekim",
-      "en": "Apr – Jun & Sep – Oct"
+      "en": "Apr – Jun & Sep – Oct",
+      "de": "April – Juni & September – Oktober",
+      "pl": "kwiecień – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Afyonkarahisar şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Afyonkarahisar is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Afyonkarahisar is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Afyonkarahisar lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Afyonkarahisar można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#1B6B84",
     "heroImage": "/images/cities/afyonkarahisar.jpg"
@@ -100,16 +130,22 @@
     "plateCode": "04",
     "name": {
       "tr": "Ağrı",
-      "en": "Ağrı"
+      "en": "Ağrı",
+      "de": "Ağrı",
+      "pl": "Ağrı"
     },
     "regionId": "dogu-anadolu",
     "region": {
       "tr": "Doğu Anadolu",
-      "en": "Eastern Anatolia"
+      "en": "Eastern Anatolia",
+      "de": "Ostanatolien",
+      "pl": "Anatolia Wschodnia"
     },
     "tagline": {
       "tr": "5.137 metrelik Ağrı Dağı’nın heybeti ve masalsı İshak Paşa Sarayı.",
-      "en": "Majestic 5,137m Mount Ararat and the fairy-tale stone terraces of İshak Paşa Palace."
+      "en": "Majestic 5,137m Mount Ararat and the fairy-tale stone terraces of İshak Paşa Palace.",
+      "de": "Der majestätische, 5.137 m hohe Berg Ararat und die märchenhaften Steinterrassen des İshak-Paşa-Palasts.",
+      "pl": "Wspaniała góra Ararat o wysokości 5 137 m oraz bajkowe kamienne tarasy pałacu İshak Paşa."
     },
     "center": [
       39.7191,
@@ -118,11 +154,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Eylül & Kış Sporları",
-      "en": "May – Sep & Winter Ski"
+      "en": "May – Sep & Winter Ski",
+      "de": "Mai – September & Skisaison im Winter",
+      "pl": "Maj – wrzesień oraz sezon narciarski"
     },
     "transportTip": {
       "tr": "Ağrı şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Ağrı is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Ağrı is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Ağrı lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Ağrı można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2C5E8A"
   },
@@ -131,16 +171,22 @@
     "plateCode": "05",
     "name": {
       "tr": "Amasya",
-      "en": "Amasya"
+      "en": "Amasya",
+      "de": "Amasya",
+      "pl": "Amasya"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "Yeşilırmak kıyısında yalıboyu konakları, Pontus Kaya Mezarları ve Şehzadeler Şehri.",
-      "en": "Riverside Ottoman yalı mansions, cliff-carved Pontic Royal Tombs, and the City of Crown Princes."
+      "en": "Riverside Ottoman yalı mansions, cliff-carved Pontic Royal Tombs, and the City of Crown Princes.",
+      "de": "Die Yalı-Villen am Flussufer, die in die Klippen gehauenen pontischen Königsgräber und die Stadt der Kronprinzen.",
+      "pl": "Nadrzeczne rezydencje w stylu osmańskim, wykute w klifach grobowce królewskie z okresu pontyjskiego oraz Miasto Książąt Koronnych."
     },
     "center": [
       40.6499,
@@ -149,11 +195,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Amasya şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Amasya is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Amasya is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Amasya lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Amasyi można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2E7D5B"
   },
@@ -162,16 +212,22 @@
     "plateCode": "06",
     "name": {
       "tr": "Ankara",
-      "en": "Ankara"
+      "en": "Ankara",
+      "de": "Ankara",
+      "pl": "Ankara"
     },
     "regionId": "ic-anadolu",
     "region": {
       "tr": "İç Anadolu",
-      "en": "Central Anatolia"
+      "en": "Central Anatolia",
+      "de": "Zentralanatolien",
+      "pl": "Anatolia Środkowa"
     },
     "tagline": {
       "tr": "Anıtkabir, Hitit mirası Anadolu Medeniyetleri Müzesi ve Cumhuriyet’in kalbi.",
-      "en": "Anıtkabir, the world-renowned Anatolian Civilizations Museum, and the capital of modern Turkey."
+      "en": "Anıtkabir, the world-renowned Anatolian Civilizations Museum, and the capital of modern Turkey.",
+      "de": "Anıtkabir, das weltberühmte Museum für anatolische Zivilisationen und die Hauptstadt der modernen Türkei.",
+      "pl": "Anıtkabir, słynne na całym świecie Muzeum Cywilizacji Anatolijskich oraz stolica współczesnej Turcji."
     },
     "center": [
       39.9334,
@@ -180,11 +236,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Haziran & Eylül – Ekim",
-      "en": "May – Jun & Sep – Oct"
+      "en": "May – Jun & Sep – Oct",
+      "de": "Mai – Juni & September – Oktober",
+      "pl": "maj – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Ankara şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Ankara is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Ankara is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Ankara lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Ankary można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#B97919",
     "heroImage": "/images/cities/ankara.jpg"
@@ -194,16 +254,22 @@
     "plateCode": "07",
     "name": {
       "tr": "Antalya",
-      "en": "Antalya"
+      "en": "Antalya",
+      "de": "Antalya",
+      "pl": "Antalya"
     },
     "regionId": "akdeniz",
     "region": {
       "tr": "Akdeniz",
-      "en": "Mediterranean"
+      "en": "Mediterranean",
+      "de": "Mittelmeerraum",
+      "pl": "Śródziemnomorski"
     },
     "tagline": {
       "tr": "Turkuaz koylar, antik Pamfilya mirası ve portakal çiçeği kokan Kaleiçi sokakları.",
-      "en": "Turquoise coves, ancient Pamphylian ruins, and orange-blossom scented Kaleiçi alleys."
+      "en": "Turquoise coves, ancient Pamphylian ruins, and orange-blossom scented Kaleiçi alleys.",
+      "de": "Türkisfarbene Buchten, antike Ruinen aus Pamphylien und nach Orangenblüten duftende Gassen in Kaleiçi.",
+      "pl": "Turkusowe zatoczki, starożytne ruiny Pamfilii i pachnące kwiatami pomarańczy uliczki Kaleiçi."
     },
     "heroImage": "/images/cities/antalya.jpg",
     "center": [
@@ -213,11 +279,15 @@
     "defaultZoom": 13,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "AntRay ve Nostaljik Tramvay ile Kaleiçi, Müze ve Konyaaltı arasında kolayca gezebilirsiniz.",
-      "en": "Ride the AntRay or Nostalgic Tram to connect Kaleiçi, the Museum, and Konyaaltı."
+      "en": "Ride the AntRay or Nostalgic Tram to connect Kaleiçi, the Museum, and Konyaaltı.",
+      "de": "Fahren Sie mit dem AntRay oder der Nostalgie-Straßenbahn, um Kaleiçi, das Museum und Konyaaltı miteinander zu verbinden.",
+      "pl": "Warto przejechać się tramwajem AntRay lub Nostalgic Tram, aby dostać się z Kaleiçi do muzeum i Konyaaltı."
     },
     "accentColor": "#0E7490"
   },
@@ -226,16 +296,22 @@
     "plateCode": "08",
     "name": {
       "tr": "Artvin",
-      "en": "Artvin"
+      "en": "Artvin",
+      "de": "Artvin",
+      "pl": "Artvin"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "Zümrüt Karagöl, bulutların üzerindeki yaylalar ve Çoruh Vadisi’nin vahşi doğası.",
-      "en": "Emerald Karagöl crater lakes, cloud-kissed alpine plateaus, and dramatic Çoruh Valley canyons."
+      "en": "Emerald Karagöl crater lakes, cloud-kissed alpine plateaus, and dramatic Çoruh Valley canyons.",
+      "de": "Die smaragdgrünen Karagöl-Kraterseen, die von Wolken umspielten Hochplateaus und die beeindruckenden Schluchten des Çoruh-Tals.",
+      "pl": "Szmaragdowe jeziora kraterowe Karagöl, alpejskie płaskowyże otoczone chmurami oraz imponujące kaniony doliny Çoruh."
     },
     "center": [
       41.1828,
@@ -244,11 +320,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Artvin şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Artvin is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Artvin is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Artvin lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und historischen Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Artvinu można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wypożyczonym samochodem."
     },
     "accentColor": "#2E7D5B"
   },
@@ -257,16 +337,22 @@
     "plateCode": "09",
     "name": {
       "tr": "Aydın",
-      "en": "Aydın"
+      "en": "Aydın",
+      "de": "Aydın",
+      "pl": "Aydın"
     },
     "regionId": "ege",
     "region": {
       "tr": "Ege",
-      "en": "Aegean"
+      "en": "Aegean",
+      "de": "Ägäis",
+      "pl": "Morze Egejskie"
     },
     "tagline": {
       "tr": "UNESCO mirası Afrodisias, Antik Milet, Didyma Apollon Tapınağı ve Kuşadası sahilleri.",
-      "en": "UNESCO-listed Aphrodisias marble school, ancient Miletus, Temple of Apollo at Didyma, and Aegean bays."
+      "en": "UNESCO-listed Aphrodisias marble school, ancient Miletus, Temple of Apollo at Didyma, and Aegean bays.",
+      "de": "Die zum UNESCO-Weltkulturerbe gehörende Marmorschule von Aphrodisias, das antike Milet, der Apollontempel in Didyma und die Buchten der Ägäis.",
+      "pl": "Wpisana na listę UNESCO marmurowa szkoła w Afrodyzji, starożytny Milet, świątynia Apolla w Didymie oraz zatoki Morza Egejskiego."
     },
     "center": [
       37.856,
@@ -275,11 +361,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Ekim",
-      "en": "Apr – Jun & Sep – Oct"
+      "en": "Apr – Jun & Sep – Oct",
+      "de": "April – Juni & September – Oktober",
+      "pl": "kwiecień – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Aydın şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Aydın is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Aydın is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Aydın lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Kleinbusse oder ein Mietwagen am besten.",
+      "pl": "Centrum miasta Aydın można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#1B6B84",
     "heroImage": "/images/cities/aydin.jpg"
@@ -289,16 +379,22 @@
     "plateCode": "10",
     "name": {
       "tr": "Balıkesir",
-      "en": "Balıkesir"
+      "en": "Balıkesir",
+      "de": "Balıkesir",
+      "pl": "Balıkesir"
     },
     "regionId": "marmara",
     "region": {
       "tr": "Marmara",
-      "en": "Marmara"
+      "en": "Marmara",
+      "de": "Marmara",
+      "pl": "Marmara"
     },
     "tagline": {
       "tr": "Ayvalık ve Cunda’nın taş sokakları, Kazdağları’nın oksijeni ve Karesi mirası.",
-      "en": "Stone-paved Ayvalık & Cunda Island, oxygen-rich Mount Ida (Kazdağları), and rich Aegean olive groves."
+      "en": "Stone-paved Ayvalık & Cunda Island, oxygen-rich Mount Ida (Kazdağları), and rich Aegean olive groves.",
+      "de": "Das mit Kopfsteinpflaster gesäumte Ayvalık und die Insel Cunda, der sauerstoffreiche Berg Ida (Kazdağları) und die üppigen Olivenhaine der Ägäis.",
+      "pl": "Wybrukowane kamieniem Ayvalık i wyspa Cunda, bogata w tlen góra Ida (Kazdağları) oraz bujne gaje oliwne nad Morzem Egejskim."
     },
     "center": [
       39.6484,
@@ -307,11 +403,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Balıkesir şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Balıkesir is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Balıkesir is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Balıkesir lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Balıkesir można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#C8522E",
     "heroImage": "/images/cities/balikesir.jpg"
@@ -321,16 +421,22 @@
     "plateCode": "11",
     "name": {
       "tr": "Bilecik",
-      "en": "Bilecik"
+      "en": "Bilecik",
+      "de": "Bilecik",
+      "pl": "Bilecik"
     },
     "regionId": "marmara",
     "region": {
       "tr": "Marmara",
-      "en": "Marmara"
+      "en": "Marmara",
+      "de": "Marmara",
+      "pl": "Marmara"
     },
     "tagline": {
       "tr": "Söğüt’te Osmanlı İmparatorluğu’nun doğduğu topraklar ve Şeyh Edebali’nin manevi mirası.",
-      "en": "Cradle of the Ottoman Empire in Söğüt and the historic shrine of Şeyh Edebali."
+      "en": "Cradle of the Ottoman Empire in Söğüt and the historic shrine of Şeyh Edebali.",
+      "de": "Die Wiege des Osmanischen Reiches in Söğüt und die historische Gedenkstätte von Şeyh Edebali.",
+      "pl": "Kolebka Imperium Osmańskiego w Söğüt oraz zabytkowe sanktuarium Şeyha Edebali."
     },
     "center": [
       40.1451,
@@ -339,11 +445,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Bilecik şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Bilecik is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Bilecik is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Bilecik lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Bilecik można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#C8522E",
     "heroImage": "/images/cities/bilecik.jpg"
@@ -353,16 +463,22 @@
     "plateCode": "12",
     "name": {
       "tr": "Bingöl",
-      "en": "Bingöl"
+      "en": "Bingöl",
+      "de": "Bingöl",
+      "pl": "Bingöl"
     },
     "regionId": "dogu-anadolu",
     "region": {
       "tr": "Doğu Anadolu",
-      "en": "Eastern Anatolia"
+      "en": "Eastern Anatolia",
+      "de": "Ostanatolien",
+      "pl": "Anatolia Wschodnia"
     },
     "tagline": {
       "tr": "Yüzen Adalar’ın doğa mucizesi, Bingöl Dağları’ndan doğan güneş ve termal kaynaklar.",
-      "en": "Natural Floating Islands of Solhan, sunlit Bingöl highlands, and tranquil alpine valleys."
+      "en": "Natural Floating Islands of Solhan, sunlit Bingöl highlands, and tranquil alpine valleys.",
+      "de": "Die natürlichen schwimmenden Inseln von Solhan, das sonnenverwöhnte Hochland von Bingöl und die beschaulichen Alpentäler.",
+      "pl": "Naturalne pływające wyspy w Solhan, skąpane w słońcu wyżyny Bingöl oraz spokojne alpejskie doliny."
     },
     "center": [
       38.8854,
@@ -371,11 +487,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Eylül & Kış Sporları",
-      "en": "May – Sep & Winter Ski"
+      "en": "May – Sep & Winter Ski",
+      "de": "Mai – September & Skisaison im Winter",
+      "pl": "Maj – wrzesień oraz sezon narciarski"
     },
     "transportTip": {
       "tr": "Bingöl şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Bingöl is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Bingöl is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Bingöl lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Bingöl można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2C5E8A"
   },
@@ -384,16 +504,22 @@
     "plateCode": "13",
     "name": {
       "tr": "Bitlis",
-      "en": "Bitlis"
+      "en": "Bitlis",
+      "de": "Bitlis",
+      "pl": "Bitlis"
     },
     "regionId": "dogu-anadolu",
     "region": {
       "tr": "Doğu Anadolu",
-      "en": "Eastern Anatolia"
+      "en": "Eastern Anatolia",
+      "de": "Ostanatolien",
+      "pl": "Anatolia Wschodnia"
     },
     "tagline": {
       "tr": "Ahlat Selçuklu Meydan Mezarlığı, Nemrut Krater Gölü ve Van Gölü kıyısında taş mimari.",
-      "en": "Monumental Seljuk tombstones of Ahlat, Nemrut Caldera Lake, and dramatic stone highland towns."
+      "en": "Monumental Seljuk tombstones of Ahlat, Nemrut Caldera Lake, and dramatic stone highland towns.",
+      "de": "Monumentale seldschukische Grabsteine in Ahlat, der Nemrut-Kaldera-See und beeindruckende Steinstädte im Hochland.",
+      "pl": "Monumentalne seldżuckie nagrobki w Ahlat, jezioro w kalderze Nemrut oraz malownicze kamienne miasteczka na wyżynach."
     },
     "center": [
       38.4006,
@@ -402,11 +528,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Eylül & Kış Sporları",
-      "en": "May – Sep & Winter Ski"
+      "en": "May – Sep & Winter Ski",
+      "de": "Mai – September & Skisaison im Winter",
+      "pl": "Maj – wrzesień oraz sezon narciarski"
     },
     "transportTip": {
       "tr": "Bitlis şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Bitlis is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Bitlis is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Bitlis lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Bitlis można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2C5E8A"
   },
@@ -415,16 +545,22 @@
     "plateCode": "14",
     "name": {
       "tr": "Bolu",
-      "en": "Bolu"
+      "en": "Bolu",
+      "de": "Bolu",
+      "pl": "Bolu"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "Abant ve Yedigöller’in masalsı ormanları, Gölcük manzarası ve usta aşçılık geleneği.",
-      "en": "Storybook forests of Yedigöller and Lake Abant, Kartalkaya peaks, and legendary Ottoman culinary masters."
+      "en": "Storybook forests of Yedigöller and Lake Abant, Kartalkaya peaks, and legendary Ottoman culinary masters.",
+      "de": "Die märchenhaften Wälder von Yedigöller und am Abant-See, die Gipfel von Kartalkaya und legendäre osmanische Meisterköche.",
+      "pl": "Bajkowe lasy Yedigöller i jeziora Abant, szczyty Kartalkaya oraz legendarni osmańscy mistrzowie kuchni."
     },
     "center": [
       40.735,
@@ -433,11 +569,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Bolu şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Bolu is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Bolu is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Bolu lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Bolu można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2E7D5B"
   },
@@ -446,16 +586,22 @@
     "plateCode": "15",
     "name": {
       "tr": "Burdur",
-      "en": "Burdur"
+      "en": "Burdur",
+      "de": "Burdur",
+      "pl": "Burdur"
     },
     "regionId": "akdeniz",
     "region": {
       "tr": "Akdeniz",
-      "en": "Mediterranean"
+      "en": "Mediterranean",
+      "de": "Mittelmeerraum",
+      "pl": "Śródziemnomorski"
     },
     "tagline": {
       "tr": "Turkuazın en saf hali Salda Gölü ve gökyüzüne yakın antik kent Sagalassos.",
-      "en": "Mars-like turquoise waters of Lake Salda and the cloud-high Roman fountain of Sagalassos."
+      "en": "Mars-like turquoise waters of Lake Salda and the cloud-high Roman fountain of Sagalassos.",
+      "de": "Das türkisfarbene Wasser des Salda-Sees, das an den Mars erinnert, und der himmelhohe römische Brunnen von Sagalassos.",
+      "pl": "Turkusowe wody jeziora Salda, przypominające Marsa, oraz sięgająca chmur rzymska fontanna w Sagalassos."
     },
     "center": [
       37.7203,
@@ -464,11 +610,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Burdur şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Burdur is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Burdur is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Burdur lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Burduru można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#0E7490",
     "heroImage": "/images/cities/burdur.jpg"
@@ -478,16 +628,22 @@
     "plateCode": "16",
     "name": {
       "tr": "Bursa",
-      "en": "Bursa"
+      "en": "Bursa",
+      "de": "Bursa",
+      "pl": "Bursa"
     },
     "regionId": "marmara",
     "region": {
       "tr": "Marmara",
-      "en": "Marmara"
+      "en": "Marmara",
+      "de": "Marmara",
+      "pl": "Marmara"
     },
     "tagline": {
       "tr": "İlk Osmanlı başkenti, Uludağ’ın zirvesi, Cumalıkızık köyü ve İskender kebap.",
-      "en": "First Ottoman capital, snow-capped Mount Uludağ, UNESCO Cumalıkızık village, and silk bazaars."
+      "en": "First Ottoman capital, snow-capped Mount Uludağ, UNESCO Cumalıkızık village, and silk bazaars.",
+      "de": "Die erste osmanische Hauptstadt, der schneebedeckte Berg Uludağ, das UNESCO-Dorf Cumalıkızık und die Seidenbasare.",
+      "pl": "Pierwsza stolica Imperium Osmańskiego, ośnieżona góra Uludağ, wioska Cumalıkızık wpisana na listę UNESCO oraz bazary jedwabne."
     },
     "center": [
       40.1885,
@@ -496,11 +652,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Bursa şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Bursa is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Bursa is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Bursa lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Bursy można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#C8522E",
     "heroImage": "/images/cities/bursa.jpg"
@@ -510,16 +670,22 @@
     "plateCode": "17",
     "name": {
       "tr": "Çanakkale",
-      "en": "Çanakkale"
+      "en": "Çanakkale",
+      "de": "Çanakkale",
+      "pl": "Çanakkale"
     },
     "regionId": "marmara",
     "region": {
       "tr": "Marmara",
-      "en": "Marmara"
+      "en": "Marmara",
+      "de": "Marmara",
+      "pl": "Marmara"
     },
     "tagline": {
       "tr": "Troya’nın 5.000 yıllık efsanesi, Gelibolu destanı ve Bozcaada’nın bağ rüzgarı.",
-      "en": "5,000-year legend of Troy, Gallipoli historic peninsula, Assos acropolis, and Aegean islands."
+      "en": "5,000-year legend of Troy, Gallipoli historic peninsula, Assos acropolis, and Aegean islands.",
+      "de": "Die 5.000-jährige Legende von Troja, die historische Halbinsel Gallipoli, die Akropolis von Assos und die Ägäischen Inseln.",
+      "pl": "5-tysięczna legenda Troi, historyczny półwysep Gallipoli, akropol w Assos oraz wyspy Morza Egejskiego."
     },
     "center": [
       40.1553,
@@ -528,11 +694,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Çanakkale şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Çanakkale is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Çanakkale is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Çanakkale lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Çanakkale można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#C8522E",
     "heroImage": "/images/cities/canakkale.jpg"
@@ -542,16 +712,22 @@
     "plateCode": "18",
     "name": {
       "tr": "Çankırı",
-      "en": "Çankırı"
+      "en": "Çankırı",
+      "de": "Çankırı",
+      "pl": "Çankırı"
     },
     "regionId": "ic-anadolu",
     "region": {
       "tr": "İç Anadolu",
-      "en": "Central Anatolia"
+      "en": "Central Anatolia",
+      "de": "Zentralanatolien",
+      "pl": "Anatolia Środkowa"
     },
     "tagline": {
       "tr": "5.000 yıllık dev Yer Altı Tuz Şehri, Ilgaz Dağı’nın çamları ve Yaran kültürü.",
-      "en": "5,000-year subterranean Salt Cave galleries, Ilgaz alpine forests, and UNESCO Yaran hospitality."
+      "en": "5,000-year subterranean Salt Cave galleries, Ilgaz alpine forests, and UNESCO Yaran hospitality.",
+      "de": "5.000 Jahre alte unterirdische Salzhöhlen, die alpinen Wälder von Ilgaz und die für Yaran typische Gastfreundschaft, die von der UNESCO gewürdigt wurde.",
+      "pl": "5 000-letnie podziemne korytarze jaskini solnej, alpejskie lasy Ilgaz oraz gościnność Yaran wpisana na listę UNESCO."
     },
     "center": [
       40.6013,
@@ -560,11 +736,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Haziran & Eylül – Ekim",
-      "en": "May – Jun & Sep – Oct"
+      "en": "May – Jun & Sep – Oct",
+      "de": "Mai – Juni & September – Oktober",
+      "pl": "maj – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Çankırı şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Çankırı is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Çankırı is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Çankırı lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Çankırı można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#B97919"
   },
@@ -573,16 +753,22 @@
     "plateCode": "19",
     "name": {
       "tr": "Çorum",
-      "en": "Çorum"
+      "en": "Çorum",
+      "de": "Çorum",
+      "pl": "Çorum"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "Hitit İmparatorluğu’nun UNESCO mirası başkenti Hattuşa ve Alacahöyük.",
-      "en": "Hattusa, UNESCO-listed imperial capital of the Hittites, Yazılıkaya rock sanctuary, and Alacahöyük."
+      "en": "Hattusa, UNESCO-listed imperial capital of the Hittites, Yazılıkaya rock sanctuary, and Alacahöyük.",
+      "de": "Hattusa, die zum UNESCO-Weltkulturerbe gehörende Hauptstadt der Hethiter, das Felsheiligtum von Yazılıkaya und Alacahöyük.",
+      "pl": "Hattusa, wpisana na listę UNESCO stolica imperium Hetytów, skalne sanktuarium Yazılıkaya oraz Alacahöyük."
     },
     "center": [
       40.5506,
@@ -591,11 +777,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Çorum şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Çorum is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Çorum is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Çorum lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Çorumu można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2E7D5B"
   },
@@ -604,16 +794,22 @@
     "plateCode": "20",
     "name": {
       "tr": "Denizli",
-      "en": "Denizli"
+      "en": "Denizli",
+      "de": "Denizli",
+      "pl": "Denizli"
     },
     "regionId": "ege",
     "region": {
       "tr": "Ege",
-      "en": "Aegean"
+      "en": "Aegean",
+      "de": "Ägäis",
+      "pl": "Morze Egejskie"
     },
     "tagline": {
       "tr": "UNESCO mirası Pamukkale travertenleri, antik termal şehirler, yayla serinliği ve efsanevi tandır kebabı.",
-      "en": "UNESCO-listed snow-white Pamukkale travertines, ancient thermal cities, pine highlands, and iconic lamb kebab."
+      "en": "UNESCO-listed snow-white Pamukkale travertines, ancient thermal cities, pine highlands, and iconic lamb kebab.",
+      "de": "Die schneeweißen Travertine von Pamukkale, die zum UNESCO-Weltkulturerbe gehören, antike Thermalbäder, Kiefernwälder in den Höhenlagen und der berühmte Lamm-Kebab.",
+      "pl": "Wpisane na listę UNESCO śnieżnobiałe trawertyny Pamukkale, starożytne miasta termalne, sosnowe wyżyny i kultowy kebab z jagnięciny."
     },
     "heroImage": "/images/cities/denizli.jpg",
     "center": [
@@ -623,11 +819,15 @@
     "defaultZoom": 11,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Ekim",
-      "en": "Apr – Jun & Sep – Oct"
+      "en": "Apr – Jun & Sep – Oct",
+      "de": "April – Juni & September – Oktober",
+      "pl": "kwiecień – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Denizli Otogarı alt katından her 15-20 dakikada kalkan minibüslerle Pamukkale, Karahayıt ve Laodikeia’ya kolayca ulaşabilirsiniz.",
-      "en": "Frequent minibuses depart every 15–20 minutes from Denizli Bus Terminal to Pamukkale, Karahayıt, and Laodikeia."
+      "en": "Frequent minibuses depart every 15–20 minutes from Denizli Bus Terminal to Pamukkale, Karahayıt, and Laodikeia.",
+      "de": "Vom Busbahnhof Denizli fahren alle 15 bis 20 Minuten Minibusse nach Pamukkale, Karahayıt und Laodikeia.",
+      "pl": "Z dworca autobusowego w Denizli co 15–20 minut odjeżdżają częste minibusy do Pamukkale, Karahayıt i Laodikeii."
     },
     "accentColor": "#1B6B84"
   },
@@ -636,16 +836,22 @@
     "plateCode": "21",
     "name": {
       "tr": "Diyarbakır",
-      "en": "Diyarbakır"
+      "en": "Diyarbakır",
+      "de": "Diyarbakır",
+      "pl": "Diyarbakır"
     },
     "regionId": "guneydogu-anadolu",
     "region": {
       "tr": "Güneydoğu Anadolu",
-      "en": "Southeastern Anatolia"
+      "en": "Southeastern Anatolia",
+      "de": "Südostanatolien",
+      "pl": "Południowo-wschodnia Anatolia"
     },
     "tagline": {
       "tr": "5,8 km’lik UNESCO mirası bazalt surlar, Hevsel Bahçeleri, On Gözlü Köprü ve kadim Mezopotamya.",
-      "en": "5.8 km UNESCO basalt city walls, lush Hevsel Gardens, Ten-Arched Bridge, and millennia of Mesopotamian history."
+      "en": "5.8 km UNESCO basalt city walls, lush Hevsel Gardens, Ten-Arched Bridge, and millennia of Mesopotamian history.",
+      "de": "5,8 km lange, von der UNESCO zum Weltkulturerbe erklärte Basaltstadtmauern, die üppigen Hevsel-Gärten, die Zehn-Bogen-Brücke und Jahrtausende mesopotamischer Geschichte.",
+      "pl": "5,8 km bazaltowych murów miejskich wpisanych na listę UNESCO, bujne ogrody Hevsel, Most Dziesięcioprzęsłowy oraz tysiąclecia historii Mezopotamii."
     },
     "center": [
       37.9144,
@@ -654,11 +860,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Mayıs & Eylül – Kasım",
-      "en": "Apr – May & Sep – Nov"
+      "en": "Apr – May & Sep – Nov",
+      "de": "April – Mai & September – November",
+      "pl": "kwiecień – maj oraz wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Diyarbakır şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Diyarbakır is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Diyarbakır is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Diyarbakır lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Diyarbakır można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#A64B2A",
     "heroImage": "/images/cities/diyarbakir.jpg"
@@ -668,16 +878,22 @@
     "plateCode": "22",
     "name": {
       "tr": "Edirne",
-      "en": "Edirne"
+      "en": "Edirne",
+      "de": "Edirne",
+      "pl": "Edirne"
     },
     "regionId": "marmara",
     "region": {
       "tr": "Marmara",
-      "en": "Marmara"
+      "en": "Marmara",
+      "de": "Marmara",
+      "pl": "Marmara"
     },
     "tagline": {
       "tr": "Mimar Sinan’ın ustalık eseri Selimiye Camii, Meriç Köprüsü ve 660 yıllık Kırkpınar geleneği.",
-      "en": "Mimar Sinan's UNESCO masterpiece Selimiye Mosque, historic Maritsa bridges, and centuries-old Kırkpınar heritage."
+      "en": "Mimar Sinan's UNESCO masterpiece Selimiye Mosque, historic Maritsa bridges, and centuries-old Kırkpınar heritage.",
+      "de": "Mimar Sinans UNESCO-Meisterwerk, die Selimiye-Moschee, die historischen Maritsa-Brücken und das jahrhundertealte Kulturerbe von Kırkpınar.",
+      "pl": "Meczet Selimiye – arcydzieło Mimara Sinana wpisane na listę UNESCO, zabytkowe mosty nad rzeką Maritsa oraz wielowiekowe dziedzictwo Kırkpınar."
     },
     "center": [
       41.6771,
@@ -686,11 +902,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Edirne şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Edirne is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Edirne is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Edirne lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Edirne można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#C8522E",
     "heroImage": "/images/cities/edirne.jpg"
@@ -700,16 +920,22 @@
     "plateCode": "23",
     "name": {
       "tr": "Elazığ",
-      "en": "Elazığ"
+      "en": "Elazığ",
+      "de": "Elazığ",
+      "pl": "Elazığ"
     },
     "regionId": "dogu-anadolu",
     "region": {
       "tr": "Doğu Anadolu",
-      "en": "Eastern Anatolia"
+      "en": "Eastern Anatolia",
+      "de": "Ostanatolien",
+      "pl": "Anatolia Wschodnia"
     },
     "tagline": {
       "tr": "4.000 yıllık Harput Kalesi, Keban Baraj Gölü ve Kürsübaşı müzik geleneği.",
-      "en": "4,000-year-old Harput hilltop citadel, shimmering Lake Hazar, and rich Anatolian folk traditions."
+      "en": "4,000-year-old Harput hilltop citadel, shimmering Lake Hazar, and rich Anatolian folk traditions.",
+      "de": "Die 4.000 Jahre alte Festung auf dem Hügel von Harput, der glitzernde Hazar-See und die reichen anatolischen Volkstraditionen.",
+      "pl": "Cytadela na wzgórzu w Harput, licząca 4 000 lat, lśniące jezioro Hazar oraz bogate tradycje ludowe Anatolii."
     },
     "center": [
       38.6748,
@@ -718,11 +944,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Eylül & Kış Sporları",
-      "en": "May – Sep & Winter Ski"
+      "en": "May – Sep & Winter Ski",
+      "de": "Mai – September & Skisaison im Winter",
+      "pl": "Maj – wrzesień oraz sezon narciarski"
     },
     "transportTip": {
       "tr": "Elazığ şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Elazığ is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Elazığ is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Elazığ lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Elazığu można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#2C5E8A"
   },
@@ -731,16 +961,22 @@
     "plateCode": "24",
     "name": {
       "tr": "Erzincan",
-      "en": "Erzincan"
+      "en": "Erzincan",
+      "de": "Erzincan",
+      "pl": "Erzincan"
     },
     "regionId": "dogu-anadolu",
     "region": {
       "tr": "Doğu Anadolu",
-      "en": "Eastern Anatolia"
+      "en": "Eastern Anatolia",
+      "de": "Ostanatolien",
+      "pl": "Anatolia Wschodnia"
     },
     "tagline": {
       "tr": "Kemaliye Karanlık Kanyon, Girlevik Şelalesi, Munzur etekleri ve el işçiliği bakırcılık.",
-      "en": "Dramatic Kemaliye Dark Canyon, Girlevik Waterfall, alpine rivers, and fine copper craftsmanship."
+      "en": "Dramatic Kemaliye Dark Canyon, Girlevik Waterfall, alpine rivers, and fine copper craftsmanship.",
+      "de": "Der beeindruckende Kemaliye Dark Canyon, der Girlevik-Wasserfall, Gebirgsflüsse und exquisite Kupferkunsthandwerkskunst.",
+      "pl": "Efektowny kanion Kemaliye Dark, wodospad Girlevik, alpejskie rzeki oraz wspaniałe wyroby rzemieślnicze z miedzi."
     },
     "center": [
       39.75,
@@ -749,11 +985,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Eylül & Kış Sporları",
-      "en": "May – Sep & Winter Ski"
+      "en": "May – Sep & Winter Ski",
+      "de": "Mai – September & Skisaison im Winter",
+      "pl": "Maj – wrzesień oraz sezon narciarski"
     },
     "transportTip": {
       "tr": "Erzincan şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Erzincan is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Erzincan is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Erzincan lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Erzincanu można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#2C5E8A"
   },
@@ -762,16 +1002,22 @@
     "plateCode": "25",
     "name": {
       "tr": "Erzurum",
-      "en": "Erzurum"
+      "en": "Erzurum",
+      "de": "Erzurum",
+      "pl": "Erzurum"
     },
     "regionId": "dogu-anadolu",
     "region": {
       "tr": "Doğu Anadolu",
-      "en": "Eastern Anatolia"
+      "en": "Eastern Anatolia",
+      "de": "Ostanatolien",
+      "pl": "Anatolia Wschodnia"
     },
     "tagline": {
       "tr": "Çifte Minareli Medrese, Palandöken’in toz karı, Erzurum Kongresi ve cağ kebabı.",
-      "en": "Seljuk Twin Minaret Madrasa, Palandöken ski slopes, Republic Congress hall, and cağ kebab."
+      "en": "Seljuk Twin Minaret Madrasa, Palandöken ski slopes, Republic Congress hall, and cağ kebab.",
+      "de": "Die Madrasa mit den beiden Minaretten der Seldschuken, die Skipisten von Palandöken, die Kongresshalle der Republik und Cağ-Kebab.",
+      "pl": "Madrasa z dwoma minaretami z okresu seldżuckiego, stoki narciarskie w Palandöken, sala kongresowa Republiki oraz cağ kebab."
     },
     "center": [
       39.9043,
@@ -780,11 +1026,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Eylül & Kış Sporları",
-      "en": "May – Sep & Winter Ski"
+      "en": "May – Sep & Winter Ski",
+      "de": "Mai – September & Skisaison im Winter",
+      "pl": "Maj – wrzesień oraz sezon narciarski"
     },
     "transportTip": {
       "tr": "Erzurum şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Erzurum is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Erzurum is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Erzurum lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Erzurum można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#2C5E8A"
   },
@@ -793,16 +1043,22 @@
     "plateCode": "26",
     "name": {
       "tr": "Eskişehir",
-      "en": "Eskişehir"
+      "en": "Eskişehir",
+      "de": "Eskişehir",
+      "pl": "Eskişehir"
     },
     "regionId": "ic-anadolu",
     "region": {
       "tr": "İç Anadolu",
-      "en": "Central Anatolia"
+      "en": "Central Anatolia",
+      "de": "Zentralanatolien",
+      "pl": "Anatolia Środkowa"
     },
     "tagline": {
       "tr": "Odunpazarı’nın renkli Osmanlı evleri, OMM Modern Müze, Porsuk gondolları ve üniversite enerjisi.",
-      "en": "Color-splashed Odunpazarı wooden houses, Kengo Kuma's OMM Museum, Porsuk canals, and vibrant youth culture."
+      "en": "Color-splashed Odunpazarı wooden houses, Kengo Kuma's OMM Museum, Porsuk canals, and vibrant youth culture.",
+      "de": "Die farbenfrohen Holzhäuser von Odunpazarı, das OMM-Museum von Kengo Kuma, die Porsuk-Kanäle und die lebendige Jugendkultur.",
+      "pl": "Pełne barw drewniane domy w dzielnicy Odunpazarı, Muzeum OMM autorstwa Kengo Kumy, kanały rzeki Porsuk oraz tętniąca życiem kultura młodzieżowa."
     },
     "center": [
       39.7767,
@@ -811,11 +1067,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Haziran & Eylül – Ekim",
-      "en": "May – Jun & Sep – Oct"
+      "en": "May – Jun & Sep – Oct",
+      "de": "Mai – Juni & September – Oktober",
+      "pl": "maj – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Eskişehir şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Eskişehir is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Eskişehir is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Eskişehir lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Eskişehiru można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#B97919",
     "heroImage": "/images/cities/eskisehir.jpg"
@@ -825,16 +1085,22 @@
     "plateCode": "27",
     "name": {
       "tr": "Gaziantep",
-      "en": "Gaziantep"
+      "en": "Gaziantep",
+      "de": "Gaziantep",
+      "pl": "Gaziantep"
     },
     "regionId": "guneydogu-anadolu",
     "region": {
       "tr": "Güneydoğu Anadolu",
-      "en": "Southeastern Anatolia"
+      "en": "Southeastern Anatolia",
+      "de": "Südostanatolien",
+      "pl": "Południowo-wschodnia Anatolia"
     },
     "tagline": {
       "tr": "Zeugma Çingene Kızı mozaiği, bakırcılar çarşısı ve UNESCO Yaratıcı Gastronomi Başkenti.",
-      "en": "Zeugma's Gypsy Girl mosaic, historic Coppersmith Bazaar, and UNESCO Creative City of Gastronomy."
+      "en": "Zeugma's Gypsy Girl mosaic, historic Coppersmith Bazaar, and UNESCO Creative City of Gastronomy.",
+      "de": "Das Mosaik „Das Zigeunermädchen“ in Zeugma, der historische Kupferschmiedebazar und die UNESCO-Kreativstadt der Gastronomie.",
+      "pl": "Mozaika „Cygańska dziewczyna” w Zeugmie, zabytkowy Bazar Miedziarzy oraz miasto wpisane na listę kreatywnych miast gastronomicznych UNESCO."
     },
     "center": [
       37.0662,
@@ -843,11 +1109,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Mayıs & Eylül – Kasım",
-      "en": "Apr – May & Sep – Nov"
+      "en": "Apr – May & Sep – Nov",
+      "de": "April – Mai & September – November",
+      "pl": "kwiecień – maj oraz wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Gaziantep şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Gaziantep is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Gaziantep is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Gaziantep lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Gaziantepu można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#A64B2A",
     "heroImage": "/images/cities/gaziantep.jpg"
@@ -857,16 +1127,22 @@
     "plateCode": "28",
     "name": {
       "tr": "Giresun",
-      "en": "Giresun"
+      "en": "Giresun",
+      "de": "Giresun",
+      "pl": "Giresun"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "Kirazın ve fındığın anavatanı, Karadeniz’in tek adası Giresun Adası ve Mavi Göl.",
-      "en": "Homeland of cherries and hazelnuts, the Black Sea's only island, and turquoise travertine streams."
+      "en": "Homeland of cherries and hazelnuts, the Black Sea's only island, and turquoise travertine streams.",
+      "de": "Die Heimat der Kirschen und Haselnüsse, die einzige Insel im Schwarzen Meer und türkisfarbene Travertinbäche.",
+      "pl": "Kraina wiśni i orzechów laskowych, jedyna wyspa na Morzu Czarnym oraz strumienie z turkusowego trawertynu."
     },
     "center": [
       40.9128,
@@ -875,11 +1151,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Giresun şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Giresun is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Giresun is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Giresun lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Giresun można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#2E7D5B"
   },
@@ -888,16 +1168,22 @@
     "plateCode": "29",
     "name": {
       "tr": "Gümüşhane",
-      "en": "Gümüşhane"
+      "en": "Gümüşhane",
+      "de": "Gümüşhane",
+      "pl": "Gümüşhane"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "Damlataş harikası Karaca Mağarası, Santa Harabeleri, Zigana Geçidi ve pestil-köme.",
-      "en": "Crystalline Karaca Cave, stone highland villages of Santa, Zigana Pass, and walnut fruit leather."
+      "en": "Crystalline Karaca Cave, stone highland villages of Santa, Zigana Pass, and walnut fruit leather.",
+      "de": "Die Kristallhöhle von Karaca, die Bergdörfer aus Stein in Santa, der Zigana-Pass und Walnuss-Fruchtleder.",
+      "pl": "Jaskinia Krystaliczna Karaca, kamienne wioski górskie w Santa, przełęcz Zigana oraz suszone owoce orzecha włoskiego."
     },
     "center": [
       40.4603,
@@ -906,11 +1192,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Gümüşhane şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Gümüşhane is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Gümüşhane is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Gümüşhane lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Gümüşhane można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#2E7D5B"
   },
@@ -919,16 +1209,22 @@
     "plateCode": "30",
     "name": {
       "tr": "Hakkari",
-      "en": "Hakkari"
+      "en": "Hakkari",
+      "de": "Hakkari",
+      "pl": "Hakkari"
     },
     "regionId": "dogu-anadolu",
     "region": {
       "tr": "Doğu Anadolu",
-      "en": "Eastern Anatolia"
+      "en": "Eastern Anatolia",
+      "de": "Ostanatolien",
+      "pl": "Anatolia Wschodnia"
     },
     "tagline": {
       "tr": "Cilo-Sat Buzul Gölleri, 4.135 metrelik Uludoruk zirvesi ve Zap Vadisi’nin görkemi.",
-      "en": "Glacial alpine lakes of Cilo-Sat National Park, 4,135m Uludoruk peak, and deep Zap River gorges."
+      "en": "Glacial alpine lakes of Cilo-Sat National Park, 4,135m Uludoruk peak, and deep Zap River gorges.",
+      "de": "Gletscherseen im Cilo-Sat-Nationalpark, der 4.135 m hohe Gipfel des Uludoruk und die tiefen Schluchten des Flusses Zap.",
+      "pl": "Alpejskie jeziora polodowcowe w Parku Narodowym Cilo-Sat, szczyt Uludoruk (4 135 m n.p.m.) oraz głębokie wąwozy rzeki Zap."
     },
     "center": [
       37.5833,
@@ -937,11 +1233,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Eylül & Kış Sporları",
-      "en": "May – Sep & Winter Ski"
+      "en": "May – Sep & Winter Ski",
+      "de": "Mai – September & Skisaison im Winter",
+      "pl": "Maj – wrzesień oraz sezon narciarski"
     },
     "transportTip": {
       "tr": "Hakkari şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Hakkari is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Hakkari is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Hakkari lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Środkową część prowincji Hakkari można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2C5E8A"
   },
@@ -950,16 +1250,22 @@
     "plateCode": "31",
     "name": {
       "tr": "Hatay",
-      "en": "Hatay"
+      "en": "Hatay",
+      "de": "Hatay",
+      "pl": "Hatay"
     },
     "regionId": "akdeniz",
     "region": {
       "tr": "Akdeniz",
-      "en": "Mediterranean"
+      "en": "Mediterranean",
+      "de": "Mittelmeerraum",
+      "pl": "Śródziemnomorski"
     },
     "tagline": {
       "tr": "Antik Antakya’nın hoşgörü mirası, dünyanın ilk ışıklandırılan caddesi ve künefe diyarı.",
-      "en": "Ancient Antioch's multi-faith heritage, St. Pierre Grotto, world-class mosaics, and legendary künefe."
+      "en": "Ancient Antioch's multi-faith heritage, St. Pierre Grotto, world-class mosaics, and legendary künefe.",
+      "de": "Das multireligiöse Erbe des antiken Antiochia, die St.-Pierre-Grotte, Mosaike von Weltklasse und das legendäre Künefe.",
+      "pl": "Wielowyznaniowe dziedzictwo starożytnej Antiochii, grota św. Piotra, mozaiki światowej klasy oraz legendarne künefe."
     },
     "center": [
       36.2028,
@@ -968,11 +1274,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Hatay şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Hatay is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Hatay is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Hatay lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Środkową część prowincji Hatay można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#0E7490",
     "heroImage": "/images/cities/hatay.jpg"
@@ -982,16 +1292,22 @@
     "plateCode": "32",
     "name": {
       "tr": "Isparta",
-      "en": "Isparta"
+      "en": "Isparta",
+      "de": "Isparta",
+      "pl": "Isparta"
     },
     "regionId": "akdeniz",
     "region": {
       "tr": "Akdeniz",
-      "en": "Mediterranean"
+      "en": "Mediterranean",
+      "de": "Mittelmeerraum",
+      "pl": "Śródziemnomorski"
     },
     "tagline": {
       "tr": "Gül ve lavanta bahçelerinin kokusu, Eğirdir Gölü’nün yedi rengi ve Pisidya Antiokheia.",
-      "en": "Fragrant rose and lavender fields, seven-hued Lake Eğirdir, and ancient Pisidian Antioch."
+      "en": "Fragrant rose and lavender fields, seven-hued Lake Eğirdir, and ancient Pisidian Antioch.",
+      "de": "Duftende Rosen- und Lavendelfelder, der siebenfarbige Eğirdir-See und das antike Pisidische Antiochia.",
+      "pl": "Pachnące pola róż i lawendy, siedmiobarwne jezioro Eğirdir oraz starożytna Antiochia Pisydyjska."
     },
     "center": [
       37.7648,
@@ -1000,11 +1316,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Isparta şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Isparta is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Isparta is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Isparta lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Isparty można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#0E7490",
     "heroImage": "/images/cities/isparta.jpg"
@@ -1014,16 +1334,22 @@
     "plateCode": "33",
     "name": {
       "tr": "Mersin",
-      "en": "Mersin"
+      "en": "Mersin",
+      "de": "Mersin",
+      "pl": "Mersin"
     },
     "regionId": "akdeniz",
     "region": {
       "tr": "Akdeniz",
-      "en": "Mediterranean"
+      "en": "Mediterranean",
+      "de": "Mittelmeerraum",
+      "pl": "Śródziemnomorski"
     },
     "tagline": {
       "tr": "Kızkalesi’nin masalsı silueti, Cennet-Cehennem Obrukları, Tarsus mirası ve tantuni.",
-      "en": "Sea-bound Maiden's Castle (Kızkalesi), Heaven & Hell sinkholes, ancient Tarsus, and vibrant coast."
+      "en": "Sea-bound Maiden's Castle (Kızkalesi), Heaven & Hell sinkholes, ancient Tarsus, and vibrant coast.",
+      "de": "Die auf dem Meer gelegene Burg „Maiden’s Castle“ (Kızkalesi), die Dolinen „Himmel und Hölle“, das antike Tarsus und die pulsierende Küste.",
+      "pl": "Zamek Dziewicy (Kızkalesi) nad brzegiem morza, leje krasowe „Niebo i Piekło”, starożytny Tars oraz tętniące życiem wybrzeże."
     },
     "center": [
       36.8121,
@@ -1032,11 +1358,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Mersin şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Mersin is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Mersin is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Mersin lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Mersinu można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#0E7490",
     "heroImage": "/images/cities/mersin.jpg"
@@ -1046,16 +1376,22 @@
     "plateCode": "34",
     "name": {
       "tr": "İstanbul",
-      "en": "Istanbul"
+      "en": "Istanbul",
+      "de": "Istanbul",
+      "pl": "Istanbul"
     },
     "regionId": "marmara",
     "region": {
       "tr": "Marmara",
-      "en": "Marmara"
+      "en": "Marmara",
+      "de": "Marmara",
+      "pl": "Marmara"
     },
     "tagline": {
       "tr": "İki kıtayı birleştiren imparatorluklar başkenti, Boğaz esintisi ve yaşayan tarih.",
-      "en": "The timeless bridge between two continents, Bosphorus breezes, and living imperial heritage."
+      "en": "The timeless bridge between two continents, Bosphorus breezes, and living imperial heritage.",
+      "de": "Die zeitlose Brücke zwischen zwei Kontinenten, die Brise vom Bosporus und das lebendige kaiserliche Erbe.",
+      "pl": "Ponadczasowy most łączący dwa kontynenty, bryza znad Bosforu i żywe dziedzictwo imperium."
     },
     "heroImage": "/images/cities/istanbul.jpg",
     "center": [
@@ -1065,11 +1401,15 @@
     "defaultZoom": 13,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "İstanbulkart ile T1 Tramvay ve şehir hatları vapurlarını kullanarak trafikten kaçının.",
-      "en": "Use an Istanbulkart on the T1 Tram and Bosphorus ferries to breeze past city traffic."
+      "en": "Use an Istanbulkart on the T1 Tram and Bosphorus ferries to breeze past city traffic.",
+      "de": "Nutzen Sie die Istanbulkart in der Straßenbahnlinie T1 und auf den Bosporus-Fähren, um dem Stadtverkehr mühelos zu entkommen.",
+      "pl": "Korzystaj z karty Istanbulkart w tramwajach linii T1 i na promach kursujących po Bosforze, aby z łatwością ominąć miejskie korki."
     },
     "accentColor": "#C8522E"
   },
@@ -1078,16 +1418,22 @@
     "plateCode": "35",
     "name": {
       "tr": "İzmir",
-      "en": "Izmir"
+      "en": "Izmir",
+      "de": "Izmir",
+      "pl": "Izmir"
     },
     "regionId": "ege",
     "region": {
       "tr": "Ege",
-      "en": "Aegean"
+      "en": "Aegean",
+      "de": "Ägäis",
+      "pl": "Morze Egejskie"
     },
     "tagline": {
       "tr": "Kordon’da gün batımı, binlerce yıllık Kemeraltı çarşısı ve özgün Ege mutfağı.",
-      "en": "Golden sunsets on Kordon, centuries-old Kemeraltı bazaar, and vibrant Aegean gastronomy."
+      "en": "Golden sunsets on Kordon, centuries-old Kemeraltı bazaar, and vibrant Aegean gastronomy.",
+      "de": "Goldene Sonnenuntergänge am Kordon, der jahrhundertealte Kemeraltı-Basar und die lebendige ägäische Küche.",
+      "pl": "Złote zachody słońca na Kordonie, wielowiekowy bazar Kemeraltı oraz bogata kuchnia regionu Morza Egejskiego."
     },
     "heroImage": "/images/cities/izmir.jpg",
     "center": [
@@ -1097,11 +1443,15 @@
     "defaultZoom": 13,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Ekim",
-      "en": "Apr – Jun & Sep – Oct"
+      "en": "Apr – Jun & Sep – Oct",
+      "de": "April – Juni & September – Oktober",
+      "pl": "kwiecień – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "İzmirim Kart ile Konak – Karşıyaka vapuru ve Konak Tramvayı şehri keşfetmenin en keyifli yolu.",
-      "en": "Grab an Izmirim Kart for Konak ferries and the waterfront tram for effortless exploring."
+      "en": "Grab an Izmirim Kart for Konak ferries and the waterfront tram for effortless exploring.",
+      "de": "Holen Sie sich eine „Izmirim Kart“ für die Fähren nach Konak und die Straßenbahn entlang der Uferpromenade, um die Stadt ganz bequem zu erkunden.",
+      "pl": "Kup kartę Izmirim Kart, aby bez trudu korzystać z promów w dzielnicy Konak i tramwajów wzdłuż nabrzeża."
     },
     "accentColor": "#1B6B84"
   },
@@ -1110,16 +1460,22 @@
     "plateCode": "36",
     "name": {
       "tr": "Kars",
-      "en": "Kars"
+      "en": "Kars",
+      "de": "Kars",
+      "pl": "Kars"
     },
     "regionId": "dogu-anadolu",
     "region": {
       "tr": "Doğu Anadolu",
-      "en": "Eastern Anatolia"
+      "en": "Eastern Anatolia",
+      "de": "Ostanatolien",
+      "pl": "Anatolia Wschodnia"
     },
     "tagline": {
       "tr": "UNESCO mirası Ani Harabeleri, Baltık mimarisi taş sokaklar, Çıldır Gölü ve Doğu Ekspresi.",
-      "en": "UNESCO medieval ruins of Ani, Baltic stone boulevards, frozen Lake Çıldır, and the Eastern Express."
+      "en": "UNESCO medieval ruins of Ani, Baltic stone boulevards, frozen Lake Çıldır, and the Eastern Express.",
+      "de": "Die mittelalterlichen Ruinen von Ani (UNESCO-Weltkulturerbe), die Steinpromenaden am Baltischen Meer, der zugefrorene Çıldır-See und der Orient-Express.",
+      "pl": "Średniowieczne ruiny Ani wpisane na listę UNESCO, kamienne bulwary nad Morzem Bałtyckim, zamarznięte jezioro Çıldır oraz pociąg „Eastern Express”."
     },
     "center": [
       40.6013,
@@ -1128,11 +1484,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Eylül & Kış Sporları",
-      "en": "May – Sep & Winter Ski"
+      "en": "May – Sep & Winter Ski",
+      "de": "Mai – September & Skisaison im Winter",
+      "pl": "Maj – wrzesień oraz sezon narciarski"
     },
     "transportTip": {
       "tr": "Kars şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Kars is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Kars is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Kars lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Środkową część Karsu można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2C5E8A"
   },
@@ -1141,16 +1501,22 @@
     "plateCode": "37",
     "name": {
       "tr": "Kastamonu",
-      "en": "Kastamonu"
+      "en": "Kastamonu",
+      "de": "Kastamonu",
+      "pl": "Kastamonu"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "UNESCO mirası ahşap Mahmut Bey Camii, Valla Kanyonu, tarihi konaklar ve İstiklal Yolu.",
-      "en": "UNESCO wooden Mahmut Bey Mosque, towering Valla Canyon, historic Ottoman mansions, and Black Sea coves."
+      "en": "UNESCO wooden Mahmut Bey Mosque, towering Valla Canyon, historic Ottoman mansions, and Black Sea coves.",
+      "de": "Die von der UNESCO zum Weltkulturerbe erklärte Mahmut-Bey-Moschee aus Holz, der imposante Valla-Canyon, historische osmanische Herrenhäuser und die Buchten am Schwarzen Meer.",
+      "pl": "Drewniany meczet Mahmuta Beya wpisany na listę UNESCO, imponujący kanion Valla, zabytkowe rezydencje osmańskie oraz zatoczki Morza Czarnego."
     },
     "center": [
       41.3887,
@@ -1159,11 +1525,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Kastamonu şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Kastamonu is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Kastamonu is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Kastamonu lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Kastamonu można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#2E7D5B"
   },
@@ -1172,16 +1542,22 @@
     "plateCode": "38",
     "name": {
       "tr": "Kayseri",
-      "en": "Kayseri"
+      "en": "Kayseri",
+      "de": "Kayseri",
+      "pl": "Kayseri"
     },
     "regionId": "ic-anadolu",
     "region": {
       "tr": "İç Anadolu",
-      "en": "Central Anatolia"
+      "en": "Central Anatolia",
+      "de": "Zentralanatolien",
+      "pl": "Anatolia Środkowa"
     },
     "tagline": {
       "tr": "Erciyes’in volkanik zirvesi, 4.000 yıllık Kültepe tabletleri, Selçuklu külliyeleri ve mantı.",
-      "en": "Volcanic Mount Erciyes skiing, 4,000-year Kültepe trade tablets, Seljuk architecture, and mantı."
+      "en": "Volcanic Mount Erciyes skiing, 4,000-year Kültepe trade tablets, Seljuk architecture, and mantı.",
+      "de": "Skifahren auf dem Vulkan Erciyes, die 4.000 Jahre alten Handelstafeln von Kültepe, seldschukische Architektur und Mantı.",
+      "pl": "Narciarstwo na wulkanicznej górze Erciyes, 4-tysięczne tabliczki handlowe z Kültepe, architektura seldżucka i mantı."
     },
     "center": [
       38.7312,
@@ -1190,11 +1566,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Haziran & Eylül – Ekim",
-      "en": "May – Jun & Sep – Oct"
+      "en": "May – Jun & Sep – Oct",
+      "de": "Mai – Juni & September – Oktober",
+      "pl": "maj – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Kayseri şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Kayseri is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Kayseri is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Kayseri lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Kayseri można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#B97919",
     "heroImage": "/images/cities/kayseri.jpg"
@@ -1204,16 +1584,22 @@
     "plateCode": "39",
     "name": {
       "tr": "Kırklareli",
-      "en": "Kırklareli"
+      "en": "Kırklareli",
+      "de": "Kırklareli",
+      "pl": "Kırklareli"
     },
     "regionId": "marmara",
     "region": {
       "tr": "Marmara",
-      "en": "Marmara"
+      "en": "Marmara",
+      "de": "Marmara",
+      "pl": "Marmara"
     },
     "tagline": {
       "tr": "İğneada Longoz Ormanları, Dupnisa Mağarası, Trakya bağ rotası ve Kıyıköy sahili.",
-      "en": "Flooded Igneada Longoz forests, Dupnisa Cave, Thracian vineyard trails, and coastal Kıyıköy."
+      "en": "Flooded Igneada Longoz forests, Dupnisa Cave, Thracian vineyard trails, and coastal Kıyıköy.",
+      "de": "Die überschwemmten Wälder von Igneada Longoz, die Dupnisa-Höhle, die thrakischen Weinbergwege und die Küstenstadt Kıyıköy.",
+      "pl": "Zalane lasy Igneada Longoz, jaskinia Dupnisa, trackie szlaki winiarskie oraz nadmorskie miasteczko Kıyıköy."
     },
     "center": [
       41.7333,
@@ -1222,11 +1608,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Kırklareli şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Kırklareli is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Kırklareli is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Kırklareli lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Kırklareli można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#C8522E",
     "heroImage": "/images/cities/kirklareli.jpg"
@@ -1236,16 +1626,22 @@
     "plateCode": "40",
     "name": {
       "tr": "Kırşehir",
-      "en": "Kırşehir"
+      "en": "Kırşehir",
+      "de": "Kırşehir",
+      "pl": "Kırşehir"
     },
     "regionId": "ic-anadolu",
     "region": {
       "tr": "İç Anadolu",
-      "en": "Central Anatolia"
+      "en": "Central Anatolia",
+      "de": "Zentralanatolien",
+      "pl": "Anatolia Środkowa"
     },
     "tagline": {
       "tr": "Ahi Evran’ın esnaf ahlakı, Cacabey Gökbilim Medresesi ve UNESCO Müzik Şehri.",
-      "en": "Home of the Ahi guild tradition, Cacabey Astronomy Madrasa, and UNESCO Creative City of Music."
+      "en": "Home of the Ahi guild tradition, Cacabey Astronomy Madrasa, and UNESCO Creative City of Music.",
+      "de": "Heimat der Tradition der Ahi-Gilde, der Cacabey-Astronomie-Madrasa und UNESCO-Kreativstadt der Musik.",
+      "pl": "Miejsce, w którym kultywowana jest tradycja cechu Ahi, siedziba Madrasy Astronomicznej w Cacabey oraz miasto wpisane na listę kreatywnych miast muzycznych UNESCO."
     },
     "center": [
       39.1425,
@@ -1254,11 +1650,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Haziran & Eylül – Ekim",
-      "en": "May – Jun & Sep – Oct"
+      "en": "May – Jun & Sep – Oct",
+      "de": "Mai – Juni & September – Oktober",
+      "pl": "maj – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Kırşehir şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Kırşehir is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Kırşehir is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Kırşehir lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Kırşehir można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#B97919"
   },
@@ -1267,16 +1667,22 @@
     "plateCode": "41",
     "name": {
       "tr": "Kocaeli",
-      "en": "Kocaeli"
+      "en": "Kocaeli",
+      "de": "Kocaeli",
+      "pl": "Kocaeli"
     },
     "regionId": "marmara",
     "region": {
       "tr": "Marmara",
-      "en": "Marmara"
+      "en": "Marmara",
+      "de": "Marmara",
+      "pl": "Marmara"
     },
     "tagline": {
       "tr": "Antik Nikomedia mirası, Ormanya doğal yaşam parkı, Kartepe zirvesi ve Kerpe kayalıkları.",
-      "en": "Ancient Roman Nicomedia, Ormanya forest park, Kartepe summit views, and sculpted Kerpe cliffs."
+      "en": "Ancient Roman Nicomedia, Ormanya forest park, Kartepe summit views, and sculpted Kerpe cliffs.",
+      "de": "Das antike römische Nikomedia, der Ormanya-Waldpark, die Aussicht vom Gipfel des Kartepe und die zerklüfteten Klippen von Kerpe.",
+      "pl": "Starożytna rzymska Nikomedia, park leśny Ormanya, widoki ze szczytu Kartepe oraz rzeźbione klify Kerpe."
     },
     "center": [
       40.7654,
@@ -1285,11 +1691,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Kocaeli şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Kocaeli is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Kocaeli is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Kocaeli lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Kocaeli można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#C8522E",
     "heroImage": "/images/cities/kocaeli.jpg"
@@ -1299,16 +1709,22 @@
     "plateCode": "42",
     "name": {
       "tr": "Konya",
-      "en": "Konya"
+      "en": "Konya",
+      "de": "Konya",
+      "pl": "Konya"
     },
     "regionId": "ic-anadolu",
     "region": {
       "tr": "İç Anadolu",
-      "en": "Central Anatolia"
+      "en": "Central Anatolia",
+      "de": "Zentralanatolien",
+      "pl": "Anatolia Środkowa"
     },
     "tagline": {
       "tr": "Mevlana Celaleddin Rumi’nin hoşgörü diyarı, 9.000 yıllık Çatalhöyük ve Selçuklu başkenti.",
-      "en": "Mevlana Rumi's spiritual sanctuary, 9,000-year UNESCO Çatalhöyük, and Seljuk imperial splendor."
+      "en": "Mevlana Rumi's spiritual sanctuary, 9,000-year UNESCO Çatalhöyük, and Seljuk imperial splendor.",
+      "de": "Mevlana Rumis spiritueller Zufluchtsort, das 9.000 Jahre alte UNESCO-Weltkulturerbe Çatalhöyük und die Pracht des seldschukischen Reiches.",
+      "pl": "Duchowe sanktuarium Mevlany Rumiego, Çatalhöyük – miejsce wpisane na listę UNESCO, którego historia sięga 9 000 lat, oraz imperialny blask imperium seldżuckiego."
     },
     "center": [
       37.8746,
@@ -1317,11 +1733,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Haziran & Eylül – Ekim",
-      "en": "May – Jun & Sep – Oct"
+      "en": "May – Jun & Sep – Oct",
+      "de": "Mai – Juni & September – Oktober",
+      "pl": "maj – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Konya şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Konya is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Konya is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Konya lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Konya można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#B97919",
     "heroImage": "/images/cities/konya.jpg"
@@ -1331,16 +1751,22 @@
     "plateCode": "43",
     "name": {
       "tr": "Kütahya",
-      "en": "Kütahya"
+      "en": "Kütahya",
+      "de": "Kütahya",
+      "pl": "Kütahya"
     },
     "regionId": "ege",
     "region": {
       "tr": "Ege",
-      "en": "Aegean"
+      "en": "Aegean",
+      "de": "Ägäis",
+      "pl": "Morze Egejskie"
     },
     "tagline": {
       "tr": "UNESCO Zanaat ve Halk Sanatları kenti, Aizanoi Zeus Tapınağı ve eşsiz çini ustalığı.",
-      "en": "UNESCO City of Crafts & Folk Art, Roman Temple of Zeus at Aizanoi, and luminous turquoise ceramics."
+      "en": "UNESCO City of Crafts & Folk Art, Roman Temple of Zeus at Aizanoi, and luminous turquoise ceramics.",
+      "de": "UNESCO-Stadt des Kunsthandwerks und der Volkskunst, der römische Zeustempel in Aizanoi und leuchtend türkisfarbene Keramik.",
+      "pl": "Miasto rzemiosła i sztuki ludowej UNESCO, rzymska świątynia Zeusa w Aizanoi oraz ceramika w jaskrawym turkusowym kolorze."
     },
     "center": [
       39.4167,
@@ -1349,11 +1775,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Ekim",
-      "en": "Apr – Jun & Sep – Oct"
+      "en": "Apr – Jun & Sep – Oct",
+      "de": "April – Juni & September – Oktober",
+      "pl": "kwiecień – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Kütahya şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Kütahya is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Kütahya is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Kütahya lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Kütahya można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#1B6B84",
     "heroImage": "/images/cities/kutahya.jpg"
@@ -1363,16 +1793,22 @@
     "plateCode": "44",
     "name": {
       "tr": "Malatya",
-      "en": "Malatya"
+      "en": "Malatya",
+      "de": "Malatya",
+      "pl": "Malatya"
     },
     "regionId": "dogu-anadolu",
     "region": {
       "tr": "Doğu Anadolu",
-      "en": "Eastern Anatolia"
+      "en": "Eastern Anatolia",
+      "de": "Ostanatolien",
+      "pl": "Anatolia Wschodnia"
     },
     "tagline": {
       "tr": "UNESCO mirası Arslantepe Höyüğü, Levent Vadisi kanyonu ve dünya kayısı başkenti.",
-      "en": "UNESCO Arslantepe royal palace mound, dramatic Levent Valley cliffs, and world apricot capital."
+      "en": "UNESCO Arslantepe royal palace mound, dramatic Levent Valley cliffs, and world apricot capital.",
+      "de": "Der von der UNESCO anerkannte Königspalast-Hügel von Arslantepe, die beeindruckenden Klippen des Levent-Tals und die Welthauptstadt der Aprikosen.",
+      "pl": "Kopiec pałacu królewskiego w Arslantepe (wpisany na listę UNESCO), imponujące klify doliny Levent oraz światowa stolica moreli."
     },
     "center": [
       38.3552,
@@ -1381,11 +1817,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Eylül & Kış Sporları",
-      "en": "May – Sep & Winter Ski"
+      "en": "May – Sep & Winter Ski",
+      "de": "Mai – September & Skisaison im Winter",
+      "pl": "Maj – wrzesień oraz sezon narciarski"
     },
     "transportTip": {
       "tr": "Malatya şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Malatya is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Malatya is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Malatya lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Malatyi można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2C5E8A"
   },
@@ -1394,16 +1834,22 @@
     "plateCode": "45",
     "name": {
       "tr": "Manisa",
-      "en": "Manisa"
+      "en": "Manisa",
+      "de": "Manisa",
+      "pl": "Manisa"
     },
     "regionId": "ege",
     "region": {
       "tr": "Ege",
-      "en": "Aegean"
+      "en": "Aegean",
+      "de": "Ägäis",
+      "pl": "Morze Egejskie"
     },
     "tagline": {
       "tr": "Paranın icat edildiği Sardes, Spil Dağı laleleri, Şehzadeler mirası ve Mesir Macunu.",
-      "en": "Sardis where coinage was invented, Mount Spil tulips, Ottoman imperial mosques, and Mesir festival."
+      "en": "Sardis where coinage was invented, Mount Spil tulips, Ottoman imperial mosques, and Mesir festival.",
+      "de": "Sardis, wo die Münzprägung erfunden wurde, Tulpen am Berg Spil, osmanische Kaiser-Moscheen und das Mesir-Fest.",
+      "pl": "Sardis – miejsce, w którym wynaleziono monetę, tulipany na górze Spil, cesarskie meczety osmańskie oraz festiwal Mesir."
     },
     "center": [
       38.6191,
@@ -1412,11 +1858,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Ekim",
-      "en": "Apr – Jun & Sep – Oct"
+      "en": "Apr – Jun & Sep – Oct",
+      "de": "April – Juni & September – Oktober",
+      "pl": "kwiecień – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Manisa şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Manisa is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Manisa is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Manisa lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Manisy można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#1B6B84",
     "heroImage": "/images/cities/manisa.jpg"
@@ -1426,16 +1876,22 @@
     "plateCode": "46",
     "name": {
       "tr": "Kahramanmaraş",
-      "en": "Kahramanmaraş"
+      "en": "Kahramanmaraş",
+      "de": "Kahramanmaraş",
+      "pl": "Kahramanmaraş"
     },
     "regionId": "akdeniz",
     "region": {
       "tr": "Akdeniz",
-      "en": "Mediterranean"
+      "en": "Mediterranean",
+      "de": "Mittelmeerraum",
+      "pl": "Śródziemnomorski"
     },
     "tagline": {
       "tr": "Germanicia mozaikleri, Başkonuş Yaylası, edebiyat mirası ve dünyaca ünlü dövme dondurma.",
-      "en": "Germanicia Roman mosaics, cedar-scented Başkonuş highlands, poetry heritage, and famous ice cream."
+      "en": "Germanicia Roman mosaics, cedar-scented Başkonuş highlands, poetry heritage, and famous ice cream.",
+      "de": "Römische Mosaike in Germanicia, das nach Zedern duftende Başkonuş-Hochland, das poetische Erbe und das berühmte Eis.",
+      "pl": "Rzymskie mozaiki w Germanicii, pachnące cedrem wyżyny Başkonuş, dziedzictwo poetyckie i słynne lody."
     },
     "center": [
       37.5858,
@@ -1444,11 +1900,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Kahramanmaraş şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Kahramanmaraş is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Kahramanmaraş is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Kahramanmaraş lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Kahramanmaraş można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#0E7490",
     "heroImage": "/images/cities/kahramanmaras.jpg"
@@ -1458,16 +1918,22 @@
     "plateCode": "47",
     "name": {
       "tr": "Mardin",
-      "en": "Mardin"
+      "en": "Mardin",
+      "de": "Mardin",
+      "pl": "Mardin"
     },
     "regionId": "guneydogu-anadolu",
     "region": {
       "tr": "Güneydoğu Anadolu",
-      "en": "Southeastern Anatolia"
+      "en": "Southeastern Anatolia",
+      "de": "Südostanatolien",
+      "pl": "Południowo-wschodnia Anatolia"
     },
     "tagline": {
       "tr": "Gündüz seyranlık gece gerdanlık sarı taş evler, Mezopotamya ovası ve Süryani manastırları.",
-      "en": "Honey-hued limestone terraces overlooking Mesopotamia, ancient Syriac monasteries, and artisan silver filigree."
+      "en": "Honey-hued limestone terraces overlooking Mesopotamia, ancient Syriac monasteries, and artisan silver filigree.",
+      "de": "Honigfarbene Kalksteinterrassen mit Blick auf Mesopotamien, alte syrische Klöster und handgefertigte Silberfiligranarbeiten.",
+      "pl": "Terasowe uprawy z wapienia w odcieniach miodowych, z widokiem na Mezopotamię, starożytne klasztory syryjskie oraz ręcznie wykonane wyroby ze srebra w technice filigranowej."
     },
     "center": [
       37.3212,
@@ -1476,11 +1942,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Mayıs & Eylül – Kasım",
-      "en": "Apr – May & Sep – Nov"
+      "en": "Apr – May & Sep – Nov",
+      "de": "April – Mai & September – November",
+      "pl": "kwiecień – maj oraz wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Mardin şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Mardin is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Mardin is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Mardin lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Mardinu można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#A64B2A",
     "heroImage": "/images/cities/mardin.jpg"
@@ -1490,16 +1960,22 @@
     "plateCode": "48",
     "name": {
       "tr": "Muğla",
-      "en": "Muğla"
+      "en": "Muğla",
+      "de": "Muğla",
+      "pl": "Muğla"
     },
     "regionId": "ege",
     "region": {
       "tr": "Ege",
-      "en": "Aegean"
+      "en": "Aegean",
+      "de": "Ägäis",
+      "pl": "Morze Egejskie"
     },
     "tagline": {
       "tr": "Bodrum’dan Fethiye Ölüdeniz’e, Karya ve Likya antik kentleriyle turkuaz cennet.",
-      "en": "From Bodrum Castle to Fethiye's Ölüdeniz lagoon, linking ancient Carian and Lycian turquoise coves."
+      "en": "From Bodrum Castle to Fethiye's Ölüdeniz lagoon, linking ancient Carian and Lycian turquoise coves.",
+      "de": "Von der Burg von Bodrum bis zur Lagune von Ölüdeniz bei Fethiye, vorbei an den türkisfarbenen Buchten des antiken Karien und Lykien.",
+      "pl": "Od zamku w Bodrum do laguny Ölüdeniz w Fethiye, łącząc starożytne turkusowe zatoczki Karii i Licii."
     },
     "center": [
       37.2153,
@@ -1508,11 +1984,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Ekim",
-      "en": "Apr – Jun & Sep – Oct"
+      "en": "Apr – Jun & Sep – Oct",
+      "de": "April – Juni & September – Oktober",
+      "pl": "kwiecień – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Muğla şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Muğla is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Muğla is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Muğla lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Środkową część prowincji Muğla można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#1B6B84",
     "heroImage": "/images/cities/mugla.jpg"
@@ -1522,16 +2002,22 @@
     "plateCode": "49",
     "name": {
       "tr": "Muş",
-      "en": "Muş"
+      "en": "Muş",
+      "de": "Muş",
+      "pl": "Muş"
     },
     "regionId": "dogu-anadolu",
     "region": {
       "tr": "Doğu Anadolu",
-      "en": "Eastern Anatolia"
+      "en": "Eastern Anatolia",
+      "de": "Ostanatolien",
+      "pl": "Anatolia Wschodnia"
     },
     "tagline": {
       "tr": "1071 Malazgirt Zaferi’nin kapısı, Murat Köprüsü ve baharda kızıl lalelerle dolan Muş Ovası.",
-      "en": "Historic 1071 Manzikert battlefield, Seljuk Murat Bridge, and scarlet wild tulips of Muş Plain."
+      "en": "Historic 1071 Manzikert battlefield, Seljuk Murat Bridge, and scarlet wild tulips of Muş Plain.",
+      "de": "Das historische Schlachtfeld von Manzikert aus dem Jahr 1071, die seldschukische Murat-Brücke und die scharlachroten wilden Tulpen der Muş-Ebene.",
+      "pl": "Historyczne pole bitwy pod Manzikertem z 1071 r., most Seljuk Murat oraz szkarłatne dzikie tulipany na równinie Muş."
     },
     "center": [
       38.7433,
@@ -1540,11 +2026,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Eylül & Kış Sporları",
-      "en": "May – Sep & Winter Ski"
+      "en": "May – Sep & Winter Ski",
+      "de": "Mai – September & Skisaison im Winter",
+      "pl": "Maj – wrzesień oraz sezon narciarski"
     },
     "transportTip": {
       "tr": "Muş şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Muş is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Muş is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Muş lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Kleinbusse oder ein Mietwagen am besten.",
+      "pl": "Centrum miasta Muş można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2C5E8A"
   },
@@ -1553,16 +2043,22 @@
     "plateCode": "50",
     "name": {
       "tr": "Nevşehir (Kapadokya)",
-      "en": "Nevşehir (Cappadocia)"
+      "en": "Nevşehir (Cappadocia)",
+      "de": "Nevşehir (Cappadocia)",
+      "pl": "Nevşehir (Cappadocia)"
     },
     "regionId": "ic-anadolu",
     "region": {
       "tr": "İç Anadolu",
-      "en": "Central Anatolia"
+      "en": "Central Anatolia",
+      "de": "Zentralanatolien",
+      "pl": "Anatolia Środkowa"
     },
     "tagline": {
       "tr": "Peri bacaları, gün doğumunda süzülen sıcak hava balonları, yeraltı şehirleri ve kaya oyma vadiler.",
-      "en": "Sculpted fairy chimneys, sunrise hot-air balloons, underground cities, and ancient rock-carved valleys."
+      "en": "Sculpted fairy chimneys, sunrise hot-air balloons, underground cities, and ancient rock-carved valleys.",
+      "de": "Skulpturartig geformte Feenkamine, Heißluftballons bei Sonnenaufgang, unterirdische Städte und uralte, in den Fels gehauene Täler.",
+      "pl": "Rzeźbione kominy wróżek, balony na ogrzane powietrze o wschodzie słońca, podziemne miasta i starożytne doliny wyrzeźbione w skale."
     },
     "heroImage": "/images/cities/nevsehir.jpg",
     "center": [
@@ -1572,11 +2068,15 @@
     "defaultZoom": 12,
     "bestTime": {
       "tr": "Mayıs – Haziran & Eylül – Ekim",
-      "en": "May – Jun & Sep – Oct"
+      "en": "May – Jun & Sep – Oct",
+      "de": "Mai – Juni & September – Oktober",
+      "pl": "maj – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Göreme, Uçhisar ve Avanos arasında minibüsler işler; vadiler için araç veya rehberli tur idealdir.",
-      "en": "Minibuses link Göreme, Uçhisar, and Avanos; renting a car is ideal for sunset valleys."
+      "en": "Minibuses link Göreme, Uçhisar, and Avanos; renting a car is ideal for sunset valleys.",
+      "de": "Minibusse verbinden Göreme, Uçhisar und Avanos; für Ausflüge in die Täler bei Sonnenuntergang ist ein Mietwagen ideal.",
+      "pl": "Minibusy kursują między Göreme, Uçhisar i Avanos; wynajem samochodu to najlepszy sposób na zwiedzanie dolin o zachodzie słońca."
     },
     "accentColor": "#B97919"
   },
@@ -1585,16 +2085,22 @@
     "plateCode": "51",
     "name": {
       "tr": "Niğde",
-      "en": "Niğde"
+      "en": "Niğde",
+      "de": "Niğde",
+      "pl": "Niğde"
     },
     "regionId": "ic-anadolu",
     "region": {
       "tr": "İç Anadolu",
-      "en": "Central Anatolia"
+      "en": "Central Anatolia",
+      "de": "Zentralanatolien",
+      "pl": "Anatolia Środkowa"
     },
     "tagline": {
       "tr": "Aladağlar’ın görkemli zirveleri, Gümüşler Kaya Manastırı ve Selçuklu başyapıtları.",
-      "en": "Alpine peaks of Aladağlar National Park, smiling Virgin fresco of Gümüşler Monastery, and Seljuk heritage."
+      "en": "Alpine peaks of Aladağlar National Park, smiling Virgin fresco of Gümüşler Monastery, and Seljuk heritage.",
+      "de": "Die Alpengipfel des Aladağlar-Nationalparks, das Fresko der lächelnden Jungfrau im Gümüşler-Kloster und das Erbe der Seldschuken.",
+      "pl": "Alpejskie szczyty Parku Narodowego Aladağlar, uśmiechnięty fresk Matki Boskiej w klasztorze Gümüşler oraz dziedzictwo seldżuckie."
     },
     "center": [
       37.9667,
@@ -1603,11 +2109,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Haziran & Eylül – Ekim",
-      "en": "May – Jun & Sep – Oct"
+      "en": "May – Jun & Sep – Oct",
+      "de": "Mai – Juni & September – Oktober",
+      "pl": "maj – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Niğde şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Niğde is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Niğde is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Niğde lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Niğde można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#B97919"
   },
@@ -1616,16 +2126,22 @@
     "plateCode": "52",
     "name": {
       "tr": "Ordu",
-      "en": "Ordu"
+      "en": "Ordu",
+      "de": "Ordu",
+      "pl": "Ordu"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "Boztepe’den Karadeniz panoraması, Perşembe Yaylası menderesleri ve Yason Burnu.",
-      "en": "Cable car panoramas from Boztepe, winding Perşembe Plateau meanders, and sunset Cape Jason."
+      "en": "Cable car panoramas from Boztepe, winding Perşembe Plateau meanders, and sunset Cape Jason.",
+      "de": "Panoramaaufnahmen von der Seilbahn auf dem Boztepe, die gewundenen Mäander der Perşembe-Hochebene und das Kap Jason bei Sonnenuntergang.",
+      "pl": "Panoramy z kolejki linowej na Boztepe, kręte zakręty płaskowyżu Perşembe oraz zachód słońca na przylądku Jason."
     },
     "center": [
       40.9839,
@@ -1634,11 +2150,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Ordu şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Ordu is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Ordu is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Ordu lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Ordu można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2E7D5B"
   },
@@ -1647,16 +2167,22 @@
     "plateCode": "53",
     "name": {
       "tr": "Rize",
-      "en": "Rize"
+      "en": "Rize",
+      "de": "Rize",
+      "pl": "Rize"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "Kaçkar Dağları’nın bulut denizi, Ayder ve Pokut yaylaları, Zilkale ve zümrüt çay bahçeleri.",
-      "en": "Emerald tea terraces, cloud-wrapped Pokut & Ayder plateaus, cliffside Zilkale, and Kaçkar peaks."
+      "en": "Emerald tea terraces, cloud-wrapped Pokut & Ayder plateaus, cliffside Zilkale, and Kaçkar peaks.",
+      "de": "Smaragdgrüne Teeplantagen, die in Wolken gehüllten Hochebenen von Pokut und Ayder, das auf einer Klippe gelegene Zilkale und die Gipfel des Kaçkar-Gebirges.",
+      "pl": "Szmaragdowe tarasy herbaciane, spowite chmurami płaskowyże Pokut i Ayder, położone na skraju urwiska Zilkale oraz szczyty Kaçkar."
     },
     "center": [
       41.0201,
@@ -1665,11 +2191,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Rize şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Rize is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Rize is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Rize lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und historischen Stätten eignen sich regionale Kleinbusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Rize można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2E7D5B"
   },
@@ -1678,16 +2208,22 @@
     "plateCode": "54",
     "name": {
       "tr": "Sakarya",
-      "en": "Sakarya"
+      "en": "Sakarya",
+      "de": "Sakarya",
+      "pl": "Sakarya"
     },
     "regionId": "marmara",
     "region": {
       "tr": "Marmara",
-      "en": "Marmara"
+      "en": "Marmara",
+      "de": "Marmara",
+      "pl": "Marmara"
     },
     "tagline": {
       "tr": "Sapanca Gölü’nün dinginliği, Justinianus Köprüsü, Acarlar Longozu ve Taraklı’nın ahşap evleri.",
-      "en": "Serene Lake Sapanca, 6th-century Justinianus Bridge, Acarlar Flooded Forest, and Ottoman Taraklı."
+      "en": "Serene Lake Sapanca, 6th-century Justinianus Bridge, Acarlar Flooded Forest, and Ottoman Taraklı.",
+      "de": "Der ruhige Sapanca-See, die Justinianus-Brücke aus dem 6. Jahrhundert, der überschwemmte Wald von Acarlar und das osmanische Taraklı.",
+      "pl": "Spokojne jezioro Sapanca, most Justyniana z VI wieku, zalany las Acarlar oraz osmańskie Taraklı."
     },
     "center": [
       40.7569,
@@ -1696,11 +2232,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Sakarya şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Sakarya is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Sakarya is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Sakarya lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Sakaryi można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#C8522E",
     "heroImage": "/images/cities/sakarya.jpg"
@@ -1710,16 +2250,22 @@
     "plateCode": "55",
     "name": {
       "tr": "Samsun",
-      "en": "Samsun"
+      "en": "Samsun",
+      "de": "Samsun",
+      "pl": "Samsun"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "19 Mayıs 1919’un bağımsızlık meşalesi, Bandırma Vapuru ve Kızılırmak Kuş Cenneti.",
-      "en": "Birthplace of Turkey's Independence on May 19, 1919, Bandırma Ferry Museum, and Kızılırmak Delta."
+      "en": "Birthplace of Turkey's Independence on May 19, 1919, Bandırma Ferry Museum, and Kızılırmak Delta.",
+      "de": "Geburtsort der türkischen Unabhängigkeit am 19. Mai 1919, das Fährenmuseum von Bandırma und das Kızılırmak-Delta.",
+      "pl": "Miejsce, w którym 19 maja 1919 r. narodziła się niepodległość Turcji, Muzeum Promów w Bandırma oraz delta rzeki Kızılırmak."
     },
     "center": [
       41.2867,
@@ -1728,11 +2274,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Samsun şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Samsun is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Samsun is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Samsun lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Samsunu można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wypożyczonym samochodem."
     },
     "accentColor": "#2E7D5B"
   },
@@ -1741,16 +2291,22 @@
     "plateCode": "56",
     "name": {
       "tr": "Siirt",
-      "en": "Siirt"
+      "en": "Siirt",
+      "de": "Siirt",
+      "pl": "Siirt"
     },
     "regionId": "guneydogu-anadolu",
     "region": {
       "tr": "Güneydoğu Anadolu",
-      "en": "Southeastern Anatolia"
+      "en": "Southeastern Anatolia",
+      "de": "Südostanatolien",
+      "pl": "Południowo-wschodnia Anatolia"
     },
     "tagline": {
       "tr": "Botan Vadisi’nin baş döndüren kanyonu, Tillo’nun ışık hadisesi ve büryan kebabı.",
-      "en": "Dramatic Botan Canyon glass terrace, Tillo's astronomical light phenomenon, and slow-pit büryan."
+      "en": "Dramatic Botan Canyon glass terrace, Tillo's astronomical light phenomenon, and slow-pit büryan.",
+      "de": "Die beeindruckende Glasterrasse im Botan-Canyon, das astronomische Lichtphänomen von Tillo und der im Langsamgarer zubereitete Büryan.",
+      "pl": "Spektakularny szklany taras w kanionie Botan, astronomiczne zjawisko świetlne w Tillo oraz büryan pieczony metodą „slow-pit”."
     },
     "center": [
       37.9333,
@@ -1759,11 +2315,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Mayıs & Eylül – Kasım",
-      "en": "Apr – May & Sep – Nov"
+      "en": "Apr – May & Sep – Nov",
+      "de": "April – Mai & September – November",
+      "pl": "kwiecień – maj oraz wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Siirt şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Siirt is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Siirt is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Siirt lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Siirtu można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#A64B2A",
     "heroImage": "/images/cities/siirt.jpg"
@@ -1773,16 +2333,22 @@
     "plateCode": "57",
     "name": {
       "tr": "Sinop",
-      "en": "Sinop"
+      "en": "Sinop",
+      "de": "Sinop",
+      "pl": "Sinop"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "Anadolu’nun en kuzey noktası İnceburun, Hamsilos Fiyordu, filozof Diyojen ve tarihi kale.",
-      "en": "Anatolia's northernmost cape İnceburun, emerald Hamsilos cove, philosopher Diogenes, and sea walls."
+      "en": "Anatolia's northernmost cape İnceburun, emerald Hamsilos cove, philosopher Diogenes, and sea walls.",
+      "de": "Inceburun, das nördlichste Kap Anatoliens, die smaragdgrüne Bucht von Hamsilos, der Philosoph Diogenes und die Küstenbefestigungen.",
+      "pl": "Najbardziej na północ wysunięty przylądek Anatolii – İnceburun, szmaragdowa zatoka Hamsilos, filozof Diogenes i falochrony."
     },
     "center": [
       42.0231,
@@ -1791,11 +2357,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Sinop şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Sinop is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Sinop is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Sinop lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Kleinbusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Sinopu można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2E7D5B"
   },
@@ -1804,16 +2374,22 @@
     "plateCode": "58",
     "name": {
       "tr": "Sivas",
-      "en": "Sivas"
+      "en": "Sivas",
+      "de": "Sivas",
+      "pl": "Sivas"
     },
     "regionId": "ic-anadolu",
     "region": {
       "tr": "İç Anadolu",
-      "en": "Central Anatolia"
+      "en": "Central Anatolia",
+      "de": "Zentralanatolien",
+      "pl": "Anatolia Środkowa"
     },
     "tagline": {
       "tr": "UNESCO mirası Divriği Ulu Camii, Selçuklu medreseler meydanı ve 4 Eylül Sivas Kongresi.",
-      "en": "UNESCO Great Mosque of Divriği, monumental Seljuk madrasas, and the 1919 Sivas Congress Museum."
+      "en": "UNESCO Great Mosque of Divriği, monumental Seljuk madrasas, and the 1919 Sivas Congress Museum.",
+      "de": "Die von der UNESCO zum Weltkulturerbe erklärte Große Moschee von Divriği, monumentale seldschukische Madrasas und das Museum zum Sivas-Kongress von 1919.",
+      "pl": "Wpisany na listę UNESCO Wielki Meczet w Divriği, monumentalne medresy z okresu seldżuckiego oraz Muzeum Kongresu w Sivas z 1919 roku."
     },
     "center": [
       39.7477,
@@ -1822,11 +2398,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Haziran & Eylül – Ekim",
-      "en": "May – Jun & Sep – Oct"
+      "en": "May – Jun & Sep – Oct",
+      "de": "Mai – Juni & September – Oktober",
+      "pl": "maj – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Sivas şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Sivas is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Sivas is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Sivas lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Sivasu można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#B97919"
   },
@@ -1835,16 +2415,22 @@
     "plateCode": "59",
     "name": {
       "tr": "Tekirdağ",
-      "en": "Tekirdağ"
+      "en": "Tekirdağ",
+      "de": "Tekirdağ",
+      "pl": "Tekirdağ"
     },
     "regionId": "marmara",
     "region": {
       "tr": "Marmara",
-      "en": "Marmara"
+      "en": "Marmara",
+      "de": "Marmara",
+      "pl": "Marmara"
     },
     "tagline": {
       "tr": "Uçmakdere’de yamaç paraşütü, Trakya bağları, Rakoczi Müzesi ve meşhur Tekirdağ köftesi.",
-      "en": "Paragliding cliffs of Uçmakdere, Thracian wine routes, Rakoczi Museum, and famous Tekirdağ köfte."
+      "en": "Paragliding cliffs of Uçmakdere, Thracian wine routes, Rakoczi Museum, and famous Tekirdağ köfte.",
+      "de": "Die Paragliding-Klippen von Uçmakdere, die thrakischen Weinstraßen, das Rakoczi-Museum und die berühmten Köfte aus Tekirdağ.",
+      "pl": "Klify Uçmakdere idealne do paralotniarstwa, trackie szlaki winne, Muzeum Rakocziego oraz słynne köfte z Tekirdağ."
     },
     "center": [
       40.9833,
@@ -1853,11 +2439,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Tekirdağ şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Tekirdağ is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Tekirdağ is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Tekirdağ lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Tekirdağ można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#C8522E",
     "heroImage": "/images/cities/tekirdag.jpg"
@@ -1867,16 +2457,22 @@
     "plateCode": "60",
     "name": {
       "tr": "Tokat",
-      "en": "Tokat"
+      "en": "Tokat",
+      "de": "Tokat",
+      "pl": "Tokat"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "Ballıca Mağarası, 900 adım tarih Sulusokak, Taşhan yazmacılığı ve enfes Tokat kebabı.",
-      "en": "Colossal Ballıca Cave, 900-step Sulusokak heritage trail, Taşhan woodblock prints, and Tokat kebab."
+      "en": "Colossal Ballıca Cave, 900-step Sulusokak heritage trail, Taşhan woodblock prints, and Tokat kebab.",
+      "de": "Die riesige Ballıca-Höhle, der 900 Stufen umfassende Sulusokak-Kulturpfad, die Taşhan-Holzschnitte und der Tokat-Kebab.",
+      "pl": "Ogromna jaskinia Ballıca, szlak dziedzictwa kulturowego Sulusokak z 900 stopniami, drzeworyty z Taşhan oraz kebab z Tokatu."
     },
     "center": [
       40.3167,
@@ -1885,11 +2481,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Tokat şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Tokat is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Tokat is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Tokat lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Tokatu można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2E7D5B"
   },
@@ -1898,16 +2498,22 @@
     "plateCode": "61",
     "name": {
       "tr": "Trabzon",
-      "en": "Trabzon"
+      "en": "Trabzon",
+      "de": "Trabzon",
+      "pl": "Trabzon"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "Bulutlara asılı Sümela Manastırı, Uzungöl’ün yeşili, Ayasofya Müzesi ve Karadeniz mutfağı.",
-      "en": "Cliff-hugging Sumela Monastery, alpine Uzungöl Lake, Byzantine Hagia Sophia, and Black Sea flavors."
+      "en": "Cliff-hugging Sumela Monastery, alpine Uzungöl Lake, Byzantine Hagia Sophia, and Black Sea flavors.",
+      "de": "Das an einer Klippe gelegene Sumela-Kloster, der alpine Uzungöl-See, die byzantinische Hagia Sophia und die kulinarischen Genüsse des Schwarzen Meeres.",
+      "pl": "Klasztor Sumela przylegający do klifu, alpejskie jezioro Uzungöl, bizantyjska Hagia Sophia oraz smaki Morza Czarnego."
     },
     "center": [
       41.0027,
@@ -1916,11 +2522,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Trabzon şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Trabzon is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Trabzon is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Trabzon lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Trabzonu można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#2E7D5B",
     "heroImage": "/images/cities/trabzon.jpg"
@@ -1930,16 +2540,22 @@
     "plateCode": "62",
     "name": {
       "tr": "Tunceli",
-      "en": "Tunceli"
+      "en": "Tunceli",
+      "de": "Tunceli",
+      "pl": "Tunceli"
     },
     "regionId": "dogu-anadolu",
     "region": {
       "tr": "Doğu Anadolu",
-      "en": "Eastern Anatolia"
+      "en": "Eastern Anatolia",
+      "de": "Ostanatolien",
+      "pl": "Anatolia Wschodnia"
     },
     "tagline": {
       "tr": "Munzur Vadisi’nin kristal gözeleri, Ovacık dağları ve Pertek Kalesi.",
-      "en": "Crystal-clear Munzur Valley springs, dramatic alpine canyons, and island fortress Pertek Castle."
+      "en": "Crystal-clear Munzur Valley springs, dramatic alpine canyons, and island fortress Pertek Castle.",
+      "de": "Die kristallklaren Quellen des Munzur-Tals, beeindruckende alpine Schluchten und die auf einer Insel gelegene Festung Pertek.",
+      "pl": "Krystalicznie czyste źródła w dolinie Munzur, imponujące alpejskie kaniony oraz zamek Pertek – forteca położona na wyspie."
     },
     "center": [
       39.1079,
@@ -1948,11 +2564,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Eylül & Kış Sporları",
-      "en": "May – Sep & Winter Ski"
+      "en": "May – Sep & Winter Ski",
+      "de": "Mai – September & Skisaison im Winter",
+      "pl": "Maj – wrzesień oraz sezon narciarski"
     },
     "transportTip": {
       "tr": "Tunceli şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Tunceli is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Tunceli is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Tunceli lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Tunceli można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2C5E8A"
   },
@@ -1961,16 +2581,22 @@
     "plateCode": "63",
     "name": {
       "tr": "Şanlıurfa",
-      "en": "Şanlıurfa"
+      "en": "Şanlıurfa",
+      "de": "Şanlıurfa",
+      "pl": "Şanlıurfa"
     },
     "regionId": "guneydogu-anadolu",
     "region": {
       "tr": "Güneydoğu Anadolu",
-      "en": "Southeastern Anatolia"
+      "en": "Southeastern Anatolia",
+      "de": "Südostanatolien",
+      "pl": "Południowo-wschodnia Anatolia"
     },
     "tagline": {
       "tr": "Tarihin sıfır noktası Göbeklitepe, Balıklıgöl, Harran konik evleri ve sıra geceleri.",
-      "en": "12,000-year Göbeklitepe ('Zero Point of History'), sacred Balıklıgöl, Harran beehive houses, and folk nights."
+      "en": "12,000-year Göbeklitepe ('Zero Point of History'), sacred Balıklıgöl, Harran beehive houses, and folk nights.",
+      "de": "Das 12.000 Jahre alte Göbeklitepe („Nullpunkt der Geschichte“), der heilige Balıklıgöl, die Bienenkorbhäuser von Harran und Folkloreabende.",
+      "pl": "Göbeklitepe („Punkt zerowy historii”) liczące 12 000 lat, święte jezioro Balıklıgöl, domy w kształcie uli w Harranie oraz wieczory folklorystyczne."
     },
     "center": [
       37.1674,
@@ -1979,11 +2605,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Mayıs & Eylül – Kasım",
-      "en": "Apr – May & Sep – Nov"
+      "en": "Apr – May & Sep – Nov",
+      "de": "April – Mai & September – November",
+      "pl": "kwiecień – maj oraz wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Şanlıurfa şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Şanlıurfa is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Şanlıurfa is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Şanlıurfa lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Şanlıurfy można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#A64B2A",
     "heroImage": "/images/cities/sanliurfa.jpg"
@@ -1993,16 +2623,22 @@
     "plateCode": "64",
     "name": {
       "tr": "Uşak",
-      "en": "Uşak"
+      "en": "Uşak",
+      "de": "Uşak",
+      "pl": "Uşak"
     },
     "regionId": "ege",
     "region": {
       "tr": "Ege",
-      "en": "Aegean"
+      "en": "Aegean",
+      "de": "Ägäis",
+      "pl": "Morze Egejskie"
     },
     "tagline": {
       "tr": "Ulubey Kanyonu’nun cam terası, Karun Hazinesi, Blaundus Antik Kenti ve halıcılık mirası.",
-      "en": "Ulubey Canyon glass skywalk, golden Lydian Karun Treasures, cliffside Blaundus, and famed carpets."
+      "en": "Ulubey Canyon glass skywalk, golden Lydian Karun Treasures, cliffside Blaundus, and famed carpets.",
+      "de": "Der gläserne Skywalk im Ulubey-Canyon, die goldenen lydischen Karun-Schätze, das an einer Klippe gelegene Blaundus und die berühmten Teppiche.",
+      "pl": "Szklany most nad kanionem Ulubey, złote skarby z Karunu z królestwa Lydii, położone na klifie miasto Blaundus oraz słynne dywany."
     },
     "center": [
       38.6823,
@@ -2011,11 +2647,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Ekim",
-      "en": "Apr – Jun & Sep – Oct"
+      "en": "Apr – Jun & Sep – Oct",
+      "de": "April – Juni & September – Oktober",
+      "pl": "kwiecień – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Uşak şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Uşak is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Uşak is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Uşak lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Uşaku można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#1B6B84",
     "heroImage": "/images/cities/usak.jpg"
@@ -2025,16 +2665,22 @@
     "plateCode": "65",
     "name": {
       "tr": "Van",
-      "en": "Van"
+      "en": "Van",
+      "de": "Van",
+      "pl": "Van"
     },
     "regionId": "dogu-anadolu",
     "region": {
       "tr": "Doğu Anadolu",
-      "en": "Eastern Anatolia"
+      "en": "Eastern Anatolia",
+      "de": "Ostanatolien",
+      "pl": "Anatolia Wschodnia"
     },
     "tagline": {
       "tr": "Turkuaz Van Gölü, Akdamar Adası’ndaki taş kilise, Urartu başkenti Tuşpa ve efsanevi Van kahvaltısı.",
-      "en": "Turquoise Lake Van, carved stone church of Akdamar Island, Urartian Tushpa fortress, and lavish breakfasts."
+      "en": "Turquoise Lake Van, carved stone church of Akdamar Island, Urartian Tushpa fortress, and lavish breakfasts.",
+      "de": "Der Türkissee, die aus Stein gehauene Kirche auf der Insel Akdamar, die urartäische Festung Tushpa und üppige Frühstücke.",
+      "pl": "Van z Turkusowym Jeziorem, rzeźbiony kamienny kościół na wyspie Akdamar, urartiańska twierdza Tushpa oraz obfite śniadania."
     },
     "center": [
       38.4891,
@@ -2043,11 +2689,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Eylül & Kış Sporları",
-      "en": "May – Sep & Winter Ski"
+      "en": "May – Sep & Winter Ski",
+      "de": "Mai – September & Skisaison im Winter",
+      "pl": "Maj – wrzesień oraz sezon narciarski"
     },
     "transportTip": {
       "tr": "Van şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Van is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Van is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Central Van lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und historischen Stätten eignen sich regionale Kleinbusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Van można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2C5E8A"
   },
@@ -2056,16 +2706,22 @@
     "plateCode": "66",
     "name": {
       "tr": "Yozgat",
-      "en": "Yozgat"
+      "en": "Yozgat",
+      "de": "Yozgat",
+      "pl": "Yozgat"
     },
     "regionId": "ic-anadolu",
     "region": {
       "tr": "İç Anadolu",
-      "en": "Central Anatolia"
+      "en": "Central Anatolia",
+      "de": "Zentralanatolien",
+      "pl": "Anatolia Środkowa"
     },
     "tagline": {
       "tr": "2.000 yıldır şifa dağıtan Roma Hamamı (Basilica Therma), Çamlık Milli Parkı ve Çapanoğlu Camii.",
-      "en": "2,000-year Roman thermal bath Basilica Therma, Turkey's first national park, and historic Clock Tower."
+      "en": "2,000-year Roman thermal bath Basilica Therma, Turkey's first national park, and historic Clock Tower.",
+      "de": "Die 2.000 Jahre alte römische Therme „Basilica Therma“, der erste Nationalpark der Türkei und der historische Uhrturm.",
+      "pl": "Rzymskie łaźnie Basilica Therma liczące 2 000 lat, pierwszy park narodowy w Turcji oraz zabytkowa Wieża Zegarowa."
     },
     "center": [
       39.8181,
@@ -2074,11 +2730,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Haziran & Eylül – Ekim",
-      "en": "May – Jun & Sep – Oct"
+      "en": "May – Jun & Sep – Oct",
+      "de": "Mai – Juni & September – Oktober",
+      "pl": "maj – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Yozgat şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Yozgat is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Yozgat is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Yozgat lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Yozgatu można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#B97919"
   },
@@ -2087,16 +2747,22 @@
     "plateCode": "67",
     "name": {
       "tr": "Zonguldak",
-      "en": "Zonguldak"
+      "en": "Zonguldak",
+      "de": "Zonguldak",
+      "pl": "Zonguldak"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "Gökgöl Mağarası, Türkiye’nin ilk Maden Müzesi, Filyos Antik Kenti ve yemyeşil Karadeniz koyları.",
-      "en": "Illuminated Gökgöl Cave, Turkey's first Coal Mining Museum, ancient Tios (Filyos), and green coves."
+      "en": "Illuminated Gökgöl Cave, Turkey's first Coal Mining Museum, ancient Tios (Filyos), and green coves.",
+      "de": "Die beleuchtete Gökgöl-Höhle, das erste Bergbaumuseum der Türkei, das antike Tios (Filyos) und grüne Buchten.",
+      "pl": "Oświetlona jaskinia Gökgöl, pierwsze w Turcji muzeum górnictwa węglowego, starożytne miasto Tios (Filyos) oraz zielone zatoczki."
     },
     "center": [
       41.4564,
@@ -2105,11 +2771,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Zonguldak şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Zonguldak is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Zonguldak is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Zonguldak lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Zonguldaku można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#2E7D5B"
   },
@@ -2118,16 +2788,22 @@
     "plateCode": "68",
     "name": {
       "tr": "Aksaray",
-      "en": "Aksaray"
+      "en": "Aksaray",
+      "de": "Aksaray",
+      "pl": "Aksaray"
     },
     "regionId": "ic-anadolu",
     "region": {
       "tr": "İç Anadolu",
-      "en": "Central Anatolia"
+      "en": "Central Anatolia",
+      "de": "Zentralanatolien",
+      "pl": "Anatolia Środkowa"
     },
     "tagline": {
       "tr": "Ihlara Vadisi’nin 14 km’lik kanyonu, Sultanhanı Kervansarayı, Hasan Dağı ve Tuz Gölü.",
-      "en": "14 km canyon of Ihlara Valley, monumental Sultanhanı Caravanserai, Mount Hasan, and Salt Lake."
+      "en": "14 km canyon of Ihlara Valley, monumental Sultanhanı Caravanserai, Mount Hasan, and Salt Lake.",
+      "de": "Die 14 km lange Schlucht des Ihlara-Tals, die imposante Karawanserei von Sultanhanı, der Berg Hasan und der Salzsee.",
+      "pl": "14-kilometrowy kanion w dolinie Ihlara, imponujący karawanseraj Sultanhanı, góra Hasan oraz Jezioro Słone."
     },
     "center": [
       38.3687,
@@ -2136,11 +2812,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Haziran & Eylül – Ekim",
-      "en": "May – Jun & Sep – Oct"
+      "en": "May – Jun & Sep – Oct",
+      "de": "Mai – Juni & September – Oktober",
+      "pl": "maj – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Aksaray şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Aksaray is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Aksaray is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Aksaray lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Aksaray można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#B97919"
   },
@@ -2149,16 +2829,22 @@
     "plateCode": "69",
     "name": {
       "tr": "Bayburt",
-      "en": "Bayburt"
+      "en": "Bayburt",
+      "de": "Bayburt",
+      "pl": "Bayburt"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "Dede Korkut’un diyarı, ödüllü Baksı Müzesi, görkemli Bayburt Kalesi ve Çoruh kıyısı.",
-      "en": "Land of Dede Korkut, European-awarded Baksı Museum, monumental Bayburt Castle, and Çoruh River."
+      "en": "Land of Dede Korkut, European-awarded Baksı Museum, monumental Bayburt Castle, and Çoruh River.",
+      "de": "Die Heimat von Dede Korkut, das mit einem europäischen Preis ausgezeichnete Baksı-Museum, die imposante Burg von Bayburt und der Fluss Çoruh.",
+      "pl": "Kraina Dede Korkuta, wyróżnione europejską nagrodą Muzeum Baksı, imponujący zamek w Bayburcie oraz rzeka Çoruh."
     },
     "center": [
       40.2552,
@@ -2167,11 +2853,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Bayburt şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Bayburt is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Bayburt is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Bayburt lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Kleinbusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Bayburtu można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#2E7D5B"
   },
@@ -2180,16 +2870,22 @@
     "plateCode": "70",
     "name": {
       "tr": "Karaman",
-      "en": "Karaman"
+      "en": "Karaman",
+      "de": "Karaman",
+      "pl": "Karaman"
     },
     "regionId": "ic-anadolu",
     "region": {
       "tr": "İç Anadolu",
-      "en": "Central Anatolia"
+      "en": "Central Anatolia",
+      "de": "Zentralanatolien",
+      "pl": "Anatolia Środkowa"
     },
     "tagline": {
       "tr": "Türkçe’nin resmi dil ilan edildiği şehir, Taşkale tahıl ambarları ve Binbirkilise.",
-      "en": "Birthplace of Turkish as an official language, cliff-carved Taşkale granaries, and Binbirkilise."
+      "en": "Birthplace of Turkish as an official language, cliff-carved Taşkale granaries, and Binbirkilise.",
+      "de": "Geburtsort des Türkischen als Amtssprache, die in den Fels gehauenen Getreidespeicher von Taşkale und Binbirkilise.",
+      "pl": "Miejsce, w którym język turecki stał się językiem urzędowym, wykute w skałach spichlerze w Taşkale oraz Binbirkilise."
     },
     "center": [
       37.1759,
@@ -2198,11 +2894,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Haziran & Eylül – Ekim",
-      "en": "May – Jun & Sep – Oct"
+      "en": "May – Jun & Sep – Oct",
+      "de": "Mai – Juni & September – Oktober",
+      "pl": "maj – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Karaman şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Karaman is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Karaman is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Karaman lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Kleinbusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Karamanu można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#B97919"
   },
@@ -2211,16 +2911,22 @@
     "plateCode": "71",
     "name": {
       "tr": "Kırıkkale",
-      "en": "Kırıkkale"
+      "en": "Kırıkkale",
+      "de": "Kırıkkale",
+      "pl": "Kırıkkale"
     },
     "regionId": "ic-anadolu",
     "region": {
       "tr": "İç Anadolu",
-      "en": "Central Anatolia"
+      "en": "Central Anatolia",
+      "de": "Zentralanatolien",
+      "pl": "Anatolia Środkowa"
     },
     "tagline": {
       "tr": "Kızılırmak kıyısında Çeşnigir Kanyonu ve Selçuklu köprüsü, Cumhuriyet sanayi mirası.",
-      "en": "Kızılırmak's scenic Çeşnigir Canyon & Seljuk bridge, and Turkey's historic defense industry roots."
+      "en": "Kızılırmak's scenic Çeşnigir Canyon & Seljuk bridge, and Turkey's historic defense industry roots.",
+      "de": "Die malerische Çeşnigir-Schlucht am Kızılırmak und die seldschukische Brücke sowie die historischen Wurzeln der türkischen Rüstungsindustrie.",
+      "pl": "Malowniczy kanion Çeşnigir i most seldżucki nad rzeką Kızılırmak oraz historyczne korzenie tureckiego przemysłu obronnego."
     },
     "center": [
       39.8468,
@@ -2229,11 +2935,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Haziran & Eylül – Ekim",
-      "en": "May – Jun & Sep – Oct"
+      "en": "May – Jun & Sep – Oct",
+      "de": "Mai – Juni & September – Oktober",
+      "pl": "maj – czerwiec oraz wrzesień – październik"
     },
     "transportTip": {
       "tr": "Kırıkkale şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Kırıkkale is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Kırıkkale is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Kırıkkale lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Kırıkkale można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#B97919"
   },
@@ -2242,16 +2952,22 @@
     "plateCode": "72",
     "name": {
       "tr": "Batman",
-      "en": "Batman"
+      "en": "Batman",
+      "de": "Batman",
+      "pl": "Batman"
     },
     "regionId": "guneydogu-anadolu",
     "region": {
       "tr": "Güneydoğu Anadolu",
-      "en": "Southeastern Anatolia"
+      "en": "Southeastern Anatolia",
+      "de": "Südostanatolien",
+      "pl": "Południowo-wschodnia Anatolia"
     },
     "tagline": {
       "tr": "12.000 yıllık Hasankeyf mirası, Malabadi Köprüsü ve Dicle’nin kadim vadisi.",
-      "en": "12,000-year heritage of Hasankeyf, Artuqid architecture, and the historic Tigris valley."
+      "en": "12,000-year heritage of Hasankeyf, Artuqid architecture, and the historic Tigris valley.",
+      "de": "Das 12.000-jährige Kulturerbe von Hasankeyf, die Architektur der Artukiden und das historische Tigris-Tal.",
+      "pl": "12 000-letnie dziedzictwo Hasankeyf, architektura dynastii Artukidów oraz historyczna dolina Tygrysu."
     },
     "center": [
       37.8812,
@@ -2260,11 +2976,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Mayıs & Eylül – Kasım",
-      "en": "Apr – May & Sep – Nov"
+      "en": "Apr – May & Sep – Nov",
+      "de": "April – Mai & September – November",
+      "pl": "kwiecień – maj oraz wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Batman şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Batman is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Batman is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Batman lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Batmana można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#A64B2A",
     "heroImage": "/images/cities/batman.jpg"
@@ -2274,16 +2994,22 @@
     "plateCode": "73",
     "name": {
       "tr": "Şırnak",
-      "en": "Şırnak"
+      "en": "Şırnak",
+      "de": "Şırnak",
+      "pl": "Şırnak"
     },
     "regionId": "guneydogu-anadolu",
     "region": {
       "tr": "Güneydoğu Anadolu",
-      "en": "Southeastern Anatolia"
+      "en": "Southeastern Anatolia",
+      "de": "Südostanatolien",
+      "pl": "Południowo-wschodnia Anatolia"
     },
     "tagline": {
       "tr": "Cudi Dağı’nın efsaneleri, Cizre’de El-Cezeri’nin mirası, Kırmızı Medrese ve Kasrik Boğazı.",
-      "en": "Legends of Mount Cudi, medieval roboticist Al-Jazari's home in Cizre, and historic Red Madrasa."
+      "en": "Legends of Mount Cudi, medieval roboticist Al-Jazari's home in Cizre, and historic Red Madrasa.",
+      "de": "Die Legenden des Berges Cudi, das Haus des mittelalterlichen Robotikers Al-Jazari in Cizre und die historische Rote Madrasa.",
+      "pl": "Legendy o górze Cudi, dom średniowiecznego konstruktora robotów Al-Jazariego w Cizre oraz zabytkowa Czerwona Medresa."
     },
     "center": [
       37.5164,
@@ -2292,11 +3018,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Mayıs & Eylül – Kasım",
-      "en": "Apr – May & Sep – Nov"
+      "en": "Apr – May & Sep – Nov",
+      "de": "April – Mai & September – November",
+      "pl": "kwiecień – maj oraz wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Şırnak şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Şırnak is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Şırnak is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Şırnak lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum miasta Şırnak można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#A64B2A",
     "heroImage": "/images/cities/sirnak.jpg"
@@ -2306,16 +3036,22 @@
     "plateCode": "74",
     "name": {
       "tr": "Bartın",
-      "en": "Bartın"
+      "en": "Bartın",
+      "de": "Bartın",
+      "pl": "Bartın"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "Fatih’in 'Çeşm-i Cihan' dediği Amasra, 3.000 yıllık kale, Küre Dağları ve İnkumu plajı.",
-      "en": "Amasra—called 'Eye of the World' by Sultan Mehmed II—3,000-year sea walls, and lush Küre forests."
+      "en": "Amasra—called 'Eye of the World' by Sultan Mehmed II—3,000-year sea walls, and lush Küre forests.",
+      "de": "Amasra – von Sultan Mehmed II. als „Auge der Welt“ bezeichnet –, 3.000 Jahre alte Küstenbefestigungen und die üppigen Wälder des Küre.",
+      "pl": "Amasra — nazwana przez sułtana Mehmeda II „Okiem Świata” — 3-tysięczne wały morskie i bujne lasy Küre."
     },
     "center": [
       41.6344,
@@ -2324,11 +3060,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Bartın şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Bartın is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Bartın is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Bartın lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Bartın można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#2E7D5B"
   },
@@ -2337,16 +3077,22 @@
     "plateCode": "75",
     "name": {
       "tr": "Ardahan",
-      "en": "Ardahan"
+      "en": "Ardahan",
+      "de": "Ardahan",
+      "pl": "Ardahan"
     },
     "regionId": "dogu-anadolu",
     "region": {
       "tr": "Doğu Anadolu",
-      "en": "Eastern Anatolia"
+      "en": "Eastern Anatolia",
+      "de": "Ostanatolien",
+      "pl": "Anatolia Wschodnia"
     },
     "tagline": {
       "tr": "Kışın donan Çıldır Gölü’nde atlı kızak, Şeytan Kalesi, Kura Nehri ve Kafkas arısı balı.",
-      "en": "Horse-drawn sleighs across frozen Lake Çıldır, cliffside Devil's Castle, and emerald alpine meadows."
+      "en": "Horse-drawn sleighs across frozen Lake Çıldır, cliffside Devil's Castle, and emerald alpine meadows.",
+      "de": "Pferdegeschlittenfahrten über den zugefrorenen Çıldır-See, die auf einer Klippe thronende „Teufelsburg“ und smaragdgrüne Almwiesen.",
+      "pl": "Sanie zaprzęgnięte w konie na zamarzniętym jeziorze Çıldır, położony na skraju urwiska Zamek Diabła oraz szmaragdowe alpejskie łąki."
     },
     "center": [
       41.1105,
@@ -2355,11 +3101,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Eylül & Kış Sporları",
-      "en": "May – Sep & Winter Ski"
+      "en": "May – Sep & Winter Ski",
+      "de": "Mai – September & Skisaison im Winter",
+      "pl": "Maj – wrzesień oraz sezon narciarski"
     },
     "transportTip": {
       "tr": "Ardahan şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Ardahan is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Ardahan is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Ardahan lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Ardahanu można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#2C5E8A"
   },
@@ -2368,16 +3118,22 @@
     "plateCode": "76",
     "name": {
       "tr": "Iğdır",
-      "en": "Iğdır"
+      "en": "Iğdır",
+      "de": "Iğdır",
+      "pl": "Iğdır"
     },
     "regionId": "dogu-anadolu",
     "region": {
       "tr": "Doğu Anadolu",
-      "en": "Eastern Anatolia"
+      "en": "Eastern Anatolia",
+      "de": "Ostanatolien",
+      "pl": "Anatolia Wschodnia"
     },
     "tagline": {
       "tr": "Ağrı Dağı’nın en net silueti, Tuzluca Tuz Terapi Mağaraları ve Gökkuşağı Tepeleri.",
-      "en": "Crispest views of Mount Ararat, therapeutic Tuzluca Salt Caves, and technicolor Rainbow Hills."
+      "en": "Crispest views of Mount Ararat, therapeutic Tuzluca Salt Caves, and technicolor Rainbow Hills.",
+      "de": "Atemberaubende Ausblicke auf den Ararat, die wohltuenden Tuzluca-Salzhöhlen und die farbenprächtigen Rainbow Hills.",
+      "pl": "Najpiękniejsze widoki na górę Ararat, lecznicze jaskinie solne w Tuzluca oraz tęczowe wzgórza Rainbow Hills."
     },
     "center": [
       39.9237,
@@ -2386,11 +3142,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Mayıs – Eylül & Kış Sporları",
-      "en": "May – Sep & Winter Ski"
+      "en": "May – Sep & Winter Ski",
+      "de": "Mai – September & Skisaison im Winter",
+      "pl": "Maj – wrzesień oraz sezon narciarski"
     },
     "transportTip": {
       "tr": "Iğdır şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Iğdır is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Iğdır is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Iğdır lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Iğdıru można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#2C5E8A"
   },
@@ -2399,16 +3159,22 @@
     "plateCode": "77",
     "name": {
       "tr": "Yalova",
-      "en": "Yalova"
+      "en": "Yalova",
+      "de": "Yalova",
+      "pl": "Yalova"
     },
     "regionId": "marmara",
     "region": {
       "tr": "Marmara",
-      "en": "Marmara"
+      "en": "Marmara",
+      "de": "Marmara",
+      "pl": "Marmara"
     },
     "tagline": {
       "tr": "Atatürk’ün Yürüyen Köşkü, 2.000 yıllık Termal kaplıcaları ve Karaca Arboretumu.",
-      "en": "Atatürk's Walking Mansion, 2,000-year-old Termal hot springs, and lush Karaca Arboretum."
+      "en": "Atatürk's Walking Mansion, 2,000-year-old Termal hot springs, and lush Karaca Arboretum.",
+      "de": "Atatürks „Walking Mansion“, die 2.000 Jahre alten Thermalquellen von Termal und das üppig bewachsene Karaca-Arboretum.",
+      "pl": "Rezydencja Atatürka, liczące 2000 lat źródła termalne oraz bujne arboretum Karaca."
     },
     "center": [
       40.65,
@@ -2417,11 +3183,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Yalova şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Yalova is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Yalova is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Zentrum von Yalova lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Yalovy można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#C8522E",
     "heroImage": "/images/cities/yalova.jpg"
@@ -2431,16 +3201,22 @@
     "plateCode": "78",
     "name": {
       "tr": "Karabük",
-      "en": "Karabük"
+      "en": "Karabük",
+      "de": "Karabük",
+      "pl": "Karabük"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "UNESCO Dünya Mirası Safranbolu’nun cumbalı konakları, Kristal Cam Teras ve Yenice Ormanları.",
-      "en": "UNESCO-listed Ottoman timber mansions of Safranbolu, canyon glass terrace, and Yenice forests."
+      "en": "UNESCO-listed Ottoman timber mansions of Safranbolu, canyon glass terrace, and Yenice forests.",
+      "de": "Die von der UNESCO zum Weltkulturerbe erklärten osmanischen Holzvillen von Safranbolu, die Glasterrasse in der Schlucht und die Wälder von Yenice.",
+      "pl": "Wpisane na listę UNESCO osmańskie rezydencje z drewna w Safranbolu, szklany taras w kanionie oraz lasy w Yenice."
     },
     "center": [
       41.2061,
@@ -2449,11 +3225,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Karabük şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Karabük is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Karabük is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Karabük lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Karabük można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#2E7D5B"
   },
@@ -2462,16 +3242,22 @@
     "plateCode": "79",
     "name": {
       "tr": "Kilis",
-      "en": "Kilis"
+      "en": "Kilis",
+      "de": "Kilis",
+      "pl": "Kilis"
     },
     "regionId": "guneydogu-anadolu",
     "region": {
       "tr": "Güneydoğu Anadolu",
-      "en": "Southeastern Anatolia"
+      "en": "Southeastern Anatolia",
+      "de": "Südostanatolien",
+      "pl": "Południowo-wschodnia Anatolia"
     },
     "tagline": {
       "tr": "Oylum Höyük’ün 5.500 yıllık tarihi, Ravanda Kalesi, tarihi sabuncu hanları ve Kilis tava.",
-      "en": "5,500-year Oylum Mound, medieval Ravanda Fortress, olive-oil soap craft, and rich Kilis tava."
+      "en": "5,500-year Oylum Mound, medieval Ravanda Fortress, olive-oil soap craft, and rich Kilis tava.",
+      "de": "Der 5.500 Jahre alte Oylum-Hügel, die mittelalterliche Festung Ravanda, die Herstellung von Olivenölseife und die reichhaltige Kilis-Tava.",
+      "pl": "Kopiec Oylum liczący 5 500 lat, średniowieczna twierdza Ravanda, rzemiosło związane z produkcją mydła z oliwy z oliwek oraz bogata potrawa „Kilis tava”."
     },
     "center": [
       36.7184,
@@ -2480,11 +3266,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Mayıs & Eylül – Kasım",
-      "en": "Apr – May & Sep – Nov"
+      "en": "Apr – May & Sep – Nov",
+      "de": "April – Mai & September – November",
+      "pl": "kwiecień – maj oraz wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Kilis şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Kilis is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Kilis is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Kilis lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Kilis można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#A64B2A",
     "heroImage": "/images/cities/kilis.jpg"
@@ -2494,16 +3284,22 @@
     "plateCode": "80",
     "name": {
       "tr": "Osmaniye",
-      "en": "Osmaniye"
+      "en": "Osmaniye",
+      "de": "Osmaniye",
+      "pl": "Osmaniye"
     },
     "regionId": "akdeniz",
     "region": {
       "tr": "Akdeniz",
-      "en": "Mediterranean"
+      "en": "Mediterranean",
+      "de": "Mittelmeerraum",
+      "pl": "Śródziemnomorski"
     },
     "tagline": {
       "tr": "Hitit hiyerogliflerinin çözüldüğü Karatepe-Aslantaş, Kastabala Antik Kenti ve yer fıstığı.",
-      "en": "Karatepe-Aslantaş where Hittite hieroglyphs were deciphered, colonnaded Kastabala, and lush plateaus."
+      "en": "Karatepe-Aslantaş where Hittite hieroglyphs were deciphered, colonnaded Kastabala, and lush plateaus.",
+      "de": "Karatepe-Aslantaş, wo die hethitischen Hieroglyphen entschlüsselt wurden, das von Säulen gesäumte Kastabala und üppige Hochebenen.",
+      "pl": "Karatepe-Aslantaş, gdzie rozszyfrowano hieroglify hetyckie, Kastabala z kolumnadą oraz bujne płaskowyże."
     },
     "center": [
       37.0742,
@@ -2512,11 +3308,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Nisan – Haziran & Eylül – Kasım",
-      "en": "Apr – Jun & Sep – Nov"
+      "en": "Apr – Jun & Sep – Nov",
+      "de": "April – Juni & September – November",
+      "pl": "kwiecień – czerwiec i wrzesień – listopad"
     },
     "transportTip": {
       "tr": "Osmaniye şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Osmaniye is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Osmaniye is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Osmaniye lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Osmaniye można z łatwością zwiedzać pieszo; aby dotrzeć do pobliskich parków przyrodniczych i zabytków, najlepiej skorzystać z regionalnych minibusów lub wypożyczonego samochodu."
     },
     "accentColor": "#0E7490",
     "heroImage": "/images/cities/osmaniye.jpg"
@@ -2526,16 +3326,22 @@
     "plateCode": "81",
     "name": {
       "tr": "Düzce",
-      "en": "Düzce"
+      "en": "Düzce",
+      "de": "Düzce",
+      "pl": "Düzce"
     },
     "regionId": "karadeniz",
     "region": {
       "tr": "Karadeniz",
-      "en": "Black Sea"
+      "en": "Black Sea",
+      "de": "Schwarzes Meer",
+      "pl": "Morze Czarne"
     },
     "tagline": {
       "tr": "Batı Karadeniz’in Efes’i Konuralp, Güzeldere Şelalesi, Akçakoca sahili ve yüksek yaylalar.",
-      "en": "Ancient Konuralp Roman theater, towering Güzeldere Waterfall, coastal Akçakoca, and lush plateaus."
+      "en": "Ancient Konuralp Roman theater, towering Güzeldere Waterfall, coastal Akçakoca, and lush plateaus.",
+      "de": "Das antike römische Theater von Konuralp, der imposante Güzeldere-Wasserfall, die Küstenstadt Akçakoca und üppige Hochebenen.",
+      "pl": "Starożytny rzymski teatr w Konuralp, imponujący wodospad Güzeldere, nadmorskie miasto Akçakoca oraz bujne płaskowyże."
     },
     "center": [
       40.8438,
@@ -2544,11 +3350,15 @@
     "defaultZoom": 10,
     "bestTime": {
       "tr": "Haziran – Eylül",
-      "en": "Jun – Sep"
+      "en": "Jun – Sep",
+      "de": "Juni – September",
+      "pl": "czerwiec – wrzesień"
     },
     "transportTip": {
       "tr": "Düzce şehir merkezi yürüyerek keşfetmeye uygundur; çevre antik kentler ve doğa noktaları için araç veya ilçe minibüsleri idealdir.",
-      "en": "Central Düzce is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites."
+      "en": "Central Düzce is easy to explore on foot; regional minibuses or a rental car work best for nearby natural parks and ancient sites.",
+      "de": "Das Stadtzentrum von Düzce lässt sich gut zu Fuß erkunden; für Ausflüge zu den nahegelegenen Naturparks und antiken Stätten eignen sich regionale Minibusse oder ein Mietwagen am besten.",
+      "pl": "Centrum Düzce można z łatwością zwiedzać pieszo; do pobliskich parków przyrodniczych i zabytków najlepiej wybrać się regionalnymi minibusami lub wynajętym samochodem."
     },
     "accentColor": "#2E7D5B"
   }

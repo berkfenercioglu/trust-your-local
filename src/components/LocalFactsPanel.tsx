@@ -282,7 +282,7 @@ export default function LocalFactsPanel({
                         : "bg-slate-100 text-slate-600 hover:bg-slate-200"
                     }`}
                   >
-                    {preset[language]}
+                    {language === "tr" ? preset.tr : preset.en}
                   </button>
                 );
               })}

@@ -228,26 +228,36 @@
     "cityId": "ankara",
     "foundedNote": {
       "tr": "Frig ve Galat’tan Cumhuriyetin Başkentine",
-      "en": "From Phrygian Gordion to Republic Capital"
+      "en": "From Phrygian Gordion to Republic Capital",
+      "de": "Vom phrygischen Gordion zur Hauptstadt der Republik",
+      "pl": "Od frygijskiego Gordionu do stolicy republiki"
     },
     "intro": {
       "tr": "Anıtkabir, Hitit mirası Anadolu Medeniyetleri Müzesi ve Cumhuriyet’in kalbi. MÖ 1. binde Frig ve Galat yerleşimi olan Ancyra, Roma döneminde eyalet başkenti oldu. 13. yüzyılda Ahi teşkilatı ve Hacı Bayram-ı Veli ile Anadolu’nun manevi merkezlerinden biri haline geldi.",
-      "en": "Anıtkabir, the world-renowned Anatolian Civilizations Museum, and the capital of modern Turkey. Explore Ankara's layered heritage from ancient Anatolian civilizations to the modern Republic era."
+      "en": "Anıtkabir, the world-renowned Anatolian Civilizations Museum, and the capital of modern Turkey. Explore Ankara's layered heritage from ancient Anatolian civilizations to the modern Republic era.",
+      "de": "Anıtkabir, das weltberühmte Museum für anatolische Zivilisationen und die Hauptstadt der modernen Türkei. Entdecken Sie Ankaras vielschichtiges kulturelles Erbe – von den antiken anatolischen Zivilisationen bis zur Ära der modernen Republik.",
+      "pl": "Anıtkabir, słynne na całym świecie Muzeum Cywilizacji Anatolijskich oraz stolica współczesnej Turcji. Odkryj bogate dziedzictwo Ankary, sięgające od starożytnych cywilizacji anatolijskich aż po czasy współczesnej republiki."
     },
     "eras": [
       {
         "id": "ankara-era-1",
         "period": {
           "tr": "MÖ 2000 – MS 1402",
-          "en": "MÖ 2000 – MS 1402"
+          "en": "MÖ 2000 – MS 1402",
+          "de": "2000 v. Chr. – 1402 n. Chr.",
+          "pl": "2000 r. p.n.e. – 1402 r. n.e."
         },
         "title": {
           "tr": "Hititler, Galatlar, Augustus Tapınağı ve Ahiler",
-          "en": "Hititler, Galatlar, Augustus Tapınağı ve Ahiler"
+          "en": "Hititler, Galatlar, Augustus Tapınağı ve Ahiler",
+          "de": "Die Hethiter, die Galater, der Augustus-Tempel und die Ahier",
+          "pl": "Hetyci, Galacjanie, świątynia Augusta i Ahitowie"
         },
         "summary": {
           "tr": "MÖ 1. binde Frig ve Galat yerleşimi olan Ancyra, Roma döneminde eyalet başkenti oldu. 13. yüzyılda Ahi teşkilatı ve Hacı Bayram-ı Veli ile Anadolu’nun manevi merkezlerinden biri haline geldi.",
-          "en": "MÖ 1. binde Frig ve Galat yerleşimi olan Ancyra, Roma döneminde eyalet başkenti oldu. 13. yüzyılda Ahi teşkilatı ve Hacı Bayram-ı Veli ile Anadolu’nun manevi merkezlerinden biri haline geldi."
+          "en": "MÖ 1. binde Frig ve Galat yerleşimi olan Ancyra, Roma döneminde eyalet başkenti oldu. 13. yüzyılda Ahi teşkilatı ve Hacı Bayram-ı Veli ile Anadolu’nun manevi merkezlerinden biri haline geldi.",
+          "de": "Ancyra, im 1. Jahr v. Chr. eine Siedlung der Phrygier und Galater, wurde in der Römerzeit zur Provinzhauptstadt. Im 13. Jahrhundert entwickelte es sich durch die Ahi-Bruderschaft und Hacı Bayram-ı Veli zu einem der spirituellen Zentren Anatoliens.",
+          "pl": "Ancyra, osada frygijska i galacka z I wieku p.n.e., stała się stolicą prowincji w okresie rzymskim. W XIII wieku, dzięki bractwu Ahi i Hacı Bayram-ı Veli, stała się jednym z duchowych centrów Anatolii."
         },
         "relatedPlaceId": "ankara-spot-1"
       },
@@ -255,15 +265,21 @@
         "id": "ankara-era-2",
         "period": {
           "tr": "1920 – Günümüz",
-          "en": "1920 – Günümüz"
+          "en": "1920 – Günümüz",
+          "de": "1920 – heute",
+          "pl": "1920 – dzień dzisiejszy"
         },
         "title": {
           "tr": "TBMM’nin Açılışı ve Başkent Ankara",
-          "en": "TBMM’nin Açılışı ve Başkent Ankara"
+          "en": "TBMM’nin Açılışı ve Başkent Ankara",
+          "de": "Die Eröffnung der TBMM und die Hauptstadt Ankara",
+          "pl": "Otwarcie TBMM i stolica Ankara"
         },
         "summary": {
           "tr": "23 Nisan 1920’de TBMM’nin açılması ve 13 Ekim 1923’te başkent ilan edilmesiyle Ankara, modern Türkiye Cumhuriyeti’nin simgesi ve kültür başkenti oldu.",
-          "en": "23 Nisan 1920’de TBMM’nin açılması ve 13 Ekim 1923’te başkent ilan edilmesiyle Ankara, modern Türkiye Cumhuriyeti’nin simgesi ve kültür başkenti oldu."
+          "en": "23 Nisan 1920’de TBMM’nin açılması ve 13 Ekim 1923’te başkent ilan edilmesiyle Ankara, modern Türkiye Cumhuriyeti’nin simgesi ve kültür başkenti oldu.",
+          "de": "Mit der Eröffnung der Großen Nationalversammlung (TBMM) am 23. April 1920 und der Ernennung zur Hauptstadt am 13. Oktober 1923 wurde Ankara zum Symbol und zur Kulturhauptstadt der modernen Türkischen Republik.",
+          "pl": "Wraz z otwarciem Wielkiego Zgromadzenia Narodowego Turcji (TBMM) 23 kwietnia 1920 r. oraz ogłoszeniem Ankary stolicą 13 października 1923 r. miasto to stało się symbolem nowoczesnej Republiki Turcji i jej kulturalną stolicą."
         },
         "relatedPlaceId": "ankara-spot-2"
       }
@@ -273,26 +289,36 @@
     "cityId": "antalya",
     "foundedNote": {
       "tr": "MÖ 158’den Bugüne Akdeniz Limanı",
-      "en": "Mediterranean Harbor Since 158 BC"
+      "en": "Mediterranean Harbor Since 158 BC",
+      "de": "Mittelmeerhafen seit 158 v. Chr.",
+      "pl": "Port śródziemnomorski od 158 r. p.n.e."
     },
     "intro": {
       "tr": "Bergama Kralı II. Attalos’un 'Yeryüzündeki Cennet'i ararken kurduğu Attaleia, Roma’dan Selçuklu’ya uzanan zengin bir Akdeniz liman mirasına sahiptir.",
-      "en": "Founded as Attaleia by King Attalus II of Pergamon, Antalya carries a layered Mediterranean legacy from Roman emperors to Seljuk sultans."
+      "en": "Founded as Attaleia by King Attalus II of Pergamon, Antalya carries a layered Mediterranean legacy from Roman emperors to Seljuk sultans.",
+      "de": "Antalya, das von König Attalos II. von Pergamon unter dem Namen Attaleia gegründet wurde, blickt auf ein vielschichtiges mediterranes Erbe zurück, das von römischen Kaisern bis hin zu seldschukischen Sultanen reicht.",
+      "pl": "Założona jako Attaleia przez króla Attalusa II z Pergamonu, Antalya jest nosicielką wielowarstwowego dziedzictwa śródziemnomorskiego, sięgającego od cesarzy rzymskich po sułtanów seldżuckich."
     },
     "eras": [
       {
         "id": "ant-era-1",
         "period": {
           "tr": "MÖ 158 – MS 395",
-          "en": "158 BC – 395 AD"
+          "en": "158 BC – 395 AD",
+          "de": "158 v. Chr. – 395 n. Chr.",
+          "pl": "158 r. p.n.e. – 395 r. n.e."
         },
         "title": {
           "tr": "Attaleia ve Roma İmparatoru Hadrianus",
-          "en": "Attaleia & Emperor Hadrian"
+          "en": "Attaleia & Emperor Hadrian",
+          "de": "Attaleia und Kaiser Hadrian",
+          "pl": "Attaleia i cesarz Hadrian"
         },
         "summary": {
           "tr": "Pamfilya’nın stratejik deniz üssü olarak kurulan şehir, Roma döneminde gelişti; MS 130’da İmparator Hadrianus’un ziyareti onuruna görkemli Üç Kapılar inşa edildi.",
-          "en": "Built as a strategic Pamphylian naval base, Attaleia prospered under Rome—celebrating Emperor Hadrian's 130 AD visit with the marble triumphal gate still standing today."
+          "en": "Built as a strategic Pamphylian naval base, Attaleia prospered under Rome—celebrating Emperor Hadrian's 130 AD visit with the marble triumphal gate still standing today.",
+          "de": "Attaleia, das als strategischer Marinestützpunkt in Pamphylien erbaut wurde, erlebte unter römischer Herrschaft eine Blütezeit – zu Ehren des Besuchs von Kaiser Hadrian im Jahr 130 n. Chr. wurde ein Triumphbogen aus Marmor errichtet, der bis heute erhalten ist.",
+          "pl": "Attaleia, założona jako strategiczna baza morska w Pamfilii, rozkwitła pod panowaniem Rzymu — wizytę cesarza Hadriana w 130 r. n.e. upamiętnia marmurowa brama triumfalna, która stoi do dziś."
         },
         "relatedPlaceId": "ant-hadrian"
       },
@@ -300,15 +326,21 @@
         "id": "ant-era-2",
         "period": {
           "tr": "1207 – Günümüz",
-          "en": "1207 – Present"
+          "en": "1207 – Present",
+          "de": "1207 – heute",
+          "pl": "1207 – obecnie"
         },
         "title": {
           "tr": "Selçuklu Fetihleri, Kaleiçi ve Turizmin Başkenti",
-          "en": "Seljuk Harbor, Kaleiçi & Tourism Capital"
+          "en": "Seljuk Harbor, Kaleiçi & Tourism Capital",
+          "de": "Der Hafen von Seljuk, Kaleiçi und die Tourismus-Hauptstadt",
+          "pl": "Port Seljuk, Kaleiçi i stolica turystyki"
         },
         "summary": {
           "tr": "Anadolu Selçukluları’nın Akdeniz’e açılan kapısı olan şehirde Yivli Minare ve Kaleiçi konakları yükseldi; bugün ise Türkiye’nin en çok ziyaret edilen Akdeniz destinasyonudur.",
-          "en": "As the Seljuk gateway to the Mediterranean, Antalya gained its iconic Fluted Minaret and historic Kaleiçi mansions before blossoming into Turkey's premier coastal destination."
+          "en": "As the Seljuk gateway to the Mediterranean, Antalya gained its iconic Fluted Minaret and historic Kaleiçi mansions before blossoming into Turkey's premier coastal destination.",
+          "de": "Als Tor der Seldschuken zum Mittelmeer erhielt Antalya sein berühmtes geriffeltes Minarett und die historischen Herrenhäuser von Kaleiçi, bevor es sich zu Türklands beliebtestem Reiseziel an der Küste entwickelte.",
+          "pl": "Jako seldżucka brama do Morza Śródziemnego, Antalya zyskała swój charakterystyczny minaret z żłobieniami oraz zabytkowe rezydencje w dzielnicy Kaleiçi, po czym stała się najpopularniejszym nadmorskim kurortem w Turcji."
         },
         "relatedPlaceId": "ant-kaleici"
       }
@@ -678,26 +710,36 @@
     "cityId": "bursa",
     "foundedNote": {
       "tr": "Osmanlı İmparatorluğu’nun İlk Başkenti",
-      "en": "First Capital of the Ottoman Empire"
+      "en": "First Capital of the Ottoman Empire",
+      "de": "Erste Hauptstadt des Osmanischen Reiches",
+      "pl": "Pierwsza stolica Imperium Osmańskiego"
     },
     "intro": {
       "tr": "İlk Osmanlı başkenti, Uludağ’ın zirvesi, Cumalıkızık köyü ve İskender kebap. Bitinya Kralı Prusias tarafından kurulan şehir, 1326’da Orhan Gazi tarafından fethedilerek Osmanlı Devleti’nin ilk başkenti oldu.",
-      "en": "First Ottoman capital, snow-capped Mount Uludağ, UNESCO Cumalıkızık village, and silk bazaars. Explore Bursa's layered heritage from ancient Anatolian civilizations to the modern Republic era."
+      "en": "First Ottoman capital, snow-capped Mount Uludağ, UNESCO Cumalıkızık village, and silk bazaars. Explore Bursa's layered heritage from ancient Anatolian civilizations to the modern Republic era.",
+      "de": "Die erste osmanische Hauptstadt, der schneebedeckte Berg Uludağ, das UNESCO-Dorf Cumalıkızık und die Seidenbasare. Entdecken Sie das facettenreiche Kulturerbe von Bursa – von den alten anatolischen Zivilisationen bis zur Zeit der modernen Republik.",
+      "pl": "Pierwsza stolica Imperium Osmańskiego, ośnieżona góra Uludağ, wioska Cumalıkızık wpisana na listę UNESCO oraz bazary jedwabne. Odkryj bogate dziedzictwo Bursy, sięgające od starożytnych cywilizacji anatolijskich aż po czasy współczesnej Republiki."
     },
     "eras": [
       {
         "id": "bursa-era-1",
         "period": {
           "tr": "MÖ 185 – 1326",
-          "en": "MÖ 185 – 1326"
+          "en": "MÖ 185 – 1326",
+          "de": "185 v. Chr. – 1326",
+          "pl": "185 – 1326 p.n.e."
         },
         "title": {
           "tr": "Prusa’nın Kuruluşu ve 1326 Fethi",
-          "en": "Prusa’nın Kuruluşu ve 1326 Fethi"
+          "en": "Prusa’nın Kuruluşu ve 1326 Fethi",
+          "de": "Die Gründung von Prusa und die Eroberung im Jahr 1326",
+          "pl": "Powstanie Prusy i podbój z 1326 roku"
         },
         "summary": {
           "tr": "Bitinya Kralı Prusias tarafından kurulan şehir, 1326’da Orhan Gazi tarafından fethedilerek Osmanlı Devleti’nin ilk başkenti oldu.",
-          "en": "Bitinya Kralı Prusias tarafından kurulan şehir, 1326’da Orhan Gazi tarafından fethedilerek Osmanlı Devleti’nin ilk başkenti oldu."
+          "en": "Bitinya Kralı Prusias tarafından kurulan şehir, 1326’da Orhan Gazi tarafından fethedilerek Osmanlı Devleti’nin ilk başkenti oldu.",
+          "de": "Die von König Prusias von Bitinya gegründete Stadt wurde 1326 von Orhan Gazi erobert und wurde zur ersten Hauptstadt des Osmanischen Reiches.",
+          "pl": "Miasto założone przez króla Bitinii Prusiasa zostało podbite w 1326 roku przez Orhana Gaziego i stało się pierwszą stolicą Imperium Osmańskiego."
         },
         "relatedPlaceId": "bursa-spot-1"
       },
@@ -705,15 +747,21 @@
         "id": "bursa-era-2",
         "period": {
           "tr": "1326 – Günümüz",
-          "en": "1326 – Günümüz"
+          "en": "1326 – Günümüz",
+          "de": "1326 – heute",
+          "pl": "1326 – współczesność"
         },
         "title": {
           "tr": "UNESCO Külliyeleri, İpek Yolu ve Yeşil Bursa",
-          "en": "UNESCO Külliyeleri, İpek Yolu ve Yeşil Bursa"
+          "en": "UNESCO Külliyeleri, İpek Yolu ve Yeşil Bursa",
+          "de": "UNESCO-Komplexe, die Seidenstraße und das grüne Bursa",
+          "pl": "Kompleksy UNESCO, Szlak Jedwabny i Zielona Bursa"
         },
         "summary": {
           "tr": "Ulu Camii, Yeşil Türbe, Koza Han ve 700 yıllık Cumalıkızık köyüyle UNESCO Dünya Mirası olan Bursa, aynı zamanda kaplıcaları ve gastronomisiyle öne çıkar.",
-          "en": "Ulu Camii, Yeşil Türbe, Koza Han ve 700 yıllık Cumalıkızık köyüyle UNESCO Dünya Mirası olan Bursa, aynı zamanda kaplıcaları ve gastronomisiyle öne çıkar."
+          "en": "Ulu Camii, Yeşil Türbe, Koza Han ve 700 yıllık Cumalıkızık köyüyle UNESCO Dünya Mirası olan Bursa, aynı zamanda kaplıcaları ve gastronomisiyle öne çıkar.",
+          "de": "Bursa, das mit der Ulu-Moschee, dem Yeşil-Türbe, dem Koza Han und dem 700 Jahre alten Dorf Cumalıkızık zum UNESCO-Weltkulturerbe gehört, zeichnet sich zudem durch seine Thermalbäder und seine Gastronomie aus.",
+          "pl": "Bursa, wpisana na listę światowego dziedzictwa UNESCO dzięki meczetowi Ulu Camii, mauzoleum Yeşil Türbe, kompleksowi Koza Han oraz 700-letniej wiosce Cumalıkızık, wyróżnia się również uzdrowiskami i kuchnią regionalną."
         },
         "relatedPlaceId": "bursa-spot-2"
       }
@@ -723,26 +771,36 @@
     "cityId": "canakkale",
     "foundedNote": {
       "tr": "Troya’dan 1915 Çanakkale Destanına",
-      "en": "From Mythic Troy to the 1915 Gallipoli Epic"
+      "en": "From Mythic Troy to the 1915 Gallipoli Epic",
+      "de": "Vom mythischen Troja bis zum Epos von Gallipoli im Jahr 1915",
+      "pl": "Od mitycznej Troi po epicką bitwę pod Gallipoli z 1915 roku"
     },
     "intro": {
       "tr": "Troya’nın 5.000 yıllık efsanesi, Gelibolu destanı ve Bozcaada’nın bağ rüzgarı. Homeros’un İlyada destanına konu olan Troya ve Aristoteles’in felsefe okulu kurduğu Assos ile Çanakkale Boğazı antik çağın en stratejik geçidi oldu.",
-      "en": "5,000-year legend of Troy, Gallipoli historic peninsula, Assos acropolis, and Aegean islands. Explore Çanakkale's layered heritage from ancient Anatolian civilizations to the modern Republic era."
+      "en": "5,000-year legend of Troy, Gallipoli historic peninsula, Assos acropolis, and Aegean islands. Explore Çanakkale's layered heritage from ancient Anatolian civilizations to the modern Republic era.",
+      "de": "Die 5.000-jährige Legende von Troja, die historische Halbinsel Gallipoli, die Akropolis von Assos und die Ägäischen Inseln. Entdecken Sie das facettenreiche Kulturerbe von Çanakkale – von den antiken anatolischen Zivilisationen bis zur Zeit der modernen Republik.",
+      "pl": "5000-letnia legenda Troi, historyczny półwysep Gallipoli, akropol w Assos oraz wyspy Morza Egejskiego. Odkryj bogate dziedzictwo Çanakkale, sięgające od starożytnych cywilizacji Anatolii aż po współczesną epokę republiki."
     },
     "eras": [
       {
         "id": "canakkale-era-1",
         "period": {
           "tr": "MÖ 3000 – MS 500",
-          "en": "MÖ 3000 – MS 500"
+          "en": "MÖ 3000 – MS 500",
+          "de": "3000 v. Chr. – 500 n. Chr.",
+          "pl": "3000 r. p.n.e. – 500 r. n.e."
         },
         "title": {
           "tr": "Troya, Assos ve Hellespont Boğazı",
-          "en": "Troya, Assos ve Hellespont Boğazı"
+          "en": "Troya, Assos ve Hellespont Boğazı",
+          "de": "Troja, Assos und die Hellespont-Meerenge",
+          "pl": "Troja, Assos i Cieśnina Hellespont"
         },
         "summary": {
           "tr": "Homeros’un İlyada destanına konu olan Troya ve Aristoteles’in felsefe okulu kurduğu Assos ile Çanakkale Boğazı antik çağın en stratejik geçidi oldu.",
-          "en": "Homeros’un İlyada destanına konu olan Troya ve Aristoteles’in felsefe okulu kurduğu Assos ile Çanakkale Boğazı antik çağın en stratejik geçidi oldu."
+          "en": "Homeros’un İlyada destanına konu olan Troya ve Aristoteles’in felsefe okulu kurduğu Assos ile Çanakkale Boğazı antik çağın en stratejik geçidi oldu.",
+          "de": "Troja, das im Epos „Ilias“ von Homer eine Rolle spielt, und Assos, wo Aristoteles seine philosophische Schule gründete, machten die Meerenge von Çanakkale zu einer der strategisch wichtigsten Passagen der Antike.",
+          "pl": "Troja, bohaterka eposu „Iliada” Homera, oraz Assos, gdzie Arystoteles założył swoją szkołę filozoficzną, sprawiły, że Cieśnina Çanakkale stała się jednym z najbardziej strategicznych przejść w starożytności."
         },
         "relatedPlaceId": "canakkale-spot-1"
       },
@@ -750,15 +808,21 @@
         "id": "canakkale-era-2",
         "period": {
           "tr": "1915 – Günümüz",
-          "en": "1915 – Günümüz"
+          "en": "1915 – Günümüz",
+          "de": "1915 – heute",
+          "pl": "1915 – dzień dzisiejszy"
         },
         "title": {
           "tr": "Çanakkale Zaferi ve Barış Kenti",
-          "en": "Çanakkale Zaferi ve Barış Kenti"
+          "en": "Çanakkale Zaferi ve Barış Kenti",
+          "de": "Çanakkale – Stadt des Sieges und des Friedens",
+          "pl": "Miasto zwycięstwa i pokoju w Çanakkale"
         },
         "summary": {
           "tr": "1915’te 'Çanakkale Geçilmez' destanının yazıldığı Gelibolu Yarımadası, bugün dünya barışının simgesi ve Türkiye’nin en dokunaklı tarih rotasıdır.",
-          "en": "1915’te 'Çanakkale Geçilmez' destanının yazıldığı Gelibolu Yarımadası, bugün dünya barışının simgesi ve Türkiye’nin en dokunaklı tarih rotasıdır."
+          "en": "1915’te 'Çanakkale Geçilmez' destanının yazıldığı Gelibolu Yarımadası, bugün dünya barışının simgesi ve Türkiye’nin en dokunaklı tarih rotasıdır.",
+          "de": "Die Halbinsel Gallipoli, auf der 1915 das Epos „Çanakkale ist unüberwindbar“ entstand, ist heute ein Symbol für den Weltfrieden und die bewegendste historische Route der Türkei.",
+          "pl": "Półwysep Gelibolu, gdzie w 1915 roku powstała epopeja „Çanakkale Geçilmez”, jest dziś symbolem pokoju na świecie i najbardziej poruszającą trasą historyczną w Turcji."
         },
         "relatedPlaceId": "canakkale-spot-2"
       }
@@ -858,49 +922,69 @@
     "cityId": "denizli",
     "foundedNote": {
       "tr": "6.000+ Yıllık Uygarlık Mirası",
-      "en": "6,000+ Years of Living History"
+      "en": "6,000+ Years of Living History",
+      "de": "Über 6.000 Jahre lebendige Geschichte",
+      "pl": "Ponad 6 000 lat żywej historii"
     },
     "intro": {
       "tr": "Büyük Menderes ve Çürüksu (Lykos) vadilerinin verimli toprakları üzerinde yükselen Denizli; Kalkolitik çağdaki Beycesultan höyüğünden antik çağın şifa ve tekstil merkezleri Hierapolis ile Laodikeia’ya, Selçuklu’nun Ladik’inden bugünün canlı Ege kentine uzanan köklü bir tarihe sahiptir.",
-      "en": "Rising across the fertile Lycus and Meander valleys, Denizli bridges 6,000 years of Anatolian history—from Bronze Age Beycesultan and the Roman thermal metropolises of Hierapolis and Laodikeia to Seljuk Ladik and today's thriving Aegean textile and tourism hub."
+      "en": "Rising across the fertile Lycus and Meander valleys, Denizli bridges 6,000 years of Anatolian history—from Bronze Age Beycesultan and the Roman thermal metropolises of Hierapolis and Laodikeia to Seljuk Ladik and today's thriving Aegean textile and tourism hub.",
+      "de": "Denizli, das sich über die fruchtbaren Täler des Lykos und des Menderes erstreckt, verbindet 6.000 Jahre anatolischer Geschichte – vom bronzezeitlichen Beycesultan über die römischen Thermalmetropolen Hierapolis und Laodikeia bis hin zum seldschukischen Ladik und dem heutigen florierenden Zentrum für Textilindustrie und Tourismus an der Ägäis.",
+      "pl": "Położone w żyznych dolinach rzek Lycus i Meander miasto Denizli łączy w sobie 6 000 lat historii Anatolii — od Beycesultan z epoki brązu i rzymskich metropolii termalnych Hierapolis i Laodikeia, po seldżuckie Ladik i dzisiejsze tętniące życiem centrum przemysłu tekstylnego i turystyki nad Morzem Egejskim."
     },
     "eras": [
       {
         "id": "dnz-era-1",
         "period": {
           "tr": "MÖ 4000 – MÖ 300",
-          "en": "4000 BC – 300 BC"
+          "en": "4000 BC – 300 BC",
+          "de": "4000 v. Chr. – 300 v. Chr.",
+          "pl": "4000 r. p.n.e. – 300 r. p.n.e."
         },
         "title": {
           "tr": "İlk Yerleşimler, Arzawa ve Frigya İzleri",
-          "en": "Early Settlements, Beycesultan & Phrygian Roots"
+          "en": "Early Settlements, Beycesultan & Phrygian Roots",
+          "de": "Frühe Siedlungen, Beycesultan und phrygische Wurzeln",
+          "pl": "Pierwsze osady, Beycesultan i korzenie frygijskie"
         },
         "summary": {
           "tr": "Çivril yakınlarındaki Beycesultan Höyüğü, bölgenin Geç Kalkolitik ve Tunç Çağı’nda Batı Anadolu’nun en önemli saray ve ticaret merkezlerinden biri olduğunu kanıtlar. Sonrasında Hitit, Frig, Lidya ve Pers kültürleri verimli Lykos Vadisi’nde derin izler bıraktı.",
-          "en": "Excavations at Beycesultan near Çivril reveal one of Western Anatolia's major Bronze Age palace centers. Later, Phrygian, Lydian, and Persian routes converged across the fertile Lycus Valley."
+          "en": "Excavations at Beycesultan near Çivril reveal one of Western Anatolia's major Bronze Age palace centers. Later, Phrygian, Lydian, and Persian routes converged across the fertile Lycus Valley.",
+          "de": "Ausgrabungen in Beycesultan bei Çivril legen eines der bedeutendsten Palastzentren der Bronzezeit in Westanatolien frei. Später trafen hier phrygische, lydische und persische Handelswege im fruchtbaren Lycus-Tal aufeinander.",
+          "pl": "Wykopaliska w Beycesultan niedaleko Çivril ujawniają jedno z najważniejszych ośrodków pałacowych epoki brązu w zachodniej Anatolii. Później w żyznej dolinie rzeki Lycus krzyżowały się szlaki frygijskie, lidyjskie i perskie."
         },
         "highlight": {
           "tr": "Beycesultan’da 40’a yakın yerleşim katmanı keşfedilmiştir.",
-          "en": "Nearly 40 distinct archaeological strata have been uncovered at Beycesultan."
+          "en": "Nearly 40 distinct archaeological strata have been uncovered at Beycesultan.",
+          "de": "In Beycesultan wurden fast 40 verschiedene archäologische Schichten freigelegt.",
+          "pl": "W Beycesultan odkryto prawie 40 odrębnych warstw archeologicznych."
         }
       },
       {
         "id": "dnz-era-2",
         "period": {
           "tr": "MÖ 261 – MS 395",
-          "en": "261 BC – 395 AD"
+          "en": "261 BC – 395 AD",
+          "de": "261 v. Chr. – 395 n. Chr.",
+          "pl": "261 r. p.n.e. – 395 r. n.e."
         },
         "title": {
           "tr": "Helenistik & Roma Altın Çağı: Laodikeia ve Hierapolis",
-          "en": "Hellenistic & Roman Golden Age: Laodikeia & Hierapolis"
+          "en": "Hellenistic & Roman Golden Age: Laodikeia & Hierapolis",
+          "de": "Das hellenistische und römische Goldene Zeitalter: Laodikeia und Hierapolis",
+          "pl": "Złoty wiek epoki hellenistycznej i rzymskiej: Laodikeia i Hierapolis"
         },
         "summary": {
           "tr": "Seleukos Kralı II. Antiokhos’un eşi adına kurduğu Laodikeia, antik dünyanın en zengin yünlü tekstil ve bankacılık merkezlerinden biri oldu. Hemen karşısındaki yamaçta Bergama Krallığı’nın kurduğu Hierapolis ise şifalı termal sularıyla Roma’nın 'Kutsal Şifa Kenti' olarak ünlendi.",
-          "en": "Founded by Seleucid King Antiochus II, Laodikeia grew into an affluent textile and banking powerhouse, while nearby Hierapolis—established by the kings of Pergamon—became famed across Rome as a sacred thermal healing city."
+          "en": "Founded by Seleucid King Antiochus II, Laodikeia grew into an affluent textile and banking powerhouse, while nearby Hierapolis—established by the kings of Pergamon—became famed across Rome as a sacred thermal healing city.",
+          "de": "Laodikeia, gegründet vom seleukidischen König Antiochus II., entwickelte sich zu einem wohlhabenden Zentrum der Textilindustrie und des Bankwesens, während das nahegelegene Hierapolis – gegründet von den Königen von Pergamon – in ganz Rom als heilige Thermalstadt berühmt wurde.",
+          "pl": "Założona przez króla Seleucydów Antiocha II Laodikeia stała się zamożnym ośrodkiem przemysłu tekstylnego i bankowości, podczas gdy pobliskie Hierapolis — założone przez królów Pergamonu — zyskało sławę w całym Rzymie jako święte miasto uzdrowiskowe."
         },
         "highlight": {
           "tr": "Denizli’nin dünyaca ünlü tekstil geleneği 2.000 yıl önceki Laodikeia dokumalarına dayanır.",
-          "en": "Denizli's famed textile heritage traces back over 2,000 years to ancient Laodikeia's prized wool looms."
+          "en": "Denizli's famed textile heritage traces back over 2,000 years to ancient Laodikeia's prized wool looms.",
+          "de": "Die berühmte Textiltradition von Denizli reicht über 2.000 Jahre zurück bis zu den hochgeschätzten Wollwebstühlen des antiken Laodikeia.",
+          "pl": "Słynne dziedzictwo tekstylne Denizli sięga ponad 2000 lat wstecz, do cenionych krosien wełnianych starożytnej Laodikeii."
         },
         "relatedPlaceId": "dnz-laodikeia"
       },
@@ -908,15 +992,21 @@
         "id": "dnz-era-3",
         "period": {
           "tr": "MS 395 – 1077",
-          "en": "395 AD – 1077"
+          "en": "395 AD – 1077",
+          "de": "395 n. Chr. – 1077",
+          "pl": "395 r. n.e. – 1077"
         },
         "title": {
           "tr": "Erken Hristiyanlık ve Bizans Dönemi",
-          "en": "Early Christianity & Byzantine Era"
+          "en": "Early Christianity & Byzantine Era",
+          "de": "Frühchristentum und byzantinische Zeit",
+          "pl": "Wczesne chrześcijaństwo i okres bizantyjski"
         },
         "summary": {
           "tr": "Laodikeia, İncil’de (Vahiy Kitabı) adı geçen Anadolu’daki Yedi Kilise’den biri olarak büyük dini önem kazandı. Hierapolis ise Havari Aziz Philip’in şehit düştüğü yer olması nedeniyle Bizans döneminde önemli bir hac merkezi haline geldi.",
-          "en": "Laodikeia rose to prominence as one of the Seven Churches of Revelation, while Hierapolis became a major Byzantine pilgrimage destination centered on the Martyrium of Apostle St. Philip."
+          "en": "Laodikeia rose to prominence as one of the Seven Churches of Revelation, while Hierapolis became a major Byzantine pilgrimage destination centered on the Martyrium of Apostle St. Philip.",
+          "de": "Laodikeia erlangte als eine der sieben Gemeinden der Offenbarung große Bedeutung, während Hierapolis zu einem wichtigen byzantinischen Wallfahrtsort wurde, dessen Mittelpunkt das Martyrium des Apostels Philippus bildete.",
+          "pl": "Laodicea zyskała sławę jako jeden z siedmiu kościołów z Księgi Objawienia, natomiast Hierapolis stało się ważnym bizantyjskim miejscem pielgrzymek, skupionym wokół martyrium apostoła św. Filipa."
         },
         "relatedPlaceId": "dnz-hierapolis"
       },
@@ -924,19 +1014,27 @@
         "id": "dnz-era-4",
         "period": {
           "tr": "1077 – 1923",
-          "en": "1077 – 1923"
+          "en": "1077 – 1923",
+          "de": "1077 – 1923",
+          "pl": "1077–1923"
         },
         "title": {
           "tr": "Selçuklu’dan Osmanlı’ya: Ladik ve 'Tengüzlü'",
-          "en": "Seljuk to Ottoman: Ladik & the Birth of Denizli"
+          "en": "Seljuk to Ottoman: Ladik & the Birth of Denizli",
+          "de": "Von den Seldschuken zu den Osmanen: Ladik und die Entstehung von Denizli",
+          "pl": "Od Seldżuków do Osmanów: Ladik i powstanie miasta Denizli"
         },
         "summary": {
           "tr": "Büyük depremler sonrası yerleşim bugünkü Kaleiçi çevresine taşındı. Selçuklular ve İnançoğulları döneminde 'Ladik' veya bol su kaynakları nedeniyle 'Tengüzlü / Denizli' adıyla anılan şehir, Akhan Kervansarayı ile İpek Yolu ticaretinin kilit durağı oldu.",
-          "en": "Following devastating earthquakes, the settlement shifted to today's Kaleiçi center. Known as Ladik and 'Tengüzlü' (Land of Waters) under the Seljuks and Ottomans, it flourished along Anatolian caravan routes."
+          "en": "Following devastating earthquakes, the settlement shifted to today's Kaleiçi center. Known as Ladik and 'Tengüzlü' (Land of Waters) under the Seljuks and Ottomans, it flourished along Anatolian caravan routes.",
+          "de": "Nach verheerenden Erdbeben verlagerte sich die Siedlung in das heutige Stadtzentrum von Kaleiçi. Unter den Seldschuken und Osmanen war sie als Ladik und „Tengüzlü“ (Land des Wassers) bekannt und erlebte entlang der anatolischen Karawanenrouten eine Blütezeit.",
+          "pl": "W następstwie niszczycielskich trzęsień ziemi osada została przeniesiona do dzisiejszego centrum Kaleiçi. Znana jako Ladik oraz „Tengüzlü” (Kraina Wód) w czasach Seldżuków i Osmanów, rozkwitała wzdłuż anatolijskich szlaków karawanowych."
         },
         "highlight": {
           "tr": "14. yüzyıl gezgini İbn Battuta, seyahatnamesinde Denizli’nin altın işlemeli pamuklu kumaşlarını övgüyle anlatmıştır.",
-          "en": "14th-century traveler Ibn Battuta praised Denizli's unmatched gold-embroidered cotton fabrics in his chronicles."
+          "en": "14th-century traveler Ibn Battuta praised Denizli's unmatched gold-embroidered cotton fabrics in his chronicles.",
+          "de": "Der Reisende Ibn Battuta aus dem 14. Jahrhundert lobte in seinen Chroniken die unvergleichlichen, mit Gold bestickten Baumwollstoffe aus Denizli.",
+          "pl": "XIV-wieczny podróżnik Ibn Battuta w swoich kronikach wychwalał niezrównane, haftowane złotem tkaniny bawełniane z Denizli."
         },
         "relatedPlaceId": "dnz-kaleici"
       },
@@ -944,15 +1042,21 @@
         "id": "dnz-era-5",
         "period": {
           "tr": "1923 – Günümüz",
-          "en": "1923 – Present"
+          "en": "1923 – Present",
+          "de": "1923 – heute",
+          "pl": "1923 – obecnie"
         },
         "title": {
           "tr": "Cumhuriyet Dönemi, UNESCO Mirası ve Modern Denizli",
-          "en": "Republic Era, UNESCO Heritage & Modern Denizli"
+          "en": "Republic Era, UNESCO Heritage & Modern Denizli",
+          "de": "Die Zeit der Republik, UNESCO-Weltkulturerbe und das moderne Denizli",
+          "pl": "Okres Republiki, dziedzictwo UNESCO i współczesne Denizli"
         },
         "summary": {
           "tr": "1931’de Mustafa Kemal Atatürk’ü ağırlayan Denizli, Cumhuriyet döneminde dokuma ve ihracat gücüyle 'Anadolu Kaplanları'nın öncülerinden biri oldu. 1988’de Hierapolis-Pamukkale’nin UNESCO Dünya Mirası Listesi’ne girmesiyle dünya turizminin gözbebeği haline geldi.",
-          "en": "Welcoming Atatürk in 1931, Denizli emerged as an industrial textile powerhouse of modern Turkey. In 1988, Hierapolis–Pamukkale earned UNESCO World Heritage status, welcoming millions of travelers each year."
+          "en": "Welcoming Atatürk in 1931, Denizli emerged as an industrial textile powerhouse of modern Turkey. In 1988, Hierapolis–Pamukkale earned UNESCO World Heritage status, welcoming millions of travelers each year.",
+          "de": "Mit dem Besuch Atatürks im Jahr 1931 entwickelte sich Denizli zu einem industriellen Textilzentrum der modernen Türkei. Im Jahr 1988 wurde Hierapolis–Pamukkale in die Liste des UNESCO-Weltkulturerbes aufgenommen und zieht seitdem jedes Jahr Millionen von Reisenden an.",
+          "pl": "W 1931 roku, gdy miasto gościło Atatürka, Denizli stało się przemysłowym centrum tekstylnym współczesnej Turcji. W 1988 roku Hierapolis–Pamukkale zostało wpisane na listę światowego dziedzictwa UNESCO i co roku przyciąga miliony turystów."
         },
         "relatedPlaceId": "dnz-pamukkale"
       }
@@ -1187,26 +1291,36 @@
     "cityId": "eskisehir",
     "foundedNote": {
       "tr": "Frigya’dan Dorylaion’a ve Modern Sanat Kentine",
-      "en": "From Phrygian Dorylaion to Modern Art Hub"
+      "en": "From Phrygian Dorylaion to Modern Art Hub",
+      "de": "Vom phrygischen Dorylaion zum Zentrum der modernen Kunst",
+      "pl": "Od frygijskiego Dorylaionu do centrum sztuki współczesnej"
     },
     "intro": {
       "tr": "Odunpazarı’nın renkli Osmanlı evleri, OMM Modern Müze, Porsuk gondolları ve üniversite enerjisi. Antik Dorylaion ve Yazılıkaya (Midas Anıtı) ile Frigya’nın kalbinde yer alan şehir, sevgi şairi Yunus Emre’nin ve Nasreddin Hoca’nın kültürel mirasını taşır.",
-      "en": "Color-splashed Odunpazarı wooden houses, Kengo Kuma's OMM Museum, Porsuk canals, and vibrant youth culture. Explore Eskişehir's layered heritage from ancient Anatolian civilizations to the modern Republic era."
+      "en": "Color-splashed Odunpazarı wooden houses, Kengo Kuma's OMM Museum, Porsuk canals, and vibrant youth culture. Explore Eskişehir's layered heritage from ancient Anatolian civilizations to the modern Republic era.",
+      "de": "Die farbenfrohen Holzhäuser von Odunpazarı, das OMM-Museum von Kengo Kuma, die Porsuk-Kanäle und die lebendige Jugendkultur. Entdecken Sie das facettenreiche Kulturerbe von Eskişehir – von den alten anatolischen Zivilisationen bis hin zur modernen Zeit der Republik.",
+      "pl": "Pełne barw drewniane domy w dzielnicy Odunpazarı, Muzeum OMM autorstwa Kengo Kumy, kanały rzeki Porsuk oraz tętniąca życiem kultura młodzieżowa. Odkryj bogate dziedzictwo Eskişehir, sięgające od starożytnych cywilizacji anatolijskich aż po współczesną epokę republiki."
     },
     "eras": [
       {
         "id": "eskisehir-era-1",
         "period": {
           "tr": "MÖ 1000 – 13. Yüzyıl",
-          "en": "MÖ 1000 – 13. Yüzyıl"
+          "en": "MÖ 1000 – 13. Yüzyıl",
+          "de": "1000 v. Chr. – 13. Jahrhundert",
+          "pl": "1000 r. p.n.e. – XIII wiek"
         },
         "title": {
           "tr": "Frigler, Dorylaion ve Yunus Emre’nin Toprakları",
-          "en": "Frigler, Dorylaion ve Yunus Emre’nin Toprakları"
+          "en": "Frigler, Dorylaion ve Yunus Emre’nin Toprakları",
+          "de": "Frigler, Dorylaion und die Heimat von Yunus Emre",
+          "pl": "Frigler, Dorylaion i ziemie Yunusa Emre’a"
         },
         "summary": {
           "tr": "Antik Dorylaion ve Yazılıkaya (Midas Anıtı) ile Frigya’nın kalbinde yer alan şehir, sevgi şairi Yunus Emre’nin ve Nasreddin Hoca’nın kültürel mirasını taşır.",
-          "en": "Antik Dorylaion ve Yazılıkaya (Midas Anıtı) ile Frigya’nın kalbinde yer alan şehir, sevgi şairi Yunus Emre’nin ve Nasreddin Hoca’nın kültürel mirasını taşır."
+          "en": "Antik Dorylaion ve Yazılıkaya (Midas Anıtı) ile Frigya’nın kalbinde yer alan şehir, sevgi şairi Yunus Emre’nin ve Nasreddin Hoca’nın kültürel mirasını taşır.",
+          "de": "Die Stadt, die im Herzen von Phrygien liegt und die antiken Stätten Dorylaion und Yazılıkaya (Midas-Denkmal) beherbergt, ist Trägerin des kulturellen Erbes des Liebesdichters Yunus Emre und von Nasreddin Hoca.",
+          "pl": "Miasto położone w samym sercu Frygii, znane z antycznych ruin Dorylaion i Yazılıkaya (pomnik Midasa), jest nosicielem dziedzictwa kulturowego Yunusa Emre, poety miłości, oraz Nasreddina Hoca."
         },
         "relatedPlaceId": "eskisehir-spot-1"
       },
@@ -1214,15 +1328,21 @@
         "id": "eskisehir-era-2",
         "period": {
           "tr": "1894 – Günümüz",
-          "en": "1894 – Günümüz"
+          "en": "1894 – Günümüz",
+          "de": "1894 – heute",
+          "pl": "1894 – dzień dzisiejszy"
         },
         "title": {
           "tr": "Demiryolu Kavşağı, Devrim Arabası ve Kültür Kenti",
-          "en": "Demiryolu Kavşağı, Devrim Arabası ve Kültür Kenti"
+          "en": "Demiryolu Kavşağı, Devrim Arabası ve Kültür Kenti",
+          "de": "Eisenbahnkreuzung, Revolutionsauto und Kulturstadt",
+          "pl": "Skrzyżowanie kolejowe, Samochód Rewolucji i Miasto Kultury"
         },
         "summary": {
           "tr": "Anadolu demiryolu atölyeleri ve Türkiye’nin ilk yerli otomobili Devrim’in üretildiği Eskişehir, bugün Porsuk Çayı, Odunpazarı ve müzeleriyle örnek bir kültür kentidir.",
-          "en": "Anadolu demiryolu atölyeleri ve Türkiye’nin ilk yerli otomobili Devrim’in üretildiği Eskişehir, bugün Porsuk Çayı, Odunpazarı ve müzeleriyle örnek bir kültür kentidir."
+          "en": "Anadolu demiryolu atölyeleri ve Türkiye’nin ilk yerli otomobili Devrim’in üretildiği Eskişehir, bugün Porsuk Çayı, Odunpazarı ve müzeleriyle örnek bir kültür kentidir.",
+          "de": "Eskişehir, wo einst die Anadolu-Eisenbahnwerkstätten standen und das erste in der Türkei hergestellte Auto „Devrim“ produziert wurde, ist heute mit dem Fluss Porsuk, dem Stadtteil Odunpazarı und seinen Museen eine vorbildliche Kulturstadt.",
+          "pl": "Eskişehir, gdzie znajdowały się warsztaty kolejowe Anadolu oraz gdzie produkowano „Devrim” – pierwszy turecki samochód własnej produkcji – jest dziś wzorcowym miastem kulturalnym, znanym z rzeki Porsuk, dzielnicy Odunpazarı i licznych muzeów."
         },
         "relatedPlaceId": "eskisehir-spot-2"
       }
@@ -1232,26 +1352,36 @@
     "cityId": "gaziantep",
     "foundedNote": {
       "tr": "Zeugma Mozaiklerinden UNESCO Gastronomi Şehrine",
-      "en": "From Zeugma Mosaics to Gastronomy Capital"
+      "en": "From Zeugma Mosaics to Gastronomy Capital",
+      "de": "Von den Mosaiken von Zeugma zur Hauptstadt der Gastronomie",
+      "pl": "Od mozaik w Zeugmie do stolicy gastronomii"
     },
     "intro": {
       "tr": "Zeugma Çingene Kızı mozaiği, bakırcılar çarşısı ve UNESCO Yaratıcı Gastronomi Başkenti. Fırat kıyısındaki Zeugma’nın dünyaca ünlü Roma villaları ve mozaiklerinin ardından, şehir Osmanlı döneminde çarşıları, hanları ve zanaatkarlarıyla ticaret merkezi oldu.",
-      "en": "Zeugma's Gypsy Girl mosaic, historic Coppersmith Bazaar, and UNESCO Creative City of Gastronomy. Explore Gaziantep's layered heritage from ancient Anatolian civilizations to the modern Republic era."
+      "en": "Zeugma's Gypsy Girl mosaic, historic Coppersmith Bazaar, and UNESCO Creative City of Gastronomy. Explore Gaziantep's layered heritage from ancient Anatolian civilizations to the modern Republic era.",
+      "de": "Das Mosaik „Das Zigeunermädchen“ in Zeugma, der historische Kupferschmiedebazar und die UNESCO-Kreativstadt der Gastronomie. Entdecken Sie das facettenreiche Kulturerbe von Gaziantep – von den antiken anatolischen Zivilisationen bis zur Zeit der modernen Republik.",
+      "pl": "Mozaika „Cygańska dziewczyna” w Zeugmie, zabytkowy Bazar Miedziarzy oraz miasto wpisane na listę Kreatywnych Miast Gastronomii UNESCO. Odkryj bogate dziedzictwo Gaziantepu, sięgające od starożytnych cywilizacji anatolijskich aż po współczesną epokę republiki."
     },
     "eras": [
       {
         "id": "gaziantep-era-1",
         "period": {
           "tr": "MÖ 300 – 16. Yüzyıl",
-          "en": "MÖ 300 – 16. Yüzyıl"
+          "en": "MÖ 300 – 16. Yüzyıl",
+          "de": "300 v. Chr. – 16. Jahrhundert",
+          "pl": "300 r. p.n.e. – XVI wiek"
         },
         "title": {
           "tr": "Zeugma, Dülük ve İpek Yolu Hanları",
-          "en": "Zeugma, Dülük ve İpek Yolu Hanları"
+          "en": "Zeugma, Dülük ve İpek Yolu Hanları",
+          "de": "Zeugma, Dülük und die Karawansereien an der Seidenstraße",
+          "pl": "Zeugma, Dülük i karczmy na Szlaku Jedwabnym"
         },
         "summary": {
           "tr": "Fırat kıyısındaki Zeugma’nın dünyaca ünlü Roma villaları ve mozaiklerinin ardından, şehir Osmanlı döneminde çarşıları, hanları ve zanaatkarlarıyla ticaret merkezi oldu.",
-          "en": "Fırat kıyısındaki Zeugma’nın dünyaca ünlü Roma villaları ve mozaiklerinin ardından, şehir Osmanlı döneminde çarşıları, hanları ve zanaatkarlarıyla ticaret merkezi oldu."
+          "en": "Fırat kıyısındaki Zeugma’nın dünyaca ünlü Roma villaları ve mozaiklerinin ardından, şehir Osmanlı döneminde çarşıları, hanları ve zanaatkarlarıyla ticaret merkezi oldu.",
+          "de": "Nach den weltberühmten römischen Villen und Mosaiken von Zeugma am Ufer des Fırat entwickelte sich die Stadt in der osmanischen Zeit mit ihren Märkten, Karawansereien und Handwerkern zu einem Handelszentrum.",
+          "pl": "Po tym, jak Zeugma, położona nad brzegiem rzeki Fırat, zasłynęła na całym świecie dzięki rzymskim willom i mozaikom, miasto stało się w okresie osmańskim centrum handlowym, słynącym z targowisk, karczm i rzemieślników."
         },
         "relatedPlaceId": "gaziantep-spot-1"
       },
@@ -1259,15 +1389,21 @@
         "id": "gaziantep-era-2",
         "period": {
           "tr": "1921 – Günümüz",
-          "en": "1921 – Günümüz"
+          "en": "1921 – Günümüz",
+          "de": "1921 – heute",
+          "pl": "1921 – dzień dzisiejszy"
         },
         "title": {
           "tr": "Gazi Unvanı ve Dünya Mutfağının Yıldızı",
-          "en": "Gazi Unvanı ve Dünya Mutfağının Yıldızı"
+          "en": "Gazi Unvanı ve Dünya Mutfağının Yıldızı",
+          "de": "Der Titel „Gazi“ und der Star der internationalen Küche",
+          "pl": "Tytuł „Gazi” i gwiazda światowej kuchni"
         },
         "summary": {
           "tr": "Kurtuluş Savaşı’ndaki kahramanca savunmasıyla 'Gazi' unvanını alan şehir, baklavası, katmeri ve 400’ü aşkın yöresel yemeğiyle 2015’te UNESCO Gastronomi Ağı’na girdi.",
-          "en": "Kurtuluş Savaşı’ndaki kahramanca savunmasıyla 'Gazi' unvanını alan şehir, baklavası, katmeri ve 400’ü aşkın yöresel yemeğiyle 2015’te UNESCO Gastronomi Ağı’na girdi."
+          "en": "Kurtuluş Savaşı’ndaki kahramanca savunmasıyla 'Gazi' unvanını alan şehir, baklavası, katmeri ve 400’ü aşkın yöresel yemeğiyle 2015’te UNESCO Gastronomi Ağı’na girdi.",
+          "de": "Die Stadt, die sich durch ihre heldenhafte Verteidigung im Unabhängigkeitskrieg den Titel „Gazi“ verdiente, wurde 2015 mit ihrem Baklava, ihrem Katmer und ihren über 400 regionalen Gerichten in das UNESCO-Gastronomie-Netzwerk aufgenommen.",
+          "pl": "Miasto, które dzięki bohaterskiej obronie podczas Wojny o Niepodległość otrzymało tytuł „Gazi”, w 2015 roku zostało przyjęte do Sieci Gastronomicznej UNESCO dzięki swoim baklawom, katmerom i ponad 400 lokalnym potrawom."
         },
         "relatedPlaceId": "gaziantep-spot-2"
       }
@@ -1547,41 +1683,57 @@
     "cityId": "istanbul",
     "foundedNote": {
       "tr": "Üç İmparatorluğun Başkenti",
-      "en": "Capital of Three Empires"
+      "en": "Capital of Three Empires",
+      "de": "Hauptstadt dreier Reiche",
+      "pl": "Stolica trzech imperiów"
     },
     "intro": {
       "tr": "MÖ 7. yüzyılda Byzantion adıyla kurulan İstanbul; Roma, Bizans ve Osmanlı İmparatorluklarına başkentlik yapmış, Avrupa ile Asya’yı birleştiren benzersiz bir dünya metropolüdür.",
-      "en": "Founded as Byzantium in the 7th century BC, Istanbul served as the imperial capital of Rome, Byzantium, and the Ottoman Empire across two continents."
+      "en": "Founded as Byzantium in the 7th century BC, Istanbul served as the imperial capital of Rome, Byzantium, and the Ottoman Empire across two continents.",
+      "de": "Istanbul, das im 7. Jahrhundert v. Chr. als Byzanz gegründet wurde, diente als kaiserliche Hauptstadt Roms, Byzanz’ und des Osmanischen Reiches, das sich über zwei Kontinente erstreckte.",
+      "pl": "Stambuł, założony w VII wieku p.n.e. pod nazwą Bizancjum, pełnił funkcję stolicy imperium rzymskiego, bizantyjskiego oraz Imperium Osmańskiego, rozciągającego się na dwóch kontynentach."
     },
     "eras": [
       {
         "id": "ist-era-1",
         "period": {
           "tr": "MÖ 660 – MS 330",
-          "en": "660 BC – 330 AD"
+          "en": "660 BC – 330 AD",
+          "de": "660 v. Chr. – 330 n. Chr.",
+          "pl": "660 r. p.n.e. – 330 r. n.e."
         },
         "title": {
           "tr": "Byzantion ve Konstantinopolis’in Kuruluşu",
-          "en": "Byzantium to Constantinople"
+          "en": "Byzantium to Constantinople",
+          "de": "Von Byzanz nach Konstantinopel",
+          "pl": "Od Bizancjum do Konstantynopola"
         },
         "summary": {
           "tr": "Megaralı kolonistlerin Boğaz’ın girişinde kurduğu yerleşim, İmparator Büyük Konstantin’in 330 yılında başkenti buraya taşımasıyla 'Yeni Roma' unvanını aldı.",
-          "en": "Established by Megarian settlers at the mouth of the Bosphorus, the city became 'New Rome' when Emperor Constantine inaugurated it as the imperial capital in 330 AD."
+          "en": "Established by Megarian settlers at the mouth of the Bosphorus, the city became 'New Rome' when Emperor Constantine inaugurated it as the imperial capital in 330 AD.",
+          "de": "Die Stadt, die von megarischen Siedlern an der Mündung des Bosporus gegründet wurde, wurde zum „Neuen Rom“, als Kaiser Konstantin sie im Jahr 330 n. Chr. zur kaiserlichen Hauptstadt erklärte.",
+          "pl": "Miasto, założone przez osadników z Megary u ujścia Bosforu, stało się „Nowym Rzymem”, gdy cesarz Konstantyn ogłosił je stolicą imperium w 330 r. n.e."
         }
       },
       {
         "id": "ist-era-2",
         "period": {
           "tr": "330 – 1453",
-          "en": "330 – 1453"
+          "en": "330 – 1453",
+          "de": "330 – 1453",
+          "pl": "330 – 1453"
         },
         "title": {
           "tr": "Bizans İhtişamı ve Ayasofya",
-          "en": "Byzantine Splendor & Hagia Sophia"
+          "en": "Byzantine Splendor & Hagia Sophia",
+          "de": "Byzantinische Pracht & die Hagia Sophia",
+          "pl": "Bizantyjski blask i Hagia Sophia"
         },
         "summary": {
           "tr": "İmparator Justinianus döneminde inşa edilen Ayasofya ve Yerebatan Sarnıcı, şehri Orta Çağ’ın en görkemli mimari ve ticaret merkezi haline getirdi.",
-          "en": "Under Emperor Justinian, monumental landmarks like Hagia Sophia and the Basilica Cistern made Constantinople the architectural jewel of the medieval world."
+          "en": "Under Emperor Justinian, monumental landmarks like Hagia Sophia and the Basilica Cistern made Constantinople the architectural jewel of the medieval world.",
+          "de": "Unter Kaiser Justinian machten monumentale Sehenswürdigkeiten wie die Hagia Sophia und die Basilika-Zisterne Konstantinopel zum architektonischen Juwel der mittelalterlichen Welt.",
+          "pl": "Za panowania cesarza Justyniana monumentalne zabytki, takie jak Hagia Sophia i Cysterna Bazyliki, uczyniły Konstantynopol, architektoniczną perełką średniowiecznego świata."
         },
         "relatedPlaceId": "ist-ayasofya"
       },
@@ -1589,15 +1741,21 @@
         "id": "ist-era-3",
         "period": {
           "tr": "1453 – Günümüz",
-          "en": "1453 – Present"
+          "en": "1453 – Present",
+          "de": "1453 – heute",
+          "pl": "1453 – obecnie"
         },
         "title": {
           "tr": "Osmanlı Başkenti ve Çağdaş Metropol",
-          "en": "Ottoman Imperial Capital to Modern Metropolis"
+          "en": "Ottoman Imperial Capital to Modern Metropolis",
+          "de": "Von der osmanischen Hauptstadt zur modernen Metropole",
+          "pl": "Od stolicy Imperium Osmańskiego do współczesnej metropolii"
         },
         "summary": {
           "tr": "Fatih Sultan Mehmet’in fethiyle Topkapı Sarayı, Kapalıçarşı ve Mimar Sinan eserleriyle yeniden şekillenen şehir, bugün kültür, sanat ve gastronominin küresel merkezlerinden biridir.",
-          "en": "Reshaped with Topkapı Palace, the Grand Bazaar, and Sinan's mosques, Istanbul today thrives as a dynamic bridge of contemporary art, cuisine, and timeless heritage."
+          "en": "Reshaped with Topkapı Palace, the Grand Bazaar, and Sinan's mosques, Istanbul today thrives as a dynamic bridge of contemporary art, cuisine, and timeless heritage.",
+          "de": "Mit dem Topkapı-Palast, dem Großen Basar und den Sinan-Moscheen hat sich Istanbul neu erfunden und blüht heute als dynamische Schnittstelle zwischen zeitgenössischer Kunst, Gastronomie und zeitlosem Kulturerbe auf.",
+          "pl": "Dzięki Pałacowi Topkapı, Wielkiemu Bazarowi i meczetom Sinana Stambuł tętni dziś życiem, stanowiąc dynamiczne połączenie sztuki współczesnej, kuchni i ponadczasowego dziedzictwa."
         },
         "relatedPlaceId": "ist-topkapi"
       }
@@ -1607,26 +1765,36 @@
     "cityId": "izmir",
     "foundedNote": {
       "tr": "8.500 Yıllık Ege Liman Kenti",
-      "en": "8,500-Year Aegean Port City"
+      "en": "8,500-Year Aegean Port City",
+      "de": "8.500 Jahre alte Hafenstadt an der Ägäis",
+      "pl": "Miasto portowe nad Morzem Egejskim sprzed 8 500 lat"
     },
     "intro": {
       "tr": "Yeşilova Höyüğü’nden antik Smyrna’ya, Kozmopolit Levanten rıhtımından Cumhuriyet tarihinin dönüm noktalarına kadar İzmir, Ege’nin en köklü liman kentidir.",
-      "en": "From Neolithic Yeşilova Mound and ancient Smyrna to its cosmopolitan waterfront and modern Aegean spirit, Izmir spans 8,500 years of maritime life."
+      "en": "From Neolithic Yeşilova Mound and ancient Smyrna to its cosmopolitan waterfront and modern Aegean spirit, Izmir spans 8,500 years of maritime life.",
+      "de": "Vom neolithischen Yeşilova-Hügel über das antike Smyrna bis hin zu seiner kosmopolitischen Uferpromenade und seinem modernen ägäischen Geist – Izmir blickt auf 8.500 Jahre maritimes Leben zurück.",
+      "pl": "Od neolitycznego kopca Yeşilova i starożytnej Smyrny po kosmopolityczne nabrzeże i współczesnego ducha Morza Egejskiego – Izmir to 8 500 lat życia nad morzem."
     },
     "eras": [
       {
         "id": "izm-era-1",
         "period": {
           "tr": "MÖ 6500 – MS 395",
-          "en": "6500 BC – 395 AD"
+          "en": "6500 BC – 395 AD",
+          "de": "6500 v. Chr. – 395 n. Chr.",
+          "pl": "6500 r. p.n.e. – 395 r. n.e."
         },
         "title": {
           "tr": "Antik Smyrna ve Roma Agorası",
-          "en": "Ancient Smyrna & the Roman Agora"
+          "en": "Ancient Smyrna & the Roman Agora",
+          "de": "Das antike Smyrna und die römische Agora",
+          "pl": "Starożytna Smyrna i rzymska agora"
         },
         "summary": {
           "tr": "Büyük İskender’in rüyası üzerine Kadifekale eteklerine taşınan Yeni Smyrna, görkemli Agorası ve liman ticaretiyle antik Ege’nin incisi oldu.",
-          "en": "Refounded on the slopes of Mount Pagos under Alexander the Great's vision, Smyrna flourished around its grand colonnaded Agora."
+          "en": "Refounded on the slopes of Mount Pagos under Alexander the Great's vision, Smyrna flourished around its grand colonnaded Agora.",
+          "de": "Smyrna, das auf Initiative Alexanders des Großen an den Hängen des Berges Pagos neu gegründet wurde, erlebte seine Blütezeit rund um die prächtige, von Säulen gesäumte Agora.",
+          "pl": "Smyrna, odbudowana na zboczach góry Pagos zgodnie z wizją Aleksandra Wielkiego, rozkwitała wokół swojej okazałej agory z kolumnadą."
         },
         "relatedPlaceId": "izm-agora"
       },
@@ -1634,15 +1802,21 @@
         "id": "izm-era-2",
         "period": {
           "tr": "17. Yüzyıl – Günümüz",
-          "en": "17th Century – Present"
+          "en": "17th Century – Present",
+          "de": "17. Jahrhundert – heute",
+          "pl": "XVII wiek – współczesność"
         },
         "title": {
           "tr": "Kemeraltı, Kordon ve Modern İzmir",
-          "en": "Kemeraltı, Kordon & Modern Izmir"
+          "en": "Kemeraltı, Kordon & Modern Izmir",
+          "de": "Kemeraltı, Kordon und das moderne Izmir",
+          "pl": "Kemeraltı, Kordon i współczesny Izmir"
         },
         "summary": {
           "tr": "17. yüzyıldan itibaren Doğu Akdeniz’in en hareketli ticaret limanı olan İzmir, Kemeraltı hanları, Saat Kulesi ve özgürlükçü Ege kültürüyle günümüze ulaştı.",
-          "en": "Growing into the Eastern Mediterranean's busiest merchant port, Izmir shaped its signature identity around historic Kemeraltı inns, the 1901 Clock Tower, and breezy Kordon."
+          "en": "Growing into the Eastern Mediterranean's busiest merchant port, Izmir shaped its signature identity around historic Kemeraltı inns, the 1901 Clock Tower, and breezy Kordon.",
+          "de": "Izmir entwickelte sich zum geschäftigsten Handelshafen des östlichen Mittelmeerraums und prägte seine unverwechselbare Identität rund um die historischen Gasthäuser von Kemeraltı, den Uhrturm aus dem Jahr 1901 und die luftige Uferpromenade Kordon.",
+          "pl": "Izmir, stając się najbardziej ruchliwym portem handlowym wschodniej części basenu Morza Śródziemnego, wykształcił swoją charakterystyczną tożsamość wokół zabytkowych gospód w dzielnicy Kemeraltı, Wieży Zegarowej z 1901 roku oraz przewiewnego bulwaru Kordon."
         },
         "relatedPlaceId": "izm-kemeralti"
       }
@@ -1922,26 +2096,36 @@
     "cityId": "konya",
     "foundedNote": {
       "tr": "Çatalhöyük’ten Selçuklu Başkentine 9.000 Yıl",
-      "en": "9,000 Years from Çatalhöyük to Seljuk Capital"
+      "en": "9,000 Years from Çatalhöyük to Seljuk Capital",
+      "de": "9.000 Jahre von Çatalhöyük bis zur Hauptstadt der Seldschuken",
+      "pl": "9 000 lat – od Çatalhöyük do stolicy Seldżuków"
     },
     "intro": {
       "tr": "Mevlana Celaleddin Rumi’nin hoşgörü diyarı, 9.000 yıllık Çatalhöyük ve Selçuklu başkenti. UNESCO Dünya Mirası Çatalhöyük, duvar resimleri ve bitişik evleriyle insanlık tarihinin en eski kentsel yerleşimlerinden biridir.",
-      "en": "Mevlana Rumi's spiritual sanctuary, 9,000-year UNESCO Çatalhöyük, and Seljuk imperial splendor. Explore Konya's layered heritage from ancient Anatolian civilizations to the modern Republic era."
+      "en": "Mevlana Rumi's spiritual sanctuary, 9,000-year UNESCO Çatalhöyük, and Seljuk imperial splendor. Explore Konya's layered heritage from ancient Anatolian civilizations to the modern Republic era.",
+      "de": "Mevlana Rumis spiritueller Zufluchtsort, das 9.000 Jahre alte UNESCO-Weltkulturerbe Çatalhöyük und die Pracht des seldschukischen Reiches. Entdecken Sie Konyas vielschichtiges Kulturerbe – von den alten anatolischen Zivilisationen bis zur Ära der modernen Republik.",
+      "pl": "Duchowe sanktuarium Mevlany Rumiego, Çatalhöyük – miejsce wpisane na listę UNESCO, którego historia sięga 9 000 lat, oraz imperialny blask imperium seldżuckiego. Odkryj bogate dziedzictwo Konyi, sięgające od starożytnych cywilizacji anatolijskich aż po współczesną epokę republiki."
     },
     "eras": [
       {
         "id": "konya-era-1",
         "period": {
           "tr": "MÖ 7400 – 1097",
-          "en": "MÖ 7400 – 1097"
+          "en": "MÖ 7400 – 1097",
+          "de": "7400 v. Chr. – 1097",
+          "pl": "7400 r. p.n.e. – 1097 r."
         },
         "title": {
           "tr": "İnsanlığın İlk Kenti Çatalhöyük ve Antik İkonium",
-          "en": "İnsanlığın İlk Kenti Çatalhöyük ve Antik İkonium"
+          "en": "İnsanlığın İlk Kenti Çatalhöyük ve Antik İkonium",
+          "de": "Çatalhöyük, die erste Stadt der Menschheit, und das antike Ikonium",
+          "pl": "Pierwsze miasto ludzkości – Çatalhöyük i starożytne Ikonium"
         },
         "summary": {
           "tr": "UNESCO Dünya Mirası Çatalhöyük, duvar resimleri ve bitişik evleriyle insanlık tarihinin en eski kentsel yerleşimlerinden biridir.",
-          "en": "UNESCO Dünya Mirası Çatalhöyük, duvar resimleri ve bitişik evleriyle insanlık tarihinin en eski kentsel yerleşimlerinden biridir."
+          "en": "UNESCO Dünya Mirası Çatalhöyük, duvar resimleri ve bitişik evleriyle insanlık tarihinin en eski kentsel yerleşimlerinden biridir.",
+          "de": "Çatalhöyük, das zum UNESCO-Weltkulturerbe gehört, zählt mit seinen Wandmalereien und aneinandergebauten Häusern zu den ältesten städtischen Siedlungen der Menschheitsgeschichte.",
+          "pl": "Çatalhöyük, wpisane na listę światowego dziedzictwa UNESCO, jest jedną z najstarszych osad miejskich w historii ludzkości, znaną z malowideł ściennych i przylegających do siebie domów."
         },
         "relatedPlaceId": "konya-spot-1"
       },
@@ -1949,15 +2133,21 @@
         "id": "konya-era-2",
         "period": {
           "tr": "1097 – Günümüz",
-          "en": "1097 – Günümüz"
+          "en": "1097 – Günümüz",
+          "de": "1097 – heute",
+          "pl": "1097 – współczesność"
         },
         "title": {
           "tr": "Anadolu Selçuklu Başkenti ve Mevlana’nın Çağrısı",
-          "en": "Anadolu Selçuklu Başkenti ve Mevlana’nın Çağrısı"
+          "en": "Anadolu Selçuklu Başkenti ve Mevlana’nın Çağrısı",
+          "de": "Die Hauptstadt der Anatolischen Seldschuken und der Ruf Mevlanas",
+          "pl": "Stolica Seldżuków z Anatolii i wezwanie Mevlany"
         },
         "summary": {
           "tr": "200 yıl boyunca Anadolu Selçuklu Devleti’ne başkentlik yapan Konya, Alaeddin Tepesi, Karatay Medresesi ve Mevlana’nın 'Gel, ne olursan ol yine gel' çağrısıyla dünyaya mal olmuştur.",
-          "en": "200 yıl boyunca Anadolu Selçuklu Devleti’ne başkentlik yapan Konya, Alaeddin Tepesi, Karatay Medresesi ve Mevlana’nın 'Gel, ne olursan ol yine gel' çağrısıyla dünyaya mal olmuştur."
+          "en": "200 yıl boyunca Anadolu Selçuklu Devleti’ne başkentlik yapan Konya, Alaeddin Tepesi, Karatay Medresesi ve Mevlana’nın 'Gel, ne olursan ol yine gel' çağrısıyla dünyaya mal olmuştur.",
+          "de": "Konya, das 200 Jahre lang die Hauptstadt des anatolischen Seldschukenreichs war, ist durch den Alaeddin-Hügel, die Karatay-Medrese und Mevlanas Aufruf „Komm, wer auch immer du bist, komm“ weltweit bekannt geworden.",
+          "pl": "Konya, która przez 200 lat pełniła funkcję stolicy Państwa Seldżuckiego w Anatolii, zasłynęła na całym świecie dzięki Wzgórzu Alaeddin, medresie Karatay oraz wezwaniu Mevlany: „Przyjdź, kimkolwiek jesteś, po prostu przyjdź”."
         },
         "relatedPlaceId": "konya-spot-2"
       }
@@ -2147,26 +2337,36 @@
     "cityId": "mardin",
     "foundedNote": {
       "tr": "Taşın Şiire Dönüştüğü 6.000 Yıllık Mezopotamya Kenti",
-      "en": "6,000-Year Stone Symphony Above Mesopotamia"
+      "en": "6,000-Year Stone Symphony Above Mesopotamia",
+      "de": "Eine 6.000 Jahre alte Steinsymphonie über Mesopotamien",
+      "pl": "6000-letnia kamienna symfonia nad Mezopotamią"
     },
     "intro": {
       "tr": "Gündüz seyranlık gece gerdanlık sarı taş evler, Mezopotamya ovası ve Süryani manastırları. Mezopotamya ovasına hakim yamaçta kurulan Mardin; 5. yüzyıl Deyrulzafaran Manastırı, Dara Antik Kenti’nin dev sarnıçları ve Artuklu dönemi Zinciriye ile Kasımiye medreseleriyle eşsizdir.",
-      "en": "Honey-hued limestone terraces overlooking Mesopotamia, ancient Syriac monasteries, and artisan silver filigree. Explore Mardin's layered heritage from ancient Anatolian civilizations to the modern Republic era."
+      "en": "Honey-hued limestone terraces overlooking Mesopotamia, ancient Syriac monasteries, and artisan silver filigree. Explore Mardin's layered heritage from ancient Anatolian civilizations to the modern Republic era.",
+      "de": "Honigfarbene Kalksteinterrassen mit Blick auf Mesopotamien, alte syrische Klöster und handgefertigte Silberfiligranarbeiten. Entdecken Sie Mardins vielschichtiges Kulturerbe – von den alten anatolischen Zivilisationen bis zur Zeit der modernen Republik.",
+      "pl": "Tarasowe budowle z wapienia w odcieniach miodu, z których rozciąga się widok na Mezopotamię, starożytne klasztory syryjskie oraz ręcznie wykonane srebrne filigranowe wyroby. Odkryj bogate dziedzictwo Mardinu, sięgające od starożytnych cywilizacji Anatolii aż po współczesną epokę republiki."
     },
     "eras": [
       {
         "id": "mardin-era-1",
         "period": {
           "tr": "MÖ 3000 – 1409",
-          "en": "MÖ 3000 – 1409"
+          "en": "MÖ 3000 – 1409",
+          "de": "3000 v. Chr. – 1409",
+          "pl": "3000 – 1409 p.n.e."
         },
         "title": {
           "tr": "Dara Antik Kenti, Deyrulzafaran ve Artuklu Mimarisi",
-          "en": "Dara Antik Kenti, Deyrulzafaran ve Artuklu Mimarisi"
+          "en": "Dara Antik Kenti, Deyrulzafaran ve Artuklu Mimarisi",
+          "de": "Die antike Stadt Dara, Deyrulzafaran und die Artuklu-Architektur",
+          "pl": "Starożytne miasto Dara, Deyrulzafaran i architektura dynastii Artukidów"
         },
         "summary": {
           "tr": "Mezopotamya ovasına hakim yamaçta kurulan Mardin; 5. yüzyıl Deyrulzafaran Manastırı, Dara Antik Kenti’nin dev sarnıçları ve Artuklu dönemi Zinciriye ile Kasımiye medreseleriyle eşsizdir.",
-          "en": "Mezopotamya ovasına hakim yamaçta kurulan Mardin; 5. yüzyıl Deyrulzafaran Manastırı, Dara Antik Kenti’nin dev sarnıçları ve Artuklu dönemi Zinciriye ile Kasımiye medreseleriyle eşsizdir."
+          "en": "Mezopotamya ovasına hakim yamaçta kurulan Mardin; 5. yüzyıl Deyrulzafaran Manastırı, Dara Antik Kenti’nin dev sarnıçları ve Artuklu dönemi Zinciriye ile Kasımiye medreseleriyle eşsizdir.",
+          "de": "Mardin, das auf einem die mesopotamische Ebene beherrschenden Hang erbaut wurde, besticht durch das Kloster Deyrulzafaran aus dem 5. Jahrhundert, die riesigen Zisternen der antiken Stadt Dara sowie die Medresen Zinciriye und Kasımiye aus der Artukiden-Zeit.",
+          "pl": "Mardin, położone na zboczu górującym nad równiną Mezopotamii, wyróżnia się klasztorem Deyrulzafaran z V wieku, ogromnymi cysternami starożytnego miasta Dara oraz medresami Zinciriye i Kasımiye z okresu panowania dynastii Artukidów."
         },
         "relatedPlaceId": "mardin-spot-1"
       },
@@ -2174,15 +2374,21 @@
         "id": "mardin-era-2",
         "period": {
           "tr": "16. Yüzyıl – Günümüz",
-          "en": "16. Yüzyıl – Günümüz"
+          "en": "16. Yüzyıl – Günümüz",
+          "de": "16. Jahrhundert – heute",
+          "pl": "XVI wiek – współczesność"
         },
         "title": {
           "tr": "Hoşgörü Kültürleri, Telkari ve Midyat",
-          "en": "Hoşgörü Kültürleri, Telkari ve Midyat"
+          "en": "Hoşgörü Kültürleri, Telkari ve Midyat",
+          "de": "Kulturen der Toleranz, Telkari und Midyat",
+          "pl": "Kultury tolerancji, Telkari i Midyat"
         },
         "summary": {
           "tr": "Farklı inançların ve dillerin yüzyıllardır yan yana yaşadığı Mardin, sarı kalker taşı mimarisi, telkari gümüş ustalığı ve eşsiz mutfağıyla masalsı bir açık hava müzesidir.",
-          "en": "Farklı inançların ve dillerin yüzyıllardır yan yana yaşadığı Mardin, sarı kalker taşı mimarisi, telkari gümüş ustalığı ve eşsiz mutfağıyla masalsı bir açık hava müzesidir."
+          "en": "Farklı inançların ve dillerin yüzyıllardır yan yana yaşadığı Mardin, sarı kalker taşı mimarisi, telkari gümüş ustalığı ve eşsiz mutfağıyla masalsı bir açık hava müzesidir.",
+          "de": "Mardin, wo seit Jahrhunderten verschiedene Glaubensrichtungen und Sprachen nebeneinander existieren, ist mit seiner Architektur aus gelbem Kalkstein, seiner Telkari-Silberschmiedekunst und seiner einzigartigen Küche ein märchenhaftes Freilichtmuseum.",
+          "pl": "Mardin, gdzie od wieków obok siebie współistnieją różne wyznania i języki, to bajkowe muzeum pod gołym niebem, słynące z architektury opartej na żółtym wapieniu, kunsztu srebrnych wyrobów w technice telkari oraz wyjątkowej kuchni."
         },
         "relatedPlaceId": "mardin-spot-2"
       }
@@ -2192,26 +2398,36 @@
     "cityId": "mugla",
     "foundedNote": {
       "tr": "Karya ve Likya Uygarlıklarının Turkuaz Kıyıları",
-      "en": "Turquoise Shores of Ancient Caria & Lycia"
+      "en": "Turquoise Shores of Ancient Caria & Lycia",
+      "de": "Die türkisfarbenen Küsten des antiken Karien und Lykien",
+      "pl": "Turkusowe wybrzeża starożytnej Karii i Licii"
     },
     "intro": {
       "tr": "Bodrum’dan Fethiye Ölüdeniz’e, Karya ve Likya antik kentleriyle turkuaz cennet. Dünyanın Yedi Harikası’ndan Halikarnassos Mozolesi’ne (Bodrum), tarihçi Herodot’a, Kaunos kaya mezarlarına ve Stratonikeia’ya yurt olan Muğla antik çağın parlayan yıldızıydı.",
-      "en": "From Bodrum Castle to Fethiye's Ölüdeniz lagoon, linking ancient Carian and Lycian turquoise coves. Explore Muğla's layered heritage from ancient Anatolian civilizations to the modern Republic era."
+      "en": "From Bodrum Castle to Fethiye's Ölüdeniz lagoon, linking ancient Carian and Lycian turquoise coves. Explore Muğla's layered heritage from ancient Anatolian civilizations to the modern Republic era.",
+      "de": "Von der Burg von Bodrum bis zur Lagune von Ölüdeniz bei Fethiye, vorbei an den türkisfarbenen Buchten des antiken Karien und Lykien. Entdecken Sie das facettenreiche Kulturerbe von Muğla – von den antiken anatolischen Zivilisationen bis zur Zeit der modernen Republik.",
+      "pl": "Od zamku w Bodrum po lagunę Ölüdeniz w Fethiye, łączącą starożytne turkusowe zatoczki Karii i Licii. Odkryj bogate dziedzictwo prowincji Muğla, sięgające od starożytnych cywilizacji Anatolii aż po współczesną epokę republiki."
     },
     "eras": [
       {
         "id": "mugla-era-1",
         "period": {
           "tr": "MÖ 1000 – MS 395",
-          "en": "MÖ 1000 – MS 395"
+          "en": "MÖ 1000 – MS 395",
+          "de": "1000 v. Chr. – 395 n. Chr.",
+          "pl": "1000 r. p.n.e. – 395 r. n.e."
         },
         "title": {
           "tr": "Halikarnassos Mozolesi, Kaunos ve Knidos",
-          "en": "Halikarnassos Mozolesi, Kaunos ve Knidos"
+          "en": "Halikarnassos Mozolesi, Kaunos ve Knidos",
+          "de": "Die Mausoleen von Halikarnassos, Kaunos und Knidos",
+          "pl": "Mauzoleum w Halikarnasie, Kaunos i Knidos"
         },
         "summary": {
           "tr": "Dünyanın Yedi Harikası’ndan Halikarnassos Mozolesi’ne (Bodrum), tarihçi Herodot’a, Kaunos kaya mezarlarına ve Stratonikeia’ya yurt olan Muğla antik çağın parlayan yıldızıydı.",
-          "en": "Dünyanın Yedi Harikası’ndan Halikarnassos Mozolesi’ne (Bodrum), tarihçi Herodot’a, Kaunos kaya mezarlarına ve Stratonikeia’ya yurt olan Muğla antik çağın parlayan yıldızıydı."
+          "en": "Dünyanın Yedi Harikası’ndan Halikarnassos Mozolesi’ne (Bodrum), tarihçi Herodot’a, Kaunos kaya mezarlarına ve Stratonikeia’ya yurt olan Muğla antik çağın parlayan yıldızıydı.",
+          "de": "Von den Sieben Weltwundern über das Mausoleum von Halikarnassos (Bodrum) bis hin zum Historiker Herodot, den Felsengräbern von Kaunos und Stratonikeia – Muğla war der strahlende Stern der Antike.",
+          "pl": "Od jednego z Siedmiu Cudów Świata – Mauzoleum w Halikarnasie (Bodrum) – poprzez historyka Herodota, aż po skalne grobowce w Kaunos i Stratonikeię – prowincja Muğla była w starożytności prawdziwą gwiazdą."
         },
         "relatedPlaceId": "mugla-spot-1"
       },
@@ -2219,15 +2435,21 @@
         "id": "mugla-era-2",
         "period": {
           "tr": "14. Yüzyıl – Günümüz",
-          "en": "14. Yüzyıl – Günümüz"
+          "en": "14. Yüzyıl – Günümüz",
+          "de": "14. Jahrhundert – heute",
+          "pl": "XIV wiek – współczesność"
         },
         "title": {
           "tr": "Menteşeoğulları’ndan Mavi Yolculuğun Doğuşuna",
-          "en": "Menteşeoğulları’ndan Mavi Yolculuğun Doğuşuna"
+          "en": "Menteşeoğulları’ndan Mavi Yolculuğun Doğuşuna",
+          "de": "Von den Menteşeoğulları bis zur Entstehung der „Blauen Reise“",
+          "pl": "Od rodu Menteşeoğulları do początków „Błękitnej Podróży”"
         },
         "summary": {
           "tr": "Muğla bacalı geleneksel evleri ve Halikarnas Balıkçısı’nın başlattığı 'Mavi Yolculuk' geleneğiyle bugün Akdeniz ve Ege’nin en sevilen yelken ve kültür rotasıdır.",
-          "en": "Muğla bacalı geleneksel evleri ve Halikarnas Balıkçısı’nın başlattığı 'Mavi Yolculuk' geleneğiyle bugün Akdeniz ve Ege’nin en sevilen yelken ve kültür rotasıdır."
+          "en": "Muğla bacalı geleneksel evleri ve Halikarnas Balıkçısı’nın başlattığı 'Mavi Yolculuk' geleneğiyle bugün Akdeniz ve Ege’nin en sevilen yelken ve kültür rotasıdır.",
+          "de": "Mit seinen traditionellen Häusern mit Schornsteinen in Muğla und der von Halikarnas Balıkçısı ins Leben gerufenen Tradition der „Blauen Reise“ ist die Region heute die beliebteste Segel- und Kulturroute im Mittelmeer und in der Ägäis.",
+          "pl": "Dzięki tradycyjnym domom z kominami w Muğli oraz tradycji „Błękitnej Podróży”, zapoczątkowanej przez Halikarnas Balıkçısı, region ten jest dziś jedną z najpopularniejszych tras żeglarskich i kulturowych na Morzu Śródziemnym i Morzu Egejskim."
         },
         "relatedPlaceId": "mugla-spot-2"
       }
@@ -2282,26 +2504,36 @@
     "cityId": "nevsehir",
     "foundedNote": {
       "tr": "Volkanik Doğa ve Kaya Oyma Uygarlıklar",
-      "en": "Volcanic Landscapes & Rock-Cut Civilizations"
+      "en": "Volcanic Landscapes & Rock-Cut Civilizations",
+      "de": "Vulkanlandschaften und in den Fels gehauene Zivilisationen",
+      "pl": "Krajobrazy wulkaniczne i cywilizacje budujące w skałach"
     },
     "intro": {
       "tr": "Erciyes ve Hasan Dağı’nın milyonlarca yıl önce püskürttüğü lavların şekillendirdiği Kapadokya; Hititlerden yeraltı şehirlerine ve Bizans kaya manastırlarına ev sahipliği yapmıştır.",
-      "en": "Sculpted by ancient eruptions of Mount Erciyes and Hasan, Cappadocia sheltered Hittites, underground refuge cities, and frescoed Byzantine monasteries."
+      "en": "Sculpted by ancient eruptions of Mount Erciyes and Hasan, Cappadocia sheltered Hittites, underground refuge cities, and frescoed Byzantine monasteries.",
+      "de": "Kappadokien, das durch die Vulkanausbrüche des Erciyes und des Hasan in der Antike geformt wurde, bot den Hethitern Zuflucht und beherbergte unterirdische Zufluchtsstädte sowie byzantinische Klöster mit Fresken.",
+      "pl": "Kappadokia, ukształtowana przez dawne erupcje gór Erciyes i Hasan, była schronieniem dla Hetytów, podziemnych miast-schronień oraz bizantyjskich klasztorów ozdobionych freskami."
     },
     "eras": [
       {
         "id": "kap-era-1",
         "period": {
           "tr": "MÖ 2000 – MS 300",
-          "en": "2000 BC – 300 AD"
+          "en": "2000 BC – 300 AD",
+          "de": "2000 v. Chr. – 300 n. Chr.",
+          "pl": "2000 r. p.n.e. – 300 r. n.e."
         },
         "title": {
           "tr": "Hititler ve 'Güzel Atlar Ülkesi'",
-          "en": "Hittites & 'Land of Beautiful Horses'"
+          "en": "Hittites & 'Land of Beautiful Horses'",
+          "de": "Die Hethiter und das „Land der schönen Pferde“",
+          "pl": "Hetyci i „Kraina pięknych koni”"
         },
         "summary": {
           "tr": "Persçe 'Katpatuka' (Güzel Atlar Ülkesi) adıyla bilinen bölge, Hitit çömlekçiliğinin ve ilk yeraltı barınaklarının merkezi oldu.",
-          "en": "Known in Persian as Katpatuka ('Land of Beautiful Horses'), the plateau pioneered Avanos red-clay pottery and deep subterranean shelters."
+          "en": "Known in Persian as Katpatuka ('Land of Beautiful Horses'), the plateau pioneered Avanos red-clay pottery and deep subterranean shelters.",
+          "de": "Das Plateau, das auf Persisch als Katpatuka („Land der schönen Pferde“) bekannt ist, war Vorreiter bei der Herstellung von Keramik aus rotem Ton aus Avanos und beim Bau tiefer unterirdischer Schutzräume.",
+          "pl": "Płaskowyż ten, znany w języku perskim jako Katpatuka („Kraina pięknych koni”), był kolebką ceramiki z czerwonej gliny z Avanos oraz głębokich podziemnych schronień."
         },
         "relatedPlaceId": "kap-avanos"
       },
@@ -2309,15 +2541,21 @@
         "id": "kap-era-2",
         "period": {
           "tr": "4. Yüzyıl – Günümüz",
-          "en": "4th Century – Present"
+          "en": "4th Century – Present",
+          "de": "4. Jahrhundert – heute",
+          "pl": "IV wiek – współczesność"
         },
         "title": {
           "tr": "Göreme Kaya Manastırları ve UNESCO Mirası",
-          "en": "Göreme Rock Monasteries & UNESCO Heritage"
+          "en": "Göreme Rock Monasteries & UNESCO Heritage",
+          "de": "Die Felsenklöster von Göreme und das UNESCO-Weltkulturerbe",
+          "pl": "Klasztory skalne w Göreme i dziedzictwo UNESCO"
         },
         "summary": {
           "tr": "Kayalara oyulmuş yüzlerce kilise ve freskle eşsiz bir manastır merkezine dönüşen Göreme, bugün balon uçuşları ve peri bacalarıyla dünyanın en ikonik rotalarından biridir.",
-          "en": "Home to hundreds of rock-hewn chapels painted with vivid frescoes, Göreme today captivates visitors with its sunrise balloons and surreal valleys."
+          "en": "Home to hundreds of rock-hewn chapels painted with vivid frescoes, Göreme today captivates visitors with its sunrise balloons and surreal valleys.",
+          "de": "Göreme, Heimat von Hunderten in den Fels gehauener Kapellen, die mit farbenprächtigen Fresken geschmückt sind, fasziniert Besucher heute mit seinen Heißluftballonfahrten bei Sonnenaufgang und seinen surreal anmutenden Tälern.",
+          "pl": "Göreme, gdzie znajdują się setki wykutych w skale kaplic pokrytych barwnymi freskami, urzeka dziś turystów lotami balonów o wschodzie słońca i surrealistycznymi dolinami."
         },
         "relatedPlaceId": "kap-goreme-muze"
       }
@@ -2777,26 +3015,36 @@
     "cityId": "trabzon",
     "foundedNote": {
       "tr": "4.000 Yıllık Trapezus ve İpek Yolu Limanı",
-      "en": "4,000-Year Trapezus & Silk Road Port"
+      "en": "4,000-Year Trapezus & Silk Road Port",
+      "de": "Der 4.000 Jahre alte Hafen von Trapezus an der Seidenstraße",
+      "pl": "Trapezus – miasto o 4 000-letniej historii i port na Jedwabnym Szlaku"
     },
     "intro": {
       "tr": "Bulutlara asılı Sümela Manastırı, Uzungöl’ün yeşili, Ayasofya Müzesi ve Karadeniz mutfağı. MÖ 756’da kurulan liman kenti, 4. yüzyılda Karadağ yamacına oyulan Sümela Manastırı ve 13. yüzyıl Trabzon Ayasofyası ile Doğu Karadeniz’in kültür başkenti oldu.",
-      "en": "Cliff-hugging Sumela Monastery, alpine Uzungöl Lake, Byzantine Hagia Sophia, and Black Sea flavors. Explore Trabzon's layered heritage from ancient Anatolian civilizations to the modern Republic era."
+      "en": "Cliff-hugging Sumela Monastery, alpine Uzungöl Lake, Byzantine Hagia Sophia, and Black Sea flavors. Explore Trabzon's layered heritage from ancient Anatolian civilizations to the modern Republic era.",
+      "de": "Das an einer Klippe gelegene Sumela-Kloster, der alpine Uzungöl-See, die byzantinische Hagia Sophia und die kulinarischen Köstlichkeiten des Schwarzen Meeres. Entdecken Sie das facettenreiche Kulturerbe Trabzons – von den antiken anatolischen Zivilisationen bis hin zur Zeit der modernen Republik.",
+      "pl": "Klasztor Sumela przylegający do klifu, alpejskie jezioro Uzungöl, bizantyjska świątynia Hagia Sophia oraz smaki Morza Czarnego. Odkryj bogate dziedzictwo Trabzonu, sięgające od starożytnych cywilizacji Anatolii aż po współczesną epokę republiki."
     },
     "eras": [
       {
         "id": "trabzon-era-1",
         "period": {
           "tr": "MÖ 756 – 1461",
-          "en": "MÖ 756 – 1461"
+          "en": "MÖ 756 – 1461",
+          "de": "756 v. Chr. – 1461",
+          "pl": "756 r. p.n.e. – 1461 r."
         },
         "title": {
           "tr": "Trapezus, Sümela Manastırı ve Komnenos Başkenti",
-          "en": "Trapezus, Sümela Manastırı ve Komnenos Başkenti"
+          "en": "Trapezus, Sümela Manastırı ve Komnenos Başkenti",
+          "de": "Trapezus, das Sümela-Kloster und die Hauptstadt der Komnenos",
+          "pl": "Trapezus, klasztor Sümela i stolica dynastii Komnenów"
         },
         "summary": {
           "tr": "MÖ 756’da kurulan liman kenti, 4. yüzyılda Karadağ yamacına oyulan Sümela Manastırı ve 13. yüzyıl Trabzon Ayasofyası ile Doğu Karadeniz’in kültür başkenti oldu.",
-          "en": "MÖ 756’da kurulan liman kenti, 4. yüzyılda Karadağ yamacına oyulan Sümela Manastırı ve 13. yüzyıl Trabzon Ayasofyası ile Doğu Karadeniz’in kültür başkenti oldu."
+          "en": "MÖ 756’da kurulan liman kenti, 4. yüzyılda Karadağ yamacına oyulan Sümela Manastırı ve 13. yüzyıl Trabzon Ayasofyası ile Doğu Karadeniz’in kültür başkenti oldu.",
+          "de": "Die im Jahr 756 v. Chr. gegründete Hafenstadt entwickelte sich im 4. Jahrhundert mit dem in den Hang des Karadağ gehauenen Sümela-Kloster und der Trabzon-Hagia-Sophia aus dem 13. Jahrhundert zur Kulturhauptstadt des östlichen Schwarzen Meeres.",
+          "pl": "To miasto portowe, założone w 756 r. p.n.e., stało się kulturalną stolicą wschodniego wybrzeża Morza Czarnego dzięki wykutemu w IV wieku w zboczu góry Karadağ klasztorowi Sümela oraz XIII-wiecznej świątyni Hagia Sofia w Trabzonie."
         },
         "relatedPlaceId": "trabzon-spot-1"
       },
@@ -2804,15 +3052,21 @@
         "id": "trabzon-era-2",
         "period": {
           "tr": "1461 – Günümüz",
-          "en": "1461 – Günümüz"
+          "en": "1461 – Günümüz",
+          "de": "1461 – heute",
+          "pl": "1461 – współczesność"
         },
         "title": {
           "tr": "Fatih’in Fethi, Kanuni’nin Doğduğu Şehir",
-          "en": "Fatih’in Fethi, Kanuni’nin Doğduğu Şehir"
+          "en": "Fatih’in Fethi, Kanuni’nin Doğduğu Şehir",
+          "de": "Die Eroberung von Fatih, die Geburtsstadt von Suleiman dem Prächtigen",
+          "pl": "Podbój Fatih, miasto, w którym urodził się Sulejman Piękny"
         },
         "summary": {
           "tr": "1461’de Fatih Sultan Mehmet tarafından fethedilen ve Kanuni Sultan Süleyman’ın doğduğu Trabzon; Atatürk Köşkü, Uzungöl ve yaylalarıyla dört mevsim büyüleyicidir.",
-          "en": "1461’de Fatih Sultan Mehmet tarafından fethedilen ve Kanuni Sultan Süleyman’ın doğduğu Trabzon; Atatürk Köşkü, Uzungöl ve yaylalarıyla dört mevsim büyüleyicidir."
+          "en": "1461’de Fatih Sultan Mehmet tarafından fethedilen ve Kanuni Sultan Süleyman’ın doğduğu Trabzon; Atatürk Köşkü, Uzungöl ve yaylalarıyla dört mevsim büyüleyicidir.",
+          "de": "Trabzon, das 1461 von Fatih Sultan Mehmet erobert wurde und in dem Kanuni Sultan Süleyman geboren wurde, bezaubert zu jeder Jahreszeit mit dem Atatürk-Pavillon, dem Uzungöl und seinen Bergwiesen.",
+          "pl": "Trabzon, miasto zdobyte w 1461 roku przez sułtana Mehmeda Fatiha i miejsce narodzin sułtana Sulejmana Kanuniego, zachwyca o każdej porze roku dzięki Pałacowi Atatürka, jezioru Uzungöl i górskim pastwiskom."
         },
         "relatedPlaceId": "trabzon-spot-2"
       }
@@ -2867,26 +3121,36 @@
     "cityId": "sanliurfa",
     "foundedNote": {
       "tr": "12.000 Yıllık Tarihin Sıfır Noktası",
-      "en": "12,000-Year Zero Point of Human History"
+      "en": "12,000-Year Zero Point of Human History",
+      "de": "Der Nullpunkt der Menschheitsgeschichte vor 12.000 Jahren",
+      "pl": "12 000 lat – punkt zerowy historii ludzkości"
     },
     "intro": {
       "tr": "Tarihin sıfır noktası Göbeklitepe, Balıklıgöl, Harran konik evleri ve sıra geceleri. 12.000 yıllık T biçimli dikilitaşlarıyla insanlık tarihini yeniden yazan UNESCO mirası Göbeklitepe, dünyanın ilk üniversitelerinden Harran ve antik Edessa bu topraklardadır.",
-      "en": "12,000-year Göbeklitepe ('Zero Point of History'), sacred Balıklıgöl, Harran beehive houses, and folk nights. Explore Şanlıurfa's layered heritage from ancient Anatolian civilizations to the modern Republic era."
+      "en": "12,000-year Göbeklitepe ('Zero Point of History'), sacred Balıklıgöl, Harran beehive houses, and folk nights. Explore Şanlıurfa's layered heritage from ancient Anatolian civilizations to the modern Republic era.",
+      "de": "Das 12.000 Jahre alte Göbeklitepe („Nullpunkt der Geschichte“), der heilige Balıklıgöl, die Bienenkorbhäuser von Harran und Folkloreabende. Entdecken Sie das vielschichtige Kulturerbe von Şanlıurfa – von den alten anatolischen Zivilisationen bis zur Zeit der modernen Republik.",
+      "pl": "Göbeklitepe („Punkt zerowy historii”) liczące 12 000 lat, święte jezioro Balıklıgöl, domy w kształcie uli w Harranie oraz wieczory folklorystyczne. Odkryj bogate dziedzictwo Şanlıurfa, sięgające od starożytnych cywilizacji anatolijskich aż po współczesną epokę republiki."
     },
     "eras": [
       {
         "id": "sanliurfa-era-1",
         "period": {
           "tr": "MÖ 9600 – MS 639",
-          "en": "MÖ 9600 – MS 639"
+          "en": "MÖ 9600 – MS 639",
+          "de": "9600 v. Chr. – 639 n. Chr.",
+          "pl": "9600 r. p.n.e. – 639 r. n.e."
         },
         "title": {
           "tr": "Göbeklitepe, Karahantepe ve Antik Edessa",
-          "en": "Göbeklitepe, Karahantepe ve Antik Edessa"
+          "en": "Göbeklitepe, Karahantepe ve Antik Edessa",
+          "de": "Göbeklitepe, Karahantepe und das antike Edessa",
+          "pl": "Göbeklitepe, Karahantepe i starożytna Edessa"
         },
         "summary": {
           "tr": "12.000 yıllık T biçimli dikilitaşlarıyla insanlık tarihini yeniden yazan UNESCO mirası Göbeklitepe, dünyanın ilk üniversitelerinden Harran ve antik Edessa bu topraklardadır.",
-          "en": "12.000 yıllık T biçimli dikilitaşlarıyla insanlık tarihini yeniden yazan UNESCO mirası Göbeklitepe, dünyanın ilk üniversitelerinden Harran ve antik Edessa bu topraklardadır."
+          "en": "12.000 yıllık T biçimli dikilitaşlarıyla insanlık tarihini yeniden yazan UNESCO mirası Göbeklitepe, dünyanın ilk üniversitelerinden Harran ve antik Edessa bu topraklardadır.",
+          "de": "Göbeklitepe, das UNESCO-Weltkulturerbe, das mit seinen 12.000 Jahre alten T-förmigen Menhiren die Menschheitsgeschichte neu schreibt, sowie Harran, eine der ersten Universitäten der Welt, und das antike Edessa liegen in dieser Region.",
+          "pl": "Na tych ziemiach znajduje się Göbeklitepe – wpisane na listę dziedzictwa UNESCO miejsce, które dzięki 12 000-letnim menhirom w kształcie litery T na nowo definiuje historię ludzkości – a także Harran, jedno z najstarszych uniwersytetów na świecie, oraz starożytna Edessa."
         },
         "relatedPlaceId": "sanliurfa-spot-1"
       },
@@ -2894,15 +3158,21 @@
         "id": "sanliurfa-era-2",
         "period": {
           "tr": "12. Yüzyıl – Günümüz",
-          "en": "12. Yüzyıl – Günümüz"
+          "en": "12. Yüzyıl – Günümüz",
+          "de": "12. Jahrhundert – heute",
+          "pl": "XII wiek – współczesność"
         },
         "title": {
           "tr": "Peygamberler Şehri, Balıklıgöl ve Sıra Gecesi",
-          "en": "Peygamberler Şehri, Balıklıgöl ve Sıra Gecesi"
+          "en": "Peygamberler Şehri, Balıklıgöl ve Sıra Gecesi",
+          "de": "Die Stadt der Propheten, Balıklıgöl und Sıra Gecesi",
+          "pl": "Miasto Proroków, Balıklıgöl i Sıra Gecesi"
         },
         "summary": {
           "tr": "Hz. İbrahim’in makamı Balıklıgöl, tarihi Gümrük Hanı, Halfeti’nin batık minaresi ve eşsiz Urfa mutfağıyla Anadolu’nun en mistik duraklarından biridir.",
-          "en": "Hz. İbrahim’in makamı Balıklıgöl, tarihi Gümrük Hanı, Halfeti’nin batık minaresi ve eşsiz Urfa mutfağıyla Anadolu’nun en mistik duraklarından biridir."
+          "en": "Hz. İbrahim’in makamı Balıklıgöl, tarihi Gümrük Hanı, Halfeti’nin batık minaresi ve eşsiz Urfa mutfağıyla Anadolu’nun en mistik duraklarından biridir.",
+          "de": "Mit dem Schrein des Propheten Ibrahim am Balıklıgöl, dem historischen Gümrük Han, dem versunkenen Minarett von Halfeti und der einzigartigen Küche Urfas ist Halfeti einer der mystischsten Orte Anatoliens.",
+          "pl": "Dzięki miejscu kultu proroka Ibrahima w Balıklıgöl, zabytkowemu Gümrük Han, zatopionemu minaretowi w Halfeti oraz wyjątkowej kuchni Urfy jest to jedno z najbardziej mistycznych miejsc w Anatolii."
         },
         "relatedPlaceId": "sanliurfa-spot-2"
       }

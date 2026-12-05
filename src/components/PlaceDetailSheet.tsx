@@ -196,7 +196,7 @@ export default function PlaceDetailSheet({
 
           {/* Tags */}
           <div className="mt-4 flex flex-wrap gap-1.5">
-            {place.tags[language].map((tag) => (
+            {(place.tags[language] || place.tags.en || place.tags.tr).map((tag) => (
               <span
                 key={tag}
                 className="rounded-lg bg-slate-100 px-2.5 py-1 text-[11px] font-medium text-slate-600"

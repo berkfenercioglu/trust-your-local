@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import { REGIONS } from "@/data/cities";
 import { City, Language, RegionId } from "@/types/guide";
+import LanguageSwitcher from "@/components/LanguageSwitcher";
 
 type SidebarTab = "places" | "dishes" | "history" | "facts" | "transit";
 
@@ -31,7 +32,7 @@ interface HomeLandingProps {
   totalDishes: number;
   totalFacts: number;
   language: Language;
-  onToggleLanguage: () => void;
+  onChangeLanguage: (lang: Language) => void;
   onSelectCity: (cityId: string, tab?: SidebarTab) => void;
   onOpenCityPicker: () => void;
   onOpenCurrency: () => void;
@@ -81,7 +82,7 @@ export default function HomeLanding({
   totalDishes,
   totalFacts,
   language,
-  onToggleLanguage,
+  onChangeLanguage,
   onSelectCity,
   onOpenCityPicker,
   onOpenCurrency,
@@ -163,15 +164,7 @@ export default function HomeLanding({
               <span>{language === "tr" ? "81 İl" : "81 Cities"}</span>
             </button>
 
-            <button
-              type="button"
-              onClick={onToggleLanguage}
-              title="Dil / Language"
-              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-2.5 py-2 text-xs font-bold text-[#14212E] transition hover:bg-slate-50 cursor-pointer"
-            >
-              <Globe className="w-3.5 h-3.5 text-slate-500" />
-              <span>{language.toUpperCase()}</span>
-            </button>
+            <LanguageSwitcher lang={language} onChange={onChangeLanguage} />
           </div>
         </div>
       </header>

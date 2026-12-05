@@ -9,7 +9,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Adana Metrosu istasyon gişeleri, Otogar ve Kentkart bayileri",
-      "en": "Adana Metro station kiosks, Bus Terminal, and Kentkart vendors"
+      "en": "Adana Metro station kiosks, Bus Terminal, and Kentkart vendors",
+      "de": "Kioske an den U-Bahn-Stationen in Adana, am Busbahnhof und bei den Kentkart-Verkaufsstellen",
+      "pl": "Kioski na stacjach metra w Adanie, dworzec autobusowy oraz punkty sprzedaży kart Kentkart"
     },
     "howToGetSteps": {
       "tr": [
@@ -21,11 +23,23 @@
         "Tap a contactless bank card on municipal buses and Adana Metro.",
         "Pick up a Kentkart at metro stations and top up online via Kentkart Mobil.",
         "Traditional city dolmuş minibuses accept cash (TRY)."
+      ],
+      "de": [
+        "Halten Sie eine kontaktlose Bankkarte an die Lesegeräte in den Stadtbussen und in der Adana-U-Bahn.",
+        "Holen Sie sich eine Kentkart an den U-Bahn-Stationen und laden Sie sie online über Kentkart Mobil auf.",
+        "In den traditionellen städtischen Dolmuş-Minibussen kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W autobusach miejskich i metrze w Adanie wystarczy przyłożyć bezstykową kartę bankową.",
+        "Odbierz kartę Kentkart na stacjach metra i doładuj ją online za pomocą aplikacji Kentkart Mobil.",
+        "W tradycyjnych miejskich minibusach typu „dolmuş” można płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Taşköprü ve Sabancı Merkez Camii çevresi yürüyerek gezmeye çok uygundur; metro ile merkeze kolayca inebilirsiniz.",
-      "en": "Central Adana around the Stone Bridge and Sabancı Mosque is very walkable once you arrive by metro."
+      "en": "Central Adana around the Stone Bridge and Sabancı Mosque is very walkable once you arrive by metro.",
+      "de": "Das Zentrum von Adana rund um die Steinbrücke und die Sabancı-Moschee lässt sich sehr gut zu Fuß erkunden, sobald man mit der U-Bahn angekommen ist.",
+      "pl": "Centrum Adany, w okolicy Kamiennego Mostu i meczetu Sabancı, można bardzo wygodnie zwiedzać pieszo po dojeździe metrem."
     }
   },
   "adiyaman": {
@@ -36,7 +50,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Adıyaman Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Adıyaman Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Adıyaman Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Adıyaman, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Adıyaman, biuro kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -48,11 +64,23 @@
         "On most city buses in Adıyaman, you can tap a contactless credit/debit card directly.",
         "To buy a physical Adıyaman Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Adıyaman können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Adıyaman-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Adıyamanie można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Adıyaman Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Adıyaman Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Adıyaman Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Adıyaman Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Verwenden Sie in der Stadt die Adıyaman-Karte oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Adıyaman Kart lub zbliżeniowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "afyonkarahisar": {
@@ -65,7 +93,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Afyonkarahisar Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Afyonkarahisar Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Afyonkarahisar Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Afyonkarahisar, Stadtkassenbüro in der Innenstadt und autorisierte Kioske",
+      "pl": "Dworzec autobusowy w Afyonkarahisar, punkt sprzedaży kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -77,11 +107,23 @@
         "On most city buses in Afyonkarahisar, you can tap a contactless credit/debit card directly.",
         "To buy a physical Afyon Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Afyonkarahisar können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Afyon-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Afyonkarahisar można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Afyon Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Afyon Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Afyon Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Afyon Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Verwenden Sie in der Stadt die Afyon-Karte oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Afyon Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "agri": {
@@ -92,7 +134,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Ağrı Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
-      "en": "Ağrı Bus Terminal and central minibus stops (no transit card needed)"
+      "en": "Ağrı Bus Terminal and central minibus stops (no transit card needed)",
+      "de": "Busbahnhof Ağrı und zentrale Minibus-Haltestellen (keine Fahrkarte erforderlich)",
+      "pl": "Dworzec autobusowy w Ağrı oraz główne przystanki minibusów (nie jest wymagana karta komunikacyjna)"
     },
     "howToGetSteps": {
       "tr": [
@@ -104,11 +148,23 @@
         "No separate transit card or app is needed in Ağrı—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
         "Minibuses to nearby attractions and districts depart from Ağrı Bus Terminal or central stops.",
         "Carry small TRY bills for smooth boarding."
+      ],
+      "de": [
+        "In Ağrı wird keine separate Fahrkarte oder App benötigt – man bezahlt einfach bar (TRY) direkt in den lokalen Bussen und Dolmuş-Minibussen.",
+        "Minibusse zu nahegelegenen Sehenswürdigkeiten und Stadtteilen fahren vom Busbahnhof in Ağrı oder von zentralen Haltestellen ab.",
+        "Nehmen Sie kleine TRY-Scheine mit, damit das Einsteigen reibungslos verläuft."
+      ],
+      "pl": [
+        "W Ağrı nie jest potrzebna żadna osobna karta komunikacyjna ani aplikacja — wystarczy zapłacić gotówką (TRY) bezpośrednio w lokalnych autobusach i minibusach typu dolmuş.",
+        "Minibusy do pobliskich atrakcji turystycznych i dzielnic odjeżdżają z dworca autobusowego w Ağrı lub z przystanków w centrum miasta.",
+        "Aby wejście na pokład przebiegło bez problemów, warto mieć przy sobie drobne banknoty w TRY."
       ]
     },
     "touristTip": {
       "tr": "Ağrı merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
-      "en": "Central Ağrı is easy to walk; check minibus departure times at the terminal for outer attractions."
+      "en": "Central Ağrı is easy to walk; check minibus departure times at the terminal for outer attractions.",
+      "de": "Das Stadtzentrum von Ağrı lässt sich gut zu Fuß erkunden; informieren Sie sich am Busbahnhof über die Abfahrtszeiten der Minibusse zu den Sehenswürdigkeiten außerhalb der Stadt.",
+      "pl": "Po centrum Ağrı łatwo się poruszać pieszo; aby dostać się do atrakcji położonych poza miastem, sprawdź rozkład odjazdów minibusów na dworcu."
     }
   },
   "amasya": {
@@ -119,7 +175,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Amasya Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Amasya Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Amasya Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Amasya, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Amasyi, punkt sprzedaży kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -131,11 +189,23 @@
         "On most city buses in Amasya, you can tap a contactless credit/debit card directly.",
         "To buy a physical Amasya Elma Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Amasya können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische „Amasya Elma Kart“ zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Amasyi można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Amasya Elma Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Amasya Elma Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Amasya Elma Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Amasya Elma Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt die „Amasya Elma Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Amasya Elma Kart lub zbliżeniowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "ankara": {
@@ -148,7 +218,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Kızılay, AŞTİ ve tüm Metro/Ankaray istasyonlarındaki gişeler ve otomatik kiosklar",
-      "en": "Ticket booths and kiosks at AŞTİ bus station, Kızılay, and all Metro/Ankaray stations"
+      "en": "Ticket booths and kiosks at AŞTİ bus station, Kızılay, and all Metro/Ankaray stations",
+      "de": "Fahrkartenschalter und Kioske am Busbahnhof AŞTİ, in Kızılay sowie an allen U-Bahn- und Ankaray-Stationen",
+      "pl": "Kasy biletowe i kioski na dworcu autobusowym AŞTİ, w dzielnicy Kızılay oraz na wszystkich stacjach metra i Ankaray"
     },
     "howToGetSteps": {
       "tr": [
@@ -160,11 +232,23 @@
         "Tap a contactless credit/debit card directly on EGO buses, Metro, and Ankaray.",
         "For standard local fares, purchase an ANKARAKART at metro kiosks and top up via the EGO CEP'TE app.",
         "EGO bus 442 connects Esenboğa Airport to Kızılay and AŞTİ seamlessly."
+      ],
+      "de": [
+        "Halten Sie eine kontaktlose Kredit- oder Debitkarte direkt an die Lesegeräte in den EGO-Bussen, der Metro und im Ankaray.",
+        "Für die regulären Nahverkehrstarife kaufen Sie bitte eine ANKARAKART an den U-Bahn-Kiosken und laden Sie diese über die EGO CEP'TE-App auf.",
+        "Der EGO-Bus 442 verbindet den Flughafen Esenboğa nahtlos mit Kızılay und AŞTİ."
+      ],
+      "pl": [
+        "W autobusach EGO, metrze i Ankaray wystarczy przyłożyć bezstykową kartę kredytową lub debetową bezpośrednio do czytnika.",
+        "Aby skorzystać ze standardowych taryf lokalnych, należy kupić kartę ANKARAKART w kioskach w metrze i doładować ją za pomocą aplikacji EGO CEP'TE.",
+        "Autobus linii 442 firmy EGO zapewnia płynne połączenie między lotniskiem Esenboğa a dzielnicą Kızılay i dworcem autobusowym AŞTİ."
       ]
     },
     "touristTip": {
       "tr": "Anıtkabir’e giderken Ankaray’ın Anadolu/Tandoğan durağında inip kısa bir yürüyüşle Tandoğan kapısına ulaşabilirsiniz.",
-      "en": "Take Ankaray to Anadolu/Tandoğan station for the easiest walk up to Anıtkabir."
+      "en": "Take Ankaray to Anadolu/Tandoğan station for the easiest walk up to Anıtkabir.",
+      "de": "Fahren Sie mit dem Ankaray bis zur Haltestelle Anadolu/Tandoğan, von dort aus ist der Weg zum Anıtkabir am einfachsten zu Fuß zu bewältigen.",
+      "pl": "Najłatwiej jest dojechać linią Ankaray do stacji Anadolu/Tandoğan, skąd można spokojnie dojść do Anıtkabir."
     }
   },
   "antalya": {
@@ -177,7 +261,9 @@
     "cashOnMinibus": false,
     "whereToBuy": {
       "tr": "Antalya Havalimanı tramvay durağı, AntRay duraklarındaki kart dolum makineleri ve yetkili bayiler",
-      "en": "Antalya Airport tram stop, automated kiosks at AntRay stations, and authorized shops"
+      "en": "Antalya Airport tram stop, automated kiosks at AntRay stations, and authorized shops",
+      "de": "Straßenbahnhaltestelle am Flughafen Antalya, automatisierte Kioske an den AntRay-Stationen und autorisierte Geschäfte",
+      "pl": "Przystanek tramwajowy przy lotnisku w Antalyi, automaty w stacjach AntRay oraz autoryzowane sklepy"
     },
     "howToGetSteps": {
       "tr": [
@@ -189,11 +275,23 @@
         "Tap your contactless Visa/Mastercard directly on AntRay trams and city buses with no separate card needed.",
         "For lower local fares, buy a physical AntalyaKart at station kiosks or generate mobile QR tickets in the AntalyaKart app.",
         "Track real-time bus and tram arrivals right inside the AntalyaKart app."
+      ],
+      "de": [
+        "Halten Sie Ihre kontaktlose Visa-/Mastercard direkt an die Lesegeräte in den AntRay-Straßenbahnen und Stadtbussen – eine separate Karte ist nicht erforderlich.",
+        "Um günstigere Nahverkehrstarife zu nutzen, kaufen Sie eine physische AntalyaKart an den Kiosken in den Bahnhöfen oder erstellen Sie mobile QR-Tickets in der AntalyaKart-App.",
+        "Verfolgen Sie die Ankunftszeiten von Bussen und Straßenbahnen in Echtzeit direkt in der AntalyaKart-App."
+      ],
+      "pl": [
+        "W tramwajach i autobusach miejskich AntRay wystarczy przyłożyć bezstykową kartę Visa/Mastercard – nie jest potrzebna żadna dodatkowa karta.",
+        "Aby skorzystać z niższych opłat za przejazdy lokalne, kup fizyczną kartę AntalyaKart w kioskach na stacjach lub wygeneruj mobilne bilety w formacie QR w aplikacji AntalyaKart.",
+        "Śledź przyjazdy autobusów i tramwajów w czasie rzeczywistym bezpośrednio w aplikacji AntalyaKart."
       ]
     },
     "touristTip": {
       "tr": "Antalya Havalimanı’ndan şehir merkezine ve Kaleiçi’ne T1A AntRay tramvayı ile doğrudan ve çok ekonomik şekilde ulaşabilirsiniz.",
-      "en": "Take the T1A AntRay tram directly from Antalya Airport to downtown and Kaleiçi using a contactless card or AntalyaKart."
+      "en": "Take the T1A AntRay tram directly from Antalya Airport to downtown and Kaleiçi using a contactless card or AntalyaKart.",
+      "de": "Nehmen Sie die Straßenbahnlinie T1A „AntRay“ direkt vom Flughafen Antalya in die Innenstadt und nach Kaleiçi – bezahlen Sie mit einer kontaktlosen Karte oder der AntalyaKart.",
+      "pl": "Wsiądź do tramwaju T1A AntRay, który kursuje bezpośrednio z lotniska w Antalyi do centrum miasta i dzielnicy Kaleiçi, płacąc bezstykową kartą lub kartą AntalyaKart."
     }
   },
   "artvin": {
@@ -204,7 +302,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Artvin Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
-      "en": "Artvin Bus Terminal and central minibus stops (no transit card needed)"
+      "en": "Artvin Bus Terminal and central minibus stops (no transit card needed)",
+      "de": "Busbahnhof Artvin und zentrale Minibus-Haltestellen (keine Fahrkarte erforderlich)",
+      "pl": "Dworzec autobusowy w Artvin oraz główne przystanki minibusów (karta komunikacyjna nie jest wymagana)"
     },
     "howToGetSteps": {
       "tr": [
@@ -216,11 +316,23 @@
         "No separate transit card or app is needed in Artvin—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
         "Minibuses to nearby attractions and districts depart from Artvin Bus Terminal or central stops.",
         "Carry small TRY bills for smooth boarding."
+      ],
+      "de": [
+        "In Artvin wird keine separate Fahrkarte oder App benötigt – man bezahlt einfach bar (TRY) direkt in den lokalen Bussen und Dolmuş-Minibussen.",
+        "Minibusse zu nahegelegenen Sehenswürdigkeiten und Stadtteilen fahren vom Busbahnhof Artvin oder von zentralen Haltestellen ab.",
+        "Nehmen Sie kleine TRY-Scheine mit, damit das Einsteigen reibungslos verläuft."
+      ],
+      "pl": [
+        "W Artvinie nie jest potrzebna żadna osobna karta komunikacyjna ani aplikacja — wystarczy zapłacić gotówką (TRY) bezpośrednio w lokalnych autobusach i minibusach typu dolmuş.",
+        "Minibusy do pobliskich atrakcji turystycznych i dzielnic odjeżdżają z dworca autobusowego w Artvin lub z przystanków w centrum miasta.",
+        "Aby wejście na pokład przebiegło bez problemów, warto mieć przy sobie drobne banknoty w TRY."
       ]
     },
     "touristTip": {
       "tr": "Artvin merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
-      "en": "Central Artvin is easy to walk; check minibus departure times at the terminal for outer attractions."
+      "en": "Central Artvin is easy to walk; check minibus departure times at the terminal for outer attractions.",
+      "de": "Das Zentrum von Artvin lässt sich gut zu Fuß erkunden; die Abfahrtszeiten der Minibusse zu den Sehenswürdigkeiten außerhalb der Stadt finden Sie am Busbahnhof.",
+      "pl": "Po centrum Artvinu łatwo poruszać się pieszo; aby dostać się do atrakcji położonych poza miastem, sprawdź rozkład odjazdów minibusów na dworcu."
     }
   },
   "aydin": {
@@ -233,7 +345,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Aydın Otogarı, Kuşadası, Didim ve Söke’deki AyKart bayileri",
-      "en": "AyKart kiosks at Aydın Bus Terminal, Kuşadası, Didim, and Söke"
+      "en": "AyKart kiosks at Aydın Bus Terminal, Kuşadası, Didim, and Söke",
+      "de": "AyKart-Kioske am Busbahnhof von Aydın sowie in Kuşadası, Didim und Söke",
+      "pl": "Kioski AyKart na dworcu autobusowym w Aydın, w Kuşadası, Didim i Söke"
     },
     "howToGetSteps": {
       "tr": [
@@ -245,11 +359,23 @@
         "Aydın's yellow municipal buses accept contactless bank cards and AyKart.",
         "Purchase an AyKart at local kiosks and manage balance via the AyKart app.",
         "Local coastal dolmuş minibuses in Kuşadası and Didim accept cash (TRY)."
+      ],
+      "de": [
+        "Die gelben Stadtbusse in Aydın akzeptieren kontaktlose Bankkarten und AyKart.",
+        "Kaufen Sie eine AyKart an Kiosken vor Ort und verwalten Sie Ihr Guthaben über die AyKart-App.",
+        "Die lokalen Dolmuş-Minibusse entlang der Küste in Kuşadası und Didim akzeptieren Bargeld (TRY)."
+      ],
+      "pl": [
+        "Żółte autobusy miejskie w Aydın akceptują bezstykowe karty bankowe oraz karty AyKart.",
+        "Kartę AyKart można kupić w lokalnych kioskach, a stan konta można sprawdzać za pomocą aplikacji AyKart.",
+        "Lokalne minibusy typu „dolmuş” kursujące wzdłuż wybrzeża w Kuşadası i Didimie akceptują płatności gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Kuşadası’ndan Efes veya Didim’den Milet-Priene yönüne sık dolmuş ve sarı otobüs seferleri bulunur.",
-      "en": "Frequent buses and dolmuş minibuses connect Kuşadası and Didim to nearby ancient sites."
+      "en": "Frequent buses and dolmuş minibuses connect Kuşadası and Didim to nearby ancient sites.",
+      "de": "Regelmäßige Busverbindungen und Dolmuş-Minibusse verbinden Kuşadası und Didim mit den nahegelegenen antiken Stätten.",
+      "pl": "Często kursujące autobusy i minibusy typu „dolmuş” łączą Kuşadası i Didim z pobliskimi zabytkami."
     }
   },
   "balikesir": {
@@ -262,7 +388,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Balıkesir Merkez, Ayvalık, Edremit ve Bandırma BTT Balkart noktaları",
-      "en": "Balkart desks in central Balıkesir, Ayvalık, Edremit, and Bandırma"
+      "en": "Balkart desks in central Balıkesir, Ayvalık, Edremit, and Bandırma",
+      "de": "Balkart-Schreibtische im Zentrum von Balıkesir, Ayvalık, Edremit und Bandırma",
+      "pl": "Biurka marki Balkart w centrum Balıkesir, Ayvalık, Edremit i Bandırma"
     },
     "howToGetSteps": {
       "tr": [
@@ -274,11 +402,23 @@
         "Municipal buses accept contactless bank cards and Balkart.",
         "Check routes and schedules in the Balıkesir Ulaşım app.",
         "Between Ayvalık and Cunda Island, scenic motorboats and dolmuş shuttles run frequently."
+      ],
+      "de": [
+        "In den Stadtbussen können kontaktlose Bankkarten und Balkart verwendet werden.",
+        "Informieren Sie sich in der App „Balıkesir Ulaşım“ über Routen und Fahrpläne.",
+        "Zwischen Ayvalık und der Insel Cunda verkehren regelmäßig malerische Motorboote und Dolmuş-Shuttles."
+      ],
+      "pl": [
+        "W autobusach miejskich można płacić zbliżeniowymi kartami bankowymi oraz kartą Balkart.",
+        "Sprawdź trasy i rozkłady jazdy w aplikacji Balıkesir Ulaşım.",
+        "Między Ayvalık a wyspą Cunda często kursują malownicze łodzie motorowe i autobusy typu dolmuş."
       ]
     },
     "touristTip": {
       "tr": "Ayvalık merkezden Cunda Adası’na deniz motoruyla geçmek hem trafik stresini bitirir hem de harika bir körfez turu sunar.",
-      "en": "Take the little passenger boat from Ayvalık harbor to Cunda Island for lovely bay views."
+      "en": "Take the little passenger boat from Ayvalık harbor to Cunda Island for lovely bay views.",
+      "de": "Nehmen Sie das kleine Passagierschiff vom Hafen von Ayvalık zur Insel Cunda, um den herrlichen Blick auf die Bucht zu genießen.",
+      "pl": "Warto popłynąć małą łodzią pasażerską z portu w Ayvalık na wyspę Cunda, aby podziwiać piękne widoki na zatokę."
     }
   },
   "bilecik": {
@@ -289,7 +429,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Bilecik Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Bilecik Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Bilecik Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Bilecik, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Bileciku, punkt sprzedaży kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -301,11 +443,23 @@
         "On most city buses in Bilecik, you can tap a contactless credit/debit card directly.",
         "To buy a physical Bilecik Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Bilecik können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Bilecik-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Bileciku można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Bilecik Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Bilecik Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Bilecik Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Bilecik Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt die Bilecik-Karte oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Bilecik Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "bingol": {
@@ -316,7 +470,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Bingöl Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Bingöl Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Bingöl Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Bingöl, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Bingöl, miejskie biuro wydawania kart w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -328,11 +484,23 @@
         "On most city buses in Bingöl, you can tap a contactless credit/debit card directly.",
         "To buy a physical Bingöl Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Bingöl können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine Bingöl-Karte in Papierform zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Bingöl można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Bingöl Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Bingöl Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Bingöl Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Bingöl Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt die „Bingöl Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Bingöl Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "bitlis": {
@@ -343,7 +511,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Bitlis Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
-      "en": "Bitlis Bus Terminal and central minibus stops (no transit card needed)"
+      "en": "Bitlis Bus Terminal and central minibus stops (no transit card needed)",
+      "de": "Busbahnhof Bitlis und zentrale Minibus-Haltestellen (keine Fahrkarte erforderlich)",
+      "pl": "Dworzec autobusowy w Bitlis oraz główne przystanki minibusów (karta komunikacyjna nie jest wymagana)"
     },
     "howToGetSteps": {
       "tr": [
@@ -355,11 +525,23 @@
         "No separate transit card or app is needed in Bitlis—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
         "Minibuses to nearby attractions and districts depart from Bitlis Bus Terminal or central stops.",
         "Carry small TRY bills for smooth boarding."
+      ],
+      "de": [
+        "In Bitlis wird keine separate Fahrkarte oder App benötigt – man bezahlt einfach bar (TRY) direkt in den lokalen Bussen und Dolmuş-Minibussen.",
+        "Minibusse zu nahegelegenen Sehenswürdigkeiten und Stadtteilen fahren vom Busbahnhof Bitlis oder von zentralen Haltestellen ab.",
+        "Nehmen Sie kleine TRY-Scheine mit, damit das Einsteigen reibungslos verläuft."
+      ],
+      "pl": [
+        "W Bitlisie nie jest potrzebna żadna osobna karta komunikacyjna ani aplikacja — wystarczy zapłacić gotówką (TRY) bezpośrednio w lokalnych autobusach i minibusach typu dolmuş.",
+        "Minibusy do pobliskich atrakcji turystycznych i dzielnic odjeżdżają z dworca autobusowego w Bitlis lub z przystanków w centrum miasta.",
+        "Aby wejście na pokład przebiegło bez problemów, warto mieć przy sobie drobne banknoty w TRY."
       ]
     },
     "touristTip": {
       "tr": "Bitlis merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
-      "en": "Central Bitlis is easy to walk; check minibus departure times at the terminal for outer attractions."
+      "en": "Central Bitlis is easy to walk; check minibus departure times at the terminal for outer attractions.",
+      "de": "Das Stadtzentrum von Bitlis lässt sich gut zu Fuß erkunden; die Abfahrtszeiten der Minibusse zu den Sehenswürdigkeiten außerhalb der Stadt finden Sie am Busbahnhof.",
+      "pl": "Po centrum Bitlis można łatwo poruszać się pieszo; aby dostać się do atrakcji położonych poza miastem, sprawdź rozkład odjazdów minibusów na dworcu."
     }
   },
   "bolu": {
@@ -372,7 +554,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Bolu Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Bolu Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Bolu Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Bolu, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Bolu, miejskie biuro sprzedaży kart w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -384,11 +568,23 @@
         "On most city buses in Bolu, you can tap a contactless credit/debit card directly.",
         "To buy a physical Bolu Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Bolu können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Bolu-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Bolu można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Bolu Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Bolu Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Bolu Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Bolu Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt die „Bolu Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Bolu Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "burdur": {
@@ -399,7 +595,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Burdur Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Burdur Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Burdur Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Burdur, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Burdurze, biuro kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -411,11 +609,23 @@
         "On most city buses in Burdur, you can tap a contactless credit/debit card directly.",
         "To buy a physical Burdur Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Burdur können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Burdur-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Burdurze można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Burdur Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Burdur Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Burdur Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Burdur Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Verwenden Sie in der Stadt die „Burdur Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Burdur Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "bursa": {
@@ -428,7 +638,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Tüm BursaRay metro istasyonları, kent meydanı bayileri ve BUDO iskele kioskları",
-      "en": "All BursaRay metro stations, Kent Meydanı kiosks, and BUDO ferry terminals"
+      "en": "All BursaRay metro stations, Kent Meydanı kiosks, and BUDO ferry terminals",
+      "de": "Alle BursaRay-U-Bahn-Stationen, die Kioske am Kent Meydanı und die BUDO-Fährterminals",
+      "pl": "Wszystkie stacje metra BursaRay, kioski na placu Kent Meydanı oraz terminale promowe BUDO"
     },
     "howToGetSteps": {
       "tr": [
@@ -440,11 +652,23 @@
         "Contactless bank cards work directly on BursaRay metro, trams, and municipal buses.",
         "Buy a physical BursaKart at any BursaRay station kiosk.",
         "Use the BursaKart app for live transit routing and digital QR boarding."
+      ],
+      "de": [
+        "Kontaktlose Bankkarten funktionieren direkt in der BursaRay-U-Bahn, in Straßenbahnen und in städtischen Bussen.",
+        "Kaufen Sie eine physische BursaKart an einem beliebigen Kiosk einer BursaRay-Station.",
+        "Nutzen Sie die BursaKart-App für Live-Routenplanung und digitales Einsteigen per QR-Code."
+      ],
+      "pl": [
+        "Karty bankowe zbliżeniowe działają bezpośrednio w metrze BursaRay, tramwajach i autobusach miejskich.",
+        "Kup fizyczną kartę BursaKart w dowolnym kiosku na stacji BursaRay.",
+        "Skorzystaj z aplikacji BursaKart, aby sprawdzić trasy komunikacji miejskiej w czasie rzeczywistym i skorzystać z cyfrowego kodu QR przy wejściu do pojazdu."
       ]
     },
     "touristTip": {
       "tr": "Cumalıkızık’a gitmek için BursaRay ile Cumalıkızık-Değirmenönü durağında inip kısa bir dolmuş aktarımı yapabilirsiniz.",
-      "en": "Ride BursaRay to Cumalıkızık station, then hop on a quick local minibus straight to the historic village."
+      "en": "Ride BursaRay to Cumalıkızık station, then hop on a quick local minibus straight to the historic village.",
+      "de": "Fahren Sie mit dem BursaRay bis zur Haltestelle Cumalıkızık und steigen Sie dort in einen Minibus um, der Sie direkt in das historische Dorf bringt.",
+      "pl": "Warto pojechać pociągiem BursaRay do stacji Cumalıkızık, a stamtąd przesiąść się do lokalnego minibusa, który szybko zawiezie cię prosto do tej historycznej wioski."
     }
   },
   "canakkale": {
@@ -457,7 +681,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "İskele Meydanı, Otogar ve Kentkart bayileri",
-      "en": "Ferry Pier Square (İskele), Bus Terminal, and Kentkart vendors"
+      "en": "Ferry Pier Square (İskele), Bus Terminal, and Kentkart vendors",
+      "de": "Fähranlegestelle (İskele), Busbahnhof und Kentkart-Verkaufsstellen",
+      "pl": "Plac przy przystani promowej (İskele), dworzec autobusowy oraz punkty sprzedaży kart Kentkart"
     },
     "howToGetSteps": {
       "tr": [
@@ -469,11 +695,23 @@
         "City buses accept contactless bank cards and Çanakkale Kentkart.",
         "For GESTAŞ ferries (Gallipoli, Bozcaada, Gökçeada), buy tickets at the pier or online via GESTAŞ.",
         "Minibuses to Ancient Troy depart near the ferry pier."
+      ],
+      "de": [
+        "In den Stadtbussen können kontaktlose Bankkarten und die Çanakkale Kentkart verwendet werden.",
+        "Für GESTAŞ-Fähren (Gallipoli, Bozcaada, Gökçeada) können Sie Fahrkarten am Fähranleger oder online über GESTAŞ kaufen.",
+        "Minibusse zum antiken Troja fahren in der Nähe des Fähranlegers ab."
+      ],
+      "pl": [
+        "W autobusach miejskich można płacić zbliżeniowymi kartami bankowymi oraz kartą Çanakkale Kentkart.",
+        "W przypadku promów GESTAŞ (Gallipoli, Bozcaada, Gökçeada) bilety można kupić na przystani lub online na stronie GESTAŞ.",
+        "Minibusy do starożytnej Troi odjeżdżają w pobliżu przystani promowej."
       ]
     },
     "touristTip": {
       "tr": "Gelibolu Yarımadası’na geçmek için İskele Meydanı’ndan her 15-30 dakikada kalkan Eceabat/Kilitbahir feribotlarına binebilirsiniz.",
-      "en": "Frequent passenger ferries depart from İskele Square across the Dardanelles to Gallipoli."
+      "en": "Frequent passenger ferries depart from İskele Square across the Dardanelles to Gallipoli.",
+      "de": "Vom İskele-Platz aus fahren regelmäßig Passagierfähren über die Dardanellen nach Gallipoli.",
+      "pl": "Z placu İskele regularnie odpływają promy pasażerskie przez Dardanele do Gallipoli."
     }
   },
   "cankiri": {
@@ -484,7 +722,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Çankırı Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Çankırı Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Çankırı Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Çankırı, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Çankırı, punkt sprzedaży kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -496,11 +736,23 @@
         "On most city buses in Çankırı, you can tap a contactless credit/debit card directly.",
         "To buy a physical Çankırı Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Çankırı können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Çankırı-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenautomaten am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Çankırı można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Çankırı Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Çankırı Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Çankırı Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Çankırı Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Verwenden Sie in der Stadt die „Çankırı Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Çankırı Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "corum": {
@@ -513,7 +765,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Çorum Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Çorum Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Çorum Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Çorum, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Çorum, miejskie biuro wydawania kart w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -525,11 +779,23 @@
         "On most city buses in Çorum, you can tap a contactless credit/debit card directly.",
         "To buy a physical Çorum Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Çorum können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Çorum-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Çorum można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Çorum Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Çorum Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Çorum Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Çorum Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt die Çorum-Karte oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Çorum Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "denizli": {
@@ -542,7 +808,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Denizli Otogarı, Bayramyeri, Çınar ve Valilik Kart Dolum Merkezleri, kiosklar ve yetkili bayiler",
-      "en": "Denizli Bus Terminal, Bayramyeri & Çınar Card Centers, automated kiosks, and authorized kiosks"
+      "en": "Denizli Bus Terminal, Bayramyeri & Çınar Card Centers, automated kiosks, and authorized kiosks",
+      "de": "Busbahnhof Denizli, Kartenausgabestellen in Bayramyeri und Çınar, automatisierte Kioske und autorisierte Kioske",
+      "pl": "Dworzec autobusowy w Denizli, punkty obsługi kart w Bayramyeri i Çınar, automaty oraz autoryzowane punkty obsługi"
     },
     "howToGetSteps": {
       "tr": [
@@ -556,11 +824,25 @@
         "To buy a physical Denizli Kart, visit the Card Centers or kiosks at the Bus Terminal, Bayramyeri, or Çınar Square.",
         "Use the Denizli Ulaşım app for live bus arrival times and online balance top-ups.",
         "Pamukkale, Karahayıt, and Laodikeia minibuses depart from the lower level of the Bus Terminal and accept cash (TRY)."
+      ],
+      "de": [
+        "Bei kurzen Fahrten können Sie in den Stadtbussen von Denizli direkt mit einer kontaktlosen Visa- oder Mastercard bezahlen.",
+        "Um eine physische Denizli-Karte zu kaufen, besuchen Sie bitte die Kartenzentren oder Kioske am Busbahnhof, in Bayramyeri oder am Çınar-Platz.",
+        "Nutzen Sie die Denizli Ulaşım-App, um die Ankunftszeiten der Busse in Echtzeit abzurufen und Ihr Guthaben online aufzuladen.",
+        "Die Minibusse nach Pamukkale, Karahayıt und Laodikeia fahren von der unteren Ebene des Busbahnhofs ab und akzeptieren Barzahlung (TRY)."
+      ],
+      "pl": [
+        "W przypadku krótkich przejazdów można zapłacić bezstykową kartą Visa/Mastercard bezpośrednio w autobusach miejskich w Denizli.",
+        "Aby kupić fizyczną kartę Denizli Kart, należy udać się do punktów sprzedaży kart lub kiosków na dworcu autobusowym, w dzielnicy Bayramyeri lub na placu Çınar.",
+        "Skorzystaj z aplikacji Denizli Ulaşım, aby sprawdzić aktualne czasy przyjazdu autobusów i doładować konto online.",
+        "Minibusy do Pamukkale, Karahayıt i Laodikeia odjeżdżają z dolnego poziomu dworca autobusowego, a opłaty można uiszczać gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Belediye otobüslerinde temassız banka kartı çok pratiktir; ancak Pamukkale ve çevre ilçe minibüsleri için yanınızda mutlaka bir miktar nakit TL bulundurun.",
-      "en": "Contactless bank cards work smoothly on city buses, but keep some Turkish Lira cash on hand for Pamukkale and district minibuses."
+      "en": "Contactless bank cards work smoothly on city buses, but keep some Turkish Lira cash on hand for Pamukkale and district minibuses.",
+      "de": "Kontaktlose Bankkarten funktionieren in den Stadtbussen problemlos, aber halten Sie für die Minibusse in Pamukkale und Umgebung etwas Bargeld in türkischen Lira bereit.",
+      "pl": "Karty bankowe z funkcją zbliżeniową działają bez problemów w autobusach miejskich, ale warto mieć przy sobie trochę gotówki w lirach tureckich na przejazdy minibusami w Pamukkale i okolicach."
     }
   },
   "diyarbakir": {
@@ -573,7 +855,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Dağkapı, Ofis ve Otogar çevresindeki Diyarkart dolum noktaları ve kiosklar",
-      "en": "Dağkapı Gate, Ofis district, Bus Terminal, and Diyarkart kiosks"
+      "en": "Dağkapı Gate, Ofis district, Bus Terminal, and Diyarkart kiosks",
+      "de": "Dağkapı-Tor, Geschäftsviertel, Busbahnhof und Diyarkart-Kioske",
+      "pl": "Brama Dağkapı, dzielnica Ofis, dworzec autobusowy oraz kioski Diyarkart"
     },
     "howToGetSteps": {
       "tr": [
@@ -585,11 +869,23 @@
         "Municipal buses accept contactless bank cards and Diyarkart.",
         "Pick up a Diyarkart near Dağkapı Gate or downtown kiosks.",
         "Historic Sur (Grand Mosque, Hasan Paşa Inn, City Walls) is best explored on foot."
+      ],
+      "de": [
+        "In den Stadtbussen können kontaktlose Bankkarten und die Diyarkart verwendet werden.",
+        "Holen Sie sich einen Diyarkart in der Nähe des Dağkapı-Tors oder an den Kiosken in der Innenstadt.",
+        "Das historische Sur (Große Moschee, Hasan-Paşa-Gasthaus, Stadtmauern) lässt sich am besten zu Fuß erkunden."
+      ],
+      "pl": [
+        "W autobusach miejskich można płacić zbliżeniowymi kartami bankowymi oraz kartą Diyarkart.",
+        "Kup kartę Diyarkart w pobliżu bramy Dağkapı lub w kioskach w centrum miasta.",
+        "Historyczną dzielnicę Sur (Wielki Meczet, zajazd Hasana Paszy, mury miejskie) najlepiej zwiedzać pieszo."
       ]
     },
     "touristTip": {
       "tr": "Sur içi yürüyüşünden sonra On Gözlü Köprü’ye kısa bir belediye otobüsü veya taksiyle inebilirsiniz.",
-      "en": "After walking inside the basalt walls, hop on a quick bus or taxi down to the Ten-Arched Bridge."
+      "en": "After walking inside the basalt walls, hop on a quick bus or taxi down to the Ten-Arched Bridge.",
+      "de": "Nachdem Sie die Basaltmauern erkundet haben, nehmen Sie einen Bus oder ein Taxi, um zur Zehn-Bogen-Brücke zu fahren.",
+      "pl": "Po spacerze wśród bazaltowych ścian warto wskoczyć do autobusu lub taksówki i udać się w dół do Mostu Dziesięcioprzęsłowego."
     }
   },
   "edirne": {
@@ -602,7 +898,9 @@
     "cashOnMinibus": false,
     "whereToBuy": {
       "tr": "Saraçlar Caddesi girişi, Otogar ve ETUS Kentkart bayileri",
-      "en": "Saraçlar Street entrance, Bus Terminal, and ETUS Kentkart kiosks"
+      "en": "Saraçlar Street entrance, Bus Terminal, and ETUS Kentkart kiosks",
+      "de": "Eingang an der Saraçlar-Straße, Busbahnhof und ETUS-Kentkart-Kioske",
+      "pl": "Wejście od ulicy Saraçlar, dworzec autobusowy oraz kioski ETUS Kentkart"
     },
     "howToGetSteps": {
       "tr": [
@@ -614,11 +912,23 @@
         "Tap a contactless bank card directly on ETUS city buses.",
         "Buy physical cards from central vendors and top up via Kentkart Mobil.",
         "Selimiye Mosque and the historic bazaar core are easy to walk on foot."
+      ],
+      "de": [
+        "Halten Sie eine kontaktlose Bankkarte direkt an die Lesegeräte in den ETUS-Stadtbussen.",
+        "Kaufen Sie physische Karten bei zentralen Anbietern und laden Sie diese über Kentkart Mobil auf.",
+        "Die Selimiye-Moschee und der historische Basarkern lassen sich gut zu Fuß erkunden."
+      ],
+      "pl": [
+        "W autobusach miejskich ETUS wystarczy przyłożyć bezstykową kartę bankową bezpośrednio do czytnika.",
+        "Kup karty fizyczne u głównych dostawców i doładowuj je za pomocą aplikacji Kentkart Mobil.",
+        "Meczet Selimiye i historyczna część bazaru można z łatwością zwiedzić pieszo."
       ]
     },
     "touristTip": {
       "tr": "Karaağaç ve Meriç Köprüsü’ne merkezden ETUS otobüsleriyle kolayca gidip gün batımında çay içebilirsiniz.",
-      "en": "Hop on an ETUS bus from downtown to historic Meriç Bridge and leafy Karaağaç."
+      "en": "Hop on an ETUS bus from downtown to historic Meriç Bridge and leafy Karaağaç.",
+      "de": "Steigen Sie in einen ETUS-Bus, der von der Innenstadt zur historischen Meriç-Brücke und ins grüne Karaağaç fährt.",
+      "pl": "Wsiądź do autobusu ETUS z centrum miasta i udaj się do zabytkowego mostu Meriç oraz zielonej dzielnicy Karaağaç."
     }
   },
   "elazig": {
@@ -631,7 +941,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Elazığ Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Elazığ Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Elazığ Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Elazığ, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Elazığ, biuro kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -643,11 +955,23 @@
         "On most city buses in Elazığ, you can tap a contactless credit/debit card directly.",
         "To buy a physical Elazığ ELZ Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Elazığ können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Elazığ-ELZ-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Elazığ można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Elazığ ELZ Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Elazığ ELZ Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Elazığ ELZ Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Elazığ ELZ Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Verwenden Sie in der Stadt die Elazığ ELZ-Karte oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Elazığ ELZ Kart lub zbliżeniowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "erzincan": {
@@ -658,7 +982,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Erzincan Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Erzincan Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Erzincan Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Erzincan, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Erzincan, miejskie biuro wydawania kart w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -670,11 +996,23 @@
         "On most city buses in Erzincan, you can tap a contactless credit/debit card directly.",
         "To buy a physical Can Kart (Erzincan), stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Erzincan können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Can-Kart-Karte (Erzincan) zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Erzincanie można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Can Kart (Erzincan), należy udać się do autoryzowanych punktów sprzedaży kart na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Can Kart (Erzincan) veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Can Kart (Erzincan) or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Can Kart (Erzincan) or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt „Can Kart“ (Erzincan) oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z Can Kart (Erzincan) lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "erzurum": {
@@ -687,7 +1025,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Cumhuriyet Caddesi, Havuzbaşı Kart İşlem Merkezi ve yetkili bayiler",
-      "en": "Cumhuriyet Street, Havuzbaşı Card Center, and authorized vendors"
+      "en": "Cumhuriyet Street, Havuzbaşı Card Center, and authorized vendors",
+      "de": "Cumhuriyet-Straße, Havuzbaşı-Kartenzentrum und autorisierte Händler",
+      "pl": "Ulica Cumhuriyet, Centrum Kart Havuzbaşı oraz autoryzowani sprzedawcy"
     },
     "howToGetSteps": {
       "tr": [
@@ -699,11 +1039,23 @@
         "Tap a contactless bank card or Kardelen Kart on municipal buses.",
         "Buy physical cards downtown and check schedules in the Erzurum Ulaşım app.",
         "Direct municipal buses run to Palandöken Ski Center throughout winter."
+      ],
+      "de": [
+        "Halten Sie in den Stadtbussen eine kontaktlose Bankkarte oder eine Kardelen-Karte an das Lesegerät.",
+        "Kaufen Sie Fahrkarten in der Innenstadt und informieren Sie sich über die Fahrpläne in der „Erzurum Ulaşım“-App.",
+        "Den ganzen Winter über verkehren direkte Stadtbusse zum Skizentrum Palandöken."
+      ],
+      "pl": [
+        "W autobusach miejskich wystarczy przyłożyć bezstykową kartę bankową lub kartę Kardelen Kart.",
+        "Kup bilety papierowe w centrum miasta i sprawdź rozkłady jazdy w aplikacji Erzurum Ulaşım.",
+        "Przez całą zimę do ośrodka narciarskiego Palandöken kursują bezpośrednie autobusy miejskie."
       ]
     },
     "touristTip": {
       "tr": "Tarihi medreseler (Çifte Minareli, Yakutiye, Ulu Camii) birbirine yürüme mesafesindedir; Palandöken için merkezden kalkan belediye otobüsünü kullanabilirsiniz.",
-      "en": "Historic madrasas are all within walking distance downtown; use municipal buses for Palandöken."
+      "en": "Historic madrasas are all within walking distance downtown; use municipal buses for Palandöken.",
+      "de": "Die historischen Madrasas liegen alle in der Innenstadt und sind zu Fuß erreichbar; für die Fahrt nach Palandöken nutzen Sie bitte die Stadtbusse.",
+      "pl": "Wszystkie zabytkowe medresy znajdują się w centrum miasta, w odległości, którą można pokonać pieszo; do Palandöken można dojechać autobusami miejskimi."
     }
   },
   "eskisehir": {
@@ -716,7 +1068,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Estram tramvay duraklarındaki kiosklar, YHT Garı çevresi ve EsKart bayileri",
-      "en": "ESTRAM tram stop kiosks, High-Speed Train Station area, and EsKart vendors"
+      "en": "ESTRAM tram stop kiosks, High-Speed Train Station area, and EsKart vendors",
+      "de": "ESTRAM-Haltestellenkioske, Bereich des Hochgeschwindigkeitsbahnhofs und EsKart-Verkaufsstände",
+      "pl": "Kioski przy przystankach tramwajowych ESTRAM, okolice dworca pociągów dużych prędkości oraz punkty sprzedaży EsKart"
     },
     "howToGetSteps": {
       "tr": [
@@ -728,11 +1082,23 @@
         "Ride ESTRAM trams and city buses using a contactless bank card or mobile QR via the EsKart app.",
         "Single-ride EsBilet tickets and reusable EsKarts are available at tram stop kiosks.",
         "Use the EsKart app for online top-ups and tram route maps."
+      ],
+      "de": [
+        "Fahren Sie mit den ESTRAM-Straßenbahnen und Stadtbussen, indem Sie eine kontaktlose Bankkarte oder einen mobilen QR-Code über die EsKart-App nutzen.",
+        "Einzelfahrkarten („EsBilet“) und wiederverwendbare Fahrkarten („EsKarts“) sind an den Kiosken an den Straßenbahnhaltestellen erhältlich.",
+        "Nutzen Sie die EsKart-App für Online-Aufladungen und Straßenbahnlinienpläne."
+      ],
+      "pl": [
+        "Z tramwajów i autobusów miejskich ESTRAM można korzystać, płacąc zbliżeniową kartą bankową lub skanując kod QR za pomocą aplikacji EsKart.",
+        "W kioskach przy przystankach tramwajowych można kupić jednorazowe bilety EsBilet oraz wielokrotnego użytku EsKart.",
+        "Skorzystaj z aplikacji EsKart, aby doładować kartę online i sprawdzić mapy tras tramwajowych."
       ]
     },
     "touristTip": {
       "tr": "YHT Garı’ndan tramvayla Odunpazarı’na ve Sazova Parkı’na birkaç dakikada ulaşabilirsiniz.",
-      "en": "Catch the ESTRAM tram right from the High-Speed Train station to Odunpazarı and Sazova Park."
+      "en": "Catch the ESTRAM tram right from the High-Speed Train station to Odunpazarı and Sazova Park.",
+      "de": "Nehmen Sie die ESTRAM-Straßenbahn direkt vom Hochgeschwindigkeitsbahnhof nach Odunpazarı und zum Sazova-Park.",
+      "pl": "Wsiądź do tramwaju ESTRAM bezpośrednio ze stacji pociągu dużych prędkości, aby dojechać do Odunpazarı i parku Sazova."
     }
   },
   "gaziantep": {
@@ -745,7 +1111,9 @@
     "cashOnMinibus": false,
     "whereToBuy": {
       "tr": "Tramvay ve Gaziray istasyonlarındaki dolum cihazları, 15 Temmuz Demokrasi Meydanı kart merkezi",
-      "en": "Tram and Gaziray station kiosks and Demokrasi Square Card Center"
+      "en": "Tram and Gaziray station kiosks and Demokrasi Square Card Center",
+      "de": "Kioske an den Straßenbahn- und Gaziray-Haltestellen sowie das Kartenzentrum am Demokrasi-Platz",
+      "pl": "Kioski na przystankach tramwajowych i stacjach Gaziray oraz Centrum Kart na Placu Demokrasi"
     },
     "howToGetSteps": {
       "tr": [
@@ -757,11 +1125,23 @@
         "Tap a contactless bank card directly on trams, Gaziray trains, and city buses.",
         "Physical Gaziantep Karts are sold at kiosks in every tram station.",
         "Use the Gaziantep Kart app for QR boarding and live arrival times."
+      ],
+      "de": [
+        "Halten Sie eine kontaktlose Bankkarte direkt an die Lesegeräte in Straßenbahnen, Gaziray-Zügen und Stadtbussen.",
+        "Die physischen Gaziantep-Karten werden an den Kiosken an jeder Straßenbahnhaltestelle verkauft.",
+        "Nutzen Sie die Gaziantep Kart-App für das Einchecken per QR-Code und aktuelle Ankunftszeiten."
+      ],
+      "pl": [
+        "W tramwajach, pociągach Gaziray i autobusach miejskich wystarczy przyłożyć bezstykową kartę bankową bezpośrednio do czytnika.",
+        "Fizyczne karty „Gaziantep Kart” są sprzedawane w kioskach na każdym przystanku tramwajowym.",
+        "Skorzystaj z aplikacji Gaziantep Kart, aby skorzystać z odprawy za pomocą kodu QR i sprawdzić aktualne czasy przyjazdu."
       ]
     },
     "touristTip": {
       "tr": "Zeugma Mozaik Müzesi ve Kale/Bakırcılar Çarşısı arasında otobüs veya kısa bir taksi yolculuğu çok pratiktir.",
-      "en": "Contactless cards work across all trams and buses linking the Old Bazaar and Zeugma Museum."
+      "en": "Contactless cards work across all trams and buses linking the Old Bazaar and Zeugma Museum.",
+      "de": "Kontaktlose Karten funktionieren in allen Straßenbahnen und Bussen, die den Alten Basar und das Zeugma-Museum verbinden.",
+      "pl": "Karty zbliżeniowe działają we wszystkich tramwajach i autobusach kursujących między Starym Bazarem a Muzeum Zeugma."
     }
   },
   "giresun": {
@@ -772,7 +1152,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Giresun Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Giresun Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Giresun Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Giresun, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Giresun, biuro kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -784,11 +1166,23 @@
         "On most city buses in Giresun, you can tap a contactless credit/debit card directly.",
         "To buy a physical Giresun Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Giresun können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Giresun-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Giresunie można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Giresun Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Giresun Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Giresun Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Giresun Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt die Giresun-Karte oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Giresun Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "gumushane": {
@@ -799,7 +1193,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Gümüşhane Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
-      "en": "Gümüşhane Bus Terminal and central minibus stops (no transit card needed)"
+      "en": "Gümüşhane Bus Terminal and central minibus stops (no transit card needed)",
+      "de": "Busbahnhof Gümüşhane und zentrale Minibus-Haltestellen (keine Fahrkarte erforderlich)",
+      "pl": "Dworzec autobusowy w Gümüşhane oraz główne przystanki minibusów (karta komunikacyjna nie jest wymagana)"
     },
     "howToGetSteps": {
       "tr": [
@@ -811,11 +1207,23 @@
         "No separate transit card or app is needed in Gümüşhane—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
         "Minibuses to nearby attractions and districts depart from Gümüşhane Bus Terminal or central stops.",
         "Carry small TRY bills for smooth boarding."
+      ],
+      "de": [
+        "In Gümüşhane wird keine separate Fahrkarte oder App benötigt – man bezahlt einfach bar (TRY) direkt in den lokalen Bussen und Dolmuş-Minibussen.",
+        "Minibusse zu nahegelegenen Sehenswürdigkeiten und Stadtteilen fahren vom Busbahnhof Gümüşhane oder von zentralen Haltestellen ab.",
+        "Nehmen Sie kleine TRY-Scheine mit, damit das Einsteigen reibungslos verläuft."
+      ],
+      "pl": [
+        "W Gümüşhane nie jest potrzebna żadna osobna karta komunikacyjna ani aplikacja — wystarczy zapłacić gotówką (TRY) bezpośrednio w lokalnych autobusach i minibusach typu dolmuş.",
+        "Minibusy do pobliskich atrakcji i dzielnic odjeżdżają z dworca autobusowego w Gümüşhane lub z przystanków w centrum miasta.",
+        "Aby wejście na pokład przebiegło bez problemów, warto mieć przy sobie drobne banknoty w TRY."
       ]
     },
     "touristTip": {
       "tr": "Gümüşhane merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
-      "en": "Central Gümüşhane is easy to walk; check minibus departure times at the terminal for outer attractions."
+      "en": "Central Gümüşhane is easy to walk; check minibus departure times at the terminal for outer attractions.",
+      "de": "Das Stadtzentrum von Gümüşhane lässt sich gut zu Fuß erkunden; informieren Sie sich am Busbahnhof über die Abfahrtszeiten der Minibusse zu den Sehenswürdigkeiten außerhalb der Stadt.",
+      "pl": "Po centrum Gümüşhane łatwo poruszać się pieszo; aby dostać się do atrakcji położonych poza miastem, sprawdź rozkład odjazdów minibusów na dworcu."
     }
   },
   "hakkari": {
@@ -826,7 +1234,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Hakkari Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
-      "en": "Hakkari Bus Terminal and central minibus stops (no transit card needed)"
+      "en": "Hakkari Bus Terminal and central minibus stops (no transit card needed)",
+      "de": "Busbahnhof Hakkari und zentrale Minibus-Haltestellen (keine Fahrkarte erforderlich)",
+      "pl": "Dworzec autobusowy w Hakkari oraz główne przystanki minibusów (karta komunikacyjna nie jest wymagana)"
     },
     "howToGetSteps": {
       "tr": [
@@ -838,11 +1248,23 @@
         "No separate transit card or app is needed in Hakkari—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
         "Minibuses to nearby attractions and districts depart from Hakkari Bus Terminal or central stops.",
         "Carry small TRY bills for smooth boarding."
+      ],
+      "de": [
+        "In Hakkari wird keine separate Fahrkarte oder App benötigt – man bezahlt einfach bar (TRY) direkt in den lokalen Bussen und Dolmuş-Minibussen.",
+        "Minibusse zu nahegelegenen Sehenswürdigkeiten und Stadtteilen fahren vom Busbahnhof Hakkari oder von zentralen Haltestellen ab.",
+        "Nehmen Sie kleine TRY-Scheine mit, damit das Einsteigen reibungslos verläuft."
+      ],
+      "pl": [
+        "W Hakkari nie jest potrzebna żadna osobna karta komunikacyjna ani aplikacja — wystarczy zapłacić gotówką (TRY) bezpośrednio w lokalnych autobusach i minibusach typu dolmuş.",
+        "Minibusy do pobliskich atrakcji turystycznych i dzielnic odjeżdżają z dworca autobusowego w Hakkari lub z przystanków w centrum miasta.",
+        "Aby wejście na pokład przebiegło bez problemów, warto mieć przy sobie drobne banknoty w TRY."
       ]
     },
     "touristTip": {
       "tr": "Hakkari merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
-      "en": "Central Hakkari is easy to walk; check minibus departure times at the terminal for outer attractions."
+      "en": "Central Hakkari is easy to walk; check minibus departure times at the terminal for outer attractions.",
+      "de": "Das Zentrum von Hakkari lässt sich gut zu Fuß erkunden; informieren Sie sich am Busbahnhof über die Abfahrtszeiten der Minibusse zu den Sehenswürdigkeiten außerhalb der Stadt.",
+      "pl": "Po centrum Hakkari łatwo poruszać się pieszo; aby dotrzeć do atrakcji położonych poza miastem, sprawdź rozkład odjazdów minibusów na dworcu."
     }
   },
   "hatay": {
@@ -855,7 +1277,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Antakya ve İskenderun merkezdeki Hatay Kart bayileri",
-      "en": "Authorized Hatay Kart kiosks in Antakya and İskenderun"
+      "en": "Authorized Hatay Kart kiosks in Antakya and İskenderun",
+      "de": "Autorisierte Hatay-Kart-Kioske in Antakya und İskenderun",
+      "pl": "Autoryzowane punkty sprzedaży Hatay Kart w Antakya i İskenderun"
     },
     "howToGetSteps": {
       "tr": [
@@ -865,11 +1289,21 @@
       "en": [
         "Municipal buses accept contactless bank cards and Hatay Kart.",
         "Regional minibuses to Samandağ (Titus Tunnel) and Harbiye accept TRY cash."
+      ],
+      "de": [
+        "In den Stadtbussen können kontaktlose Bankkarten und die Hatay Kart verwendet werden.",
+        "Regionale Kleinbusse nach Samandağ (Titus-Tunnel) und Harbiye akzeptieren Bargeld in TRY."
+      ],
+      "pl": [
+        "W autobusach miejskich można płacić zbliżeniowymi kartami bankowymi oraz kartą Hatay Kart.",
+        "W regionalnych minibusach do Samandağ (tunel Titus) i Harbiye można płacić gotówką w TRY."
       ]
     },
     "touristTip": {
       "tr": "Samandağ ve Titus Tüneli gezisi için yarım gün ayırmanız ve minibüsler için nakit bulundurmanız önerilir.",
-      "en": "Set aside half a day for Samandağ and Titus Tunnel, carrying cash for local minibuses."
+      "en": "Set aside half a day for Samandağ and Titus Tunnel, carrying cash for local minibuses.",
+      "de": "Planen Sie einen halben Tag für Samandağ und den Titus-Tunnel ein und nehmen Sie Bargeld für die lokalen Minibusse mit.",
+      "pl": "Warto przeznaczyć pół dnia na zwiedzanie Samandağ i tunelu Tytusa; warto zabrać ze sobą gotówkę na przejazdy lokalnymi minibusami."
     }
   },
   "isparta": {
@@ -882,7 +1316,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Isparta Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Isparta Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Isparta Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Isparta, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Isparcie, miejskie biuro sprzedaży kart w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -894,11 +1330,23 @@
         "On most city buses in Isparta, you can tap a contactless credit/debit card directly.",
         "To buy a physical Gülkart (Isparta), stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Isparta können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Gülkart (Isparta) zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Isparcie można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Gülkart (Isparta), należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Gülkart (Isparta) veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Gülkart (Isparta) or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Gülkart (Isparta) or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt Gülkart (Isparta) oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Gülkart (Isparta) lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "mersin": {
@@ -911,7 +1359,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Mersin Otogarı, Forum çevresi, sahil bulvarındaki Kart 33 bayileri ve kiosklar",
-      "en": "Mersin Bus Terminal, coastal boulevard kiosks, and authorized Kart 33 vendors"
+      "en": "Mersin Bus Terminal, coastal boulevard kiosks, and authorized Kart 33 vendors",
+      "de": "Busbahnhof Mersin, Kioske an der Strandpromenade und autorisierte „Kart 33“-Verkaufsstellen",
+      "pl": "Dworzec autobusowy w Mersin, kioski przy nadmorskiej alei oraz autoryzowani sprzedawcy kart Kart 33"
     },
     "howToGetSteps": {
       "tr": [
@@ -923,11 +1373,23 @@
         "Use a contactless bank card or Mersin 33 Kart on municipal buses.",
         "Track live bus locations inside the Teksin Mersin app.",
         "Regional minibuses to Kızkalesi and Silifke accept cash (TRY)."
+      ],
+      "de": [
+        "Verwenden Sie in den städtischen Bussen eine kontaktlose Bankkarte oder die Mersin 33 Kart.",
+        "Verfolgen Sie die aktuellen Standorte der Busse in der Teksin Mersin-App.",
+        "In den regionalen Kleinbussen nach Kızkalesi und Silifke kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W autobusach miejskich można płacić bezstykową kartą bankową lub kartą Mersin 33 Kart.",
+        "Śledź na żywo lokalizacje autobusów w aplikacji Teksin Mersin.",
+        "W regionalnych minibusach do Kızkalesi i Silifke można płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Kızkalesi ve Cennet-Cehennem’e giderken Mersin merkezden kalkan Silifke/Kızkalesi kooperatif minibüslerini kullanabilirsiniz.",
-      "en": "Frequent coastal minibuses connect central Mersin directly to Kızkalesi and Heaven & Hell."
+      "en": "Frequent coastal minibuses connect central Mersin directly to Kızkalesi and Heaven & Hell.",
+      "de": "Regelmäßige Minibusse entlang der Küste verbinden das Zentrum von Mersin direkt mit Kızkalesi und Heaven & Hell.",
+      "pl": "Często kursujące nadmorskie minibusy łączą centrum Mersin bezpośrednio z Kızkalesi oraz Heaven & Hell."
     }
   },
   "istanbul": {
@@ -940,7 +1402,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Havalimanları, tüm metro/tramvay/vapur istasyonlarındaki sarı Biletmatik makineleri ve büfeler",
-      "en": "Airports, yellow Biletmatik kiosks at every metro/tram/ferry station, and neighborhood kiosks"
+      "en": "Airports, yellow Biletmatik kiosks at every metro/tram/ferry station, and neighborhood kiosks",
+      "de": "Flughäfen, gelbe Biletmatik-Automaten an jeder U-Bahn-, Straßenbahn- und Fährstation sowie Kioske in den Stadtvierteln",
+      "pl": "Lotniska, żółte kioski „Biletmatik” przy każdej stacji metra, tramwaju i promu oraz kioski w dzielnicach"
     },
     "howToGetSteps": {
       "tr": [
@@ -952,11 +1416,23 @@
         "Buy an anonymous İstanbulkart (or 3/5/10-ride tourist pass) from yellow Biletmatik machines at airports, metro, tram, or ferry piers.",
         "Download the İstanbulkart app to pay via mobile QR code and top up directly with a credit card.",
         "A single physical İstanbulkart can be tapped multiple times for companions traveling together."
+      ],
+      "de": [
+        "Kaufen Sie eine anonyme İstanbulkart (oder eine Touristenkarte für 3, 5 oder 10 Fahrten) an den gelben Biletmatik-Automaten an Flughäfen, in der U-Bahn, in der Straßenbahn oder an Fähranlegestellen.",
+        "Laden Sie die İstanbulkart-App herunter, um per mobilem QR-Code zu bezahlen und die Karte direkt mit einer Kreditkarte aufzuladen.",
+        "Eine einzige physische İstanbulkart kann mehrmals für gemeinsam reisende Begleitpersonen verwendet werden."
+      ],
+      "pl": [
+        "Kup anonimową kartę İstanbulkart (lub bilet turystyczny na 3, 5 lub 10 przejazdów) w żółtych automatach Biletmatik na lotniskach, w metrze, tramwajach lub na przystaniach promowych.",
+        "Pobierz aplikację İstanbulkart, aby płacić za pomocą mobilnego kodu QR i doładowywać kartę bezpośrednio kartą kredytową.",
+        "Jedną fizyczną kartą İstanbulkart można przyłożyć do czytnika wielokrotnie w przypadku osób podróżujących razem."
       ]
     },
     "touristTip": {
       "tr": "Metro, tramvay, Marmaray ve vapurların tamamında geçerlidir. Taksi yerine T1 Tramvayı ve vapurları İstanbulkart ile kullanmak hem çok ucuz hem trafiksizdir.",
-      "en": "Works across metro, trams, ferries, and Marmaray. Using the T1 Tram and Bosphorus ferries with İstanbulkart saves hours over taxis."
+      "en": "Works across metro, trams, ferries, and Marmaray. Using the T1 Tram and Bosphorus ferries with İstanbulkart saves hours over taxis.",
+      "de": "Gilt für U-Bahnen, Straßenbahnen, Fähren und Marmaray. Die Nutzung der Straßenbahnlinie T1 und der Bosporus-Fähren mit der İstanbulkart spart im Vergleich zu Taxis mehrere Stunden Zeit.",
+      "pl": "Działa w metrze, tramwajach, promach i w systemie Marmaray. Korzystanie z tramwaju linii T1 i promów na Bosforze za pomocą karty İstanbulkart pozwala zaoszczędzić wiele godzin w porównaniu z taksówkami."
     }
   },
   "izmir": {
@@ -969,7 +1445,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Adnan Menderes Havalimanı İZBAN istasyonu, metro/vapur iskelelerindeki dolum cihazları ve büfeler",
-      "en": "Izmir Airport İZBAN station, metro/ferry kiosks, and corner newsstands"
+      "en": "Izmir Airport İZBAN station, metro/ferry kiosks, and corner newsstands",
+      "de": "IZBAN-Bahnhof am Flughafen Izmir, Kioske an U-Bahn- und Fährstationen sowie Zeitungskioske an Straßenecken",
+      "pl": "Stacja İZBAN przy lotnisku w Izmirze, kioski z biletami na metro i prom oraz kioski z gazetami na rogach ulic"
     },
     "howToGetSteps": {
       "tr": [
@@ -981,11 +1459,23 @@
         "Ride ESHOT buses, metro, tram, and ferries using a contactless bank card or mobile QR codes inside the İzmirim Kart app.",
         "Physical cards are sold and topped up at kiosks in all metro, ferry, and İZBAN stations.",
         "On İZBAN commuter rail (including Airport/Selçuk), tap the refund validator upon exiting to reclaim unused distance deposit."
+      ],
+      "de": [
+        "Fahren Sie mit ESHOT-Bussen, der U-Bahn, der Straßenbahn und den Fähren, indem Sie eine kontaktlose Bankkarte oder mobile QR-Codes aus der „İzmirim Kart“-App verwenden.",
+        "Physische Karten werden an Kiosken in allen U-Bahn-, Fähr- und İZBAN-Stationen verkauft und aufgeladen.",
+        "In der İZBAN-Nahverkehrszuglinie (einschließlich Flughafen/Selçuk) tippen Sie beim Aussteigen auf den Rückerstattungsentwerter, um die nicht genutzte Streckenkaution zurückzuerhalten."
+      ],
+      "pl": [
+        "Z autobusów ESHOT, metra, tramwajów i promów można korzystać, płacąc zbliżeniową kartą bankową lub skanując kody QR w aplikacji „İzmirim Kart”.",
+        "Karty fizyczne można kupić i doładować w kioskach na wszystkich stacjach metra, promowych oraz stacjach İZBAN.",
+        "W pociągach podmiejskich İZBAN (w tym na trasie Lotnisko–Selçuk) należy przy wyjściu przyłożyć kartę do czytnika zwrotów, aby odzyskać niewykorzystaną kaucję za przejazd."
       ]
     },
     "touristTip": {
       "tr": "İzmirim Kart’ta 90 dakika içinde yapılan aktarmalarda çok avantajlı tarife uygulanır; Konak–Karşıyaka vapuru bu kartla İzmir’in en keyifli yolculuğudur.",
-      "en": "Take advantage of Izmir's 90-minute transfer window and hop on the scenic Konak–Karşıyaka bay ferry."
+      "en": "Take advantage of Izmir's 90-minute transfer window and hop on the scenic Konak–Karşıyaka bay ferry.",
+      "de": "Nutzen Sie das 90-minütige Umsteigefenster in Izmir und steigen Sie auf die malerische Fähre von Konak nach Karşıyaka ein.",
+      "pl": "Warto skorzystać z 90-minutowego okna transferowego w Izmirze i wskoczyć na pokład malowniczego promu kursującego po zatoce między Konak a Karşıyaka."
     }
   },
   "kars": {
@@ -996,7 +1486,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Kars Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Kars Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Kars Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Kars, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Karsie, miejskie biuro sprzedaży kart w centrum miasta oraz autoryzowane kioski na rogach ulic"
     },
     "howToGetSteps": {
       "tr": [
@@ -1008,11 +1500,23 @@
         "On most city buses in Kars, you can tap a contactless credit/debit card directly.",
         "To buy a physical Kars Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Kars können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Kars-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenautomaten am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Karsie można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Kars Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Kars Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Kars Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Kars Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Verwenden Sie in der Stadt „Kars Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto płacić kartą Kars Kart lub bezstykową kartą bankową, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "kastamonu": {
@@ -1025,7 +1529,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Kastamonu Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Kastamonu Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Kastamonu Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Kastamonu, Stadtkassenbüro in der Innenstadt und autorisierte Kioske",
+      "pl": "Dworzec autobusowy w Kastamonu, miejskie biuro wydawania kart w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -1037,11 +1543,23 @@
         "On most city buses in Kastamonu, you can tap a contactless credit/debit card directly.",
         "To buy a physical Kastamonu Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Kastamonu können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Kastamonu-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Kastamonu można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Kastamonu Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Kastamonu Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Kastamonu Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Kastamonu Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt die „Kastamonu Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Kastamonu Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "kayseri": {
@@ -1054,7 +1572,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Cumhuriyet Meydanı, Kayseray tramvay istasyon kioskları ve yetkili bayiler",
-      "en": "Cumhuriyet Square, Kayseray tram kiosks, and authorized shops"
+      "en": "Cumhuriyet Square, Kayseray tram kiosks, and authorized shops",
+      "de": "Cumhuriyet-Platz, Straßenbahnkioske in Kayseray und autorisierte Geschäfte",
+      "pl": "Plac Cumhuriyet, kioski tramwajowe w Kayseray oraz autoryzowane sklepy"
     },
     "howToGetSteps": {
       "tr": [
@@ -1066,11 +1586,23 @@
         "Contactless bank cards work directly on Kayseray trams and city buses.",
         "Pick up a Kart38 or single-ride ticket at tram station kiosks.",
         "Check Erciyes ski bus schedules inside the Kayseri Ulaşım app."
+      ],
+      "de": [
+        "Kontaktlose Bankkarten funktionieren direkt in den Straßenbahnen und Stadtbussen von Kayseray.",
+        "Holen Sie sich an den Kiosken an den Straßenbahnhaltestellen ein „Kart38“-Ticket oder eine Einzelfahrkarte.",
+        "Die Fahrpläne der Erciyes-Skibusse finden Sie in der Kayseri Ulaşım-App."
+      ],
+      "pl": [
+        "Karty bankowe zbliżeniowe działają bezpośrednio w tramwajach Kayseray i autobusach miejskich.",
+        "Bilety na Kart38 lub bilety jednorazowe można kupić w kioskach przy przystankach tramwajowych.",
+        "Rozkłady jazdy autobusów narciarskich na Erciyes można sprawdzić w aplikacji Kayseri Ulaşım."
       ]
     },
     "touristTip": {
       "tr": "Kış sezonunda şehir merkezinden Erciyes Kayak Merkezi’ne düzenli belediye otobüsleri çalışır.",
-      "en": "During winter, direct municipal buses run from central Kayseri up to Erciyes Ski Center."
+      "en": "During winter, direct municipal buses run from central Kayseri up to Erciyes Ski Center.",
+      "de": "Im Winter verkehren direkte Stadtbusse vom Stadtzentrum von Kayseri bis zum Skigebiet Erciyes.",
+      "pl": "W sezonie zimowym z centrum Kayseri do ośrodka narciarskiego Erciyes kursują bezpośrednie autobusy miejskie."
     }
   },
   "kirklareli": {
@@ -1083,7 +1615,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Kırklareli Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Kırklareli Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Kırklareli Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Kırklareli, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Kırklareli, miejskie biuro wydawania kart w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -1095,11 +1629,23 @@
         "On most city buses in Kırklareli, you can tap a contactless credit/debit card directly.",
         "To buy a physical Kırklareli Kentkart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Kırklareli können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Kırklareli-Kentkart zu kaufen, besuchen Sie bitte einen der autorisierten Kartenautomaten am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Kırklareli można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Kırklareli Kentkart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Kırklareli Kentkart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Kırklareli Kentkart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Kırklareli Kentkart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Verwenden Sie in der Stadt die Kırklareli Kentkart oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Kırklareli Kentkart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "kirsehir": {
@@ -1110,7 +1656,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Kırşehir Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Kırşehir Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Kırşehir Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Kırşehir, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Kırşehir, biuro kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -1122,11 +1670,23 @@
         "On most city buses in Kırşehir, you can tap a contactless credit/debit card directly.",
         "To buy a physical Kırşehir Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Kırşehir können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Kırşehir-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Kırşehirze można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę „Kırşehir Kart”, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Kırşehir Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Kırşehir Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Kırşehir Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Verwenden Sie in der Stadt die „Kırşehir Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty „Kırşehir Kart” lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "kocaeli": {
@@ -1139,7 +1699,9 @@
     "cashOnMinibus": false,
     "whereToBuy": {
       "tr": "Akçaray tramvay durak kioskları, İzmit Kent Meydanı ve seyahat kartları ofisleri",
-      "en": "Akçaray tram kiosks, İzmit City Square, and Kocaeli Kart offices"
+      "en": "Akçaray tram kiosks, İzmit City Square, and Kocaeli Kart offices",
+      "de": "Akçaray-Straßenbahn-Kioske, Stadtplatz von İzmit und Kocaeli-Kart-Schalter",
+      "pl": "Kioski tramwajowe Akçaray, plac miejski w İzmit oraz punkty sprzedaży kart Kocaeli Kart"
     },
     "howToGetSteps": {
       "tr": [
@@ -1151,11 +1713,23 @@
         "Akçaray trams, buses, and bay ferries accept contactless bank cards and Kocaeli Kart.",
         "Use the e-Komobil app for live arrivals and digital QR boarding.",
         "Top up physical cards at automated kiosks along the tram line."
+      ],
+      "de": [
+        "In den Akçaray-Straßenbahnen, Bussen und Fähren in der Bucht können kontaktlose Bankkarten und die Kocaeli-Karte verwendet werden.",
+        "Nutzen Sie die e-Komobil-App für Live-Ankunftsinformationen und digitales Einchecken per QR-Code.",
+        "Laden Sie physische Karten an den Automaten entlang der Straßenbahnlinie auf."
+      ],
+      "pl": [
+        "W tramwajach Akçaray, autobusach i promach kursujących po zatoce można płacić zbliżeniowymi kartami bankowymi oraz kartą Kocaeli Kart.",
+        "Skorzystaj z aplikacji e-Komobil, aby sprawdzić aktualne godziny przyjazdu i skorzystać z cyfrowej karty pokładowej w formacie QR.",
+        "Karty fizyczne można doładować w automatach rozmieszczonych wzdłuż linii tramwajowej."
       ]
     },
     "touristTip": {
       "tr": "SEKA Park ve Kağıt Müzesi’ne Akçaray tramvayı ile doğrudan ulaşabilirsiniz.",
-      "en": "Take the Akçaray tram straight to SEKA Park and the SEKA Paper Museum."
+      "en": "Take the Akçaray tram straight to SEKA Park and the SEKA Paper Museum.",
+      "de": "Fahren Sie mit der Akçaray-Straßenbahn direkt zum SEKA-Park und zum SEKA-Papiermuseum.",
+      "pl": "Wsiądź do tramwaju Akçaray i jedź nim prosto do parku SEKA i Muzeum Papieru SEKA."
     }
   },
   "konya": {
@@ -1168,7 +1742,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Alaeddin Tepesi ve tramvay duraklarındaki Elkart dolum makineleri ve yetkili bayiler",
-      "en": "Automated kiosks at Alaeddin Hill & tram stops, plus authorized shops"
+      "en": "Automated kiosks at Alaeddin Hill & tram stops, plus authorized shops",
+      "de": "Automaten am Alaeddin-Hügel und an Straßenbahnhaltestellen sowie autorisierte Geschäfte",
+      "pl": "Automaty na wzgórzu Alaeddin i przy przystankach tramwajowych, a także autoryzowane sklepy"
     },
     "howToGetSteps": {
       "tr": [
@@ -1180,11 +1756,23 @@
         "Tap any contactless bank card directly on Konya trams and municipal buses.",
         "Buy a physical Elkart at tram kiosks or check live ATUS arrivals in the official Konya app.",
         "The Alaeddin–Adliye tram line drops you right near Mevlana Museum."
+      ],
+      "de": [
+        "Halten Sie eine beliebige kontaktlose Bankkarte direkt an die Lesegeräte in den Straßenbahnen und Stadtbussen von Konya.",
+        "Kaufen Sie eine Elkart-Karte an den Straßenbahnkiosken oder informieren Sie sich in der offiziellen Konya-App über die aktuellen Ankunftszeiten von ATUS.",
+        "Die Straßenbahnlinie Alaeddin–Adliye bringt Sie direkt in die Nähe des Mevlana-Museums."
+      ],
+      "pl": [
+        "W tramwajach i autobusach miejskich w Konya wystarczy przyłożyć dowolną bezstykową kartę bankową bezpośrednio do czytnika.",
+        "Kup bilet papierowy Elkart w kioskach przy przystankach tramwajowych lub sprawdź aktualne informacje o przyjazdach w systemie ATUS w oficjalnej aplikacji miasta Konya.",
+        "Linia tramwajowa Alaeddin–Adliye dojeżdża tuż obok Muzeum Mevlany."
       ]
     },
     "touristTip": {
       "tr": "Konya’nın dümdüz yapısı sayesinde tramvaya ek olarak bisiklet yolları da Mevlana ve Alaeddin çevresinde çok rahattır.",
-      "en": "Konya is flat and bike-friendly—pairing the tram with waterfront/central walks is effortless."
+      "en": "Konya is flat and bike-friendly—pairing the tram with waterfront/central walks is effortless.",
+      "de": "Konya ist flach und fahrradfreundlich – die Kombination aus Straßenbahn und Spaziergängen am Wasser oder in der Innenstadt ist ganz einfach.",
+      "pl": "Konya jest miastem płaskim i przyjaznym rowerzystom — połączenie przejazdu tramwajem ze spacerami wzdłuż brzegu rzeki lub w centrum miasta nie sprawia żadnych trudności."
     }
   },
   "kutahya": {
@@ -1197,7 +1785,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Kütahya Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Kütahya Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Kütahya Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Kütahya, Stadtkassenbüro in der Innenstadt und autorisierte Kioske",
+      "pl": "Dworzec autobusowy w Kütahya, punkt sprzedaży kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -1209,11 +1799,23 @@
         "On most city buses in Kütahya, you can tap a contactless credit/debit card directly.",
         "To buy a physical Kart43 (Kütahya), stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Kütahya können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine Kart43 (Kütahya) in Papierform zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Kütahya można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Kart43 (Kütahya), należy udać się do autoryzowanych punktów sprzedaży kart na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Kart43 (Kütahya) veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Kart43 (Kütahya) or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Kart43 (Kütahya) or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt Kart43 (Kütahya) oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z Kart43 (Kütahya) lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "malatya": {
@@ -1226,7 +1828,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "MAŞTİ Otogarı, merkez MOTAŞ kart satış noktaları ve dolum kioskları",
-      "en": "MAŞTİ Bus Terminal, central MOTAŞ kiosks, and authorized vendors"
+      "en": "MAŞTİ Bus Terminal, central MOTAŞ kiosks, and authorized vendors",
+      "de": "Busbahnhof MAŞTİ, zentrale MOTAŞ-Verkaufsstellen und autorisierte Händler",
+      "pl": "Dworzec autobusowy MAŞTİ, główne punkty sprzedaży MOTAŞ oraz autoryzowani sprzedawcy"
     },
     "howToGetSteps": {
       "tr": [
@@ -1236,11 +1840,21 @@
       "en": [
         "Trambüs and MOTAŞ buses accept contactless bank cards and MOTAŞ Kart.",
         "Use the MOTAŞ app for live bus schedules and stop info."
+      ],
+      "de": [
+        "In den Trambüs- und MOTAŞ-Bussen können kontaktlose Bankkarten und die MOTAŞ-Karte verwendet werden.",
+        "Nutzen Sie die MOTAŞ-App für aktuelle Busfahrpläne und Informationen zu den Haltestellen."
+      ],
+      "pl": [
+        "W autobusach typu „trambus” oraz autobusach MOTAŞ można płacić zbliżeniowymi kartami bankowymi oraz kartą MOTAŞ Kart.",
+        "Skorzystaj z aplikacji MOTAŞ, aby sprawdzić rozkłady jazdy autobusów na żywo oraz informacje o przystankach."
       ]
     },
     "touristTip": {
       "tr": "Arslantepe Höyüğü şehir merkezine sadece 7 km mesafededir; Battalgazi hattı otobüsleriyle kolayca ulaşabilirsiniz.",
-      "en": "UNESCO Arslantepe Mound is just 7 km from downtown and easily reached via Battalgazi buses."
+      "en": "UNESCO Arslantepe Mound is just 7 km from downtown and easily reached via Battalgazi buses.",
+      "de": "Der UNESCO-Hügel Arslantepe liegt nur 7 km vom Stadtzentrum entfernt und ist mit den Bussen der Linie Battalgazi leicht zu erreichen.",
+      "pl": "Kopiec Arslantepe, wpisany na listę UNESCO, znajduje się zaledwie 7 km od centrum miasta i można do niego łatwo dojechać autobusami linii Battalgazi."
     }
   },
   "manisa": {
@@ -1253,7 +1867,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Manisa Otogarı, Manolya Meydanı ve yetkili Manisa Kart bayileri",
-      "en": "Manisa Bus Terminal, Manolya Square, and authorized Manisa Kart kiosks"
+      "en": "Manisa Bus Terminal, Manolya Square, and authorized Manisa Kart kiosks",
+      "de": "Busbahnhof Manisa, Manolya-Platz und autorisierte Manisa-Kart-Verkaufsstellen",
+      "pl": "Dworzec autobusowy w Manisie, plac Manolya oraz autoryzowane punkty sprzedaży kart Manisa Kart"
     },
     "howToGetSteps": {
       "tr": [
@@ -1265,11 +1881,23 @@
         "Municipal buses accept contactless bank cards and Manisa Kart.",
         "Use the Manisa Kart app for live schedules and online top-ups.",
         "Buses to ancient Sardis (Salihli) and Kula depart from the main bus terminal."
+      ],
+      "de": [
+        "In den Stadtbussen können kontaktlose Bankkarten und die Manisa Kart verwendet werden.",
+        "Nutzen Sie die Manisa Kart-App für Live-Fahrpläne und Online-Aufladungen.",
+        "Vom Hauptbusbahnhof fahren Busse ins antike Sardis (Salihli) und nach Kula ab."
+      ],
+      "pl": [
+        "W autobusach miejskich można płacić zbliżeniowymi kartami bankowymi oraz kartą Manisa Kart.",
+        "Skorzystaj z aplikacji Manisa Kart, aby sprawdzić rozkłady jazdy na żywo i doładować bilet online.",
+        "Autobusy do starożytnego Sardis (Salihli) i Kula odjeżdżają z głównego dworca autobusowego."
       ]
     },
     "touristTip": {
       "tr": "İzmir’den Manisa’ya tren veya sık otobüslerle 45 dakikada geçebilirsiniz.",
-      "en": "Manisa is an easy 45-minute hop from Izmir by frequent buses or regional train."
+      "en": "Manisa is an easy 45-minute hop from Izmir by frequent buses or regional train.",
+      "de": "Manisa ist von Izmir aus mit den regelmäßig verkehrenden Bussen oder dem Regionalzug in nur 45 Minuten bequem zu erreichen.",
+      "pl": "Z Izmiru do Manisy można łatwo dojechać w zaledwie 45 minut, korzystając z częstych połączeń autobusowych lub pociągu regionalnego."
     }
   },
   "kahramanmaras": {
@@ -1282,7 +1910,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Trabzon Bulvarı, Otogar ve Kahramankart dolum bayileri",
-      "en": "Trabzon Boulevard, Bus Terminal, and Kahramankart kiosks"
+      "en": "Trabzon Boulevard, Bus Terminal, and Kahramankart kiosks",
+      "de": "Trabzon-Boulevard, Busbahnhof und Kahramankart-Kioske",
+      "pl": "Bulwar w Trabzonie, dworzec autobusowy oraz kioski Kahramankart"
     },
     "howToGetSteps": {
       "tr": [
@@ -1292,11 +1922,21 @@
       "en": [
         "City buses accept contactless bank cards and Kahramankart.",
         "Track buses and top up online via the Kahramankart app."
+      ],
+      "de": [
+        "In den Stadtbussen können kontaktlose Bankkarten und die Kahramankart verwendet werden.",
+        "Verfolgen Sie Busse und laden Sie Ihr Guthaben online über die Kahramankart-App auf."
+      ],
+      "pl": [
+        "W autobusach miejskich można płacić zbliżeniowymi kartami bankowymi oraz kartą Kahramankart.",
+        "Śledź autobusy i doładowuj kartę online za pomocą aplikacji Kahramankart."
       ]
     },
     "touristTip": {
       "tr": "Kapalı Çarşı, Arkeoloji Müzesi ve dondurmacılar şehir merkezinde birbirine çok yakındır.",
-      "en": "The historic bazaar, museum, and famous ice cream parlors are clustered closely downtown."
+      "en": "The historic bazaar, museum, and famous ice cream parlors are clustered closely downtown.",
+      "de": "Der historische Basar, das Museum und die berühmten Eisdielen liegen dicht beieinander in der Innenstadt.",
+      "pl": "W centrum miasta, w niewielkiej odległości od siebie, znajdują się zabytkowy bazar, muzeum oraz słynne lodziarnie."
     }
   },
   "mardin": {
@@ -1309,7 +1949,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Yenişehir ve Eski Mardin Cumhuriyet Meydanı çevresindeki Kentkart dolum bayileri",
-      "en": "Kentkart kiosks in Yenişehir and around Old Mardin's Cumhuriyet Square"
+      "en": "Kentkart kiosks in Yenişehir and around Old Mardin's Cumhuriyet Square",
+      "de": "Kentkart-Kioske in Yenişehir und rund um den Cumhuriyet-Platz in der Altstadt von Mardin",
+      "pl": "Kioski Kentkart w Yenişehir oraz w okolicy placu Cumhuriyet w Starym Mardinie"
     },
     "howToGetSteps": {
       "tr": [
@@ -1321,11 +1963,23 @@
         "Municipal buses linking Yenişehir and Old Mardin accept contactless bank cards and Mardin Kart.",
         "Check routes in the Kentkart Mobil app.",
         "Keep TRY cash handy for regional minibuses to Midyat and Ancient Dara."
+      ],
+      "de": [
+        "In den Stadtbussen, die Yenişehir und die Altstadt von Mardin verbinden, können kontaktlose Bankkarten und die Mardin-Karte verwendet werden.",
+        "Routen in der Kentkart Mobil-App anzeigen.",
+        "Halten Sie TRY-Bargeld bereit, um mit den regionalen Minibussen nach Midyat und ins antike Dara zu fahren."
+      ],
+      "pl": [
+        "Autobusy miejskie kursujące między Yenişehir a Starym Mardinem akceptują bezstykowe karty bankowe oraz kartę Mardin Kart.",
+        "Sprawdź trasy w aplikacji Kentkart Mobil.",
+        "Warto mieć przy sobie gotówkę TRY na przejazdy regionalnymi minibusami do Midyat i starożytnego Dara."
       ]
     },
     "touristTip": {
       "tr": "Eski Mardin’in dar taş sokakları araç trafiğine büyük ölçüde kapalıdır; ana caddede inip yürüyerek keşfetmek en iyisidir.",
-      "en": "Old Mardin's stone alleys are pedestrian-only—get off on Birinci Cadde and explore on foot."
+      "en": "Old Mardin's stone alleys are pedestrian-only—get off on Birinci Cadde and explore on foot.",
+      "de": "Die steinernen Gassen der Altstadt von Mardin sind reine Fußgängerzonen – steigen Sie an der Birinci Cadde aus und erkunden Sie die Gegend zu Fuß.",
+      "pl": "Kamienne uliczki starej części Mardinu są przeznaczone wyłącznie dla pieszych — wysiądź na przystanku Birinci Cadde i zwiedzaj je pieszo."
     }
   },
   "mugla": {
@@ -1338,7 +1992,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Bodrum, Fethiye, Marmaris, Datça ve Menteşe otogarlarındaki MUTTAŞ kart noktaları ve bayiler",
-      "en": "MUTTAŞ card desks at Bodrum, Fethiye, Marmaris, Datça, and Menteşe bus terminals"
+      "en": "MUTTAŞ card desks at Bodrum, Fethiye, Marmaris, Datça, and Menteşe bus terminals",
+      "de": "MUTTAŞ-Kartenverkaufsstellen an den Busbahnhöfen in Bodrum, Fethiye, Marmaris, Datça und Menteşe",
+      "pl": "Kasy wydające karty MUTTAŞ na dworcach autobusowych w Bodrum, Fethiye, Marmaris, Datça i Menteşe"
     },
     "howToGetSteps": {
       "tr": [
@@ -1350,11 +2006,23 @@
         "Most MUTTAŞ buses and coastal shuttles accept contactless Visa/Mastercard directly.",
         "Buy a Muğla Kart at district bus terminals or use mobile QR tickets in the Muğla Kart app.",
         "MUTTAŞ airport shuttles connect Dalaman and Bodrum airports directly to resort towns."
+      ],
+      "de": [
+        "In den meisten MUTTAŞ-Bussen und Küsten-Shuttles können Visa- und Mastercard-Karten direkt kontaktlos bezahlt werden.",
+        "Kaufen Sie eine Muğla-Karte an den Busbahnhöfen der Bezirke oder nutzen Sie mobile QR-Tickets in der Muğla-Karte-App.",
+        "Die MUTTAŞ-Flughafenshuttles verbinden die Flughäfen Dalaman und Bodrum direkt mit den Ferienorten."
+      ],
+      "pl": [
+        "W większości autobusów MUTTAŞ oraz promów przybrzeżnych można płacić bezpośrednio kartami zbliżeniowymi Visa/Mastercard.",
+        "Kartę Muğla Kart można kupić na dworcach autobusowych w poszczególnych dzielnicach lub korzystać z mobilnych biletów QR w aplikacji Muğla Kart.",
+        "Autobusy lotniskowe MUTTAŞ zapewniają bezpośrednie połączenia między lotniskami w Dalaman i Bodrum a miejscowościami wypoczynkowymi."
       ]
     },
     "touristTip": {
       "tr": "Bodrum, Fethiye ve Marmaris’in tamamında tek Muğla Kart veya temassız banka kartınız geçerlidir.",
-      "en": "One Muğla Kart (or contactless bank card) covers Bodrum, Fethiye, Marmaris, and Datça."
+      "en": "One Muğla Kart (or contactless bank card) covers Bodrum, Fethiye, Marmaris, and Datça.",
+      "de": "Eine Muğla-Karte (oder kontaktlose Bankkarte) gilt für Bodrum, Fethiye, Marmaris und Datça.",
+      "pl": "Jedna karta Muğla Kart (lub bezstykowa karta bankowa) obejmuje Bodrum, Fethiye, Marmaris i Datça."
     }
   },
   "mus": {
@@ -1365,7 +2033,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Muş Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Muş Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Muş Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Muş, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Muş, miejskie biuro sprzedaży kart w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -1377,11 +2047,23 @@
         "On most city buses in Muş, you can tap a contactless credit/debit card directly.",
         "To buy a physical Muş Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Muş können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Muş-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Muş można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Muş Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Muş Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Muş Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Muş Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt die „Muş Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Muş Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "nevsehir": {
@@ -1393,7 +2075,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Nevşehir merkezdeki kart dolum bayileri (turistik vadiler arası minibüslerde kart gerekmez, nakit geçer)",
-      "en": "Downtown Nevşehir card kiosks (no card needed for tourist valley minibuses—cash is accepted)"
+      "en": "Downtown Nevşehir card kiosks (no card needed for tourist valley minibuses—cash is accepted)",
+      "de": "Kartenautomaten in der Innenstadt von Nevşehir (für die Minibusse ins Touristental ist keine Karte erforderlich – Barzahlung wird akzeptiert)",
+      "pl": "Kioski z kartami w centrum Nevşehir (w minibusach kursujących do Doliny Turystycznej karta nie jest potrzebna — akceptowana jest gotówka)"
     },
     "howToGetSteps": {
       "tr": [
@@ -1405,11 +2089,23 @@
         "Minibuses connecting Cappadocia's tourist towns (Göreme, Uçhisar, Avanos, Ürgüp) do not require a transit card—simply pay cash (TRY) to the driver.",
         "Inside Nevşehir city center, municipal buses accept contactless bank cards or Nevşehir Kart.",
         "For sunrise balloon spots and remote valleys, renting a car or booking local shuttles is most convenient."
+      ],
+      "de": [
+        "Für die Minibusse, die die Touristenorte in Kappadokien (Göreme, Uçhisar, Avanos, Ürgüp) miteinander verbinden, ist keine Fahrkarte erforderlich – zahlen Sie einfach bar (TRY) beim Fahrer.",
+        "Im Stadtzentrum von Nevşehir können in den Stadtbussen kontaktlose Bankkarten oder die Nevşehir-Karte verwendet werden.",
+        "Um Orte für Ballonfahrten bei Sonnenaufgang und abgelegene Täler zu erreichen, ist es am bequemsten, ein Auto zu mieten oder einen lokalen Shuttle zu buchen."
+      ],
+      "pl": [
+        "W minibusach kursujących między miastami turystycznymi Kapadocji (Göreme, Uçhisar, Avanos, Ürgüp) nie trzeba mieć karty komunikacyjnej — wystarczy zapłacić gotówką (TRY) kierowcy.",
+        "W centrum miasta Nevşehir autobusy miejskie akceptują bezstykowe karty bankowe lub kartę Nevşehir Kart.",
+        "Aby dotrzeć do miejsc, z których można podziwiać wschód słońca z balonu, oraz do odległych dolin, najwygodniej jest wynająć samochód lub zarezerwować lokalny transport."
       ]
     },
     "touristTip": {
       "tr": "Kapadokya’da Göreme Otogarı ana aktarma merkezidir; yanınızda minibüsler için bozuk nakit TL bulundurun.",
-      "en": "Göreme bus station is the central hub for regional minibuses—carry small TRY cash bills."
+      "en": "Göreme bus station is the central hub for regional minibuses—carry small TRY cash bills.",
+      "de": "Der Busbahnhof von Göreme ist der zentrale Knotenpunkt für regionale Minibusse – halten Sie kleine TRY-Banknoten bereit.",
+      "pl": "Dworzec autobusowy w Göreme stanowi główny węzeł komunikacyjny dla regionalnych minibusów — warto mieć przy sobie drobne banknoty w TRY."
     }
   },
   "nigde": {
@@ -1422,7 +2118,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Niğde Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Niğde Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Niğde Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Niğde, Stadtkassenbüro in der Innenstadt und autorisierte Kioske",
+      "pl": "Dworzec autobusowy w Niğde, biuro kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -1434,11 +2132,23 @@
         "On most city buses in Niğde, you can tap a contactless credit/debit card directly.",
         "To buy a physical Niğde Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Niğde können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Niğde-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Niğde można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Niğde Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Niğde Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Niğde Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Niğde Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Verwenden Sie in der Stadt die Niğde-Karte oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Niğde Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "ordu": {
@@ -1451,7 +2161,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Altınordu merkez, teleferik alt istasyonu çevresi ve Ordum Kart bayileri",
-      "en": "Altınordu downtown, near the cable car base station, and Ordum Kart vendors"
+      "en": "Altınordu downtown, near the cable car base station, and Ordum Kart vendors",
+      "de": "In der Innenstadt von Altınordu, in der Nähe der Talstation der Seilbahn, sowie bei den Ordum-Kart-Verkaufsstellen",
+      "pl": "Centrum miasta Altınordu, w pobliżu stacji dolnej kolejki linowej oraz punkty sprzedaży kart Ordum Kart"
     },
     "howToGetSteps": {
       "tr": [
@@ -1461,11 +2173,21 @@
       "en": [
         "City buses accept contactless bank cards and Ordum Kart.",
         "Buy Boztepe Cable Car tickets directly at the waterfront lower station."
+      ],
+      "de": [
+        "In den Stadtbussen können kontaktlose Bankkarten und die Ordum Kart verwendet werden.",
+        "Kaufen Sie Ihre Fahrkarten für die Boztepe-Seilbahn direkt an der Talstation am Wasser."
+      ],
+      "pl": [
+        "W autobusach miejskich można płacić zbliżeniowymi kartami bankowymi oraz kartą Ordum Kart.",
+        "Bilety na kolejkę linową Boztepe można kupić bezpośrednio w dolnej stacji nad brzegiem morza."
       ]
     },
     "touristTip": {
       "tr": "Perşembe ve Yason Burnu’na sahil yolundan kalkan düzenli minibüslerle kolayca gidebilirsiniz.",
-      "en": "Regular coastal minibuses run from Altınordu out to Perşembe and Cape Jason."
+      "en": "Regular coastal minibuses run from Altınordu out to Perşembe and Cape Jason.",
+      "de": "Von Altınordu aus verkehren regelmäßig Küstenminibusse nach Perşembe und zum Kap Jason.",
+      "pl": "Z Altınordu do Perşembe i Przylądka Jason kursują regularne minibusy przybrzeżne."
     }
   },
   "rize": {
@@ -1478,7 +2200,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Rize Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Rize Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Rize Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Rize, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Rize, punkt sprzedaży kart miejskich w centrum miasta oraz autoryzowane kioski na rogach ulic"
     },
     "howToGetSteps": {
       "tr": [
@@ -1490,11 +2214,23 @@
         "On most city buses in Rize, you can tap a contactless credit/debit card directly.",
         "To buy a physical Rize Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Rize können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Rize-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenautomaten am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Rize można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Rize Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Rize Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Rize Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Rize Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt „Rize Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Rize Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "sakarya": {
@@ -1507,7 +2243,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Adapazarı Gar Meydanı, Demokrasi Meydanı Kart54 noktaları ve yetkili bayiler",
-      "en": "Adapazarı Train Square, Demokrasi Square Kart54 desks, and authorized shops"
+      "en": "Adapazarı Train Square, Demokrasi Square Kart54 desks, and authorized shops",
+      "de": "Bahnhof Adapazarı, Demokrasi-Platz, Kart54-Schalter und autorisierte Verkaufsstellen",
+      "pl": "Plac Kolejowy w Adapazarı, Plac Demokrasi, punkty sprzedaży Kart54 oraz autoryzowane sklepy"
     },
     "howToGetSteps": {
       "tr": [
@@ -1519,11 +2257,23 @@
         "Municipal buses accept contactless bank cards and Kart54.",
         "Track live bus locations with the SAKUS mobile app.",
         "Minibuses to Lake Sapanca and Taraklı operate regularly from downtown."
+      ],
+      "de": [
+        "In den Stadtbussen können kontaktlose Bankkarten und Kart54 verwendet werden.",
+        "Verfolgen Sie die aktuellen Standorte der Busse mit der SAKUS-App.",
+        "Vom Stadtzentrum aus verkehren regelmäßig Minibusse zum Sapanca-See und nach Taraklı."
+      ],
+      "pl": [
+        "W autobusach miejskich można płacić zbliżeniowymi kartami bankowymi oraz kartą Kart54.",
+        "Śledź na żywo lokalizacje autobusów za pomocą aplikacji mobilnej SAKUS.",
+        "Z centrum miasta regularnie kursują minibusy do jeziora Sapanca i Taraklı."
       ]
     },
     "touristTip": {
       "tr": "Sapanca Gölü’ne Adapazarı merkezden hem belediye otobüsü hem Ada Ekspresi/minibüs ile ulaşabilirsiniz.",
-      "en": "Reach Lake Sapanca easily by bus or minibus from central Adapazarı."
+      "en": "Reach Lake Sapanca easily by bus or minibus from central Adapazarı.",
+      "de": "Den Sapanca-See erreichen Sie bequem mit dem Bus oder Minibus vom Stadtzentrum von Adapazarı aus.",
+      "pl": "Do jeziora Sapanca można łatwo dojechać autobusem lub minibusem z centrum Adapazarı."
     }
   },
   "samsun": {
@@ -1536,7 +2286,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Tüm SAMULAŞ tramvay istasyonlarındaki kiosklar ve Samkart başvuru merkezleri",
-      "en": "Kiosks at all SAMULAŞ tram stations and Samkart centers"
+      "en": "Kiosks at all SAMULAŞ tram stations and Samkart centers",
+      "de": "Kioske an allen SAMULAŞ-Straßenbahnhaltestellen und in den Samkart-Zentren",
+      "pl": "Kioski na wszystkich przystankach tramwajowych SAMULAŞ oraz w punktach obsługi Samkart"
     },
     "howToGetSteps": {
       "tr": [
@@ -1548,11 +2300,23 @@
         "Tap a contactless bank card directly on Samsun trams and municipal buses.",
         "Buy and top up Samkart at any tram station kiosk.",
         "Remember to tap the exit refund validator on trams for short-distance fare rebates."
+      ],
+      "de": [
+        "Halten Sie eine kontaktlose Bankkarte direkt an die Lesegeräte in den Straßenbahnen und Stadtbussen von Samsun.",
+        "Sie können Samkart an jedem Kiosk an einer Straßenbahnhaltestelle kaufen und aufladen.",
+        "Denken Sie daran, in den Straßenbahnen am Ausstiegs-Rückerstattungsgerät zu tippen, um eine Erstattung für Kurzstreckenfahrten zu erhalten."
+      ],
+      "pl": [
+        "W tramwajach i autobusach miejskich w Samsunie wystarczy przyłożyć bezstykową kartę bankową bezpośrednio do czytnika.",
+        "Kartę Samkart można kupić i doładować w każdym kiosku na przystanku tramwajowym.",
+        "Pamiętaj, aby w tramwajach przyłożyć kartę do czytnika zwrotu opłaty za przejazd, aby uzyskać zwrot kosztów za przejazdy na krótkich trasach."
       ]
     },
     "touristTip": {
       "tr": "Sahil boyunca uzanan tramvay hattı Bandırma Vapuru, Atakum sahili ve şehir merkezini harika biçimde bağlar.",
-      "en": "The waterfront tram links Bandırma Ferry Museum, downtown, and Atakum Beach effortlessly."
+      "en": "The waterfront tram links Bandırma Ferry Museum, downtown, and Atakum Beach effortlessly.",
+      "de": "Die Straßenbahn entlang der Uferpromenade verbindet das Fährmuseum von Bandırma, die Innenstadt und den Strand von Atakum auf bequeme Weise.",
+      "pl": "Tramwaj nadbrzeżny płynnie łączy Muzeum Promów w Bandırma, centrum miasta oraz plażę Atakum."
     }
   },
   "siirt": {
@@ -1563,7 +2327,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Siirt Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Siirt Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Siirt Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Siirt, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Siirt, miejskie biuro sprzedaży kart w centrum miasta oraz autoryzowane kioski na rogach ulic"
     },
     "howToGetSteps": {
       "tr": [
@@ -1575,11 +2341,23 @@
         "On most city buses in Siirt, you can tap a contactless credit/debit card directly.",
         "To buy a physical Siirt Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Siirt können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Siirt-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Siirt można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Siirt Kart, należy udać się do autoryzowanych punktów sprzedaży kart na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Siirt Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Siirt Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Siirt Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt „Siirt Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Siirt Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "sinop": {
@@ -1590,7 +2368,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Sinop Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
-      "en": "Sinop Bus Terminal and central minibus stops (no transit card needed)"
+      "en": "Sinop Bus Terminal and central minibus stops (no transit card needed)",
+      "de": "Busbahnhof Sinop und zentrale Minibus-Haltestellen (keine Fahrkarte erforderlich)",
+      "pl": "Dworzec autobusowy w Sinop oraz główne przystanki minibusów (nie jest wymagana karta komunikacyjna)"
     },
     "howToGetSteps": {
       "tr": [
@@ -1602,11 +2382,23 @@
         "No separate transit card or app is needed in Sinop—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
         "Minibuses to nearby attractions and districts depart from Sinop Bus Terminal or central stops.",
         "Carry small TRY bills for smooth boarding."
+      ],
+      "de": [
+        "In Sinop wird keine separate Fahrkarte oder App benötigt – man bezahlt einfach bar (TRY) direkt in den lokalen Bussen und Dolmuş-Minibussen.",
+        "Minibusse zu nahegelegenen Sehenswürdigkeiten und Stadtteilen fahren vom Busbahnhof Sinop oder von zentralen Haltestellen ab.",
+        "Nehmen Sie kleine TRY-Scheine mit, damit das Einsteigen reibungslos verläuft."
+      ],
+      "pl": [
+        "W Sinopie nie jest potrzebna żadna osobna karta komunikacyjna ani aplikacja — wystarczy zapłacić gotówką (TRY) bezpośrednio w lokalnych autobusach i minibusach typu dolmuş.",
+        "Minibusy do pobliskich atrakcji i dzielnic odjeżdżają z dworca autobusowego w Sinop lub z przystanków w centrum miasta.",
+        "Aby wejście na pokład przebiegło bez problemów, warto mieć przy sobie drobne banknoty w TRY."
       ]
     },
     "touristTip": {
       "tr": "Sinop merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
-      "en": "Central Sinop is easy to walk; check minibus departure times at the terminal for outer attractions."
+      "en": "Central Sinop is easy to walk; check minibus departure times at the terminal for outer attractions.",
+      "de": "Das Stadtzentrum von Sinop lässt sich gut zu Fuß erkunden; die Abfahrtszeiten der Minibusse zu den Sehenswürdigkeiten außerhalb der Stadt finden Sie am Busbahnhof.",
+      "pl": "Po centrum Sinopu łatwo poruszać się pieszo; rozkład odjazdów minibusów do atrakcji poza miastem można sprawdzić na dworcu."
     }
   },
   "sivas": {
@@ -1619,7 +2411,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Kent Meydanı, YHT Garı çevresi ve Kentkart bayileri",
-      "en": "Kent Square, High-Speed Train Station area, and Kentkart vendors"
+      "en": "Kent Square, High-Speed Train Station area, and Kentkart vendors",
+      "de": "Kent Square, das Gebiet um den Hochgeschwindigkeitsbahnhof und die Kentkart-Verkäufer",
+      "pl": "Kent Square, okolice dworca pociągów dużych prędkości oraz sprzedawcy Kentkart"
     },
     "howToGetSteps": {
       "tr": [
@@ -1629,11 +2423,21 @@
       "en": [
         "City buses accept contactless bank cards and Sivas Kentkart.",
         "Consider the scenic regional train from Sivas station to visit UNESCO Divriği."
+      ],
+      "de": [
+        "In den Stadtbussen können kontaktlose Bankkarten und die Sivas Kentkart verwendet werden.",
+        "Nehmen Sie den malerischen Regionalzug vom Bahnhof Sivas, um das UNESCO-Weltkulturerbe Divriği zu besuchen."
+      ],
+      "pl": [
+        "W autobusach miejskich można płacić zbliżeniowymi kartami bankowymi oraz kartą Sivas Kentkart.",
+        "Warto rozważyć przejazd malowniczym pociągiem regionalnym ze stacji w Sivas, aby zwiedzić Divriği, wpisane na listę UNESCO."
       ]
     },
     "touristTip": {
       "tr": "Kongre Müzesi ve tarihi medreselerin tamamı Kent Meydanı’nda yürüyerek 5 dakika mesafededir.",
-      "en": "The Congress Museum and Seljuk madrasas are all clustered within a 5-minute walk of Kent Square."
+      "en": "The Congress Museum and Seljuk madrasas are all clustered within a 5-minute walk of Kent Square.",
+      "de": "Das Kongressmuseum und die seldschukischen Madrasas liegen alle in einem Umkreis von 5 Gehminuten vom Kent Square.",
+      "pl": "Muzeum Kongresu oraz medresy seldżuckie znajdują się w odległości 5 minut spacerem od Kent Square."
     }
   },
   "tekirdag": {
@@ -1646,7 +2450,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Süleymanpaşa sahil, Çorlu ve Otogar TekKart dolum bayileri",
-      "en": "Süleymanpaşa waterfront, Çorlu, and Bus Terminal TekKart kiosks"
+      "en": "Süleymanpaşa waterfront, Çorlu, and Bus Terminal TekKart kiosks",
+      "de": "TekKart-Kioske an der Uferpromenade von Süleymanpaşa, in Çorlu und am Busbahnhof",
+      "pl": "Kioski TekKart nad brzegiem rzeki w Süleymanpaşa, w Çorlu oraz na dworcu autobusowym"
     },
     "howToGetSteps": {
       "tr": [
@@ -1656,11 +2462,21 @@
       "en": [
         "TEKULAŞ buses accept contactless bank cards and TekKart.",
         "Check routes and schedules in the TekUlaş app."
+      ],
+      "de": [
+        "In den TEKULAŞ-Bussen können kontaktlose Bankkarten und die TekKart verwendet werden.",
+        "Informieren Sie sich in der TekUlaş-App über Routen und Fahrpläne."
+      ],
+      "pl": [
+        "W autobusach TEKULAŞ można płacić zbliżeniowymi kartami bankowymi oraz kartą TekKart.",
+        "Sprawdź trasy i rozkłady jazdy w aplikacji TekUlaş."
       ]
     },
     "touristTip": {
       "tr": "Uçmakdere ve Şarköy bağ rotaları için özel araç veya sahil minibüslerini tercih edebilirsiniz.",
-      "en": "Use coastal minibuses or a rental car to explore Uçmakdere cliffs and Thracian vineyards."
+      "en": "Use coastal minibuses or a rental car to explore Uçmakdere cliffs and Thracian vineyards.",
+      "de": "Erkunden Sie die Klippen von Uçmakdere und die thrakischen Weinberge mit den Minibussen entlang der Küste oder mit einem Mietwagen.",
+      "pl": "Warto skorzystać z nadmorskich minibusów lub wypożyczonego samochodu, aby zwiedzić klify Uçmakdere i trackie winnice."
     }
   },
   "tokat": {
@@ -1673,7 +2489,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Tokat Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Tokat Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Tokat Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Tokat, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Tokacie, miejskie biuro sprzedaży kart w centrum miasta oraz autoryzowane kioski na rogach ulic"
     },
     "howToGetSteps": {
       "tr": [
@@ -1685,11 +2503,23 @@
         "On most city buses in Tokat, you can tap a contactless credit/debit card directly.",
         "To buy a physical Tokat Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Tokat können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Tokat-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenautomaten am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Tokacie można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Tokat Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Tokat Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Tokat Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Tokat Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Verwenden Sie in der Stadt „Tokat Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Tokat Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "trabzon": {
@@ -1702,7 +2532,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Meydan Parkı (Atatürk Alanı) kart dolum merkezi, havalimanı çıkışı ve yetkili bayiler",
-      "en": "Meydan Park Card Center, airport exit kiosks, and local authorized shops"
+      "en": "Meydan Park Card Center, airport exit kiosks, and local authorized shops",
+      "de": "Meydan Park Card Center, Kioske am Flughafenausgang und autorisierte Geschäfte vor Ort",
+      "pl": "Centrum Kartowe Meydan Park, kioski przy wyjściu z lotniska oraz lokalne autoryzowane punkty sprzedaży"
     },
     "howToGetSteps": {
       "tr": [
@@ -1714,11 +2546,23 @@
         "Municipal buses accept contactless bank cards as well as Trabzon Kart.",
         "Get a physical card at Meydan Park or check live bus schedules in the Trabzon Ulaşım app.",
         "Local dolmuş minibuses and shuttles to Sumela/Uzungöl take cash."
+      ],
+      "de": [
+        "In den Stadtbussen werden sowohl kontaktlose Bankkarten als auch die Trabzon-Karte akzeptiert.",
+        "Holen Sie sich eine physische Karte im Meydan Park oder rufen Sie die aktuellen Busfahrpläne in der Trabzon Ulaşım-App ab.",
+        "Die lokalen Dolmuş-Minibusse und Shuttlebusse nach Sumela/Uzungöl akzeptieren Bargeld."
+      ],
+      "pl": [
+        "W autobusach miejskich można płacić bezstykowymi kartami bankowymi oraz kartą Trabzon Kart.",
+        "Odbierz fizyczną kartę w Meydan Park lub sprawdź rozkłady jazdy autobusów na żywo w aplikacji Trabzon Ulaşım.",
+        "W lokalnych minibusach typu „dolmuş” oraz autobusach kursujących do Sumeli i Uzungöl można płacić gotówką."
       ]
     },
     "touristTip": {
       "tr": "Sümela Manastırı ve Uzungöl için Meydan çevresinden her sabah düzenli turistik servis ve minibüsler kalkar.",
-      "en": "Daily shuttles to Sumela Monastery and Uzungöl depart from around Meydan Square."
+      "en": "Daily shuttles to Sumela Monastery and Uzungöl depart from around Meydan Square.",
+      "de": "Täglich verkehren Shuttlebusse zum Sumela-Kloster und nach Uzungöl, die in der Umgebung des Meydan-Platzes abfahren.",
+      "pl": "Codzienne autobusy do klasztoru Sumela i Uzungöl odjeżdżają z okolic placu Meydan."
     }
   },
   "tunceli": {
@@ -1729,7 +2573,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Tunceli Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
-      "en": "Tunceli Bus Terminal and central minibus stops (no transit card needed)"
+      "en": "Tunceli Bus Terminal and central minibus stops (no transit card needed)",
+      "de": "Busbahnhof Tunceli und zentrale Minibus-Haltestellen (keine Fahrkarte erforderlich)",
+      "pl": "Dworzec autobusowy w Tunceli oraz główne przystanki minibusów (karta komunikacyjna nie jest wymagana)"
     },
     "howToGetSteps": {
       "tr": [
@@ -1741,11 +2587,23 @@
         "No separate transit card or app is needed in Tunceli—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
         "Minibuses to nearby attractions and districts depart from Tunceli Bus Terminal or central stops.",
         "Carry small TRY bills for smooth boarding."
+      ],
+      "de": [
+        "In Tunceli wird keine separate Fahrkarte oder App benötigt – man bezahlt einfach bar (TRY) direkt in den lokalen Bussen und Dolmuş-Minibussen.",
+        "Minibusse zu nahegelegenen Sehenswürdigkeiten und Stadtteilen fahren vom Busbahnhof Tunceli oder von zentralen Haltestellen ab.",
+        "Nehmen Sie kleine TRY-Scheine mit, damit das Einsteigen reibungslos verläuft."
+      ],
+      "pl": [
+        "W Tunceli nie jest potrzebna żadna osobna karta komunikacyjna ani aplikacja — wystarczy zapłacić gotówką (TRY) bezpośrednio w lokalnych autobusach i minibusach typu dolmuş.",
+        "Minibusy do pobliskich atrakcji turystycznych i dzielnic odjeżdżają z dworca autobusowego w Tunceli lub z przystanków w centrum miasta.",
+        "Aby wejście na pokład przebiegło bez problemów, warto mieć przy sobie drobne banknoty w TRY."
       ]
     },
     "touristTip": {
       "tr": "Tunceli merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
-      "en": "Central Tunceli is easy to walk; check minibus departure times at the terminal for outer attractions."
+      "en": "Central Tunceli is easy to walk; check minibus departure times at the terminal for outer attractions.",
+      "de": "Das Zentrum von Tunceli lässt sich gut zu Fuß erkunden; informieren Sie sich am Busbahnhof über die Abfahrtszeiten der Minibusse zu den Sehenswürdigkeiten außerhalb der Stadt.",
+      "pl": "Po centrum Tunceli łatwo poruszać się pieszo; aby dostać się do atrakcji położonych poza miastem, sprawdź rozkład odjazdów minibusów na dworcu."
     }
   },
   "sanliurfa": {
@@ -1758,7 +2616,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Abide Kavşağı, Balıklıgöl çevresi, Otogar ve UrfaKart dolum bayileri",
-      "en": "Abide Junction, Balıklıgöl area, Bus Terminal, and UrfaKart kiosks"
+      "en": "Abide Junction, Balıklıgöl area, Bus Terminal, and UrfaKart kiosks",
+      "de": "Abide Junction, das Viertel Balıklıgöl, der Busbahnhof und die UrfaKart-Kioske",
+      "pl": "Skrzyżowanie Abide, okolica Balıklıgöl, dworzec autobusowy oraz kioski UrfaKart"
     },
     "howToGetSteps": {
       "tr": [
@@ -1770,11 +2630,23 @@
         "Municipal buses and the Trambüs line accept contactless bank cards and UrfaKart.",
         "Buy an UrfaKart near Balıklıgöl or the bus station, and track routes in the Urfa Ulaşım app.",
         "Municipal bus #100 runs directly to Göbeklitepe using UrfaKart or contactless payment."
+      ],
+      "de": [
+        "In den Stadtbussen und auf der Trambüs-Linie können kontaktlose Bankkarten und die UrfaKart verwendet werden.",
+        "Kaufen Sie ein UrfaKart in der Nähe des Balıklıgöl oder des Busbahnhofs und verfolgen Sie die Routen in der Urfa Ulaşım-App.",
+        "Der Stadtbus Nr. 100 fährt direkt nach Göbeklitepe; die Bezahlung erfolgt mit der UrfaKart oder kontaktlos."
+      ],
+      "pl": [
+        "W autobusach miejskich oraz na linii Trambüs można płacić zbliżeniowymi kartami bankowymi oraz kartą UrfaKart.",
+        "Kup bilet UrfaKart w pobliżu Balıklıgöl lub dworca autobusowego i sprawdź trasy w aplikacji Urfa Ulaşım.",
+        "Autobus miejski nr 100 jedzie bezpośrednio do Göbeklitepe – można w nim płacić kartą UrfaKart lub bezstykowo."
       ]
     },
     "touristTip": {
       "tr": "Göbeklitepe’ye merkezden doğrudan giden 100 numaralı belediye otobüsü çok ekonomik bir alternatiftir.",
-      "en": "Bus #100 from downtown Şanlıurfa offers an easy, affordable ride straight to Göbeklitepe."
+      "en": "Bus #100 from downtown Şanlıurfa offers an easy, affordable ride straight to Göbeklitepe.",
+      "de": "Die Buslinie 100 aus der Innenstadt von Şanlıurfa bietet eine bequeme und günstige Verbindung direkt nach Göbeklitepe.",
+      "pl": "Autobus nr 100 z centrum Şanlıurfa zapewnia wygodny i niedrogi przejazd bezpośrednio do Göbeklitepe."
     }
   },
   "usak": {
@@ -1787,7 +2659,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Uşak Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Uşak Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Uşak Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Uşak, Stadtkassenbüro in der Innenstadt und autorisierte Kioske",
+      "pl": "Dworzec autobusowy w Uşaku, punkt sprzedaży kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -1799,11 +2673,23 @@
         "On most city buses in Uşak, you can tap a contactless credit/debit card directly.",
         "To buy a physical Uşak Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Uşak können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Uşak-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Uşaku można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Uşak Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Uşak Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Uşak Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Uşak Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt die „Uşak Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Uşak Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "van": {
@@ -1816,7 +2702,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Beşyol Meydanı, Cumhuriyet Caddesi Belvan Kart merkezi ve yetkili bayiler",
-      "en": "Beşyol Square, Cumhuriyet Street Belvan Card Center, and local kiosks"
+      "en": "Beşyol Square, Cumhuriyet Street Belvan Card Center, and local kiosks",
+      "de": "Beşyol-Platz, Cumhuriyet-Straße, Belvan-Kartenzentrum und lokale Kioske",
+      "pl": "Plac Beşyol, ulica Cumhuriyet, centrum kart Belvan oraz lokalne kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -1828,11 +2716,23 @@
         "City buses accept contactless bank cards and Belvan Kart.",
         "Buy physical cards at Beşyol Square or along Cumhuriyet Street.",
         "Minibuses to Gevaş pier for Akdamar Island boats depart from central Van and take cash."
+      ],
+      "de": [
+        "In den Stadtbussen können kontaktlose Bankkarten und die Belvan-Karte verwendet werden.",
+        "Kaufen Sie physische Karten am Beşyol-Platz oder entlang der Cumhuriyet-Straße.",
+        "Minibusse zum Anlegeplatz in Gevaş, von wo aus die Fähren zur Insel Akdamar ablegen, fahren vom Stadtzentrum von Van ab und akzeptieren Bargeld."
+      ],
+      "pl": [
+        "W autobusach miejskich można płacić zbliżeniowymi kartami bankowymi oraz kartą Belvan Kart.",
+        "Karty fizyczne można kupić na placu Beşyol lub wzdłuż ulicy Cumhuriyet.",
+        "Minibusy do przystani w Gevaş, skąd odpływają łodzie na wyspę Akdamar, odjeżdżają z centrum Van i akceptują płatności gotówką."
       ]
     },
     "touristTip": {
       "tr": "Akdamar Adası tekneleri Gevaş iskelesinden kalkar; merkezden Gevaş minibüsleri için yanınızda nakit bulundurun.",
-      "en": "Boats to Akdamar Island leave from Gevaş pier—bring TRY cash for the minibus and ferry."
+      "en": "Boats to Akdamar Island leave from Gevaş pier—bring TRY cash for the minibus and ferry.",
+      "de": "Die Boote zur Insel Akdamar legen am Anlegeplatz in Gevaş ab – bringen Sie Bargeld in TRY für den Minibus und die Fähre mit.",
+      "pl": "Łodzie na wyspę Akdamar odpływają z przystani w Gevaş — należy zabrać ze sobą gotówkę w TRY na opłatę za minibus i prom."
     }
   },
   "yozgat": {
@@ -1845,7 +2745,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Yozgat Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Yozgat Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Yozgat Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Yozgat, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Yozgat, biuro kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -1857,11 +2759,23 @@
         "On most city buses in Yozgat, you can tap a contactless credit/debit card directly.",
         "To buy a physical Yozgat Kentkart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Yozgat können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Yozgat-Kentkart zu kaufen, besuchen Sie bitte einen der autorisierten Kartenautomaten am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Yozgacie można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Yozgat Kentkart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Yozgat Kentkart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Yozgat Kentkart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Yozgat Kentkart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Verwenden Sie in der Stadt die Yozgat Kentkart oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Yozgat Kentkart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "zonguldak": {
@@ -1874,7 +2788,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Zonguldak Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Zonguldak Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Zonguldak Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Zonguldak, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Zonguldak, biuro kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -1886,11 +2802,23 @@
         "On most city buses in Zonguldak, you can tap a contactless credit/debit card directly.",
         "To buy a physical Zonguldak Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Zonguldak können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Zonguldak-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Zonguldaku można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Zonguldak Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Zonguldak Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Zonguldak Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Zonguldak Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt die „Zonguldak Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Zonguldak Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "aksaray": {
@@ -1903,7 +2831,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Aksaray Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Aksaray Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Aksaray Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Aksaray, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Aksaray, punkt sprzedaży kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -1915,11 +2845,23 @@
         "On most city buses in Aksaray, you can tap a contactless credit/debit card directly.",
         "To buy a physical Aksaray Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Aksaray können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Aksaray-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsautomaten am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Aksaray można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Aksaray Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Aksaray Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Aksaray Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Aksaray Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt die „Aksaray Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Aksaray Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "bayburt": {
@@ -1930,7 +2872,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Bayburt Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
-      "en": "Bayburt Bus Terminal and central minibus stops (no transit card needed)"
+      "en": "Bayburt Bus Terminal and central minibus stops (no transit card needed)",
+      "de": "Busbahnhof Bayburt und zentrale Minibus-Haltestellen (keine Fahrkarte erforderlich)",
+      "pl": "Dworzec autobusowy w Bayburt oraz główne przystanki minibusów (karta komunikacyjna nie jest wymagana)"
     },
     "howToGetSteps": {
       "tr": [
@@ -1942,11 +2886,23 @@
         "No separate transit card or app is needed in Bayburt—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
         "Minibuses to nearby attractions and districts depart from Bayburt Bus Terminal or central stops.",
         "Carry small TRY bills for smooth boarding."
+      ],
+      "de": [
+        "In Bayburt wird keine separate Fahrkarte oder App benötigt – man bezahlt einfach bar (TRY) direkt in den lokalen Bussen und Dolmuş-Minibussen.",
+        "Minibusse zu nahegelegenen Sehenswürdigkeiten und Stadtteilen fahren vom Busbahnhof Bayburt oder von zentralen Haltestellen ab.",
+        "Nehmen Sie kleine TRY-Scheine mit, damit das Einsteigen reibungslos verläuft."
+      ],
+      "pl": [
+        "W Bayburt nie jest potrzebna żadna osobna karta komunikacyjna ani aplikacja — wystarczy zapłacić gotówką (TRY) bezpośrednio w lokalnych autobusach i minibusach typu dolmuş.",
+        "Minibusy do pobliskich atrakcji turystycznych i dzielnic odjeżdżają z dworca autobusowego w Bayburt lub z przystanków w centrum miasta.",
+        "Aby wejście na pokład przebiegło bez problemów, warto mieć przy sobie drobne banknoty w TRY."
       ]
     },
     "touristTip": {
       "tr": "Bayburt merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
-      "en": "Central Bayburt is easy to walk; check minibus departure times at the terminal for outer attractions."
+      "en": "Central Bayburt is easy to walk; check minibus departure times at the terminal for outer attractions.",
+      "de": "Das Stadtzentrum von Bayburt lässt sich gut zu Fuß erkunden; die Abfahrtszeiten der Minibusse zu den Sehenswürdigkeiten außerhalb der Stadt finden Sie am Busbahnhof.",
+      "pl": "Po centrum Bayburtu łatwo poruszać się pieszo; aby dostać się do atrakcji położonych poza miastem, sprawdź rozkład odjazdów minibusów na dworcu."
     }
   },
   "karaman": {
@@ -1959,7 +2915,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Karaman Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Karaman Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Karaman Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Karaman, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Karamanie, biuro sprzedaży kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -1971,11 +2929,23 @@
         "On most city buses in Karaman, you can tap a contactless credit/debit card directly.",
         "To buy a physical Karaman Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Karaman können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Karaman-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenautomaten am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Karamanie można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Karaman Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Karaman Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Karaman Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Karaman Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Verwenden Sie in der Stadt die Karaman-Karte oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Karaman Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "kirikkale": {
@@ -1986,7 +2956,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Kırıkkale Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Kırıkkale Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Kırıkkale Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Kırıkkale, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Kırıkkale, biuro obsługi kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -1998,11 +2970,23 @@
         "On most city buses in Kırıkkale, you can tap a contactless credit/debit card directly.",
         "To buy a physical Kırıkkale Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Kırıkkale können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Kırıkkale-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Kırıkkale można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę „Kırıkkale Kart”, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Kırıkkale Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Kırıkkale Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Kırıkkale Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt die „Kırıkkale Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty „Kırıkkale Kart” lub zbliżeniowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "batman": {
@@ -2015,7 +2999,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Batman Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Batman Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Batman Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof „Batman“, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Straßenecken",
+      "pl": "Dworzec autobusowy „Batman”, miejskie biuro sprzedaży kart w centrum miasta oraz autoryzowane kioski na rogach ulic"
     },
     "howToGetSteps": {
       "tr": [
@@ -2027,11 +3013,23 @@
         "On most city buses in Batman, you can tap a contactless credit/debit card directly.",
         "To buy a physical Batman Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Batman können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Batman-Karte zu kaufen, schauen Sie an den autorisierten Kartenautomaten am Busbahnhof oder in der Innenstadt vorbei.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Batmanie można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę „Batman Kart”, zajrzyj do autoryzowanych kiosków z kartami na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Batman Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Batman Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Batman Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt „Batman Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty „Batman Kart” lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "sirnak": {
@@ -2042,7 +3040,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Şırnak Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
-      "en": "Şırnak Bus Terminal and central minibus stops (no transit card needed)"
+      "en": "Şırnak Bus Terminal and central minibus stops (no transit card needed)",
+      "de": "Busbahnhof Şırnak und zentrale Minibus-Haltestellen (keine Fahrkarte erforderlich)",
+      "pl": "Dworzec autobusowy w Şırnak oraz główne przystanki minibusów (nie jest wymagana karta komunikacyjna)"
     },
     "howToGetSteps": {
       "tr": [
@@ -2054,11 +3054,23 @@
         "No separate transit card or app is needed in Şırnak—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
         "Minibuses to nearby attractions and districts depart from Şırnak Bus Terminal or central stops.",
         "Carry small TRY bills for smooth boarding."
+      ],
+      "de": [
+        "In Şırnak wird keine separate Fahrkarte oder App benötigt – man bezahlt einfach bar (TRY) direkt in den lokalen Bussen und Dolmuş-Minibussen.",
+        "Minibusse zu nahegelegenen Sehenswürdigkeiten und Stadtteilen fahren vom Busbahnhof Şırnak oder von zentralen Haltestellen ab.",
+        "Nehmen Sie kleine TRY-Scheine mit, damit das Einsteigen reibungslos verläuft."
+      ],
+      "pl": [
+        "W Şırnaku nie jest potrzebna żadna osobna karta komunikacyjna ani aplikacja — wystarczy zapłacić gotówką (TRY) bezpośrednio w lokalnych autobusach i minibusach typu dolmuş.",
+        "Minibusy do pobliskich atrakcji turystycznych i dzielnic odjeżdżają z dworca autobusowego w Şırnak lub z przystanków w centrum miasta.",
+        "Aby wejście na pokład przebiegło bez problemów, warto mieć przy sobie drobne banknoty w TRY."
       ]
     },
     "touristTip": {
       "tr": "Şırnak merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
-      "en": "Central Şırnak is easy to walk; check minibus departure times at the terminal for outer attractions."
+      "en": "Central Şırnak is easy to walk; check minibus departure times at the terminal for outer attractions.",
+      "de": "Das Stadtzentrum von Şırnak lässt sich gut zu Fuß erkunden; die Abfahrtszeiten der Minibusse zu den Sehenswürdigkeiten außerhalb der Stadt finden Sie am Busbahnhof.",
+      "pl": "Po centrum Şırnaku łatwo poruszać się pieszo; aby dostać się do atrakcji położonych poza miastem, sprawdź rozkład odjazdów minibusów na dworcu."
     }
   },
   "bartin": {
@@ -2069,7 +3081,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Bartın Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Bartın Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Bartın Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Bartın, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Bartın, punkt sprzedaży kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -2081,11 +3095,23 @@
         "On most city buses in Bartın, you can tap a contactless credit/debit card directly.",
         "To buy a physical Bartın Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Bartın können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Bartın-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Bartınie można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Bartın Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Bartın Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Bartın Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Bartın Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Verwenden Sie in der Stadt die Bartın-Karte oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Bartın Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "ardahan": {
@@ -2096,7 +3122,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Ardahan Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
-      "en": "Ardahan Bus Terminal and central minibus stops (no transit card needed)"
+      "en": "Ardahan Bus Terminal and central minibus stops (no transit card needed)",
+      "de": "Busbahnhof Ardahan und zentrale Minibus-Haltestellen (keine Fahrkarte erforderlich)",
+      "pl": "Dworzec autobusowy w Ardahanie oraz główne przystanki minibusów (karta komunikacyjna nie jest wymagana)"
     },
     "howToGetSteps": {
       "tr": [
@@ -2108,11 +3136,23 @@
         "No separate transit card or app is needed in Ardahan—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
         "Minibuses to nearby attractions and districts depart from Ardahan Bus Terminal or central stops.",
         "Carry small TRY bills for smooth boarding."
+      ],
+      "de": [
+        "In Ardahan wird keine separate Fahrkarte oder App benötigt – man bezahlt einfach bar (TRY) direkt in den lokalen Bussen und Dolmuş-Minibussen.",
+        "Minibusse zu nahegelegenen Sehenswürdigkeiten und Stadtteilen fahren vom Busbahnhof Ardahan oder von zentralen Haltestellen ab.",
+        "Nehmen Sie kleine TRY-Scheine mit, damit das Einsteigen reibungslos verläuft."
+      ],
+      "pl": [
+        "W Ardahanie nie jest potrzebna żadna osobna karta komunikacyjna ani aplikacja — wystarczy zapłacić gotówką (TRY) bezpośrednio w lokalnych autobusach i minibusach typu dolmuş.",
+        "Minibusy do pobliskich atrakcji turystycznych i dzielnic odjeżdżają z dworca autobusowego w Ardahanie lub z przystanków w centrum miasta.",
+        "Aby wejście na pokład przebiegło bez problemów, warto mieć przy sobie drobne banknoty w TRY."
       ]
     },
     "touristTip": {
       "tr": "Ardahan merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
-      "en": "Central Ardahan is easy to walk; check minibus departure times at the terminal for outer attractions."
+      "en": "Central Ardahan is easy to walk; check minibus departure times at the terminal for outer attractions.",
+      "de": "Das Zentrum von Ardahan lässt sich gut zu Fuß erkunden; informieren Sie sich am Busbahnhof über die Abfahrtszeiten der Minibusse zu den Sehenswürdigkeiten außerhalb der Stadt.",
+      "pl": "Po centrum Ardahanu łatwo poruszać się pieszo; aby dostać się do atrakcji położonych poza miastem, sprawdź rozkład odjazdów minibusów na dworcu."
     }
   },
   "igdir": {
@@ -2123,7 +3163,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Iğdır Otogarı ve şehir merkezindeki minibüs/dolmuş durakları (özel ulaşım kartı gerekmez)",
-      "en": "Iğdır Bus Terminal and central minibus stops (no transit card needed)"
+      "en": "Iğdır Bus Terminal and central minibus stops (no transit card needed)",
+      "de": "Busbahnhof Iğdır und zentrale Minibus-Haltestellen (keine Fahrkarte erforderlich)",
+      "pl": "Dworzec autobusowy w Iğdırze oraz główne przystanki minibusów (nie jest wymagana karta komunikacyjna)"
     },
     "howToGetSteps": {
       "tr": [
@@ -2135,11 +3177,23 @@
         "No separate transit card or app is needed in Iğdır—simply pay cash (TRY) directly on local buses and dolmuş minibuses.",
         "Minibuses to nearby attractions and districts depart from Iğdır Bus Terminal or central stops.",
         "Carry small TRY bills for smooth boarding."
+      ],
+      "de": [
+        "In Iğdır wird keine separate Fahrkarte oder App benötigt – man bezahlt einfach bar (TRY) direkt in den lokalen Bussen und Dolmuş-Minibussen.",
+        "Minibusse zu nahegelegenen Sehenswürdigkeiten und Stadtteilen fahren vom Busbahnhof Iğdır oder von zentralen Haltestellen ab.",
+        "Nehmen Sie kleine TRY-Scheine mit, damit das Einsteigen reibungslos verläuft."
+      ],
+      "pl": [
+        "W Iğdırze nie jest potrzebna żadna osobna karta komunikacyjna ani aplikacja — wystarczy zapłacić gotówką (TRY) bezpośrednio w lokalnych autobusach i minibusach typu dolmuş.",
+        "Minibusy do pobliskich atrakcji turystycznych i dzielnic odjeżdżają z dworca autobusowego w Iğdırze lub z przystanków w centrum miasta.",
+        "Aby wejście na pokład przebiegło bez problemów, warto mieć przy sobie drobne banknoty w TRY."
       ]
     },
     "touristTip": {
       "tr": "Iğdır merkezi yürüyerek gezmeye uygundur; uzak doğa noktaları için yerel minibüs saatlerini otogardan sorabilir veya araç kiralayabilirsiniz.",
-      "en": "Central Iğdır is easy to walk; check minibus departure times at the terminal for outer attractions."
+      "en": "Central Iğdır is easy to walk; check minibus departure times at the terminal for outer attractions.",
+      "de": "Das Stadtzentrum von Iğdır lässt sich gut zu Fuß erkunden; die Abfahrtszeiten der Minibusse zu den Sehenswürdigkeiten außerhalb der Stadt finden Sie am Busbahnhof.",
+      "pl": "Po centrum Iğdıru łatwo poruszać się pieszo; aby dostać się do atrakcji położonych poza miastem, sprawdź rozkład odjazdów minibusów na dworcu."
     }
   },
   "yalova": {
@@ -2150,7 +3204,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Yalova Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Yalova Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Yalova Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Yalova, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Yalova, miejskie biuro sprzedaży kart w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -2162,11 +3218,23 @@
         "On most city buses in Yalova, you can tap a contactless credit/debit card directly.",
         "To buy a physical Yalova Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Yalova können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Yalova-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenautomaten am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Yalova można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Yalova Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Yalova Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Yalova Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Yalova Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt die Yalova-Karte oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Yalova Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "karabuk": {
@@ -2177,7 +3245,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Karabük Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Karabük Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Karabük Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Karabük, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Karabük, biuro kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -2189,11 +3259,23 @@
         "On most city buses in Karabük, you can tap a contactless credit/debit card directly.",
         "To buy a physical Karabük Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Karabük können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Karabük-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Karabük można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Karabük Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Karabük Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Karabük Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Karabük Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Verwenden Sie in der Stadt die „Karabük Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Karabük Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "kilis": {
@@ -2204,7 +3286,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Kilis Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Kilis Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Kilis Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Kilis, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Kilis, punkt sprzedaży kart miejskich w centrum miasta oraz autoryzowane kioski na rogach ulic"
     },
     "howToGetSteps": {
       "tr": [
@@ -2216,11 +3300,23 @@
         "On most city buses in Kilis, you can tap a contactless credit/debit card directly.",
         "To buy a physical Kilis Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Kilis können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine Kilis-Karte in Papierform zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Kilis można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Kilis Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Kilis Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Kilis Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Kilis Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Nutzen Sie in der Stadt die „Kilis Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Kilis Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "osmaniye": {
@@ -2231,7 +3327,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Osmaniye Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Osmaniye Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Osmaniye Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Osmaniye, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Osmaniye, miejskie biuro wydawania kart w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -2243,11 +3341,23 @@
         "On most city buses in Osmaniye, you can tap a contactless credit/debit card directly.",
         "To buy a physical Osmaniye Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "District minibuses and dolmuş routes also accept cash (TRY)."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Osmaniye können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine Osmaniye-Karte in Papierform zu kaufen, besuchen Sie bitte einen der autorisierten Kartenverkaufsstände am Busbahnhof oder in der Innenstadt.",
+        "Auch in den Minibussen des Bezirks und auf den Dolmuş-Strecken kann bar (TRY) bezahlt werden."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Osmaniye można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Osmaniye Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "W minibusach okręgowych oraz na trasach dolmuşów można również płacić gotówką (TRY)."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Osmaniye Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Osmaniye Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Osmaniye Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Verwenden Sie in der Stadt die „Osmaniye Kart“ oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Osmaniye Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   },
   "duzce": {
@@ -2260,7 +3370,9 @@
     "cashOnMinibus": true,
     "whereToBuy": {
       "tr": "Düzce Otogarı, şehir merkezi belediye kart işlem bürosu ve yetkili büfe/bayiler",
-      "en": "Düzce Bus Terminal, downtown municipal card office, and authorized corner kiosks"
+      "en": "Düzce Bus Terminal, downtown municipal card office, and authorized corner kiosks",
+      "de": "Busbahnhof Düzce, Stadtkassenbüro in der Innenstadt und autorisierte Kioske an den Ecken",
+      "pl": "Dworzec autobusowy w Düzce, biuro kart miejskich w centrum miasta oraz autoryzowane kioski"
     },
     "howToGetSteps": {
       "tr": [
@@ -2272,11 +3384,23 @@
         "On most city buses in Düzce, you can tap a contactless credit/debit card directly.",
         "To buy a physical Düzce Kart, stop by authorized card kiosks at the Bus Terminal or downtown.",
         "Track routes and manage balance with the Kentkart Mobil app."
+      ],
+      "de": [
+        "In den meisten Stadtbussen in Düzce können Sie eine kontaktlose Kredit- oder Debitkarte direkt an das Lesegerät halten.",
+        "Um eine physische Düzce-Karte zu kaufen, besuchen Sie bitte einen der autorisierten Kartenautomaten am Busbahnhof oder in der Innenstadt.",
+        "Verfolgen Sie Routen und verwalten Sie Ihr Guthaben mit der Kentkart Mobil-App."
+      ],
+      "pl": [
+        "W większości autobusów miejskich w Düzce można bezpośrednio przyłożyć bezstykową kartę kredytową lub debetową.",
+        "Aby kupić fizyczną kartę Düzce Kart, należy udać się do autoryzowanych punktów sprzedaży na dworcu autobusowym lub w centrum miasta.",
+        "Śledź trasy i zarządzaj stanem konta za pomocą aplikacji Kentkart Mobil."
       ]
     },
     "touristTip": {
       "tr": "Şehir içi otobüslerde Düzce Kart veya temassız banka kartı kullanın; çevre ilçe ve antik kent minibüsleri için yanınızda nakit TL bulundurun.",
-      "en": "Use Düzce Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses."
+      "en": "Use Düzce Kart or a contactless bank card in town, and keep TRY cash ready for regional minibuses.",
+      "de": "Verwenden Sie in der Stadt die Düzce-Karte oder eine kontaktlose Bankkarte und halten Sie Bargeld in TRY für regionale Minibusse bereit.",
+      "pl": "W mieście warto korzystać z karty Düzce Kart lub bezstykowej karty bankowej, a na przejazdy regionalnymi minibusami warto mieć przy sobie gotówkę w TRY."
     }
   }
 }

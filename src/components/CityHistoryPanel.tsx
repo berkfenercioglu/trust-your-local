@@ -17,6 +17,7 @@ import {
   X,
 } from "lucide-react";
 import { City, CityHistory, HistoryEra, Language, Place } from "@/types/guide";
+import { pickText } from "@/lib/i18n";
 
 interface CityHistoryPanelProps {
   city: City;
@@ -215,7 +216,7 @@ export default function CityHistoryPanel({
         <div className="flex items-center gap-2">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FDF0EB] px-3 py-1 text-[11px] font-bold text-[#B84726]">
             <BookOpen className="w-3.5 h-3.5" />
-            {history.foundedNote[language]}
+            {pickText(history.foundedNote, language)}
           </span>
 
           {saveStatus === "saved" && (
@@ -366,7 +367,7 @@ export default function CityHistoryPanel({
               )}
             </div>
             <p className="mt-2 text-[13px] leading-relaxed text-slate-600">
-              {history.intro[language]}
+              {pickText(history.intro, language)}
             </p>
           </>
         )}
@@ -432,7 +433,7 @@ export default function CityHistoryPanel({
                 </option>
                 {cityPlaces.map((p) => (
                   <option key={p.id} value={p.id}>
-                    {p.name[language]}
+                    {pickText(p.name, language)}
                   </option>
                 ))}
               </select>
@@ -595,7 +596,7 @@ export default function CityHistoryPanel({
               {/* Era Period & Manage Controls */}
               <div className="flex items-center justify-between gap-2">
                 <span className="inline-flex items-center rounded-lg bg-[#14212E] px-2.5 py-0.5 text-[11px] font-bold tracking-wide text-white">
-                  {era.period[language]}
+                  {pickText(era.period, language)}
                 </span>
 
                 {isAdmin && isManageMode && (
@@ -641,18 +642,18 @@ export default function CityHistoryPanel({
 
               {/* Era Title & Narrative */}
               <h3 className="mt-2.5 font-[family-name:var(--font-display)] text-[16px] font-bold text-[#14212E] leading-snug">
-                {era.title[language]}
+                {pickText(era.title, language)}
               </h3>
 
               <p className="mt-1.5 text-[13px] leading-relaxed text-slate-600">
-                {era.summary[language]}
+                {pickText(era.summary, language)}
               </p>
 
               {/* Optional Highlight Box */}
               {era.highlight && (
                 <div className="mt-3 flex items-start gap-2 rounded-xl bg-amber-50/80 border border-amber-200/60 px-3 py-2 text-xs text-amber-950">
                   <Sparkles className="w-3.5 h-3.5 shrink-0 text-amber-600 mt-0.5" />
-                  <span className="leading-snug">{era.highlight[language]}</span>
+                  <span className="leading-snug">{pickText(era.highlight, language)}</span>
                 </div>
               )}
 

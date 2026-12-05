@@ -483,7 +483,7 @@ export default function CityTransitPanel({
             : "How to Get & Use Step-by-Step"}
         </h3>
         <ol className="space-y-2.5">
-          {transit.howToGetSteps[language].map((step, idx) => (
+          {(transit.howToGetSteps[language] || transit.howToGetSteps.en || transit.howToGetSteps.tr).map((step, idx) => (
             <li key={idx} className="flex items-start gap-2.5 text-[13px]">
               <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#FDF0EB] text-[11px] font-extrabold text-[#D95D39] mt-0.5">
                 {idx + 1}

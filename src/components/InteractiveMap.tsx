@@ -335,7 +335,7 @@ export default function InteractiveMap({
         : getCategorySvgPath(place.category);
 
       const labelHtml = isSelected
-        ? `<div class="poi-label-pill">${escapeHtml(place.name[language])}</div>`
+        ? `<div class="poi-label-pill">${escapeHtml(place.name[language] || place.name.en || place.name.tr)}</div>`
         : "";
 
       const html = `
