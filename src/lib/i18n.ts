@@ -10,10 +10,21 @@ export const SUPPORTED_LANGUAGES: {
   { code: "en", short: "EN", label: "English", flag: "🇬🇧" },
   { code: "de", short: "DE", label: "Deutsch", flag: "🇩🇪" },
   { code: "pl", short: "PL", label: "Polski", flag: "🇵🇱" },
+  { code: "ru", short: "RU", label: "Русский", flag: "🇷🇺" },
+  { code: "nl", short: "NL", label: "Nederlands", flag: "🇳🇱" },
+  { code: "lt", short: "LT", label: "Lietuvių", flag: "🇱🇹" },
 ];
 
 export function isValidLanguage(v: string | null | undefined): v is Language {
-  return v === "tr" || v === "en" || v === "de" || v === "pl";
+  return (
+    v === "tr" ||
+    v === "en" ||
+    v === "de" ||
+    v === "pl" ||
+    v === "ru" ||
+    v === "nl" ||
+    v === "lt"
+  );
 }
 
 export function detectBrowserLanguage(): Language {
@@ -22,6 +33,9 @@ export function detectBrowserLanguage(): Language {
   if (raw.startsWith("tr")) return "tr";
   if (raw.startsWith("de")) return "de";
   if (raw.startsWith("pl")) return "pl";
+  if (raw.startsWith("ru")) return "ru";
+  if (raw.startsWith("nl")) return "nl";
+  if (raw.startsWith("lt")) return "lt";
   return "en";
 }
 
@@ -42,7 +56,7 @@ export function pickText(
  */
 export function pickList(
   obj:
-    | { tr?: string[]; en?: string[]; de?: string[]; pl?: string[] }
+    | Partial<Record<Language, string[]>>
     | null
     | undefined,
   lang: Language
@@ -56,11 +70,11 @@ export function pickList(
 }
 
 /**
- * Inline UI translation helper: t(lang, { tr, en, de, pl }).
+ * Inline UI translation helper: t(lang, { tr, en, de, pl, ru, nl, lt }).
  */
 export function t(
   lang: Language,
-  dict: { tr: string; en: string; de?: string; pl?: string }
+  dict: { tr: string; en: string } & Partial<Record<Language, string>>
 ): string {
   return dict[lang] || dict.en || dict.tr;
 }

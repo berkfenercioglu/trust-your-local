@@ -157,6 +157,9 @@ export default function HomeLanding({
                   en: "Official FX",
                   de: "Wechselkurse",
                   pl: "Kursy walut",
+                  ru: "Курсы ЦБ",
+                  nl: "Wisselkoersen",
+                  lt: "Valiutų kursai",
                 })}
               </span>
             </button>
@@ -173,6 +176,9 @@ export default function HomeLanding({
                   en: "81 Cities",
                   de: "81 Städte",
                   pl: "81 miast",
+                  ru: "81 город",
+                  nl: "81 steden",
+                  lt: "81 miestas",
                 })}
               </span>
             </button>
@@ -202,6 +208,9 @@ export default function HomeLanding({
                       en: "All 81 Provinces of Turkey • 100% Local Guide",
                       de: "Alle 81 Provinzen der Türkei • 100 % Lokaler Guide",
                       pl: "Wszystkie 81 prowincji Turcji • 100% lokalny przewodnik",
+                      ru: "Все 81 провинция Турции • 100% локальный гид",
+                      nl: "Alle 81 provincies van Turkije • 100% lokale gids",
+                      lt: "Visos 81 Turkijos provincijos • 100 % vietinis gidas",
                     })}
                   </span>
                 </div>
@@ -225,6 +234,24 @@ export default function HomeLanding({
                       <span className="text-[#D95D39]">jak lokalny mieszkaniec</span>,
                       nie jak turysta.
                     </>
+                  ) : language === "ru" ? (
+                    <>
+                      Откройте Турцию{" "}
+                      <span className="text-[#D95D39]">как местный житель</span>,
+                      а не как турист.
+                    </>
+                  ) : language === "nl" ? (
+                    <>
+                      Ontdek Turkije{" "}
+                      <span className="text-[#D95D39]">als een local</span>, niet
+                      als een toerist.
+                    </>
+                  ) : language === "lt" ? (
+                    <>
+                      Atraskite Turkiją{" "}
+                      <span className="text-[#D95D39]">kaip vietinis</span>, o ne
+                      kaip turistas.
+                    </>
                   ) : (
                     <>
                       Explore Turkey{" "}
@@ -240,6 +267,9 @@ export default function HomeLanding({
                     en: "Interactive maps across all 81 provinces, real-photo curated landmarks, local dishes, chronological histories, conversation-starter facts, public transit cards, and an official Central Bank FX scam shield.",
                     de: "Interaktive Karten für alle 81 Provinzen, handverlesene Orte mit echten Fotos, regionale Spezialitäten, Stadtgeschichten, Insider-Fakten, ÖPNV-Karten und offizieller Wechselkurs-Schutz der Zentralbank.",
                     pl: "Interaktywne mapy wszystkich 81 prowincji, wyselekcjonowane miejsca z prawdziwymi zdjęciami, lokalna kuchnia, historia miast, ciekawostki, karty komunikacji miejskiej i oficjalna tarcza kursów walut.",
+                    ru: "Интерактивные карты всех 81 провинции, проверенные места с реальными фото, местная кухня, история городов, интересные факты, транспортные карты и официальный курс ЦБ.",
+                    nl: "Interactieve kaarten van alle 81 provincies, geselecteerde plekken met echte foto's, lokale gerechten, stadsgeschiedenis, leuke weetjes, OV-kaarten en officiële wisselkoersen.",
+                    lt: "Interaktyvūs visų 81 provincijos žemėlapiai, atrinktos vietos su tikromis nuotraukomis, vietinė virtuvė, miestų istorija, įdomūs faktai, transporto kortelės ir oficialūs valiutų kursai.",
                   })}
                 </p>
 

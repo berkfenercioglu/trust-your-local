@@ -1,4 +1,4 @@
-export type Language = "tr" | "en" | "de" | "pl";
+export type Language = "tr" | "en" | "de" | "pl" | "ru" | "nl" | "lt";
 
 export type CategoryId =
   | "all"
@@ -12,6 +12,9 @@ export interface LocalizedText {
   en: string;
   de?: string;
   pl?: string;
+  ru?: string;
+  nl?: string;
+  lt?: string;
 }
 
 export interface Place {
@@ -38,6 +41,9 @@ export interface Place {
     en: string[];
     de?: string[];
     pl?: string[];
+    ru?: string[];
+    nl?: string[];
+    lt?: string[];
   };
   mustSee?: boolean;
 }
@@ -114,6 +120,9 @@ export interface CityTransitCard {
     en: string[];
     de?: string[];
     pl?: string[];
+    ru?: string[];
+    nl?: string[];
+    lt?: string[];
   };
   touristTip: LocalizedText;
 }

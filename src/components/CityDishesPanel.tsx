@@ -28,12 +28,12 @@ interface CityDishesPanelProps {
   onSaveDishes: (updated: LocalDish[]) => Promise<void>;
 }
 
-const DISH_TYPES: { id: DishType; label: { tr: string; en: string; de: string; pl: string }; color: string; bg: string }[] = [
-  { id: "main", label: { tr: "Ana Yemek", en: "Main Dish", de: "Hauptgericht", pl: "Danie główne" }, color: "#B84726", bg: "#FDF0EB" },
-  { id: "street", label: { tr: "Sokak Lezzeti", en: "Street Food", de: "Street Food", pl: "Street food" }, color: "#8E5B0E", bg: "#FDF6E7" },
-  { id: "dessert", label: { tr: "Tatlı", en: "Dessert", de: "Dessert", pl: "Deser" }, color: "#7B4B94", bg: "#F5EFF9" },
-  { id: "breakfast", label: { tr: "Kahvaltılık", en: "Breakfast", de: "Frühstück", pl: "Śniadanie" }, color: "#1F5D42", bg: "#EBF7F1" },
-  { id: "drink", label: { tr: "İçecek", en: "Drink", de: "Getränk", pl: "Napój" }, color: "#1F486B", bg: "#EBF3FA" },
+const DISH_TYPES: { id: DishType; label: { tr: string; en: string; de: string; pl: string; ru: string; nl: string; lt: string }; color: string; bg: string }[] = [
+  { id: "main", label: { tr: "Ana Yemek", en: "Main Dish", de: "Hauptgericht", pl: "Danie główne", ru: "Основное", nl: "Hoofdgerecht", lt: "Pagrindinis" }, color: "#B84726", bg: "#FDF0EB" },
+  { id: "street", label: { tr: "Sokak Lezzeti", en: "Street Food", de: "Street Food", pl: "Street food", ru: "Стритфуд", nl: "Streetfood", lt: "Gatvės maistas" }, color: "#8E5B0E", bg: "#FDF6E7" },
+  { id: "dessert", label: { tr: "Tatlı", en: "Dessert", de: "Dessert", pl: "Deser", ru: "Десерт", nl: "Dessert", lt: "Desertas" }, color: "#7B4B94", bg: "#F5EFF9" },
+  { id: "breakfast", label: { tr: "Kahvaltılık", en: "Breakfast", de: "Frühstück", pl: "Śniadanie", ru: "Завтрак", nl: "Ontbijt", lt: "Pusryčiai" }, color: "#1F5D42", bg: "#EBF7F1" },
+  { id: "drink", label: { tr: "İçecek", en: "Drink", de: "Getränk", pl: "Napój", ru: "Напиток", nl: "Drankje", lt: "Gėrimas" }, color: "#1F486B", bg: "#EBF3FA" },
 ];
 
 const DISH_TYPE_MAP = Object.fromEntries(DISH_TYPES.map((d) => [d.id, d])) as Record<
