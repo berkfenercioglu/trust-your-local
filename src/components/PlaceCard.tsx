@@ -15,6 +15,7 @@ import {
 import { CATEGORY_MAP } from "@/data/cities";
 import { formatDistanceLabel } from "@/lib/native";
 import { Language, Place } from "@/types/guide";
+import { t } from "@/lib/i18n";
 import { CategoryIcon } from "./CategoryIcon";
 
 interface PlaceCardProps {
@@ -96,7 +97,7 @@ export default function PlaceCard({
             {place.mustSee && (
               <span className="inline-flex items-center gap-1 rounded-full bg-amber-400/95 px-2 py-1 text-[10px] font-extrabold text-[#14212E] shadow-sm">
                 <Sparkles className="w-3 h-3" />
-                {language === "tr" ? "Öne Çıkan" : "Must See"}
+                {t(language, {"tr":"Öne Çıkan","en":"Must See","de":"Ein Muss","pl":"Trzeba zobaczyć","ru":"Must See","nl":"Zeker zien","lt":"Būtina pamatyti"})}
               </span>
             )}
           </div>
@@ -122,7 +123,7 @@ export default function PlaceCard({
               {place.mustSee && (
                 <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2 py-1 text-[11px] font-semibold text-amber-800 border border-amber-200/60">
                   <Sparkles className="w-3 h-3 text-amber-500" />
-                  {language === "tr" ? "Öne Çıkan" : "Must See"}
+                  {t(language, {"tr":"Öne Çıkan","en":"Must See","de":"Ein Muss","pl":"Trzeba zobaczyć","ru":"Must See","nl":"Zeker zien","lt":"Būtina pamatyti"})}
                 </span>
               )}
             </div>
@@ -138,11 +139,11 @@ export default function PlaceCard({
               <button
                 type="button"
                 onClick={onEdit}
-                title={language === "tr" ? "Mekanı düzenle" : "Edit place"}
+                title={t(language, {"tr":"Mekanı düzenle","en":"Edit place","de":"Ort bearbeiten","pl":"Edytuj miejsce","ru":"Редактировать место","nl":"Plaats bewerken","lt":"Redaguoti vietą"})}
                 className="inline-flex h-8 items-center gap-1 rounded-full border border-slate-200 bg-white px-2.5 text-[11px] font-bold text-[#14212E] transition hover:border-[#D95D39] hover:bg-[#FDF0EB] hover:text-[#D95D39] cursor-pointer"
               >
                 <Edit3 className="w-3 h-3" />
-                <span>{language === "tr" ? "Düzenle" : "Edit"}</span>
+                <span>{t(language, {"tr":"Düzenle","en":"Edit","de":"Bearbeiten","pl":"Edytuj","ru":"Изменить","nl":"Bewerken","lt":"Redaguoti"})}</span>
               </button>
 
               {confirmDelete ? (
@@ -155,7 +156,7 @@ export default function PlaceCard({
                   onMouseLeave={() => setConfirmDelete(false)}
                   className="inline-flex h-8 items-center gap-1 rounded-full bg-rose-600 px-2.5 text-[11px] font-bold text-white shadow-xs hover:bg-rose-700 cursor-pointer"
                 >
-                  <span>{language === "tr" ? "Sil?" : "Delete?"}</span>
+                  <span>{t(language, {"tr":"Sil?","en":"Delete?","de":"Löschen?","pl":"Usunąć?","ru":"Удалить?","nl":"Verwijderen?","lt":"Ištrinti?"})}</span>
                 </button>
               ) : (
                 <button
@@ -164,7 +165,7 @@ export default function PlaceCard({
                     e.stopPropagation();
                     setConfirmDelete(true);
                   }}
-                  title={language === "tr" ? "Mekanı sil" : "Delete place"}
+                  title={t(language, {"tr":"Mekanı sil","en":"Delete place","de":"Ort löschen","pl":"Usuń miejsce","ru":"Удалить место","nl":"Plaats verwijderen","lt":"Ištrinti vietą"})}
                   className="flex h-8 w-8 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-400 transition hover:border-rose-200 hover:bg-rose-50 hover:text-rose-600 cursor-pointer"
                 >
                   <Trash2 className="w-3.5 h-3.5" />
@@ -177,7 +178,7 @@ export default function PlaceCard({
                 type="button"
                 onClick={onToggleFavorite}
                 aria-label={
-                  language === "tr" ? "Favorilere ekle" : "Toggle favorite"
+                  t(language, {"tr":"Favorilere ekle","en":"Toggle favorite","de":"Favorit umschalten","pl":"Przełącz ulubione","ru":"В избранное","nl":"Wissel favoriet","lt":"Perjungti mėgstamiausius"})
                 }
                 className={`flex h-8 w-8 items-center justify-center rounded-full border transition cursor-pointer ${
                   isFavorite
@@ -195,12 +196,8 @@ export default function PlaceCard({
                 onClick={onToggleRoute}
                 title={
                   routeNumber
-                    ? language === "tr"
-                      ? "Rotadan çıkar"
-                      : "Remove from route"
-                    : language === "tr"
-                      ? "Gezi rotama ekle"
-                      : "Add to my route"
+                    ? t(language, {"tr":"Rotadan çıkar","en":"Remove from route","de":"Aus Route entfernen","pl":"Usuń z trasy","ru":"Удалить из маршрута","nl":"Verwijder van route","lt":"Pašalinti iš maršruto"})
+                    : t(language, {"tr":"Gezi rotama ekle","en":"Add to my route","de":"Zur Route hinzufügen","pl":"Dodaj do mojej trasy","ru":"Добавить в маршрут","nl":"Voeg toe aan mijn route","lt":"Pridėti prie mano maršruto"})
                 }
                 className={`flex h-8 items-center gap-1 rounded-full px-2.5 text-[11px] font-semibold transition cursor-pointer ${
                   routeNumber
@@ -216,7 +213,7 @@ export default function PlaceCard({
                 ) : (
                   <>
                     <Plus className="w-3 h-3" />
-                    <span>{language === "tr" ? "Rota" : "Trip"}</span>
+                    <span>{t(language, {"tr":"Rota","en":"Trip","de":"Reise","pl":"Podróż","ru":"Поездка","nl":"Reis","lt":"Kelionė"})}</span>
                   </>
                 )}
               </button>
@@ -260,7 +257,7 @@ export default function PlaceCard({
       <div className="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between text-xs">
         <span className="inline-flex items-center gap-1 text-slate-500">
           <Clock className="w-3.5 h-3.5 text-slate-400" />
-          ~{place.durationMinutes} {language === "tr" ? "dk" : "min"}
+          ~{place.durationMinutes} {t(language, {"tr":"dk","en":"min","de":"Min.","pl":"min","ru":"мин","nl":"min","lt":"min."})}
         </span>
 
         <span

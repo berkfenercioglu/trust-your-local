@@ -29,6 +29,7 @@ import {
   X,
 } from "lucide-react";
 import { CATEGORIES, CITIES, PLACES } from "@/data/cities";
+import { t } from "@/lib/i18n";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import initialDishesData from "@/data/city-dishes.json";
 import initialFactsData from "@/data/city-facts.json";
@@ -719,17 +720,13 @@ export default function CityExplorer() {
         );
       } else {
         setLocationNotice(
-          language === "tr"
-            ? "Konumun haritada işaretlendi, mekanlar mesafeye göre sıralandı."
-            : "Location found — spots sorted by distance."
+          t(language, {"tr":"Konumun haritada işaretlendi, mekanlar mesafeye göre sıralandı.","en":"Location found — spots sorted by distance.","de":"Standort gefunden – nach Entfernung sortiert.","pl":"Lokalizacja znaleziona – miejsca posortowane według odległości.","ru":"Местоположение найдено — объекты отсортированы по расстоянию.","nl":"Locatie gevonden — plekken gesorteerd op afstand.","lt":"Vieta rasta – vietos surūšiuotos pagal atstumą."})
         );
       }
       setTimeout(() => setLocationNotice(null), 4000);
     } catch {
       setLocationNotice(
-        language === "tr"
-          ? "Konum izni verilmedi veya GPS kullanılamıyor."
-          : "Location permission denied or GPS unavailable."
+        t(language, {"tr":"Konum izni verilmedi veya GPS kullanılamıyor.","en":"Location permission denied or GPS unavailable.","de":"Standortberechtigung verweigert oder GPS nicht verfügbar.","pl":"Brak uprawnień do lokalizacji lub GPS niedostępny.","ru":"Доступ к геолокации запрещен или GPS недоступен.","nl":"Locatietoegang geweigerd of GPS niet beschikbaar.","lt":"Vietovės leidimas atmestas arba GPS nepasiekiamas."})
       );
       setTimeout(() => setLocationNotice(null), 4000);
     } finally {
@@ -963,7 +960,7 @@ export default function CityExplorer() {
           <button
             type="button"
             onClick={handleGoHome}
-            title={language === "tr" ? "Ana Sayfaya Dön" : "Back to Home"}
+            title={t(language, {"tr":"Ana Sayfaya Dön","en":"Back to Home","de":"Zurück zur Startseite","pl":"Powrót do strony głównej","ru":"На главную","nl":"Terug naar home","lt":"Atgal į pradžią"})}
             className="flex items-center shrink-0 rounded-xl transition hover:opacity-85 cursor-pointer"
           >
             <img
@@ -986,7 +983,7 @@ export default function CityExplorer() {
               {activeCity.name[language]}
             </span>
             <span className="hidden sm:inline-flex shrink-0 rounded-full bg-white/15 px-2 py-0.5 text-[10px] font-semibold text-white/90">
-              81 {language === "tr" ? "İl" : "Cities"}
+              81 {t(language, {"tr":"İl","en":"Cities","de":"Städte","pl":"Miasta","ru":"Города","nl":"Steden","lt":"Miestai"})}
             </span>
             <ChevronDown className="w-3.5 h-3.5 shrink-0 text-white/70" />
           </button>
@@ -997,15 +994,13 @@ export default function CityExplorer() {
               type="button"
               onClick={() => setIsCurrencyOpen(true)}
               title={
-                language === "tr"
-                  ? "TCMB Günlük Döviz Kurları"
-                  : "Official Central Bank Exchange Rates"
+                t(language, {"tr":"TCMB Günlük Döviz Kurları","en":"Official Central Bank Exchange Rates","de":"Offizielle Zentralbank-Wechselkurse","pl":"Oficjalne kursy Banku Centralnego","ru":"Официальные курсы ЦБ","nl":"Officiële wisselkoersen Centrale Bank","lt":"Oficialūs Centrinio banko valiutų kursai"})
               }
               className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-50 px-2 sm:px-3 py-1.5 sm:py-2 text-xs font-bold text-emerald-800 ring-1 ring-emerald-200/80 transition hover:bg-emerald-100 cursor-pointer"
             >
               <Banknote className="w-4 h-4 text-emerald-700" />
               <span className="hidden sm:inline">
-                {language === "tr" ? "Döviz" : "FX"}
+                {t(language, {"tr":"Döviz","en":"FX","de":"Währ.","pl":"Waluty","ru":"Курсы","nl":"Valuta","lt":"Valiutos"})}
               </span>
             </button>
 
@@ -1016,7 +1011,7 @@ export default function CityExplorer() {
             >
               <RouteIcon className="w-4 h-4" />
               <span className="hidden sm:inline">
-                {language === "tr" ? "Rotam" : "My Trip"}
+                {t(language, {"tr":"Rotam","en":"My Trip","de":"Meine Reise","pl":"Moja podróż","ru":"Моя поездка","nl":"Mijn reis","lt":"Mano kelionė"})}
               </span>
               {currentCityRouteStops.length > 0 && (
                 <span className="ml-0.5 inline-flex h-4.5 min-w-4.5 sm:h-5 sm:min-w-5 items-center justify-center rounded-full bg-[#D95D39] px-1 sm:px-1.5 text-[10px] sm:text-[11px] font-bold text-white">
@@ -1032,9 +1027,7 @@ export default function CityExplorer() {
                 type="button"
                 onClick={() => setIsAdminModalOpen(true)}
                 title={
-                  language === "tr"
-                    ? "Admin Modu Aktif (Çıkış için tıklayın)"
-                    : "Admin Mode Active"
+                  t(language, {"tr":"Admin Modu Aktif (Çıkış için tıklayın)","en":"Admin Mode Active","de":"Admin-Modus aktiv","pl":"Tryb administratora aktywny","ru":"Режим администратора активен","nl":"Beheerdersmodus actief","lt":"Administratoriaus režimas įjungtas"})
                 }
                 className="inline-flex items-center gap-1 rounded-xl bg-[#14212E] px-2 sm:px-2.5 py-1.5 sm:py-2 text-xs font-bold text-emerald-300 shadow-xs transition hover:bg-[#1f3347] cursor-pointer"
               >
@@ -1085,21 +1078,15 @@ export default function CityExplorer() {
               {isAdmin && (
                 <label
                   title={
-                    language === "tr"
-                      ? "Şehir karikatür/kapak görseli yükle"
-                      : "Upload city cover illustration"
+                    t(language, {"tr":"Şehir karikatür/kapak görseli yükle","en":"Upload city cover illustration","de":"Stadt-Titelbild hochladen","pl":"Prześlij zdjęcie tła miasta","ru":"Загрузить обложку города","nl":"Stadomslagillustratie uploaden","lt":"Įkelti miesto viršelio iliustraciją"})
                   }
                   className="absolute right-3 top-3 z-10 inline-flex items-center gap-1 rounded-full bg-slate-950/60 backdrop-blur-md px-2.5 py-1 text-[10px] font-bold text-white/95 ring-1 ring-white/20 transition hover:bg-slate-950/85 cursor-pointer"
                 >
                   <Camera className="w-3 h-3 text-[#F56A00]" />
                   <span>
                     {isUploadingCover
-                      ? language === "tr"
-                        ? "Yükleniyor..."
-                        : "Uploading..."
-                      : language === "tr"
-                        ? "Kapak Yükle"
-                        : "Cover"}
+                      ? t(language, {"tr":"Yükleniyor...","en":"Uploading...","de":"Wird hochgeladen...","pl":"Przesyłanie...","ru":"Загрузка...","nl":"Uploden...","lt":"Įkeliama..."})
+                      : t(language, {"tr":"Kapak Yükle","en":"Cover","de":"Titelbild","pl":"Okładka","ru":"Обложка","nl":"Omslag","lt":"Viršelis"})}
                   </span>
                   <input
                     type="file"
@@ -1121,9 +1108,9 @@ export default function CityExplorer() {
                   </span>
                   <span className="rounded-full bg-[#0F2233]/70 px-2.5 py-0.5 text-[10px] font-semibold text-white/95">
                     {cityPlaces.length}{" "}
-                    {language === "tr" ? "mekan" : "spots"} •{" "}
+                    {t(language, {"tr":"mekan","en":"spots","de":"Orte","pl":"miejsca","ru":"места","nl":"plekken","lt":"vietos"})} •{" "}
                     {activeCityHistory.eras.length}{" "}
-                    {language === "tr" ? "dönem" : "eras"}
+                    {t(language, {"tr":"dönem","en":"eras","de":"Epochen","pl":"epoki","ru":"эпохи","nl":"tijdperken","lt":"epocha"})}
                   </span>
                 </div>
                 <h1 className="mt-1.5 font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold tracking-tight leading-none">
@@ -1141,7 +1128,7 @@ export default function CityExplorer() {
                 <Calendar className="w-3.5 h-3.5 shrink-0 text-[#D95D39]" />
                 <span>
                   <strong className="text-[#14212E]">
-                    {language === "tr" ? "En iyi dönem:" : "Best season:"}
+                    {t(language, {"tr":"En iyi dönem:","en":"Best season:","de":"Beste Reisezeit:","pl":"Najlepsza pora:","ru":"Лучший сезон:","nl":"Beste seizoen:","lt":"Geriausias sezonas:"})}
                   </strong>{" "}
                   {activeCity.bestTime[language]}
                 </span>
@@ -1168,7 +1155,7 @@ export default function CityExplorer() {
                 >
                   <Compass className="w-3.5 h-3.5 text-[#D95D39] shrink-0" />
                   <span className="truncate">
-                    {language === "tr" ? "Keşfet" : "Explore"}
+                    {t(language, {"tr":"Keşfet","en":"Explore","de":"Entdecken","pl":"Odkryj","ru":"Исследовать","nl":"Verkennen","lt":"Naršyti"})}
                   </span>
                 </button>
 
@@ -1183,7 +1170,7 @@ export default function CityExplorer() {
                 >
                   <Utensils className="w-3.5 h-3.5 text-amber-600 shrink-0" />
                   <span className="truncate">
-                    {language === "tr" ? "Ne Yenir" : "Food"}
+                    {t(language, {"tr":"Ne Yenir","en":"Food","de":"Essen","pl":"Jedzenie","ru":"Еда","nl":"Eten","lt":"Maistas"})}
                   </span>
                 </button>
 
@@ -1198,7 +1185,7 @@ export default function CityExplorer() {
                 >
                   <BookOpen className="w-3.5 h-3.5 text-[#1B6B84] shrink-0" />
                   <span className="truncate">
-                    {language === "tr" ? "Tarih" : "History"}
+                    {t(language, {"tr":"Tarih","en":"History","de":"Geschichte","pl":"Historia","ru":"История","nl":"Geschiedenis","lt":"Istorija"})}
                   </span>
                 </button>
 
@@ -1213,7 +1200,7 @@ export default function CityExplorer() {
                 >
                   <Flame className="w-3.5 h-3.5 text-[#F56A00] shrink-0" />
                   <span className="truncate">
-                    {language === "tr" ? "Ortam" : "Facts"}
+                    {t(language, {"tr":"Ortam","en":"Facts","de":"Fakten","pl":"Fakty","ru":"Факты","nl":"Feiten","lt":"Faktai"})}
                   </span>
                 </button>
 
@@ -1228,7 +1215,7 @@ export default function CityExplorer() {
                 >
                   <CreditCard className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                   <span className="truncate">
-                    {language === "tr" ? "Ulaşım" : "Transit"}
+                    {t(language, {"tr":"Ulaşım","en":"Transit","de":"Verkehr","pl":"Transport","ru":"Транспорт","nl":"Vervoer","lt":"Transportas"})}
                   </span>
                 </button>
               </div>
@@ -1365,7 +1352,7 @@ export default function CityExplorer() {
                       isLocating ? "animate-spin" : ""
                     }`}
                   />
-                  {language === "tr" ? "Yakınımdaki" : "Nearby"}
+                  {t(language, {"tr":"Yakınımdaki","en":"Nearby","de":"In der Nähe","pl":"W pobliżu","ru":"Рядом","nl":"In de buurt","lt":"Netoliese"})}
                 </button>
 
                 <button
@@ -1380,7 +1367,7 @@ export default function CityExplorer() {
                   }`}
                 >
                   <Sparkles className="w-3 h-3 text-amber-500" />
-                  {language === "tr" ? "Öne Çıkanlar" : "Must See"}
+                  {t(language, {"tr":"Öne Çıkan","en":"Must See","de":"Ein Muss","pl":"Trzeba zobaczyć","ru":"Must See","nl":"Zeker zien","lt":"Būtina pamatyti"})}
                 </button>
 
                 <button
@@ -1394,7 +1381,7 @@ export default function CityExplorer() {
                       : "bg-white text-slate-600 ring-1 ring-slate-200/80 hover:bg-slate-50"
                   }`}
                 >
-                  {language === "tr" ? "Ücretsiz Giriş" : "Free Entry"}
+                  {t(language, {"tr":"Ücretsiz Giriş","en":"Free Entry","de":"Freier Eintritt","pl":"Wstęp wolny","ru":"Бесплатно","nl":"Gratis entree","lt":"Nemokamas įėjimas"})}
                 </button>
 
                 <button
@@ -1411,13 +1398,13 @@ export default function CityExplorer() {
                   }`}
                 >
                   <Heart className="w-3 h-3 text-rose-500" />
-                  {language === "tr" ? "Favoriler" : "Saved"} (
+                  {t(language, {"tr":"Kaydedildi","en":"Saved","de":"Gespeichert","pl":"Zapisane","ru":"Сохранено","nl":"Opgeslagen","lt":"Išsaugota"})} (
                   {cityFavoritesCount})
                 </button>
 
                 <span className="ml-auto shrink-0 text-[11px] font-semibold text-slate-400">
                   {filteredPlaces.length}{" "}
-                  {language === "tr" ? "sonuç" : "results"}
+                  {t(language, {"tr":"sonuç","en":"results","de":"Ergebnisse","pl":"wyniki","ru":"результаты","nl":"resultaten","lt":"rezultatai"})}
                 </span>
               </div>
 
@@ -1437,12 +1424,12 @@ export default function CityExplorer() {
                     {placeSaveStatus === "saved" && (
                       <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-1 text-[11px] font-bold text-emerald-700 ring-1 ring-emerald-200">
                         <Check className="w-3 h-3" />
-                        {language === "tr" ? "Kaydedildi" : "Saved"}
+                        {t(language, {"tr":"Kaydedildi","en":"Saved","de":"Gespeichert","pl":"Zapisane","ru":"Сохранено","nl":"Opgeslagen","lt":"Išsaugota"})}
                       </span>
                     )}
                     {placeSaveStatus === "error" && (
                       <span className="inline-flex items-center gap-1 rounded-full bg-rose-50 px-2.5 py-1 text-[11px] font-bold text-rose-700">
-                        {language === "tr" ? "Kayıt hatası" : "Save error"}
+                        {t(language, {"tr":"Kayıt hatası","en":"Save error","de":"Speicherfehler","pl":"Błąd zapisu","ru":"Ошибка сохранения","nl":"Opslagfout","lt":"Išsaugojimo klaida"})}
                       </span>
                     )}
                   </div>
@@ -1460,12 +1447,8 @@ export default function CityExplorer() {
                       <Edit3 className="w-3.5 h-3.5" />
                       <span>
                         {isManagingPlaces
-                          ? language === "tr"
-                            ? "Bitti"
-                            : "Done"
-                          : language === "tr"
-                            ? "Düzenle"
-                            : "Edit"}
+                          ? t(language, {"tr":"Bitti","en":"Done","de":"Fertig","pl":"Gotowe","ru":"Готово","nl":"Klaar","lt":"Atlikta"})
+                          : t(language, {"tr":"Düzenle","en":"Edit","de":"Bearbeiten","pl":"Edytuj","ru":"Изменить","nl":"Bewerken","lt":"Redaguoti"})}
                       </span>
                     </button>
 
@@ -1481,7 +1464,7 @@ export default function CityExplorer() {
                     >
                       <Plus className="w-3.5 h-3.5" />
                       <span>
-                        {language === "tr" ? "Mekan Ekle" : "Add Place"}
+                        {t(language, {"tr":"Mekan Ekle","en":"Add Place","de":"Ort hinzufügen","pl":"Dodaj miejsce","ru":"Добавить место","nl":"Plaats toevoegen","lt":"Pridėti vietą"})}
                       </span>
                     </button>
                   </div>
@@ -1517,21 +1500,17 @@ export default function CityExplorer() {
               {filteredPlaces.length === 0 ? (
                 <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center">
                   <p className="text-sm font-bold text-[#14212E]">
-                    {language === "tr"
-                      ? "Aradığın kriterlere uygun mekan bulunamadı."
-                      : "No matching places found."}
+                    {t(language, {"tr":"Aradığın kriterlere uygun mekan bulunamadı.","en":"No matching places found.","de":"Keine passenden Orte gefunden.","pl":"Nie znaleziono pasujących miejsc.","ru":"Подходящих мест не найдено.","nl":"Geen overeenkomende plaatsen gevonden.","lt":"Nerasta atitinkančių vietų."})}
                   </p>
                   <p className="mt-1 text-xs text-slate-500">
-                    {language === "tr"
-                      ? "Filtreleri temizleyerek şehrin tüm noktalarını yeniden görebilirsin."
-                      : "Try clearing your filters to explore all curated spots in this city."}
+                    {t(language, {"tr":"Filtreleri temizleyerek şehrin tüm noktalarını yeniden görebilirsin.","en":"Try clearing your filters to explore all curated spots in this city.","de":"Setzen Sie Ihre Filter zurück, um alle kuratierten Orte dieser Stadt zu erkunden.","pl":"Spróbuj wyczyścić filtry, aby odkryć wszystkie wyselekcjonowane miejsca w tym mieście.","ru":"Сбросьте фильтры, чтобы увидеть все отобранные места в этом городе.","nl":"Wis je filters om alle geselecteerde plekken in deze stad te bekijken.","lt":"Pabandykite išvalyti filtrus, kad naršytumėte visas atrinktas vietas šiame mieste."})}
                   </p>
                   <button
                     type="button"
                     onClick={resetFilters}
                     className="mt-4 inline-flex items-center rounded-xl bg-[#14212E] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#22364a] cursor-pointer"
                   >
-                    {language === "tr" ? "Filtreleri Sıfırla" : "Reset Filters"}
+                    {t(language, {"tr":"Filtreleri Sıfırla","en":"Reset Filters","de":"Filter zurücksetzen","pl":"Resetuj filtry","ru":"Сбросить фильтры","nl":"Filters resetten","lt":"Atstatyti filtrus"})}
                   </button>
                 </div>
               ) : (
@@ -1592,13 +1571,13 @@ export default function CityExplorer() {
                   onClick={() => setIsPrivacyModalOpen(true)}
                   className="font-semibold text-slate-500 hover:text-[#D95D39] transition cursor-pointer"
                 >
-                  {language === "tr" ? "Gizlilik Ayarları" : "Privacy Settings"}
+                  {t(language, {"tr":"Gizlilik Ayarları","en":"Privacy Settings","de":"Datenschutzeinstellungen","pl":"Ustawienia prywatności","ru":"Настройки конфиденциальности","nl":"Privacy-instellingen","lt":"Privatumo nustatymai"})}
                 </button>
                 <a
                   href="/privacy"
                   className="font-semibold text-slate-500 hover:text-[#D95D39] transition"
                 >
-                  {language === "tr" ? "KVKK / GDPR" : "Privacy Notice"}
+                  {t(language, {"tr":"KVKK / GDPR","en":"Privacy Notice","de":"Datenschutzhinweis","pl":"Klauzula informacyjna","ru":"Уведомление о конфиденциальности","nl":"Privacyverklaring","lt":"Privatumo pranešimas"})}
                 </a>
                 {process.env.NEXT_PUBLIC_IS_NATIVE_BUILD !== "1" && (
                   <button
@@ -1682,14 +1661,14 @@ export default function CityExplorer() {
                 <>
                   <MapIcon className="w-4 h-4 text-[#F4A261]" />
                   <span>
-                    {language === "tr" ? "Haritada Gör" : "Show Map"}
+                    {t(language, {"tr":"Haritada Gör","en":"Show Map","de":"Karte anzeigen","pl":"Pokaż mapę","ru":"Показать карту","nl":"Toon kaart","lt":"Rodyti žemėlapį"})}
                   </span>
                 </>
               ) : (
                 <>
                   <List className="w-4 h-4 text-[#F4A261]" />
                   <span>
-                    {language === "tr" ? "Listeye Dön" : "Show List"}
+                    {t(language, {"tr":"Listeye Dön","en":"Show List","de":"Liste anzeigen","pl":"Pokaż listę","ru":"Показать список","nl":"Toon lijst","lt":"Rodyti sąrašą"})}
                   </span>
                 </>
               )}

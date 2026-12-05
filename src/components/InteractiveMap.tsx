@@ -5,6 +5,7 @@ import L from "leaflet";
 import { Crosshair, Globe2, Layers, LocateFixed, Route as RouteIcon } from "lucide-react";
 import { CATEGORY_MAP } from "@/data/cities";
 import { City, Language, Place } from "@/types/guide";
+import { t } from "@/lib/i18n";
 import { getCategorySvgPath } from "./CategoryIcon";
 
 interface InteractiveMapProps {
@@ -447,7 +448,7 @@ export default function InteractiveMap({
     const html = `
       <div style="position:relative; width:36px; height:36px;">
         <div class="poi-label-pill" style="background:#059669;">${
-          language === "tr" ? "Seçilen Konum" : "Selected Spot"
+          t(language, {"tr":"Seçilen Konum","en":"Selected Spot","de":"Ausgewählter Ort","pl":"Wybrane miejsce","ru":"Выбранное место","nl":"Geselecteerde plek","lt":"Pasirinkta vieta"})
         }</div>
         <div class="poi-pin is-active" style="background:#059669; color:#059669;">
           <div class="poi-pin-inner">+</div>
@@ -484,7 +485,7 @@ export default function InteractiveMap({
       icon,
       zIndexOffset: 1500,
     });
-    marker.bindTooltip(language === "tr" ? "Konumunuz" : "Your Location", {
+    marker.bindTooltip(t(language, {"tr":"Konumunuz","en":"Your Location","de":"Ihr Standort","pl":"Twoja lokalizacja","ru":"Ваше местоположение","nl":"Jouw locatie","lt":"Jūsų buvimo vieta"}), {
       direction: "top",
       offset: [0, -10],
     });
@@ -500,9 +501,7 @@ export default function InteractiveMap({
         <div className="pointer-events-none absolute top-4 left-1/2 -translate-x-1/2 z-[450] flex items-center gap-2 rounded-full bg-emerald-600 px-4 py-2 text-xs font-bold text-white shadow-xl shadow-emerald-950/25 ring-2 ring-white/40 whitespace-nowrap">
           <Crosshair className="w-4 h-4 animate-pulse" />
           <span>
-            {language === "tr"
-              ? "Haritada mekanın konumuna tıklayın"
-              : "Click anywhere on the map to set location"}
+            {t(language, {"tr":"Haritada mekanın konumuna tıklayın","en":"Click anywhere on the map to set location","de":"Klicken Sie irgendwo auf die Karte, um den Standort festzulegen.","pl":"Kliknij w dowolne miejsce na mapie, aby ustawić lokalizację","ru":"Нажмите в любое место на карте, чтобы задать координаты","nl":"Klik ergens op de kaart om de locatie in te stellen","lt":"Spustelėkite bet kur žemėlapyje, kad nustatytumėte vietą"})}
           </span>
         </div>
       )}
@@ -525,12 +524,8 @@ export default function InteractiveMap({
             />
             <span>
               {isLocating
-                ? language === "tr"
-                  ? "Bulunuyor..."
-                  : "Locating..."
-                : language === "tr"
-                  ? "Konumum"
-                  : "My Location"}
+                ? t(language, {"tr":"Bulunuyor...","en":"Locating...","de":"Standort wird ermittelt...","pl":"Lokalizowanie...","ru":"Определение местоположения...","nl":"Locatie bepalen...","lt":"Nustatoma vieta..."})
+                : t(language, {"tr":"Konumum","en":"My Location","de":"Mein Standort","pl":"Moja lokalizacja","ru":"Мое местоположение","nl":"Mijn locatie","lt":"Mano vieta"})}
             </span>
           </button>
         )}
@@ -545,12 +540,8 @@ export default function InteractiveMap({
           <Layers className="w-3.5 h-3.5" />
           <span>
             {mapStyle === "street"
-              ? language === "tr"
-                ? "Uydu Görünümü"
-                : "Satellite View"
-              : language === "tr"
-                ? "Harita Görünümü"
-                : "Street Map"}
+              ? t(language, {"tr":"Uydu Görünümü","en":"Satellite View","de":"Satellitenansicht","pl":"Widok satelitarny","ru":"Спутник","nl":"Satellietweergave","lt":"Palydovo rodinys"})
+              : t(language, {"tr":"Harita Görünümü","en":"Street Map","de":"Straßenkarte","pl":"Mapa ulic","ru":"Карта улиц","nl":"Straatkaart","lt":"Gatvių žemėlapis"})}
           </span>
         </button>
 
@@ -569,9 +560,7 @@ export default function InteractiveMap({
               ? language === "tr"
                 ? `${city.name.tr}’ye Dön`
                 : `Back to ${city.name.en}`
-              : language === "tr"
-                ? "81 İl Haritası"
-                : "All 81 Provinces"}
+              : t(language, {"tr":"81 İl Haritası","en":"All 81 Provinces","de":"Alle 81 Provinzen","pl":"Wszystkie 81 prowincji","ru":"Все 81 провинция","nl":"Alle 81 provincies","lt":"Visos 81 provincijos"})}
           </span>
         </button>
 
@@ -580,12 +569,12 @@ export default function InteractiveMap({
             type="button"
             onClick={handleRecenter}
             title={
-              language === "tr" ? "Şehir merkezine dön" : "Recenter on city"
+              t(language, {"tr":"Şehir merkezine dön","en":"Recenter on city","de":"Auf Stadt zentrieren","pl":"Wyśrodkuj na miasto","ru":"По центру города","nl":"Centreer op stad","lt":"Centruoti į miestą"})
             }
             className="flex items-center gap-2 rounded-xl bg-white px-3.5 py-2 text-xs font-semibold text-[#14212E] shadow-lg shadow-slate-900/10 ring-1 ring-slate-900/5 transition hover:bg-white hover:text-[#D95D39] cursor-pointer"
           >
             <Crosshair className="w-3.5 h-3.5" />
-            <span>{language === "tr" ? "Merkeze Odakla" : "Center Map"}</span>
+            <span>{t(language, {"tr":"Merkeze Odakla","en":"Center Map","de":"Karte zentrieren","pl":"Wyśrodkuj mapę","ru":"Центрировать карту","nl":"Centreer kaart","lt":"Centruoti žemėlapį"})}</span>
           </button>
         )}
 
@@ -610,9 +599,7 @@ export default function InteractiveMap({
         <span className="h-2 w-2 rounded-full bg-[#F4A261]" />
         <span>
           {isTurkeyOverview
-            ? language === "tr"
-              ? "Türkiye 81 İl — Haritadan herhangi bir ile tıklayın"
-              : "All 81 Turkish Provinces — Click any pin to explore"
+            ? t(language, {"tr":"Türkiye 81 İl — Haritadan herhangi bir ile tıklayın","en":"All 81 Turkish Provinces — Click any pin to explore","de":"Alle 81 türkischen Provinzen – Klicken Sie auf einen Pin zum Erkunden","pl":"Wszystkie 81 prowincji Turcji – Kliknij pin, aby odkryć","ru":"Все 81 провинция Турции — Нажмите на метку, чтобы исследовать","nl":"Alle 81 Turkse provincies — Klik op een speld om te verkennen","lt":"Visos 81 Turkijos provincijos – Spustelėkite bet kurį smeigtuką, kad naršytumėte"})
             : `${places.length} ${
                 language === "tr"
                   ? `${city.name.tr} noktası haritada`

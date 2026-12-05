@@ -293,6 +293,9 @@ export default function HomeLanding({
                         en: "Search city, plate code, or place (e.g. Denizli, Istanbul, Cappadocia...)",
                         de: "Stadt, Kennzeichen oder Region suchen (z. B. Denizli, Istanbul, Kappadokien...)",
                         pl: "Szukaj miasta, kodu lub regionu (np. Denizli, Stambuł, Kapadocja...)",
+                  ru: "Поиск города, кода региона или места (напр. Денизли, Стамбул, Каппадокия...)",
+                  nl: "Zoek stad, kenteken of plaats (bijv. Denizli, Istanbul, Cappa­docië...)",
+                  lt: "Ieškoti miesto, valstybinio numerio kodo arba vietos (pvz., Denizli, Stambulas, Kapadokija...)",
                       })}
                       className="w-full bg-transparent px-3 py-2.5 text-sm text-[#14212E] placeholder:text-slate-400 focus:outline-none"
                     />
@@ -315,6 +318,9 @@ export default function HomeLanding({
                           en: "Explore",
                           de: "Entdecken",
                           pl: "Odkryj",
+                  ru: "Исследовать",
+                  nl: "Verkennen",
+                  lt: "Naršyti",
                         })}
                       </span>
                       <ArrowRight className="w-4 h-4" />
@@ -357,6 +363,9 @@ export default function HomeLanding({
                                     en: "spots",
                                     de: "Orte",
                                     pl: "miejsc",
+                  ru: "мест",
+                  nl: "plaatsen",
+                  lt: "vietos",
                                   })}
                                 </span>
                               </button>
@@ -370,6 +379,9 @@ export default function HomeLanding({
                             en: "No matching province found. Browse all 81 provinces below.",
                             de: "Keine passende Provinz gefunden. Unten findest du alle 81 Provinzen.",
                             pl: "Nie znaleziono prowincji. Przeglądaj wszystkie 81 prowincji poniżej.",
+                  ru: "Подходящая провинция не найдена. Просмотрите все 81 провинцию ниже.",
+                  nl: "Geen overeenkomende provincie gevonden. Blader hieronder door alle 81 provincies.",
+                  lt: "Atitinkančios provincijos nerasta. Naršykite visas 81 provinciją žemiau.",
                           })}
                         </div>
                       )}
@@ -385,6 +397,9 @@ export default function HomeLanding({
                       en: "Quick Jump:",
                       de: "Schnellstart:",
                       pl: "Szybki wybór:",
+                  ru: "Быстрый переход:",
+                  nl: "Snelle sprong:",
+                  lt: "Greitasis perėjimas:",
                     })}
                   </span>
                   {featuredCities.slice(0, 6).map((city) => (
@@ -428,6 +443,9 @@ export default function HomeLanding({
                           en: "Featured Start • Denizli",
                           de: "Empfohlener Start • Denizli",
                           pl: "Polecany start • Denizli",
+                  ru: "Избранный старт • Денизли",
+                  nl: "Uitgelichte start • Denizli",
+                  lt: "Rekomenduojama pradžia • Denizli",
                         })}
                       </span>
                     </div>
@@ -443,6 +461,9 @@ export default function HomeLanding({
                             en: "places",
                             de: "Orte",
                             pl: "miejsc",
+                  ru: "мест",
+                  nl: "plaatsen",
+                  lt: "vietos",
                           })}{" "}
                           • {dishesCountByCity["denizli"] ?? 0}{" "}
                           {t(language, {
@@ -450,6 +471,9 @@ export default function HomeLanding({
                             en: "local dishes",
                             de: "lokale Gerichte",
                             pl: "lokalne dania",
+                  ru: "местных блюд",
+                  nl: "lokale gerechten",
+                  lt: "vietiniai patiekalai",
                           })}
                         </div>
                       </div>
@@ -471,6 +495,9 @@ export default function HomeLanding({
                           en: "Provinces",
                           de: "Provinzen",
                           pl: "Prowincji",
+                  ru: "Провинции",
+                  nl: "Provincies",
+                  lt: "Provincijos",
                         })}
                       </div>
                     </div>
@@ -484,6 +511,9 @@ export default function HomeLanding({
                           en: "Curated Spots",
                           de: "Ausgewählte Orte",
                           pl: "Wybrane miejsca",
+                  ru: "Избранные места",
+                  nl: "Uitgelichte plekken",
+                  lt: "Saugomos vietos",
                         })}
                       </div>
                     </div>
@@ -497,6 +527,9 @@ export default function HomeLanding({
                           en: "Local Dishes",
                           de: "Lokale Gerichte",
                           pl: "Lokalne dania",
+                  ru: "Местные блюда",
+                  nl: "Lokale gerechten",
+                  lt: "Vietiniai patiekalai",
                         })}
                       </div>
                     </div>
@@ -517,6 +550,9 @@ export default function HomeLanding({
                   en: "Featured Destinations",
                   de: "Beliebte Reiseziele",
                   pl: "Polecane kierunki",
+                  ru: "Популярные направления",
+                  nl: "Uitgelichte bestemmingen",
+                  lt: "Populiariausios kryptys",
                 })}
               </h2>
               <p className="mt-1 text-sm text-slate-600">
@@ -525,6 +561,9 @@ export default function HomeLanding({
                   en: "Pick a city to launch its interactive map, local food guide, and transit tips.",
                   de: "Wähle eine Stadt für die interaktive Karte, lokale Küche und ÖPNV-Tipps.",
                   pl: "Wybierz miasto, aby otworzyć interaktywną mapę, lokalną kuchnię i porady o transporcie.",
+                  ru: "Выберите город, чтобы открыть интерактивную карту, гид по местной кухне и советы по транспорту.",
+                  nl: "Kies een stad om de interactieve kaart, lokale gids en reistips te openen.",
+                  lt: "Pasirinkite miestą, kad atidarytumėte jo interaktyvų žemėlapį, vietinio maisto gidą ir kelionės patarimus.",
                 })}
               </p>
             </div>
@@ -539,6 +578,9 @@ export default function HomeLanding({
                   en: "Search All 81 Provinces",
                   de: "Alle 81 Provinzen durchsuchen",
                   pl: "Przeszukaj wszystkie 81 prowincji",
+                  ru: "Поиск по всем 81 провинциям",
+                  nl: "Doorzoek alle 81 provincies",
+                  lt: "Ieškoti visose 81 provincijoje",
                 })}
               </span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -591,6 +633,9 @@ export default function HomeLanding({
                           en: "spots",
                           de: "Orte",
                           pl: "miejsc",
+                  ru: "мест",
+                  nl: "plaatsen",
+                  lt: "vietos",
                         })}{" "}
                         • {dCount}{" "}
                         {t(language, {
@@ -598,6 +643,9 @@ export default function HomeLanding({
                           en: "dishes",
                           de: "Gerichte",
                           pl: "dań",
+                  ru: "блюд",
+                  nl: "gerechten",
+                  lt: "patiekalai",
                         })}
                         {fCount > 0 ? ` • ${fCount}` : ""}
                       </span>
@@ -620,6 +668,9 @@ export default function HomeLanding({
                   en: "Everything a Traveler Needs in One Place",
                   de: "Alles, was Reisende brauchen – an einem Ort",
                   pl: "Wszystko, czego potrzebuje podróżnik, w jednym miejscu",
+                  ru: "Все, что нужно путешественнику, в одном месте",
+                  nl: "Alles wat een reiziger nodig heeft op één plek",
+                  lt: "Viskas, ko reikia keliautojui, vienoje vietoje",
                 })}
               </h2>
               <p className="mt-1.5 text-sm text-slate-600">
@@ -628,6 +679,9 @@ export default function HomeLanding({
                   en: "No sign-up wall, no ad tracking — just honest local guidance.",
                   de: "Keine Registrierungspflicht, kein Werbe-Tracking – nur ehrliche lokale Tipps.",
                   pl: "Bez obowiązku rejestracji i bez śledzenia reklamowego – tylko rzetelne lokalne wskazówki.",
+                  ru: "Никаких регистраций и рекламной слежки — только честные местные советы.",
+                  nl: "Geen registratiemuur, geen advertentietracking — alleen eerlijk lokaal advies.",
+                  lt: "Jokių registracijos sienų, jokių skelbimų sekių — tik sąžiningi vietiniai patarimai.",
                 })}
               </p>
             </div>
@@ -647,6 +701,9 @@ export default function HomeLanding({
                     en: "Interactive Map & Route Planner",
                     de: "Interaktive Karte & Routenplaner",
                     pl: "Interaktywna mapa i planer trasy",
+                  ru: "Интерактивная карта и планировщик маршрутов",
+                  nl: "Interactieve kaart en routeplanner",
+                  lt: "Interaktyvus žemėlapis ir maršrutų planuoklis",
                   })}
                 </h3>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
@@ -655,6 +712,9 @@ export default function HomeLanding({
                     en: "OpenStreetMap & satellite toggle, live GPS location, walking/driving ETAs, and one-tap route planning.",
                     de: "OpenStreetMap & Satellitenansicht, Live-GPS, Geh-/Fahrzeiten und Routenplanung mit einem Klick.",
                     pl: "OpenStreetMap i widok satelitarny, lokalizacja GPS na żywo, czasy przejścia/dojazdu i szybkie planowanie trasy.",
+                  ru: "Переключение OpenStreetMap и спутника, GPS в реальном времени, время в пути пешком/на машине и построение маршрута в один клик.",
+                  nl: "OpenStreetMap- en satellietweergave, live GPS-locatie, wandel-/rijtijden en routeplanning met één tik.",
+                  lt: "OpenStreetMap ir palydovo perjungimas, tiesioginė GPS vieta, pėsčiųjų / automobilių laikas ir maršrutas vienu paspaudimu.",
                   })}
                 </p>
               </button>
@@ -673,6 +733,9 @@ export default function HomeLanding({
                     en: `Local Food (${totalDishes} Regional Dishes)`,
                     de: `Lokale Küche (${totalDishes} Spezialitäten)`,
                     pl: `Lokalna kuchnia (${totalDishes} dań regionalnych)`,
+                  ru: `Местная еда (${totalDishes} региональных блюд)`,
+                  nl: `Lokaal eten (${totalDishes} regionale gerechten)`,
+                  lt: `Vietinis maistas (${totalDishes} regioniniai patiekalai)`,
                   })}
                 </h3>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
@@ -681,6 +744,9 @@ export default function HomeLanding({
                     en: "Skip tourist traps: discover authentic regional dishes with real photos and local eating tips.",
                     de: "Keine Touristenfallen: authentische regionale Gerichte mit echten Fotos und lokalen Genusstipps.",
                     pl: "Bez pułapek na turystów: autentyczne dania regionalne z prawdziwymi zdjęciami i lokalnymi poradami.",
+                  ru: "Избегайте туристических ловушек: открывайте подлинные региональные блюда с реальными фото и советами от местных.",
+                  nl: "Vermijd toeristenvallen: ontdek authentieke regionale gerechten met echte foto's en lokale eettips.",
+                  lt: "Venkite turistinių vietų: atraskite autentiškus regioninius patiekalus su realiomis nuotraukomis ir vietinių patarimais.",
                   })}
                 </p>
               </button>
@@ -699,6 +765,9 @@ export default function HomeLanding({
                     en: "Chronological City History",
                     de: "Chronologische Stadtgeschichte",
                     pl: "Chronologiczna historia miast",
+                  ru: "Хронологическая история города",
+                  nl: "Chronologische stadsheschiedenis",
+                  lt: "Chronologinė miesto istorija",
                   })}
                 </h3>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
@@ -707,6 +776,9 @@ export default function HomeLanding({
                     en: "Read each city's timeline from antiquity to today and jump straight to its landmarks on the map.",
                     de: "Lies die Geschichte jeder Stadt von der Antike bis heute und spring direkt zu den Orten auf der Karte.",
                     pl: "Poznaj historię każdego miasta od starożytności po dziś i przejdź od razu do zabytków na mapie.",
+                  ru: "Читайте хронику каждого города от античности до наших дней и переходите к его достопримечательностям на карте.",
+                  nl: "Lees de tijdlijn van elke stad van de oudheid tot nu en spring direct naar de bezienswaardigheden op de kaart.",
+                  lt: "Skaitykite kiekvieno miesto laiko juostą nuo senovės iki dabar ir keliaukite tiesiai prie jo lankytinų vietų žemėlapyje.",
                   })}
                 </p>
               </button>
@@ -725,6 +797,9 @@ export default function HomeLanding({
                     en: `Fun Facts (${totalFacts} Local Secrets)`,
                     de: `Insider-Fakten (${totalFacts} lokale Geheimnisse)`,
                     pl: `Ciekawostki (${totalFacts} lokalnych faktów)`,
+                  ru: `Интересные факты (${totalFacts} местных секретов)`,
+                  nl: `Leuke weetjes (${totalFacts} lokale geheimen)`,
+                  lt: `Įdomūs faktai (${totalFacts} vietinės paslaptys)`,
                   })}
                 </h3>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
@@ -733,6 +808,9 @@ export default function HomeLanding({
                     en: "Surprising conversation-starter facts you can shuffle, share, and pinpoint on the city map.",
                     de: "Überraschende lokale Fakten zum Mischen, Teilen und direkten Anzeigen auf der Stadtkarte.",
                     pl: "Zaskakujące lokalne fakty, które możesz losować, udostępniać i odnaleźć na mapie miasta.",
+                  ru: "Удивительные факты для беседы, которые можно перетасовывать, делиться ими и находить на карте города.",
+                  nl: "Verrassende gespreksonderwerpen die je kunt schudden, delen en aanwijzen op de stadsplattegrond.",
+                  lt: "Stebinantys pokalbių faktai, kuriais galite dalintis ir rasti juos miesto žemėlapyje.",
                   })}
                 </p>
               </button>
@@ -751,6 +829,9 @@ export default function HomeLanding({
                     en: "81-Province Transit Cards",
                     de: "ÖPNV-Karten für alle 81 Provinzen",
                     pl: "Karty komunikacji dla 81 prowincji",
+                  ru: "Транспортные карты 81 провинции",
+                  nl: "OV-kaarten van 81 provincies",
+                  lt: "81 provincijos transporto kortelės",
                   })}
                 </h3>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
@@ -759,6 +840,9 @@ export default function HomeLanding({
                     en: "Every province's transit card name, contactless card support, official app links, and cash instructions.",
                     de: "ÖPNV-Karte jeder Provinz, kontaktloses Bezahlen, offizielle Apps und Hinweise zu Dolmuş & Bargeld.",
                     pl: "Nazwa karty miejskiej każdej prowincji, płatności zbliżeniowe, oficjalne aplikacje i wskazówki o gotówce.",
+                  ru: "Названия транспортных карт всех провинций, поддержка бесконтактных карт, ссылки на официальные приложения и инструкции по оплате наличными.",
+                  nl: "De naam van de OV-kaart van elke provincie, ondersteuning voor contactloze kaarten, links naar officiële apps en contant-instructies.",
+                  lt: "Kiekvienos provincijos transporto kortelės pavadinimas, bekontakčių kortelių palaikymas, oficialios programėlės nuorodos ir grynųjų pinigų instrukcijos.",
                   })}
                 </p>
               </button>
@@ -777,6 +861,9 @@ export default function HomeLanding({
                     en: "Central Bank FX & Scam Shield",
                     de: "Zentralbank-Kurse & Abzock-Schutz",
                     pl: "Kursy Banku Centralnego i ochrona przed zawyżaniem",
+                  ru: "Курс Центробанка и защита от мошенничества",
+                  nl: "Centrale Bank FX & Scam Shield",
+                  lt: "Centrinio banko valiuta ir apsauga nuo sukčiavimo",
                   })}
                 </h3>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
@@ -785,6 +872,9 @@ export default function HomeLanding({
                     en: "Compare any exchange booth quote against live Turkish Central Bank rates to avoid tourist markups.",
                     de: "Vergleiche Wechselstuben-Kurse sofort mit den Live-Kursen der türkischen Zentralbank.",
                     pl: "Porównuj oferty kantorów z oficjalnymi kursami Banku Centralnego Turcji, aby uniknąć przepłacania.",
+                  ru: "Сравнивайте предложения любых обменников с актуальными курсами Центрального банка Турции, чтобы избежать туристических наценок.",
+                  nl: "Vergelijk de offerte van elk wisselkantoor met de live tarieven van de Turkse Centrale Bank om toeristentoeslagen te vermijden.",
+                  lt: "Palyginkite bet kurio keityklos pasiūlymą su gyvais Turkijos centrinio banko kursais, kad išvengtumėte turistinių antkainių.",
                   })}
                 </p>
               </button>
@@ -802,6 +892,9 @@ export default function HomeLanding({
                   en: "All 81 Provinces of Turkey",
                   de: "Alle 81 Provinzen der Türkei",
                   pl: "Wszystkie 81 prowincji Turcji",
+                  ru: "Все 81 провинция Турции",
+                  nl: "Alle 81 provincies van Turkije",
+                  lt: "Visos 81 Turkijos provincijos",
                 })}
               </h2>
               <p className="mt-1 text-sm text-slate-600">
@@ -810,6 +903,9 @@ export default function HomeLanding({
                   en: "Filter by region and jump into any province from 01 Adana to 81 Düzce.",
                   de: "Nach Region filtern und jede Provinz von 01 Adana bis 81 Düzce öffnen.",
                   pl: "Filtruj według regionu i otwórz dowolną prowincję od 01 Adana po 81 Düzce.",
+                  ru: "Фильтруйте по регионам и переходите к любой провинции от 01 Адана до 81 Дюздже.",
+                  nl: "Filter op regio en spring naar elke provincie van 01 Adana tot 81 Düzce.",
+                  lt: "Filtruokite pagal regioną ir pereikite į bet kurią provinciją nuo 01 Adanos iki 81 Düzce.",
                 })}
               </p>
             </div>
@@ -883,6 +979,9 @@ export default function HomeLanding({
                 en: "Independent Local City Guide for All 81 Provinces",
                 de: "Unabhängiger lokaler Stadtführer für alle 81 Provinzen",
                 pl: "Niezależny lokalny przewodnik po wszystkich 81 prowincjach",
+                  ru: "Независимый местный путеводитель по всем 81 провинциям",
+                  nl: "Onafhankelijke lokale stadsgids voor alle 81 provincies",
+                  lt: "Nepriklausomas vietinis miesto gidas visoms 81 provincijoms",
               })}
             </span>
           </div>
@@ -900,6 +999,9 @@ export default function HomeLanding({
                   en: "Privacy Settings",
                   de: "Datenschutzeinstellungen",
                   pl: "Ustawienia prywatności",
+                  ru: "Настройки конфиденциальности",
+                  nl: "Privacy-instellingen",
+                  lt: "Privatumo nustatymai",
                 })}
               </span>
             </button>
@@ -912,6 +1014,9 @@ export default function HomeLanding({
                 en: "KVKK & GDPR Privacy Policy",
                 de: "Datenschutzerklärung (DSGVO)",
                 pl: "Polityka prywatności (RODO)",
+                  ru: "Политика конфиденциальности KVKK и GDPR",
+                  nl: "KVKK & GDPR-privacybeleid",
+                  lt: "KVKK ir BDAR privatumo politika",
               })}
             </Link>
           </div>
