@@ -57,6 +57,14 @@ export const metadata: Metadata = {
     },
   },
   manifest: "/manifest.json",
+  icons: {
+    icon: [
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    shortcut: "/icon-192.png",
+    apple: "/icon-192.png",
+  },
   openGraph: {
     title: "Trust Your Local — Türkiye’nin 81 İli İçin Yerel Şehir Rehberi",
     description:
@@ -109,7 +117,7 @@ const JSON_LD = {
       "@type": "Organization",
       name: "Trust Your Local",
       url: SITE_URL,
-      logo: `${SITE_URL}/images/logo.png`,
+      logo: `${SITE_URL}/icon-512.png`,
       email: "info@trustyourlocal.app",
     },
   ],
