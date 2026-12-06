@@ -269,7 +269,7 @@ export default function HomeLanding({
                     pl: "Interaktywne mapy wszystkich 81 prowincji, wyselekcjonowane miejsca z prawdziwymi zdjęciami, lokalna kuchnia, historia miast, ciekawostki, karty komunikacji miejskiej i oficjalna tarcza kursów walut.",
                     ru: "Интерактивные карты всех 81 провинции, проверенные места с реальными фото, местная кухня, история городов, интересные факты, транспортные карты и официальный курс ЦБ.",
                     nl: "Interactieve kaarten van alle 81 provincies, geselecteerde plekken met echte foto's, lokale gerechten, stadsgeschiedenis, leuke weetjes, OV-kaarten en officiële wisselkoersen.",
-                    lt: "Interaktyvūs visų 81 provincijos žemėlapiai, atrinktos vietos su tikromis nuotraukomis, vietinė virtuvė, miestų istorija, įdomūs faktai, transporto kortelės ir oficialūs valiutų kursai.",
+                    lt: "Interaktyvūs visų 81 provincijų žemėlapiai, atrinktos vietos su tikromis nuotraukomis, vietinė virtuvė, miestų istorija, įdomūs faktai, transporto kortelės ir oficialūs valiutų kursai.",
                   })}
                 </p>
 
