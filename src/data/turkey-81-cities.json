@@ -1016,7 +1016,8 @@
       "nl": "Het centrum van Çankırı is gemakkelijk te voet te verkennen; regionale minibussen of een huurauto werken het best voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Čankyrį lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėms vietovėms geriausiai tinka vietiniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#B97919"
+    "accentColor": "#B97919",
+    "heroImage": "/images/cities/cankiri.jpg"
   },
   {
     "id": "corum",
@@ -2260,7 +2261,8 @@
       "nl": "Het centrum van Kırşehir is gemakkelijk te voet te verkennen; regionale minibussen of een huurauto werken het best voor nabijgelegen natuurparken en oude locaties.",
       "lt": "Centrinę Kırşehiro dalį lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėse vietovėse geriausiai tiks regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#B97919"
+    "accentColor": "#B97919",
+    "heroImage": "/images/cities/kirsehir.jpg"
   },
   {
     "id": "kocaeli",
@@ -2884,7 +2886,8 @@
       "nl": "Het centrum van Niğde is gemakkelijk te voet te verkennen; voor nabijgelegen natuurparken en oude sites werken regionale minibussen of een huurauto het best.",
       "lt": "Centrinę Niğdės dalį lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėse vietovėse geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#B97919"
+    "accentColor": "#B97919",
+    "heroImage": "/images/cities/nigde.jpg"
   },
   {
     "id": "ordu",
@@ -3278,7 +3281,8 @@
       "nl": "Het centrum van Sivas is gemakkelijk te voet te verkennen; voor nabijgelegen natuurparken och oude sites werken regionale minibussen of een huurauto het best.",
       "lt": "Centrinę Sivaso dalį lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėse vietovėse geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#B97919"
+    "accentColor": "#B97919",
+    "heroImage": "/images/cities/sivas.jpg"
   },
   {
     "id": "tekirdag",
@@ -3842,7 +3846,8 @@
       "nl": "Centraal Aksaray is eenvoudig te voet te verkennen; regionale minibussen of een huurauto werken het beste voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Aksarajų lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėms vietovėms geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#B97919"
+    "accentColor": "#B97919",
+    "heroImage": "/images/cities/aksaray.jpg"
   },
   {
     "id": "bayburt",
@@ -3954,7 +3959,8 @@
       "nl": "Centraal Karaman is eenvoudig te voet te verkennen; regionale minibussen of een huurauto werken het beste voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Karamaną lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėms vietovėms geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#B97919"
+    "accentColor": "#B97919",
+    "heroImage": "/images/cities/karaman.jpg"
   },
   {
     "id": "kirikkale",
@@ -4010,7 +4016,8 @@
       "nl": "Centraal Kırıkkale is eenvoudig te voet te verkennen; regionale minibussen of een huurauto werken het beste voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Kırıkkalę lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėms vietovėms geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#B97919"
+    "accentColor": "#B97919",
+    "heroImage": "/images/cities/kirikkale.jpg"
   },
   {
     "id": "batman",
