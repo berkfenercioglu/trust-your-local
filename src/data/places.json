@@ -29638,5 +29638,103 @@
     },
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Karahantepe2.jpg/1280px-Karahantepe2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "denizli-1796311034848",
+    "cityId": "denizli",
+    "name": {
+      "tr": "Seyir Tepesi Şehir Ormanı",
+      "en": "Seyir Tepesi City Forest",
+      "de": "Stadtwald Seyir Tepesi",
+      "pl": "Las Miejski Seyir Tepesi",
+      "ru": "Городской лес Сейир Тепеси",
+      "nl": "Stadsbos Seyir Tepesi",
+      "lt": "Seyir Tepesi miesto miškas"
+    },
+    "category": "nature",
+    "neighborhood": "Pamukkale",
+    "lat": 37.736082,
+    "lng": 29.089267,
+    "rating": 4.8,
+    "reviewCount": 4200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz Giriş",
+      "en": "Free Entry",
+      "de": "Freier Eintritt",
+      "pl": "Wstęp wolny",
+      "ru": "Вход свободный",
+      "nl": "Gratis toegang",
+      "lt": "Nemokamas įėjimas"
+    },
+    "hours": "09:00 - 23:00",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "Panoramik Denizli manzarası, 27 metrelik dev horoz heykeli, dağ kızağı, zipline ve yürüyüş yollarıyla dev şehir ormanı.",
+      "en": "Panoramic Denizli viewpoint & city forest featuring a 27-meter rooster statue, alpine coaster, zipline, and walking trails.",
+      "de": "Panoramablick über Denizli mit 27 m hoher Hahnstatue, Sommerrodelbahn, Zipline und Waldwegen.",
+      "pl": "Panoramiczny punkt widokowy na Denizli z 27-metrowym posągiem koguta, torem saneczkowym, tyrolką i ścieżkami.",
+      "ru": "Панорамный городской лес над Денизли с 27-метровой статуей петуха, родельбаном, зиплайном и тропами.",
+      "nl": "Panoramisch stadsbos boven Denizli met een 27 meter hoog hanenbeeld, rodelbaan, zipline en wandelpaden.",
+      "lt": "Panoraminis Denizlio miesto miškas su 27 m gaidžio statula, kalnų rogutėmis, lynų trasa ir pasivaikščiojimo takais."
+    },
+    "description": {
+      "tr": "Türkiye’nin en büyük tematik şehir ormanlarından biri olan Seyir Tepesi; panoramik Denizli manzarası, 27 metrelik dev horoz heykeli, dağ kızağı, zipline, macera parkuru, seyir terasları, yürüyüş yolları ile restoran ve kafe alanlarıyla keyifli bir dinlenme ve aktivite noktasıdır.",
+      "en": "One of Turkey’s largest thematic city forests, Seyir Tepesi offers sweeping panoramic views of Denizli alongside a 27-meter giant rooster statue, alpine coaster, zipline, adventure park, wooden viewing terraces, walking trails, and cafes.",
+      "de": "Als einer der größten thematischen Stadtwälder der Türkei bietet Seyir Tepesi weite Ausblicke auf Denizli sowie eine 27 Meter hohe Hahnstatue, Sommerrodelbahn, Zipline, Abenteuerpark, Aussichtsterrassen, Spazierwege und Cafés.",
+      "pl": "Jeden z największych tematycznych lasów miejskich w Turcji: Seyir Tepesi oferuje panoramę Denizli, 27-metrowy posąg koguta, kolejkę górską, tyrolkę, park linowy, tarasy widokowe, ścieżki spacerowe oraz kawiarnie.",
+      "ru": "Один из крупнейших тематических городских лесов Турции: Сейир Тепеси радует панорамным видом на Денизли, 27-метровой статуей петуха, родельбаном, зиплайном, верёвочным парком, смотровыми террасами и кафе.",
+      "nl": "Een van de grootste thematische stadsbossen van Turkije: Seyir Tepesi biedt een weids uitzicht over Denizli, een 27 meter hoog hanenbeeld, rodelbaan, zipline, avonturenpark, uitzichtterrassen en cafés.",
+      "lt": "Vienas didžiausių teminių miesto miškų Turkijoje: Seyir Tepesi siūlo panoraminius Denizlio vaizdus, 27 metrų gaidžio statulą, kalnų rogutes, lynų trasą, nuotykių parką, apžvalgos terasas ir kavines."
+    },
+    "insiderTip": {
+      "tr": "Gün batımından 30 dakika önce çık; Denizli ışıkları yanarken seyir terasından manzarayı izleyip dağ kızağını dene.",
+      "en": "Arrive 30 minutes before sunset to watch Denizli’s city lights come alive from the terrace and try the alpine coaster.",
+      "de": "Komm 30 Minuten vor Sonnenuntergang, genieße die Lichter von Denizli von der Terrasse und probiere die Sommerrodelbahn.",
+      "pl": "Przyjedź 30 minut przed zachodem słońca, by podziwiać rozświetlone Denizli z tarasu i przejechać się torem saneczkowym.",
+      "ru": "Приезжайте за 30 минут до заката, чтобы увидеть вечерние огни Денизли со смотровой площадки и прокатиться на родельбане.",
+      "nl": "Kom 30 minuten voor zonsondergang om de stadslichten van Denizli te zien aangaan en probeer de rodelbaan.",
+      "lt": "Atvykite likus 30 minučių iki saulėlydžio, pasigrožėkite įsižiebiančiomis Denizlio šviesomis ir išbandykite kalnų rogutes."
+    },
+    "imageUrl": "https://bfntlnbikylojwbaowjx.supabase.co/storage/v1/object/public/media/places/place-1796311024796-txxn8r.jpg",
+    "imageCredit": "Trust Your Local",
+    "tags": {
+      "tr": [
+        "Manzara",
+        "Şehir Ormanı",
+        "Aktivite"
+      ],
+      "en": [
+        "Views",
+        "City Forest",
+        "Activities"
+      ],
+      "de": [
+        "Aussicht",
+        "Stadtwald",
+        "Aktivitäten"
+      ],
+      "pl": [
+        "Widoki",
+        "Las miejski",
+        "Atrakcje"
+      ],
+      "ru": [
+        "Виды",
+        "Городской лес",
+        "Активности"
+      ],
+      "nl": [
+        "Uitzicht",
+        "Stadsbos",
+        "Activiteiten"
+      ],
+      "lt": [
+        "Vaizdai",
+        "Miesto miškas",
+        "Pramogos"
+      ]
+    },
+    "mustSee": true
   }
 ]
