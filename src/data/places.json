@@ -29736,5 +29736,3492 @@
       ]
     },
     "mustSee": true
+  },
+  {
+    "id": "adana-varda-koprusu",
+    "cityId": "adana",
+    "name": {
+      "tr": "Varda (Alman) Köprüsü",
+      "en": "Varda Viaduct (German Bridge)",
+      "de": "Varda-Viadukt (Deutsche Brücke)",
+      "pl": "Wiadukt Varda (Niemiecki Most)",
+      "ru": "Виадук Варда (Немецкий мост)",
+      "nl": "Varda-viaduct (Duitse Brug)",
+      "lt": "Vardos viadukas (Vokiečių tiltas)"
+    },
+    "category": "historical",
+    "neighborhood": "Hacıkırı, Karaisalı",
+    "lat": 37.2633,
+    "lng": 34.9768,
+    "rating": 4.8,
+    "reviewCount": 11800,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "24 saat / 24/7",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "1912'de inşa edilen 99 metre yüksekliğindeki taş kemerli demiryolu viyadüğü; James Bond Skyfall'un çekildiği yer.",
+      "en": "99-meter-high 1912 stone railway viaduct famed from James Bond's Skyfall opening chase.",
+      "de": "99 Meter hoher Stein-Eisenbahnviadukt aus dem Jahr 1912, berühmt durch die Eröffnungsverfolgung von James Bonds Skyfall.",
+      "pl": "Wysoki na 99 metrów kamienny wiadukt kolejowy z 1912 roku, rozsławiony przez scenę pościgu w filmie o Jamesie Bondzie „Skyfall”",
+      "ru": "Каменный железнодорожный виадук высотой 99 метров (1912 г.), прославленный начальной погоней в фильме о Джеймсе Бонде «007: Координаты „Скайфолл“».",
+      "nl": "99 meter hoge stenen spoorwegviaduct uit 1912, beroemd door de openingsachtervolging in James Bond's Skyfall.",
+      "lt": "99 metrų aukščio 1912 m. akmeninis geležinkelio viadukas, išgarsėjęs Džeimso Bondo filmo „Operacija „Skyfall““ pradžios gaudynėmis."
+    },
+    "description": {
+      "tr": "İstanbul-Bağdat-Hicaz demiryolu hattı için Alman mühendislerce 1912'de yapılan Varda Köprüsü, 172 metre uzunluğu ve derin kanyon üzerindeki 11 taş kemeriyle büyüleyici bir mühendislik harikasıdır.",
+      "en": "Built in 1912 along the Berlin-Baghdad railway, this 172-meter stone viaduct spans a dramatic gorge with eleven soaring arches.",
+      "de": "Dieser 172 Meter lange Steinviadukt wurde 1912 im Zuge der Bagdadbahn erbaut und überspannt eine dramatische Schlucht mit elf mächtigen Bögen.",
+      "pl": "Zbudowany w 1912 roku wzdłuż kolei Berlin-Bagdad, ten 172-metrowy kamienny wiadukt rozciąga się nad dramatycznym wąwozem z jedenastoma wznoszącymi się łukami.",
+      "ru": "Построенный в 1912 году на линии Берлин-Багдад, этот 172-метровый каменный виадук перекинулся через живописное ущелье на одиннадцати величественных арках.",
+      "nl": "Gebouwd in 1912 langs de Berlijn-Bagdad-spoorlijn, overspant dit 172 meter lange stenen viaduct een dramatische kloof met elf torenhoge bogen.",
+      "lt": "Pastatytas 1912 m. tiesiant Berlyno–Bagdado geležinkelį, šis 172 metrų ilgio akmeninis viadukas jungia įspūdingą tarpeklį su vienuolika iškilusių arkų."
+    },
+    "insiderTip": {
+      "tr": "Seyir terasından tren geçiş saatine denk gelirsen efsane fotoğraf yakalarsın; hemen yakınındaki Kapıkaya Kanyonu ile birleştir.",
+      "en": "Time your visit for a passing train across the arches, and pair it with nearby Kapıkaya Canyon.",
+      "de": "Planen Sie Ihren Besuch so, dass ein Zug über die Bögen fährt, und verbinden Sie ihn mit dem nahegelegenen Kapıkaya-Canyon.",
+      "pl": "Zaplanuj wizytę tak, aby zobaczyć przejeżdżający pociąg na łukach, i połącz ją z pobliskim kanjonem Kapıkaya.",
+      "ru": "Рассчитайте визит так, чтобы застать проходящий по аркам поезд, и совместите его с посещением близлежащего каньона Капыкая.",
+      "nl": "Timet uw bezoek voor een langsrijdende trein over de bogen en combineer het met de nabijgelegen Kapıkaya-kloof.",
+      "lt": "Suplanuokite vizitą taip, kad pamatytumėte per arkas važiuojantį traukinį, ir suderinkite jį su netoliese esančiu Kapıkajos kanjonu."
+    },
+    "tags": {
+      "tr": [
+        "Viyadük",
+        "Tarihi",
+        "Fotoğraf"
+      ],
+      "en": [
+        "Viaduct",
+        "Historical",
+        "Photography"
+      ],
+      "de": [
+        "Viadukt",
+        "Historisch",
+        "Fotografie"
+      ],
+      "pl": [
+        "Wiadukt",
+        "Historyczny",
+        "Fotografia"
+      ],
+      "ru": [
+        "Виадук",
+        "Исторический",
+        "Фотография"
+      ],
+      "nl": [
+        "Viaduct",
+        "Historisch",
+        "Fotografie"
+      ],
+      "lt": [
+        "Viadukas",
+        "Istorinis",
+        "Fotografija"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Varda_Demiryolu_Koprusu.jpg/1280px-Varda_Demiryolu_Koprusu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "adana-buyuk-saat",
+    "cityId": "adana",
+    "name": {
+      "tr": "Büyük Saat Kulesi ve Tarihi Kazancılar Çarşısı",
+      "en": "Büyük Saat Clock Tower & Kazancılar Bazaar",
+      "de": "Büyük-Saat-Uhrturm & Kazancılar-Basar",
+      "pl": "Wieża zegarowa Büyük Saat i bazar Kazancılar",
+      "ru": "Часовая башня Бюйюк-Саат и базар Казанчылар",
+      "nl": "Büyük Saat-klokkentoren & Kazancılar-bazaar",
+      "lt": "Büyük Saat laikrodžio bokštas ir Kazancılar bazaras"
+    },
+    "category": "culture",
+    "neighborhood": "Seyhan",
+    "lat": 36.9844,
+    "lng": 35.3292,
+    "rating": 4.7,
+    "reviewCount": 9200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "08:00 - 20:00",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "32 metrelik Türkiye'nin en uzun saat kulesi ve çevresindeki tarihi bakırcılar, baharatçılar ve kebapçılar.",
+      "en": "Turkey's tallest clock tower (32m) anchoring Adana's bustling historic bazaar and kebab alleys.",
+      "de": "Adanas höchster Uhrturm (32 m) im Zentrum des belebten historischen Basars und der Kebab-Gassen.",
+      "pl": "Najwyższa wieża zegarowa w Turcji (32 m), stanowiąca serce tętniącego życiem historycznego bazaru i alejek kebabowych Adany.",
+      "ru": "Самая высокая часовая башня Турции (32 м), являющаяся центром шумного исторического базара и кебабных рядов Аданы.",
+      "nl": "Adana's hoogste klokkentoren (32 m) vormt het ankerpunt van de bruisende historische bazaar en kebabsteegjes van Adana.",
+      "lt": "Aukščiausias Turkijos laikrodžio bokštas (32 m), žymintis šurmuliuojantį istorinį Adanos bazarą ir kebabinių alėjas."
+    },
+    "description": {
+      "tr": "1882'de tamamlanan Büyük Saat Kulesi, eski Adana'nın kalbinde yer alır; etrafındaki Kazancılar Çarşısı ve Yağ Camii sokakları kentin en otantik esnaf ve lezzet merkezidir.",
+      "en": "Completed in 1882, Büyük Saat anchors Old Adana's lively bazaar streets packed with spice stalls, coppersmiths, and legendary kebab houses.",
+      "de": "Der 1882 fertiggestellte Büyük Saat prägt die lebendigen Basarstraßen der Altstadt Adanas, die voller Gewürzstände, Kupferschmiede und legendärer Kebab-Häuser sind.",
+      "pl": "Ukończona w 1882 roku wieża Büyük Saat stanowi punkt centralny tętniących życiem uliczek bazarowych Starej Adany, pełnych straganów z przyprawami, kotlarzy i legendarnych domów kebabowych.",
+      "ru": "Построенная в 1882 году башня Бюйюк-Саат венчает оживленные базарные улицы Старой Аданы, заполненные лавками со специями, медниками и легендарными кебабными.",
+      "nl": "Büyük Saat werd voltooid in 1882 en vormt het hart van de levendige bazaarstraten van Oud-Adana, vol kruidenkraampjes, koperﬁeters en legendarische kebabhuizen.",
+      "lt": "1982 metais užbaigtas Büyük Saat bokštas yra Senosios Adanos gyvybingų bazarų gatvių, pilnų prieskonių prekystalių, vario kalvių ir legendarinių kebabinių, širdis."
+    },
+    "insiderTip": {
+      "tr": "Sabah erken saatlerde Kazancılar Çarşısı'nda ciğer veya öğlen gerçek Adana kebabı + şalgam molası ver.",
+      "en": "Stop by Kazancılar Bazaar for an authentic Adana kebab and chilled şalgam turnip juice.",
+      "de": "Besuchen Sie den Kazancılar-Basar für einen authentischen Adana-Kebab und gekühlten Şalgam-Rübensaft.",
+      "pl": "Wstąp na bazar Kazancılar, aby spróbować autentycznego kebaba z Adany i schłodzonego soku z rzepy şalgam.",
+      "ru": "Загляните на базар Казанчылар, чтобы отведать настоящий кебаб по-адански и охлажденный сок из репы — шалгам.",
+      "nl": "Kom langs op de Kazancılar-bazaar voor een authentieke Adana-kebab en gekoeld şalgam-raapzaadsap.",
+      "lt": "Užsukite į Kazancılar bazarą paragauti autentiško Adanos kebabo ir atvėsinto şalgam ropių sulčių gėrimo."
+    },
+    "tags": {
+      "tr": [
+        "Çarşı",
+        "Saat Kulesi",
+        "Lezzet"
+      ],
+      "en": [
+        "Bazaar",
+        "Clock Tower",
+        "Food"
+      ],
+      "de": [
+        "Basar",
+        "Uhrturm",
+        "Essen"
+      ],
+      "pl": [
+        "Bazar",
+        "Wieża zegarowa",
+        "Jedzenie"
+      ],
+      "ru": [
+        "Базар",
+        "Часовая башня",
+        "Еда"
+      ],
+      "nl": [
+        "Bazaar",
+        "Klokkentoren",
+        "Eten"
+      ],
+      "lt": [
+        "Bazaras",
+        "Laikrodžio bokštas",
+        "Maistas"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/B%C3%BCy%C3%BCk_Saat_close-up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "adana-sinema-muzesi",
+    "cityId": "adana",
+    "name": {
+      "tr": "Adana Sinema Müzesi",
+      "en": "Adana Cinema Museum",
+      "de": "Adana-Kino-Museum",
+      "pl": "Muzeum Kina w Adanie",
+      "ru": "Музей кино Аданы",
+      "nl": "Adana Cinemamuseum",
+      "lt": "Adanos kino muziejus"
+    },
+    "category": "museum",
+    "neighborhood": "Tepebağ, Seyhan",
+    "lat": 36.9859,
+    "lng": 35.3324,
+    "rating": 4.7,
+    "reviewCount": 3800,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Ekonomik giriş ücreti",
+      "en": "Budget entry fee",
+      "de": "Günstiger Eintritt",
+      "pl": "Niski bilet wstępu",
+      "ru": "Недорогой входной билет",
+      "nl": "Goedkope toegangsprijs",
+      "lt": "Nedidelis įėjimo mokestis"
+    },
+    "hours": "09:00 - 17:00 (Pzt kapalı / Mon closed)",
+    "durationMinutes": 45,
+    "shortDesc": {
+      "tr": "Seyhan Nehri kıyısında tarihi Adana konağında Türk sineması, Yılmaz Güney ve Altın Koza arşivi.",
+      "en": "Historic riverside mansion celebrating Turkish cinema, vintage posters, and Adana's Golden Boll Film Festival.",
+      "de": "Historisches Flussufer-Herrenhaus zu Ehren des türkischen Kinos, mit Filmplakaten und dem Golden-Boll-Filmfestival von Adana.",
+      "pl": "Historyczna rezydencja nad rzeką poświęcona tureckiemu kinu, plakatom filmowym w stylu vintage oraz festiwalowi filmowemu Złoty Kolc w Adanie.",
+      "ru": "Исторический особняк на берегу реки, посвященный турецкому кинематографу, винтажным плакатам и кинофестивалю «Золотой кокон» в Адане.",
+      "nl": "Historisch herenhuis aan de rivier ter ere van de Turkse cinema, vintage posters en Adana's Gouden Bollen Filmfestival.",
+      "lt": "Istorinis dvaras ant upės kranto, šlovinantis turkų kiną, senovinius plakatus ir Adanos Auksinio kokono filmų festivalį."
+    },
+    "description": {
+      "tr": "19. yüzyıl Adana evinde kurulan müze, Yılmaz Güney, Şener Şen, Orhan Kemal ve Muzaffer İzgü gibi Adanalı sanatçıların kişisel eşyalarını, film afişlerini ve eski kameraları sergiler.",
+      "en": "Housed in a restored 19th-century mansion by the Seyhan River, displaying classic film posters, vintage cameras, and tributes to Adana's cinema legends.",
+      "de": "Untergebracht in einem restaurierten Herrenhaus aus dem 19. Jahrhundert am Seyhan-Fluss, zeigt es klassische Filmplakate, alte Kameras und Hommagen an Adanas Kinolegenden.",
+      "pl": "Mieści się w odrestaurowanej XIX-wiecznej rezydencji nad rzeką Seyhan, prezentując klasyczne plakaty filmowe, stare aparaty i hołdy dla legend kina w Adanie.",
+      "ru": "Расположен в отреставрированном особняке XIX века на берегу реки Сейхан, где выставлены классические киноафиши, винтажные камеры и экспонаты, посвященные легендам кино Аданы.",
+      "nl": "Gehuisvest in een gerestaureerd 19e-eeuws herenhuis aan de Seyhan-rivier, met klassieke filmafiches, vintage camera's en een eerbetoon aan de cinemalegendes van Adana.",
+      "lt": "Įsikūręs restauruotame XIX a. dvare prie Sejchano upės, jame eksponuojami klasikiniai filmų plakatai, senoviniai fotoaparatai ir duoklė Adanos kino legendoms."
+    },
+    "insiderTip": {
+      "tr": "Hemen yanındaki Atatürk Evi Müzesi ile birlikte Seyhan Nehri boyunca yürüyerek gezebilirsin.",
+      "en": "Combine with the adjacent Atatürk House Museum on a scenic stroll along the Seyhan River.",
+      "de": "Verbinden Sie dies mit dem benachbarten Atatürk-Haus-Museum bei einem malerischen Spaziergang am Seyhan-Fluss.",
+      "pl": "Połącz z sąsiednim Muzeum Domu Atatürka podczas malowniczego spaceru wzdłuż rzeki Seyhan.",
+      "ru": "Совместите с посещением соседнего Музея-дома Ататюрка во время живописной прогулки вдоль реки Сейхан.",
+      "nl": "Combineer met het ernaast gelegen Atatürk Huis Museum tijdens een schilderachtige wandeling langs de Seyhan-rivier.",
+      "lt": "Apžiūrėkite kartu su šalia esančiu Atatürko namų muziejumi vaizdingo pasivaikščiojimo Sejchano upės pakrante metu."
+    },
+    "tags": {
+      "tr": [
+        "Sinema",
+        "Müze",
+        "Kültür"
+      ],
+      "en": [
+        "Cinema",
+        "Museum",
+        "Culture"
+      ],
+      "de": [
+        "Kino",
+        "Museum",
+        "Kultur"
+      ],
+      "pl": [
+        "Kino",
+        "Muzeum",
+        "Kultura"
+      ],
+      "ru": [
+        "Кино",
+        "Музей",
+        "Культура"
+      ],
+      "nl": [
+        "Cinema",
+        "Museum",
+        "Cultuur"
+      ],
+      "lt": [
+        "Kinas",
+        "Muziejus",
+        "Kultūra"
+      ]
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Adana_Cinema_Museum%2C_Turkey.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "adana-kapikaya-kanyonu",
+    "cityId": "adana",
+    "name": {
+      "tr": "Kapıkaya Kanyonu",
+      "en": "Kapıkaya Canyon",
+      "de": "Kapıkaya-Canyon",
+      "pl": "Kanjon Kapıkaya",
+      "ru": "Каньон Капыкая",
+      "nl": "Kapıkaya-kloof",
+      "lt": "Kapıkajos kanjonas"
+    },
+    "category": "nature",
+    "neighborhood": "Karaisalı",
+    "lat": 37.2485,
+    "lng": 35.0267,
+    "rating": 4.7,
+    "reviewCount": 5900,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "08:00 - 19:00",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "Çakıt Suyu'nun oyduğu 200 metrelik dik kayalıklar arasında 7 km'lik güvenli doğa yürüyüşü parkuru.",
+      "en": "Dramatic 200-meter-deep limestone canyon with a scenic 7 km riverside trekking trail.",
+      "de": "Dramatischer, 200 Meter tiefster Kalksteincanyon mit einem malerischen, 7 km langen Wanderweg am Fluss.",
+      "pl": "Dramatyczny, głęboki na 200 metrów wapienny kanjon z malowniczym 7-kilometrowym szlakiem trekkingowym wzdłuż rzeki.",
+      "ru": "Живописный известковый каньон глубиной 200 метров с пешеходным маршрутом длиной 7 км вдоль реки.",
+      "nl": "Dramatische kalksteenkloof van 200 meter diep met een schilderachtig wandelpad van 7 km langs de rivier.",
+      "lt": "Įspūdingas 200 metrų gylio klinties kanjonas su vaizdingu 7 km pėsčiųjų taku palei upę."
+    },
+    "description": {
+      "tr": "Varda Köprüsü'ne çok yakın konumdaki Kapıkaya Kanyonu, zakkum ve çınar ağaçları arasında uzanan yürüyüş yolu, asma köprüsü ve berrak deresiyle Adana'nın en sevilen doğa rotasıdır.",
+      "en": "Just minutes from Varda Viaduct, Kapıkaya Canyon offers an accessible cliffside walking path shaded by plane trees and oleander above turquoise waters.",
+      "de": "Nur wenige Minuten vom Varda-Viadukt entfernt, bietet der Kapıkaya-Canyon einen zugänglichen Klippenwanderweg, der von Platanen und Oleandern über türkisfarbenem Wasser beschattet wird.",
+      "pl": "Zaledwie kilka minut od wiaduktu Varda, kanjon Kapıkaya oferuje dostępną ścieżkę spacerową wzdłuż klifu, ocienioną przez platany i oleandry nad turkusowymi wodami.",
+      "ru": "Всего в нескольких минутах от виадука Варда каньон Капыкая предлагает удобную тропу вдоль скал, затененную платанами и олеандрами над бирюзовыми водами.",
+      "nl": "Op slechts enkele minuten van het Varda-viaduct biedt de Kapıkaya-kloof een toegankelijk wandelpad langs de klif, beschaduwd door platanen en oleanders boven turquoise wateren.",
+      "lt": "Vos už kelių minučių nuo Vardos viaduko esantis Kapıkajos kanjonas siūlo lengvai prieinamą pėsčiųjų taką uolos pakraščiu, kurį pavėsina platanai ir oleandrai virš turkio spalvos vandens."
+    },
+    "insiderTip": {
+      "tr": "İlkbahar ve sonbahar yürüyüş için en ideal dönem; kaymaz yürüyüş ayakkabısı ve bol su al.",
+      "en": "Best hiked in spring or autumn—bring sturdy walking shoes and plenty of water.",
+      "de": "Am besten im Frühling oder Herbst zu erwandern – bringen Sie feste Wanderschuhe und reichlich Wasser mit.",
+      "pl": "Najlepiej wędrować wiosną lub jesienią – weź ze sobą solidne buty trekkingowe i dużo wody.",
+      "ru": "Лучше всего совершать походы весной или осенью — возьмите с собой прочную обувь для ходьбы и много воды.",
+      "nl": "Het best te bewandelen in de lente of herfst – neem stevige wandelschoenen en veel water mee.",
+      "lt": "Geriausia žygiuoti pavasarį arba rudenį – pasiūkite tvirtus žygių batus ir daug vandens."
+    },
+    "tags": {
+      "tr": [
+        "Kanyon",
+        "Trekking",
+        "Doğa"
+      ],
+      "en": [
+        "Canyon",
+        "Trekking",
+        "Nature"
+      ],
+      "de": [
+        "Canyon",
+        "Wandern",
+        "Natur"
+      ],
+      "pl": [
+        "Kanjon",
+        "Trekking",
+        "Przyroda"
+      ],
+      "ru": [
+        "Каньон",
+        "Треккинг",
+        "Природа"
+      ],
+      "nl": [
+        "Kloof",
+        "Trekking",
+        "Natuur"
+      ],
+      "lt": [
+        "Kanjonas",
+        "Žygiai pėsčiomis",
+        "Gamta"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Canyon_Kap%C4%B1kaya%2C_Karaisal%C4%B1_01.jpg/1280px-Canyon_Kap%C4%B1kaya%2C_Karaisal%C4%B1_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "adana-anavarza",
+    "cityId": "adana",
+    "name": {
+      "tr": "Anavarza Antik Kenti ve Kalesi",
+      "en": "Anazarbus (Anavarza) Ancient City",
+      "de": "Antike Stadt Anazarbus (Anavarza)",
+      "pl": "Starożytne miasto Anazarbus (Anavarza)",
+      "ru": "Древний город Аназарбус (Анаварза)",
+      "nl": "Antieke stad Anazarbus (Anavarza)",
+      "lt": "Anazarbuso (Anavarza) senovinis miestas"
+    },
+    "category": "historical",
+    "neighborhood": "Kozan",
+    "lat": 37.2464,
+    "lng": 35.8994,
+    "rating": 4.7,
+    "reviewCount": 2800,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "08:30 - 18:00",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "UNESCO Geçici Listesi'ndeki dev Roma zafer takı, 34 metre genişliğinde antik cadde ve sarp kaya kalesi.",
+      "en": "UNESCO-tentative Roman metropolis featuring a monumental triumphal arch, grand colonnaded avenue, and cliff-top castle.",
+      "de": "Römische Metropole auf der UNESCO-Tentativliste mit einem monumentalen Triumphbogen, einer großen Säulenstraße und einer Klippenburg.",
+      "pl": "Rzymska metropolia z listy informacyjnej UNESCO, z monumentalnym łukiem triumfalnym, wielką kolumnadą i zamkiem na klifie.",
+      "ru": "Римский мегаполис, входящий в предварительный список ЮНЕСКО, с монументальной триумфальной аркой, величественной улицей с колоннадой и замком на скале.",
+      "nl": "Romeinse metropool op de UNESCO-voorlopige lijst met een monumentale triomfboog, een grote zuilengang en een kasteel op een klif.",
+      "lt": "UNESCO preliminaraus sąrašo Romos metropoliz su monumentaliu triumfo arka, didele kolonų alėja ir pilimi ant uolos."
+    },
+    "description": {
+      "tr": "Çukurova'nın ortasında yükselen dev bir kaya kütlesinin eteğine kurulu Anavarza, Anadolu'nun ilk duble antik caddesi, su kemerleri ve görkemli 3 kapılı Zafer Takı ile etkileyicidir.",
+      "en": "Rising from the fertile Çukurova plain, ancient Anazarbus boasts a massive triple-arched Roman gate, aqueducts, and a dramatic hilltop citadel.",
+      "de": "Das antike Anazarbus erhebt sich aus der fruchtbaren Çukurova-Ebene und besticht durch ein massives römisches Dreifach-Borgor, Aquädukte und eine dramatische Zitadelle auf einem Hügel.",
+      "pl": "Wyrastające z żyznej równiny Çukurova starożytne miasto Anazarbus szczyci się potężną rzymską bramą z trzema łukami, akweduktami i dramatyczną cytadelą na wzgórzu.",
+      "ru": "Возвышаясь над плодородной равниной Чукурова, древний Аназарбус может похвастаться массивными трехпролетными римскими воротами, акведуками и живописной цитаделью на холме.",
+      "nl": "De oude stad Anazarbus verrijst uit de vruchtbare Çukurova-vlakte en pronkt met een massieve Romeinse stadspoort met drie bogen, aquaducten en een dramatische citadel op een heuveltop.",
+      "lt": "Iškilęs iš derlingos Čukurovos lygumos, senovinis Anazarbus didžiuojasi masyvia triguba Romos arka, akvedukais ir įspūdinga citadele ant kalvos."
+    },
+    "insiderTip": {
+      "tr": "Zafer Takı gün batımında altın renge bürünür; fotoğraf için öğleden sonra geç saatleri tercih et.",
+      "en": "Visit in late afternoon when golden sunlight illuminates the triple-arched Roman Triumphal Gate.",
+      "de": "Besuchen Sie es am späten Nachmittag, wenn das goldene Sonnenlicht das dreibögige römische Triumphstor beleuchtet.",
+      "pl": "Odwiedź późnym popołudniem, gdy złote światło słoneczne oświetla potrójny rzymski łuk triumfalny.",
+      "ru": "Посетите во второй половине дня, когда золотой солнечный свет освещает тройные римские Триумфальные ворота.",
+      "nl": "Bezoek in de late namiddag wanneer het goudmouden zonlicht de driebogige Romeinse triomfpoort verlicht.",
+      "lt": "Aplankykite vėlyvą popietę, kai auksinė saulės šviesa apšviečia trigubus Romos triumfo vartus."
+    },
+    "tags": {
+      "tr": [
+        "Roma",
+        "Antik Kent",
+        "UNESCO"
+      ],
+      "en": [
+        "Roman",
+        "Ancient City",
+        "UNESCO"
+      ],
+      "de": [
+        "Römisch",
+        "Antike Stadt",
+        "UNESCO"
+      ],
+      "pl": [
+        "Rzymski",
+        "Starożytne miasto",
+        "UNESCO"
+      ],
+      "ru": [
+        "Римский",
+        "Древний город",
+        "ЮНЕСКО"
+      ],
+      "nl": [
+        "Romeins",
+        "Antieke stad",
+        "UNESCO"
+      ],
+      "lt": [
+        "Romėnų",
+        "Senovinis miestas",
+        "UNESCO"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Anazarbus_clikya_west_gate_and_anvarza_castle.JPG/1280px-Anazarbus_clikya_west_gate_and_anvarza_castle.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "adana-yilankale",
+    "cityId": "adana",
+    "name": {
+      "tr": "Yılankale (Şahmeran Kalesi)",
+      "en": "Yılankale (Snake Castle)",
+      "de": "Yılankale (Schlangenburg)",
+      "pl": "Yılankale (Zamek Węża)",
+      "ru": "Йыланкале (Змеиный замок)",
+      "nl": "Yılankale (Slangenkasteel)",
+      "lt": "Yılankale (Gyvačių pilis)"
+    },
+    "category": "historical",
+    "neighborhood": "Ceyhan",
+    "lat": 37.0145,
+    "lng": 35.7478,
+    "rating": 4.6,
+    "reviewCount": 3400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "08:00 - 19:00",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Çukurova'ya hakim sarp tepe üzerindeki 12. yüzyıl Orta Çağ kalesi; Şahmeran efsanesinin mekanı.",
+      "en": "Dramatic 12th-century hilltop crusader fortress linked to the Anatolian legend of Şahmeran.",
+      "de": "Dramatische Kreuzfahrerfestung aus dem 12. Jahrhundert auf einem Hügel, verbunden mit der anatolischen Legende von Şahmeran.",
+      "pl": "Dramatyczna XII-wieczna twierdza krzyżowców na wzgórzu, powiązana z anatolijską legendą o Şahmeran.",
+      "ru": "Живописная крестоносная крепость XII века на вершине холма, связанная с анатолийской легендой о Шахмеран.",
+      "nl": "Dramatisch 12e-eeuws kruisvaarderskasteel op een heuveltop, verbonden met de Anatolische legende van Şahmeran.",
+      "lt": "Įspūdinga XII a. kryžiuočių tvirtovė ant kalvos viršūnės, susijusi su Anatolijos legenda apie Šahmeraną."
+    },
+    "description": {
+      "tr": "İpek Yolu'nu kontrol etmek için dik bir kayalık üzerine 8 yuvarlak burçla inşa edilen Yılankale, Çukurova ovasına ve Ceyhan Nehri'ne 360 derece hakim manzarasıyla büyüleyicidir.",
+      "en": "Built atop a sheer rocky crag with eight round towers to guard the Silk Road, Yılankale offers 360-degree views across the Çukurova plain.",
+      "de": "Auf einer steilen Felsklippe mit acht runden Türmen zur Bewachung der Seidenstraße erbaut, bietet Yılankale einen 360-Grad-Blick über die Çukurova-Ebene.",
+      "pl": "Zbudowany na stromej skale z ośmioma okrągłymi wieżami chroniącymi Jedwabny Szlak, Yılankale oferuje 360-stopniowy widok na równinę Çukurova.",
+      "ru": "Построенный на отвесной скале с восемью круглыми башнями для охраны Шелкового пути, Йыланкале предлагает 360-градусный вид на равнину Чукурова.",
+      "nl": "Gebouwd op een steile rots met acht ronde torens om de Zijderoute te bewaken, biedt Yılankale een uitzicht van 360 graden over de Çukurova-vlakte.",
+      "lt": "Pastatyta ant stačios uolos su aštuoniis apvaliais bokštais Silkės keliui saugoti, Yılankale siūlo 360 laipsnių vaizdus į Čukurovos lygumą."
+    },
+    "insiderTip": {
+      "tr": "Tepeye çıkan taş patika biraz diktir; spor ayakkabı giy ve rüzgarlı havalarda şapkanı sıkı tut.",
+      "en": "Wear sneakers for the steep stone climb—the panoramic view from the upper ramparts is well worth it.",
+      "de": "Tragen Sie Turnschuhe für den steilen Steinaufstieg – der Panoramablick von den oberen Festungswällen ist es absolut wert.",
+      "pl": "Załóż tenisówki na stromą kamienną wspinaczkę – panoramiczny widok z górnych murów obronnych jest tego w pełni wart.",
+      "ru": "Наденьте кроссовки для крутого подъема по камням — панорамный вид с верхних крепостных валов стоит того.",
+      "nl": "Draag sneakers voor de steile stenen klim – het panoramische uitzicht vanaf de bovenste bastions is het absoluut waard.",
+      "lt": "Ausiaukite sportbačius stačiam akmeniniam kopimui – panoraminis vaizdas nuo viršutinių gynybinių sienų tikrai to vertas."
+    },
+    "tags": {
+      "tr": [
+        "Kale",
+        "Efsane",
+        "Manzara"
+      ],
+      "en": [
+        "Castle",
+        "Legend",
+        "Views"
+      ],
+      "de": [
+        "Burg",
+        "Legende",
+        "Ausblicke"
+      ],
+      "pl": [
+        "Zamek",
+        "Legenda",
+        "Widoki"
+      ],
+      "ru": [
+        "Замок",
+        "Легенда",
+        "Виды"
+      ],
+      "nl": [
+        "Kasteel",
+        "Legende",
+        "Uitzichten"
+      ],
+      "lt": [
+        "Pilis",
+        "Legenda",
+        "Vaizdai"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Y%C4%B1lankale_04.JPG/1280px-Y%C4%B1lankale_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "mersin-mamure-kalesi",
+    "cityId": "mersin",
+    "name": {
+      "tr": "Mamure Kalesi (Anamur)",
+      "en": "Mamure Castle (Anamur)",
+      "de": "Mamure-Burg (Anamur)",
+      "pl": "Zamek Mamure (Anamur)",
+      "ru": "Замок Мамуре (Анамур)",
+      "nl": "Kasteel Mamure (Anamur)",
+      "lt": "Mamurės pilis (Anamuras)"
+    },
+    "category": "historical",
+    "neighborhood": "Anamur",
+    "lat": 36.0808,
+    "lng": 32.8942,
+    "rating": 4.8,
+    "reviewCount": 6100,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart geçerli",
+      "en": "MuseumPass valid",
+      "de": "MuseumPass gültig",
+      "pl": "MuseumPass ważny",
+      "ru": "MuseumPass действителен",
+      "nl": "MuseumPass geldig",
+      "lt": "„MuseumPass“ galioja"
+    },
+    "hours": "08:30 - 19:00",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Akdeniz kıyılarına sıfır, 39 burçlu, hendekli ve Türkiye'nin en iyi korunmuş Orta Çağ kalelerinden biri.",
+      "en": "Spectacular seaside medieval fortress with 39 towers and a moat right on the Mediterranean shore.",
+      "de": "Spektakuläre mittelalterliche Küstenfestung mit 39 Türmen und einem Burggraben direkt am Mittelmeer.",
+      "pl": "Spektakularna średniowieczna twierdza nadmorska z 39 wieżami i fosą tuż nad brzegiem Morza Śródziemnego.",
+      "ru": "Эффектная средневековая прибрежная крепость с 39 башнями и рвом прямо на берегу Средиземного моря.",
+      "nl": "Spectaculair middeleeuws kustfort met 39 torens en een slotgracht direct aan de Middellandse Zee.",
+      "lt": "Spindulinga viduramžių pajūrio tvirtovė su 39 bokštais ir grioviu tiesiai Viduržemio jūros pakrantėje."
+    },
+    "description": {
+      "tr": "3. yüzyılda Romalılarca temeli atılan, Karamanoğulları ve Osmanlılarca büyütülen Mamure Kalesi, 23.500 m² alanı, camisi ve denize inen surlarıyla Akdeniz'in en görkemli kalesidir.",
+      "en": "Originally founded by Romans and expanded by the Karamanids and Ottomans, Mamure Castle is one of Turkey's largest and best-preserved coastal fortresses.",
+      "de": "Ursprünglich von Römern gegründet und von den Karamaniden und Osmanen erweitert, ist die Mamure-Burg eine der größten und am besten erhaltenen Küstenfestungen der Türkei.",
+      "pl": "Pierwotnie założony przez Rzymian, a rozbudowany przez Karamanidów i Osmanów, zamek Mamure jest jedną z największych i najlepiej zachowanych twierdz przybrzeżnych w Turcji.",
+      "ru": "Изначально основанный римлянами и расширенный караманидами и османами, замок Мамуре является одной из крупнейших и лучше всего сохранившихся прибрежных крепостей Турции.",
+      "nl": "Oorspronkelijk gesticht door de Romeinen en uitgebreid door de Karamaniden en Ottomanen, is kasteel Mamure een van Turkije's grootste en best bewaarde kustforten.",
+      "lt": "Iš pradžių įkurta romėnų, vėliau išplėsta karamanidų ir osmanų, Mamurės pilis yra viena didžiausių ir geriausiai išsilaikiusių Turkijos pakrantės tvirtovių."
+    },
+    "insiderTip": {
+      "tr": "Kalenin batı burcuna çıkıp Akdeniz'e bakan surları ve muz bahçelerini aynı karede fotoğrafla.",
+      "en": "Climb the western battlements for stunning shots of the castle walls meeting the turquoise Mediterranean.",
+      "de": "Klettern Sie auf die westlichen Zinnen für atemberaubende Aufnahmen der Burgmauern, die auf das türkise Mittelmeer treffen.",
+      "pl": "Wejdź na zachodnie mury obronne, aby zrobić oszałamiające zdjęcia murów zamkowych stykających się z turkusowym Morzem Śródziemnym.",
+      "ru": "Поднимитесь на западные зубчатые стены, чтобы сделать потрясающие снимки крепостных стен, встречающихся с бирюзовым Средиземным морем.",
+      "nl": "Beklim de westelijke kantelen voor schitterende foto's van de kasteelmuren die de turquoise Middellandse Zee ontmoeten.",
+      "lt": "Užkopkite ant vakarinė gynybinių sienų, kad padarytumėte nuostabių nuotraukų, kuriose pilies sienos susitinka su turkio spalvos Viduržemio jūra."
+    },
+    "tags": {
+      "tr": [
+        "Kale",
+        "Akdeniz",
+        "Tarihi"
+      ],
+      "en": [
+        "Castle",
+        "Mediterranean",
+        "Historical"
+      ],
+      "de": [
+        "Burg",
+        "Mittelmeer",
+        "Historisch"
+      ],
+      "pl": [
+        "Zamek",
+        "Morze Śródziemne",
+        "Historyczny"
+      ],
+      "ru": [
+        "Замок",
+        "Средиземное море",
+        "Исторический"
+      ],
+      "nl": [
+        "Kasteel",
+        "Middellandse Zee",
+        "Historisch"
+      ],
+      "lt": [
+        "Pilis",
+        "Viduržemio jūra",
+        "Istorinis"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Castle_in_Mamure%2C_Anamur%2C_Turkey_from_the_Sea.jpg/1280px-Castle_in_Mamure%2C_Anamur%2C_Turkey_from_the_Sea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "mersin-kanlidivane",
+    "cityId": "mersin",
+    "name": {
+      "tr": "Kanlıdivane Antik Kenti",
+      "en": "Kanlıdivane Ancient City",
+      "de": "Antike Stadt Kanlıdivane",
+      "pl": "Starożytne miasto Kanlıdivane",
+      "ru": "Древний город Канлыдиване",
+      "nl": "Oude stad Kanlıdivane",
+      "lt": "Kanlıdivanės senovinis miestas"
+    },
+    "category": "historical",
+    "neighborhood": "Erdemli",
+    "lat": 36.5245,
+    "lng": 34.1794,
+    "rating": 4.7,
+    "reviewCount": 3900,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart geçerli",
+      "en": "MuseumPass valid",
+      "de": "MuseumPass gültig",
+      "pl": "MuseumPass ważny",
+      "ru": "MuseumPass действителен",
+      "nl": "MuseumPass geldig",
+      "lt": "„MuseumPass“ galioja"
+    },
+    "hours": "08:30 - 18:30",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "60 metre derinliğinde dev bir obruğun çevresine kurulmuş antik Kilikya kenti, bazilikalar ve kaya kabartmaları.",
+      "en": "Ancient Cilician city built around a dramatic 60-meter-deep limestone sinkhole with basilicas and rock reliefs.",
+      "de": "Antike kilikische Stadt, erbaut um eine dramatische, 60 Meter tief gelegene Kalkstein-Doline mit Basiliken und Felsreliefs.",
+      "pl": "Starożytne miasto kilijskie zbudowane wokół spektakularnej, głębokiej na 60 metrów wapiennej doliny zapadowej z bazylikami i reliefami skalnymi.",
+      "ru": "Древний киликийский город, построенный вокруг впечатляющего 60-метрового известкового карстового провала с базиликами и скальными рельефами.",
+      "nl": "Antieke Ciliciaanse stad gebouwd rondom een dramatisch, 60 meter diep kalkstenen zinkgat met basiliekruïnes en rotsreliëfs.",
+      "lt": "Senovinis Kilikijos miestas, pastatytas aplink įspūdingą 60 metrų gylio kalkakmenio smegduobę su bazilikomis ir uolų reljefais."
+    },
+    "description": {
+      "tr": "MÖ 3. yüzyıldan Bizans dönemine kadar yerleşim gören Kanlıdivane, dev doğal çöküntünün etrafında yükselen kulesi, 4 kilisesi ve duvarlardaki insan kabartmalarıyla eşsizdir.",
+      "en": "Inhabited from the 3rd century BC through Byzantine times, Kanlıdivane encircles a massive natural sinkhole lined with ancient towers, basilicas, and carved reliefs.",
+      "de": "Bewohnt vom 3. Jahrhundert v. Chr. bis in die byzantinische Zeit, umschließt Kanlıdivane eine riesige natürliche Doline, die mit antiken Türmen, Basiliken und gemeißelten Reliefs gesäumt ist.",
+      "pl": "Zamieszkane od III wieku p.n.e. do czasów bizantyjskich, Kanlıdivane otacza ogromną naturalną leję krasową wyłożoną starożytnymi wieżami, bazylikami i rzeźbionymi reliefami.",
+      "ru": "Обитаемый с III века до н. э. до византийских времен, Канлыдиване окружает огромный природный провал, усеченный древними башнями, базиликами и резными рельефами.",
+      "nl": "Bewoond vanaf de 3e eeuw v.Chr. tot in de Byzantijnse tijd, omringt Kanlıdivane een enorm natuurlijk zinkgat dat is omzoomd met oude torens, basilieken en uitگهgehouwen reliëfs.",
+      "lt": "Apgyvendintas nuo III a. pr. m. e. iki Bizantijos laikų, Kanlıdivanė juosia didžiulę natūralią smegduobę, apsuptą senovinių bokštų, bazilikų ir iškaltų reljefų."
+    },
+    "insiderTip": {
+      "tr": "Obruğun iç duvarlarındaki Roma dönemi aile kabartmalarını görmek için merdivenlerden aşağıya göz at.",
+      "en": "Peer down into the sinkhole walls to spot the remarkably preserved Roman family rock reliefs.",
+      "de": "Blicken Sie hinab in die Wände der Doline, um die bemerkenswert erhaltenen römischen Familien-Felsreliefs zu entdecken.",
+      "pl": "Spojrzyj w dół w ściany zapadliska, aby dostrzec niezwykle dobrze zachowane rzymskie rodzinne reliefy skalne.",
+      "ru": "Загляните в стены провала, чтобы заметить удивительно хорошо сохранившиеся римские семейные скальные рельефы.",
+      "nl": "Speur naar beneden in de wanden van het zinkgat om de opmerkelijk goed bewaard gebleven Romeinse familierotsreliëfs te ontdekken.",
+      "lt": "Pažvelkite į smegduobės sienas ir pamatysite stebėtinai gerai išsilaikiusius romėnų šeimos uolų reljefus."
+    },
+    "tags": {
+      "tr": [
+        "Antik Kent",
+        "Obruk",
+        "Kilikya"
+      ],
+      "en": [
+        "Ancient City",
+        "Sinkhole",
+        "Cilicia"
+      ],
+      "de": [
+        "Antike Stadt",
+        "Doline",
+        "Kilikien"
+      ],
+      "pl": [
+        "Starożytne miasto",
+        "Leja krasowa",
+        "Kilikia"
+      ],
+      "ru": [
+        "Древний город",
+        "Карстовый провал",
+        "Киликия"
+      ],
+      "nl": [
+        "Antieke stad",
+        "Zinkgat",
+        "Cilicië"
+      ],
+      "lt": [
+        "Senovinis miestas",
+        "Smegduobė",
+        "Kilikija"
+      ]
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Kanlidivane_%28Kanytelleis%29_Ruin%2CErdemli%2CMersin%2CTurkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "mersin-astim-magarasi",
+    "cityId": "mersin",
+    "name": {
+      "tr": "Astım Mağarası",
+      "en": "Astım (Dilek) Cave",
+      "de": "Astım-Höhle (Wunsch-Höhle)",
+      "pl": "Jaskinia Astım (Życzeń)",
+      "ru": "Пещера Астым (Желаний)",
+      "nl": "Astım-grot (Wensgrot)",
+      "lt": "Astım (Norų) urvas"
+    },
+    "category": "nature",
+    "neighborhood": "Narlıkuyu, Silifke",
+    "lat": 36.4538,
+    "lng": 34.1045,
+    "rating": 4.6,
+    "reviewCount": 4400,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Cennet-Cehennem biletiyle ortak",
+      "en": "Combined with Heaven & Hell ticket",
+      "de": "Kombinierbar mit dem Ticket für Himmel & Hölle",
+      "pl": "W połączeniu z biletem do Nieba i Piekła",
+      "ru": "Совмещается с билетом в Рай и Ад",
+      "nl": "Te combineren met het ticket voor Hemel & Hel",
+      "lt": "Suderinama su Dangaus ir Pragaro bilietu"
+    },
+    "hours": "08:30 - 18:30",
+    "durationMinutes": 40,
+    "shortDesc": {
+      "tr": "Cennet-Cehennem Obrukları'na 300 m mesafede, nemli havası ve dev sarkıt-dikit galerileriyle ünlü mağara.",
+      "en": "Lushly decorated limestone cavern 300m from Heaven & Hell Sinkholes, famous for its humid microclimate.",
+      "de": "Prächtig ausgestattete Kalksteinhöhle, 300 Meter von den Himmel-und-Hölle-Dolinen entfernt, berühmt für ihr feuchtes Mikroklima.",
+      "pl": "Bujnie udekorowana jaskinia wapienna oddalona o 300 metrów od zapadlisk Nieba i Piekła, słynąca z wilgotnego mikroklimatu.",
+      "ru": "Пышно украшенная известняковая пещера в 300 метрах от провалов Рай и Ад, славящаяся своим влажным микроклиматом.",
+      "nl": "Weelderig versierde kalksteengrot op 300 meter van de Hemel & Hel-zinkgaten, beroemd om haar vochtige microklimaat.",
+      "lt": "Vešliai papuoštas kalkakmenio urvas, esantis už 300 metrų nuo Dangaus ir Pragaro smegduobių, garsėjantis drėgnu mikroklimatu."
+    },
+    "description": {
+      "tr": "Spiral demir merdivenle 15 metre derine inilen Astım Mağarası, 200 metre uzunluğundaki galerileri ve milyonlarca yılda oluşmuş görkemli sarkıt-dikitleriyle büyüler.",
+      "en": "Reached via a spiral staircase descending 15 meters, Astım Cave winds 200 meters through illuminated chambers of dramatic stalactites and stalagmites.",
+      "de": "Erreichbar über eine Wendeltreppe, die 15 Meter hinabführt, windet sich die Astım-Höhle 200 Meter durch beleuchtete Kammern mit dramatischen Stalaktiten und Stalagmiten.",
+      "pl": "Do jaskini Astım dociera się krętymi schodami schodzącymi 15 metrów w dół, które wiją się przez 200 metrów przez oświetlone komory pełne spektakularnych stalaktytów i stalagmitów.",
+      "ru": "До пещеры Астым можно добраться по винтовой лестнице, спускающейся на 15 метров вниз; она петляет на 200 метров через освещенные залы с впечатляющими сталактитами и сталагмитами.",
+      "nl": "Bereikbaar via een spiltrap die 15 meter naar beneden leidt, slingert de Astım-grot 200 meter door verlichte kamers vol dramatische stalactieten en stalagmieten.",
+      "lt": "Į Astım urvą patenkama sraigtiniais laiptais, nusileidžiančiais 15 metrų žemyn; urvas vingiuoja 200 metrų per apšviestas sales su įspūdingais stalaktitais ir stalagmitais."
+    },
+    "insiderTip": {
+      "tr": "Cennet-Cehennem gezisinin hemen ardından uğra; yazın dışarısı 38°C iken içerisi serin 15°C'dir.",
+      "en": "Pair directly with Heaven & Hell Sinkholes—the cave stays a refreshing 15°C even on scorching summer days.",
+      "de": "Ideal direkt mit den Himmel-und-Hölle-Dolinen zu kombinieren – die Höhle bleibt selbst an heißen Sommertagen angenehme 15 °C kühl.",
+      "pl": "Połącz bezpośrednio z zapadliskami Nieba i Piekła – w jaskini panuje orzeźwiająca temperatura 15°C nawet w upalne letnie dni.",
+      "ru": "Идеально сочетается с провалами Рай и Ад — в пещере сохраняется освежающая температура +15°C даже в знойные летние дни.",
+      "nl": "Ideaal te combineren met de Hemel & Hel-zinkgaten – in de grot blijft het zelfs op smoren hete zomerdagen een verfrissende 15°C.",
+      "lt": "Puikiai dera su Dangaus ir Pragaro smegduobėmis – urve išlieka gaivi 15 °C temperatūra net ir karščiausiomis vasaros dienomis."
+    },
+    "tags": {
+      "tr": [
+        "Mağara",
+        "Doğa",
+        "Silifke"
+      ],
+      "en": [
+        "Cave",
+        "Nature",
+        "Silifke"
+      ],
+      "de": [
+        "Höhle",
+        "Natur",
+        "Silifke"
+      ],
+      "pl": [
+        "Jaskinia",
+        "Przyroda",
+        "Silifke"
+      ],
+      "ru": [
+        "Пещера",
+        "Природа",
+        "Силифке"
+      ],
+      "nl": [
+        "Grot",
+        "Natuur",
+        "Silifke"
+      ],
+      "lt": [
+        "Urvas",
+        "Gamta",
+        "Silifkė"
+      ]
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Ast%C4%B1m_Ma%C4%9Faras%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "mersin-tarsus-selalesi",
+    "cityId": "mersin",
+    "name": {
+      "tr": "Tarsus Şelalesi",
+      "en": "Tarsus Waterfall",
+      "de": "Tarsus-Wasserfall",
+      "pl": "Wodospad Tarsus",
+      "ru": "Водопад Тарсус",
+      "nl": "Waterval van Tarsus",
+      "lt": "Tarsuso krioklys"
+    },
+    "category": "nature",
+    "neighborhood": "Tarsus",
+    "lat": 36.9325,
+    "lng": 34.8967,
+    "rating": 4.5,
+    "reviewCount": 7200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "24 saat / 24/7",
+    "durationMinutes": 50,
+    "shortDesc": {
+      "tr": "Berdan Çayı'nın antik Roma kaya mezarlarının üzerinden döküldüğü serin şelale ve çay bahçeleri.",
+      "en": "Cascading Berdan River waterfall tumbling over ancient Roman rock tombs in historic Tarsus.",
+      "de": "Kaskadenartiger Wasserfall des Berdan-Flusses, der über antike römische Felsgräber im historischen Tarsus stürzt.",
+      "pl": "Kaskadowy wodospad rzeki Berdan spadający na starożytne rzymskie grobowce wykyte w skale w historycznym Tarsus.",
+      "ru": "Каскадный водопад реки Бердан, низвергающийся на древние римские скальные гробницы в историческом Тарсусе.",
+      "nl": "Cاسcaderende waterval van de rivier de Berdan die over antieke Romeinse rotsgraven klettert in het historische Tarsus.",
+      "lt": "Kaskadinis Berdano upės krioklys, krentantis per senovines romėnų uolų kapavietes istoriniame Tarsuse."
+    },
+    "description": {
+      "tr": "Roma döneminde mezarlık alanı olarak kullanılan konglomera kayalıkların üzerinden dökülen Tarsus Şelalesi, yaz sıcağında su sesi eşliğinde mola vermek için idealdir.",
+      "en": "Tumbling over ancient Roman-era rock-cut tombs, Tarsus Waterfall is surrounded by shaded tea gardens and local tantuni spots.",
+      "de": "Der Tarsus-Wasserfall stürzt über in den Fels gehauene Gräber aus römischer Zeit und ist von schattigen Teegärten und lokalen Tantuni-Lokalen umgeben.",
+      "pl": "Spadający na starożytne rzymskie grobowce wykyte w skale, wodospad Tarsus otoczony jest zacienionymi ogrodami herbacianymi i lokalnymi punktami z tantuni.",
+      "ru": "Низвергаясь над древними римскими высеченными в скале гробницами, водопад Тарсус окружен тенистыми чайными садами и местными закусочными с тантуни.",
+      "nl": "Neerstrumend over antieke, in de rotsen uitgehouwen graven uit de Romeinse tijd, wordt de waterval van Tarsus omringd door schaduwrijke theetuinen en lokale tantuni-tentjes.",
+      "lt": "Kritantis per senovines romėnų laikų uolas iškaltas kapavietes, Tarsuso krioklys yra apsuptas šešėlyje skendinčių arbatos sodų ir vietinių „tantuni“ užkandinių."
+    },
+    "insiderTip": {
+      "tr": "Şelale sonrası Tarsus merkezde gerçek Tarsus humusunu ve cezeryeyi mutlaka dene.",
+      "en": "After the waterfall, head into downtown Tarsus for authentic warm Tarsus hummus and carrot cezerye.",
+      "de": "Gehen Sie nach dem Wasserfall ins Stadtzentrum von Tarsus, um authentischen warmen Tarsus-Hummus und Karotten-Cezerye zu probieren.",
+      "pl": "Po wizycie przy wodospadzie udaj się do centrum Tarsus na autentyczny, ciepły hummus z Tarsus i marchewkowe cezerye.",
+      "ru": "После водопада направляйтесь в центр Тарсуса за аутентичным теплым хумусом по-тарсусски и морковным десертом дзезрие.",
+      "nl": "Ga na de waterval het centrum van Tarsus in voor authentieke warme Tarsus-hummus en wortel-cezerye.",
+      "lt": "Po krioklio keliaukite į Tarsuso miesto centrą paskanauti autentiško šilto Tarsuso humuso ir morkų „cezerye“."
+    },
+    "tags": {
+      "tr": [
+        "Şelale",
+        "Doğa",
+        "Tarsus"
+      ],
+      "en": [
+        "Waterfall",
+        "Nature",
+        "Tarsus"
+      ],
+      "de": [
+        "Wasserfall",
+        "Natur",
+        "Tarsus"
+      ],
+      "pl": [
+        "Wodospad",
+        "Przyroda",
+        "Tarsus"
+      ],
+      "ru": [
+        "Водопад",
+        "Природа",
+        "Тарсус"
+      ],
+      "nl": [
+        "Waterval",
+        "Natuur",
+        "Tarsus"
+      ],
+      "lt": [
+        "Krioklys",
+        "Gamta",
+        "Tarsusas"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Waterfall_Berdan.jpg/1280px-Waterfall_Berdan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "mersin-st-paul-kuyusu",
+    "cityId": "mersin",
+    "name": {
+      "tr": "St. Paul Kuyusu ve Tarihi Tarsus Evleri",
+      "en": "St. Paul's Well & Old Tarsus Houses",
+      "de": "Paulusbrunnen & Alte Tarsus-Häuser",
+      "pl": "Studnia św. Pawła i Stare Domy Tarsus",
+      "ru": "Колодец св. Павла и старые дома Тарсуса",
+      "nl": "Put van St. Paulus & Oude Tarsus-huizen",
+      "lt": "Šv. Pauliaus šulinys ir senieji Tarsuso namai"
+    },
+    "category": "historical",
+    "neighborhood": "Kızılmurat, Tarsus",
+    "lat": 36.9177,
+    "lng": 34.8922,
+    "rating": 4.6,
+    "reviewCount": 3100,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart geçerli",
+      "en": "MuseumPass valid",
+      "de": "MuseumPass gültig",
+      "pl": "MuseumPass ważny",
+      "ru": "MuseumPass действителен",
+      "nl": "MuseumPass geldig",
+      "lt": "„MuseumPass“ galioja"
+    },
+    "hours": "08:30 - 17:30",
+    "durationMinutes": 50,
+    "shortDesc": {
+      "tr": "Havarilerden Aziz Pavlus'un doğduğu evin avlusundaki kutsal kuyu ve restore edilmiş tarihi Tarsus sokakları.",
+      "en": "Sacred courtyard well at the birthplace of Apostle Paul, surrounded by restored Ottoman-era Tarsus mansions.",
+      "de": "Heiliger Hofbrunnen am Geburtsort des Apostels Paulus, umgeben von restaurierten Tarsus-Villen aus der Osmanenzeit.",
+      "pl": "Święta studnia na dziedzińcu w miejscu narodzin apostoła Pawła, otoczona odrestaurowanymi rezydencjami z epoki osmańskiej w Tarsus.",
+      "ru": "Священный колодец во дворе на месте рождения апостола Павла, окруженный отреставрированными особняками османской эпохи в Тарсусе.",
+      "nl": "Heilige binnenplaatsput bij de geboorteplaats van apostel Paulus, omringd door gerestaureerde Ottomaanse herenhuizen in Tarsus.",
+      "lt": "Šventas kiemo šulinys apaštalo Pauliaus gimtinėje, apsuptas restauruotų osmanų epochos Tarsuso rezidencijų."
+    },
+    "description": {
+      "tr": "UNESCO Geçici Listesi'nde yer alan St. Paul Kuyusu, Hristiyanlık tarihinin en önemli hac noktalarından biridir; çevresindeki cumbalı tarihi Tarsus sokakları yürümek için çok keyiflidir.",
+      "en": "An important UNESCO-tentative pilgrimage site marking the home of St. Paul, framed by atmospheric cobblestone alleys and historic stone houses.",
+      "de": "Eine wichtige, auf der Tentativliste der UNESCO stehende Pilgerstätte, die das Heimatshaus des Hl. Paulus markiert, umrahmt von stimmungsvollen Kopfsteinpflastergassen und historischen Steinhäusern.",
+      "pl": "Ważne miejsce pielgrzymkowe znajdujące się na liście informacyjnej UNESCO, oznaczające dom św. Pawła, otoczone klimatycznymi brukowanymi uliczkami i historycznymi kamiennymi domami.",
+      "ru": "Важное место паломничества, входящее в предварительный список ЮНЕСКО, отмечающее дом св. Павла, обрамленное атмосферными мощеными улочками и историческими каменными домами.",
+      "nl": "Een belangrijk op de UNESCO-tentative lijst staand pelgrimsoord dat het huis van St. Paulus markeert, omlijst door sfeervolle geplaveide steegjes en historische stenen huizen.",
+      "lt": "Svarbi UNESCO preliminariojo sąrašo piligrimystės vieta, žyminti Šv. Pauliaus namus, įrėminta atmosferinių akmenimis grįstų skersgatvių ir istorinių akmeninių namų."
+    },
+    "insiderTip": {
+      "tr": "Hemen yakındaki Roma Yolu (Antik Cadde) ve Kleopatra Kapısı'nı da aynı yürüyüş rotasına ekle.",
+      "en": "Easily walk from here to the excavated Ancient Roman Road and Cleopatra's Gate in 10 minutes.",
+      "de": "Gehen Sie von hier aus in nur 10 Minuten zu Fuß zur ausgegrabenen antiken Römerstraße und zum Kleopatrator",
+      "pl": "Stąd można w 10 minut dojść pieszo do odsłoniętej starożytnej drogi rzymskiej i Bramy Kleopatry.",
+      "ru": "Отсюда можно за 10 минут дойти пешком до раскопанной древней римской дороги и ворот Клеопатры.",
+      "nl": "Loop vanaf hier in 10 minuten naar de opgegraven antieke Romeinse weg en de Poort van Cleopatra.",
+      "lt": "Iš čia pėsčiomis per 10 minučių nueisite iki atkastojo senovinio romėnų kelio ir Kleopatros vartai."
+    },
+    "tags": {
+      "tr": [
+        "Tarih",
+        "UNESCO",
+        "Tarsus"
+      ],
+      "en": [
+        "History",
+        "UNESCO",
+        "Tarsus"
+      ],
+      "de": [
+        "Geschichte",
+        "UNESCO",
+        "Tarsus"
+      ],
+      "pl": [
+        "Historia",
+        "UNESCO",
+        "Tarsus"
+      ],
+      "ru": [
+        "История",
+        "ЮНЕСКО",
+        "Тарсус"
+      ],
+      "nl": [
+        "Geschiedenis",
+        "UNESCO",
+        "Tarsus"
+      ],
+      "lt": [
+        "Istorija",
+        "UNESCO",
+        "Tarsusas"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/St_Paul_well%2C_Tarsus.jpg/1280px-St_Paul_well%2C_Tarsus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "mersin-adamkayalar",
+    "cityId": "mersin",
+    "name": {
+      "tr": "Adamkayalar Kabartmaları",
+      "en": "Adamkayalar Rock Reliefs",
+      "de": "Felsreliefs von Adamkayalar",
+      "pl": "Reliefy skalne Adamkayalar",
+      "ru": "Скальные рельефы Адамкаялар",
+      "nl": "Rotsreliëfs van Adamkayalar",
+      "lt": "Adamkajalar uolų reljefai"
+    },
+    "category": "historical",
+    "neighborhood": "Kızkalesi, Erdemli",
+    "lat": 36.4981,
+    "lng": 34.1292,
+    "rating": 4.7,
+    "reviewCount": 2400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "Gün doğumu - gün batımı",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Şeytan Deresi Kanyonu'nun dik yamaçlarına 2.000 yıl önce oyulmuş 17 gizemli insan figürü kabartması.",
+      "en": "Seventeen mysterious 2,000-year-old human figures carved high into the sheer cliffs of Devil's Creek Canyon.",
+      "de": "Siebzehn mysteriöse, 2.000 Jahre alte menschliche Figuren, die hoch in die steilen Klippen der Teufelsschlucht gehauen wurden.",
+      "pl": "Siedemnaście tajemniczych, liczących 2000 lat ludzkich postaci wykutych wysoko w stromych klifach kanionu Potoku Diabła.",
+      "ru": "Семнадцать таинственных 2000-летних человеческих фигур, высеченных высоко в отвесных скалах каньона Дьявольского ручья.",
+      "nl": "Zeventien mysterieuze 2000 jaar oude menselijke figuren die hoog in de steile kliffen van de Duivelskloof zijn uitgehouwen.",
+      "lt": "Septyniolika paslaptingų 2000 metų senumo žmogaus figūrų, iškaltų aukštai statiuose Velnio upelio kanjono skardžiuose."
+    },
+    "description": {
+      "tr": "Kızkalesi'nin kuzeyindeki derin kanyonun kayalıklarına Roma döneminde işlenmiş 11 erkek, 4 kadın, 2 çocuk ve dağ keçisi kabartmaları Anadolu'nun en etkileyici açık hava anıtlarındandır.",
+      "en": "Carved into vertical canyon walls above Kızkalesi in Roman times, these 17 life-sized reliefs depict ancient soldiers, banquets, and mountain goats.",
+      "de": "In die senkrechten Schluchtwände oberhalb von Kızkalesi in römischer Zeit gemeißelt, zeigen diese 17 lebensgroßen Reliefs antike Soldaten, Bankette und Bergziegen.",
+      "pl": "Wykute w pionowych ścianach kanionu nad Kızkalesi w czasach rzymskich, te 17 naturalnej wielkości reliefów przedstawia starożytnych żołnierzy, uczty i kozy górskie.",
+      "ru": "Высеченные в вертикальных стенах каньона над Кызкалеси в римские времена, эти 17 рельефов в натуральную величину изображают древних солдат, пиршества и горных козлов.",
+      "nl": "Uitgehouwen in verticale rotswanden boven Kızkalesi in de Romeinse tijd, beelden deze 17 levensgrote reliëfs antieke soldaten, banketten en berggeiten af.",
+      "lt": "Romėnų laikais iškalti vertikaliose kanjono sienose virš Kizkalesio, šie 17 natūralaus dydžio reljefų vaizduoja senovės kareivius, pokylius ir kalnų ožkas."
+    },
+    "insiderTip": {
+      "tr": "Kabartmalara inen patika kayalık ve diktir; kesinlikle spor ayakkabıyla git ve su al.",
+      "en": "The descent into the canyon is rocky and steep—wear proper sneakers and bring water.",
+      "de": "Der Abstieg in die Schlucht ist steinig und steil – tragen Sie geeignete Turnschuhe und bringen Sie Wasser mit.",
+      "pl": "Zejście do kanionu jest kamieniste i strome – załóż odpowiednie tenisówki i zabierz wodę.",
+      "ru": "Спуск в каньон каменистый и крутой — наденьте подходящие кроссовки и возьмите воду.",
+      "nl": "De afdaling de kloof in is rotsachtig en steil – draag goede sneakers en neem water mee.",
+      "lt": "Nusileidimas į kanjoną yra akmenuotas ir stačias – avėkite tinkamus sportbačius ir pasiimkite vandens."
+    },
+    "tags": {
+      "tr": [
+        "Kabartma",
+        "Kanyon",
+        "Arkeoloji"
+      ],
+      "en": [
+        "Reliefs",
+        "Canyon",
+        "Archaeology"
+      ],
+      "de": [
+        "Reliefs",
+        "Canyon",
+        "Archäologie"
+      ],
+      "pl": [
+        "Reliefy",
+        "Kanjon",
+        "Archeologia"
+      ],
+      "ru": [
+        "Рельефы",
+        "Каньон",
+        "Археология"
+      ],
+      "nl": [
+        "Reliëfs",
+        "Kloof",
+        "Archeologie"
+      ],
+      "lt": [
+        "Reljefai",
+        "Kanjonas",
+        "Archeologija"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Adamkayalar%2C_Mersin_2016-11-19_01-1.jpg/1280px-Adamkayalar%2C_Mersin_2016-11-19_01-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "hatay-st-pierre",
+    "cityId": "hatay",
+    "name": {
+      "tr": "St. Pierre Anıt Müzesi (Mağara Kilisesi)",
+      "en": "Church of St. Peter (Cave Church)",
+      "de": "Kirche des Hl. Petrus (Höhlenkirche)",
+      "pl": "Kościół św. Piotra (Kościół Jaskiniowy)",
+      "ru": "Церковь Св. Петра (Пещерная церковь)",
+      "nl": "Sint-Pieterskerk (Grotkerk)",
+      "lt": "Šv. Petro bažnyčia (Urvo bažnyčia)"
+    },
+    "category": "historical",
+    "neighborhood": "Antakya",
+    "lat": 36.2092,
+    "lng": 36.1782,
+    "rating": 4.7,
+    "reviewCount": 6800,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "MüzeKart geçerli",
+      "en": "MuseumPass valid",
+      "de": "MuseumPass gültig",
+      "pl": "MuseumPass ważny",
+      "ru": "MuseumPass действителен",
+      "nl": "MuseumPass geldig",
+      "lt": "„MuseumPass“ galioja"
+    },
+    "hours": "08:30 - 17:30",
+    "durationMinutes": 50,
+    "shortDesc": {
+      "tr": "Hristiyanlık tarihinin ilk mağara kiliselerinden biri; 'Hristiyan' adının ilk kez verildiği kutsal mekan.",
+      "en": "One of Christianity's earliest cave churches, carved into Mount Starius where followers were first called Christians.",
+      "de": "Eine der frühesten Höhlenkirchen des Christentums, in den Berg Starius gehauen, wo die Anhänger erstmals Christen genannt wurden.",
+      "pl": "Jeden z najwcześniejszych kościołów jaskiniowych chrześcijaństwa, wykuty w Górze Starius, gdzie wyznawców po raz pierwszy nazwany chrześcijanami.",
+      "ru": "Одна из ранних христианских пещерных церквей, высеченная в горе Стариус, где последователи впервые были названы христианами.",
+      "nl": "Een van de vroegste grotkerken van het christendom, uitgehouwen in de berg Starius waar volgelingen voor het eerst christenen werden genoemd.",
+      "lt": "Viena iš ankstyviausiųjų krikščionybės urvo bažnyčių, iškaltų Stariaus kalne, kur pasekėjai pirmą kartą buvo pavadinti krikščionimis."
+    },
+    "description": {
+      "tr": "Habib-i Neccar Dağı eteklerinde kayaya oyulmuş kilise, 4-5. yüzyıl taban mozaikleri, taş sunağı ve gizli kaçış tüneliyle dünyanın en önemli inanç mirası duraklarındandır.",
+      "en": "Carved into the mountainside above Antakya, this sacred grotto preserves 4th-century floor mosaics, a stone altar, and an ancient escape tunnel.",
+      "de": "Diese in den Hang über Antakya geschlagene heilige Grotte bewahrt Mosaikböden aus dem 4. Jahrhundert, einen Steinaltar und einen antiken Fluchttunnel.",
+      "pl": "Wykuta w zboczu góry nad Antakią, ta święta grota zachowuje IV-wieczne mozaiki podłogowe, kamienny ołtarz oraz starożytny tunel ucieczkowy.",
+      "ru": "Высеченный в склоне горы над Антакьей, этот священный грот сохранил напольные мозаики IV века, каменный алтарь и древний побеговый туннель.",
+      "nl": "Uitgehouwen in de bergwand boven Antakya, bewaart deze heilige grot 4e-eeuwse vloermozaïeken, een stenen altaar en een oude vluchttunnel.",
+      "lt": "Šis šventas gultas, iškaltas kalno šlaite virš Antakijos, saugo IV a. grindų mozaikas, akmeninį altorių ir senovinį pabėgimo tunelį."
+    },
+    "insiderTip": {
+      "tr": "Kilisenin hemen yukarısındaki kayaya oyulmuş dev 'Cehennem Kayıkçısı' (Kharon) kabartmasını da mutlaka gör.",
+      "en": "Walk 200m along the hillside path to see the massive rock-carved Charon (Ferryman of Hades) relief.",
+      "de": "Gehen Sie 200 m den Hangweg entlang, um das massive, in den Fels gehauene Relief des Charon (Fährmann des Hades) zu sehen.",
+      "pl": "Przejdź 200 m ścieżką zboczem góry, aby zobaczyć masywna płaskorzeźbę Charona (przewoźnika z Hadesu) wykutą w skale.",
+      "ru": "Пройдите 200 м по тропе вдоль склона горы, чтобы увидеть массивный рельеф Харона (перевозчика Аида), высеченный в скале.",
+      "nl": "Wandel 200 meter langs het pad op de helling om het enorme, in de rotsen uitgehouwen reliëf van Charon (de veerman van Hades) te zien.",
+      "lt": "Paėjėkite 200 m šlaito taku, kad pamatytumėte masyvų akmenyje iškaltą Charono (Hado keltininko) bareljefą."
+    },
+    "tags": {
+      "tr": [
+        "Kilise",
+        "İnanç Turizmi",
+        "UNESCO"
+      ],
+      "en": [
+        "Church",
+        "Heritage",
+        "UNESCO"
+      ],
+      "de": [
+        "Kirche",
+        "Kulturerbe",
+        "UNESCO"
+      ],
+      "pl": [
+        "Kościół",
+        "Dziedzictwo",
+        "UNESCO"
+      ],
+      "ru": [
+        "Церковь",
+        "Наследие",
+        "ЮНЕСКО"
+      ],
+      "nl": [
+        "Kerk",
+        "Erfgoed",
+        "UNESCO"
+      ],
+      "lt": [
+        "Bažnyčia",
+        "Paveldas",
+        "UNESCO"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Antioch_Saint_Pierre_Church_Front.JPG/1280px-Antioch_Saint_Pierre_Church_Front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "hatay-vakifli-koyu",
+    "cityId": "hatay",
+    "name": {
+      "tr": "Vakıflı Köyü",
+      "en": "Vakıflı Village",
+      "de": "Dorf Vakıflı",
+      "pl": "Wieś Vakıflı",
+      "ru": "Деревня Вакифлы",
+      "nl": "Vakıflı-dorp",
+      "lt": "Vakıflı kaimas"
+    },
+    "category": "culture",
+    "neighborhood": "Samandağ",
+    "lat": 36.1449,
+    "lng": 35.9744,
+    "rating": 4.8,
+    "reviewCount": 4100,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "Gün boyu / All day",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Musa Dağı eteklerinde portakal ve limon bahçeleriyle çevrili, organik ürünleri ve huzuruyla ünlü tarihi köy.",
+      "en": "Fragrant citrus-grove village on the slopes of Mount Moses, famed for organic jams, stone church, and warm hospitality.",
+      "de": "Duftendes Zitrusplantagen-Dorf an den Hängen des Mosesberges, berühmt für Bio-Marmeladen, Steinkirche und herzliche Gastfreundschaft.",
+      "pl": "Pachnąca wieś gajów cytrusowych na zboczach Góry Mojżesza, słynąca z ekologicznych dżemów, kamiennego kościoła i ciepłej gościnności.",
+      "ru": "Ароматная деревня цитрусовых рощ на склонах горы Моисей, славящаяся органическими джемами, каменной церковью и теплым гостеприимством.",
+      "nl": "Geurig citrusboomgaarden-dorp op de hellingen van de berg Moses, beroemd om biologische jam, een stenen kerk en warme gastvrijheid.",
+      "lt": "Kvepiantis citrusinių vaisių giraičių kaimas ant Mozės kalno šlaitų, garsėjantis ekologiškais uogienėmis, akmenine bažnyčia ir šiltu svetingumu."
+    },
+    "description": {
+      "tr": "Akdeniz'e bakan yemyeşil yamaçta kurulu Vakıflı Köyü, taş kilisesi, köy kadınlarının ürettiği organik nar ekşisi, defne sabunu, reçelleri ve asırlık çınar altı kahvesiyle çok özel bir duraktır.",
+      "en": "Overlooking the Mediterranean from lush citrus groves, Vakıflı is known for its stone church, women's organic cooperative, and peaceful village square.",
+      "de": "Mit Blick auf das Mittelmeer inmitten üppiger Zitrusgärten ist Vakıflı für seine Steinkirche, die Bio-Frauenkooperative und den friedlichen Dorfplatz bekannt.",
+      "pl": "Wychodząc na Morze Śródziemne z bujnych gajów cytrusowych, Vakıflı słynie z kamiennego kościoła, kobiecej spółdzielni ekologicznej i spokojnego wiejskiego placu.",
+      "ru": "Возвышаясь над Средиземным морем среди пышных цитрусовых рощ, Вакифлы известна своей каменной церковью, женским органическим кооперативом и мирной деревенской площадью.",
+      "nl": "Uitkijkend over de Middellandse Zee vanuit weelderige citrusboomgaarden staat Vakıflı bekend om zijn stenen kerk, biologische vrouwencoöperatie en vredig dorpsplein.",
+      "lt": "Žvelgdamas į Viduržemio jūrą iš vešlių citrusinių vaisių giraičių, Vakıflı garsėja savo akmenine bažnyčia, moterų ekologiniu kooperatyvu ir taikia kaimo aikšte."
+    },
+    "insiderTip": {
+      "tr": "Köy meydanındaki kadın kooperatifinden ev yapımı turunç reçeli ve gerçek defne sabunu alabilirsin.",
+      "en": "Stop by the village women's cooperative for homemade bitter-orange jam and cold-pressed laurel soap.",
+      "de": "Besuchen Sie die Frauenkooperative des Dorfes für selbstgemachte Bitterorangenmarmelade und kaltgepresste Lorbeerseife.",
+      "pl": "Wstąp do wiejskiej spółdzielni kobiecej po domowy dżem z gorzkich pomarańczy i tłoczone na zimno mydło laurowe.",
+      "ru": "Загляните в деревенский женский кооператив за домашним джемом из горького апельсина и лавровым мылом холодного отжима.",
+      "nl": "Kom langs bij de vrouwencoöperatie van het dorp voor zelfgemaakte bitterkoekjesjam en koudgeperste laurierzeep.",
+      "lt": "Užsukite į kaimo moterų kooperatyvą naminės kartiųjų apelsinų uogienės ir šalto spaudimo lauro muilo."
+    },
+    "tags": {
+      "tr": [
+        "Köy",
+        "Organik",
+        "Kültür"
+      ],
+      "en": [
+        "Village",
+        "Organic",
+        "Culture"
+      ],
+      "de": [
+        "Dorf",
+        "Bio",
+        "Kultur"
+      ],
+      "pl": [
+        "Wieś",
+        "Ekologiczne",
+        "Kultura"
+      ],
+      "ru": [
+        "Деревня",
+        "Органический",
+        "Культура"
+      ],
+      "nl": [
+        "Dorp",
+        "Biologisch",
+        "Cultuur"
+      ],
+      "lt": [
+        "Kaimas",
+        "Ekologiškas",
+        "Kultūra"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Vak%C4%B1fl%C4%B1_village_after_7.8_magnitude_earthquake_2.jpg/1280px-Vak%C4%B1fl%C4%B1_village_after_7.8_magnitude_earthquake_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "hatay-harbiye-selaleleri",
+    "cityId": "hatay",
+    "name": {
+      "tr": "Harbiye (Defne) Şelaleleri",
+      "en": "Harbiye (Daphne) Waterfalls",
+      "de": "Harbiye-Wasserfälle (Daphne)",
+      "pl": "Wodospady Harbiye (Dafne)",
+      "ru": "Водопады Харбие (Дафна)",
+      "nl": "Harbiye (Daphne) Watervallen",
+      "lt": "Harbiye (Dafnės) kriokliai"
+    },
+    "category": "nature",
+    "neighborhood": "Defne",
+    "lat": 36.1359,
+    "lng": 36.1462,
+    "rating": 4.6,
+    "reviewCount": 7500,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "08:00 - 23:00",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Apollon ve Defne mitolojisinin geçtiği, yemyeşil vadide kademeli akan serin şelaleler.",
+      "en": "Mythic waterfalls of Apollo and Daphne cascading through lush laurel-scented ravines.",
+      "de": "Mythische Wasserfälle von Apollo und Daphne, die durch üppige, nach Lorbeer duftende Schluchten stürzen.",
+      "pl": "Mityczne wodospady Apolla i Dafne spadające kaskadami przez bujne, pachnące laurami wąwozy.",
+      "ru": "Мифические водопады Аполлона и Дафны, низвергающиеся каскадами через пышные, пахнущие лавром ущелья.",
+      "nl": "Mythische watervallen van Apollo en Daphne die naar beneden stromen door weelderige, naar laurier ruikende kloven.",
+      "lt": "Mitiniai Apolo ir Dafnės kriokliai, kunkuliuojantys per vešlius, laurais kvepiančius tarpeklius."
+    },
+    "description": {
+      "tr": "Antik çağda 'Daphne' adıyla bilinen Harbiye vadisi, su sesleri, defne ağaçları, el dokuması ipek tezgahları ve yöresel Hatay mezeleri sunan teraslarıyla ünlüdür.",
+      "en": "Known in antiquity as Daphne, this verdant waterfall valley blends cascading springs with silk-weaving stalls and Hatay meze terraces.",
+      "de": "Dieses im Altertum als Daphne bekannte, grüne Wasserfalltal verbindet rauschende Quellen mit Seidenwebständen und Hatay-Meze-Terrassen.",
+      "pl": "Znana w starożytności jako Dafne, ta zielona dolina wodospadów łączy spadające kaskadami źródła ze stoiskami tkackimi i tarasami z przystawkami Hatay.",
+      "ru": "Известная в античности как Дафна, эта зеленая долина водопадов сочетает падающие родники с рядами ткачей шелка и террасами закусок Хатая.",
+      "nl": "In de oudheid bekend als Daphne, combineert deze groene watervalvallei stromende bronnen met zijdeweefkraampjes en Hatay-meze-terrassen.",
+      "lt": "Senovėje žinomas kaip Dafnė, šis žalias krioklių slėnis derina kunkuliuojančius šaltinius su šilko audimo prekystaliais ir Hatay užkandžių terasomis."
+    },
+    "insiderTip": {
+      "tr": "Şelale çevresindeki el dokuması ipek şal tezgahlarına uğra ve sıcacık Hatay künefesiyle molanı taçlandır.",
+      "en": "Browse the hand-woven silk stalls along the cascades and finish with sizzling hot Hatay künefe.",
+      "de": "Stöbern Sie an den handgewebten Seidenständen entlang der Kaskaden und genießen Sie zum Abschluss heißes Hatay-Künefe.",
+      "pl": "Przeglądaj stoiska z ręcznie tkanym jedwabiem wzdłuż kaskad i zakończ wizytę skwierczącym, gorącym Hatay künefe.",
+      "ru": "Посмотрите ряды тканей ручной работы из шелка вдоль каскадов и завершите день шипящим горячим хатайским кюнефе.",
+      "nl": "Blader door de handgeweven zijdekraampjes langs de watervallen en sluit af met rokend hete Hatay künefe.",
+      "lt": "Apžiūrėkite rankų darbo šilko prekystalius palei kaskadas ir užbaikite kelionę šnypščiančiu karštu Hatay künefe."
+    },
+    "tags": {
+      "tr": [
+        "Şelale",
+        "Mitoloji",
+        "Doğa"
+      ],
+      "en": [
+        "Waterfalls",
+        "Mythology",
+        "Nature"
+      ],
+      "de": [
+        "Wasserfälle",
+        "Mythologie",
+        "Natur"
+      ],
+      "pl": [
+        "Wodospady",
+        "Mitologia",
+        "Przyroda"
+      ],
+      "ru": [
+        "Водопады",
+        "Мифология",
+        "Природа"
+      ],
+      "nl": [
+        "Watervallen",
+        "Mythologie",
+        "Natuur"
+      ],
+      "lt": [
+        "Kriokliai",
+        "Mitologija",
+        "Gamta"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Harbiye_waterfalls_-_panoramio.jpg/1280px-Harbiye_waterfalls_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "hatay-musa-agaci",
+    "cityId": "hatay",
+    "name": {
+      "tr": "Hıdırbey Musa Ağacı (Asırlık Çınar)",
+      "en": "Hıdırbey Moses Tree (Ancient Plane Tree)",
+      "de": "Hıdırbey-Moses-Baum (Uralte Platane)",
+      "pl": "Drzewo Mojżesza w Hıdırbey (Stary Platan)",
+      "ru": "Дерево Моисея в Хыдырбее (Древний платан)",
+      "nl": "Hıdırbey Moses-boom (Oude Vlakke Boom)",
+      "lt": "Hıdırbey Mozės medis (Senovinis platanas)"
+    },
+    "category": "nature",
+    "neighborhood": "Hıdırbey, Samandağ",
+    "lat": 36.1536,
+    "lng": 35.9803,
+    "rating": 4.7,
+    "reviewCount": 5200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "24 saat / 24/7",
+    "durationMinutes": 40,
+    "shortDesc": {
+      "tr": "Gövde çapı 7,5 metreyi aşan, Hz. Musa'nın asasının yeşerdiğine inanılan anıtsal dev çınar ağacı.",
+      "en": "Monumental ancient plane tree with a 7.5-meter-wide trunk linked to the legend of Prophet Moses.",
+      "de": "Monumentale, jahrhundertealte Platane mit einem 7,5 Meter breiten Stamm, die mit der Legende des Propheten Moses verbunden ist.",
+      "pl": "Monumentalny, stary platan o pniu szerokim na 7,5 metra, powiązany z legendą o Proroku Mojżeszu.",
+      "ru": "Монументальный древний платан со стволом шириной 7,5 метра, связанный с легендой о пророке Моисее.",
+      "nl": "Monumentale oude plataan met een stam van 7,5 meter breed, gekoppeld aan de legende van profeet Mozes.",
+      "lt": "Monumentalus senovinis platanas su 7,5 metro pločio kamienu, susijęs su pranašo Mozės legenda."
+    },
+    "description": {
+      "tr": "Vakıflı Köyü'nün hemen yukarısındaki Hıdırbey'de yer alan dev çınar ağacı, serin gölgesi, dibinden akan berrak kaynak suyu ve köy pazarıyla Samandağ rotasının en huzurlu durağıdır.",
+      "en": "Towering above a cool mountain spring in Hıdırbey village, this centuries-old plane tree shades a lively local market of spices and herbs.",
+      "de": "Über einer kühlen Bergquelle im Dorf Hıdırbey spendet diese uralte Platane Schatten für einen lebendigen lokalen Gewürz- und Kräutermarkt.",
+      "pl": "Wznosząc się nad chłodnym źródłem górskim we wsi Hıdırbey, ten wiekowy platan zacienia tętniący życiem lokalny targ przypraw i ziół.",
+      "ru": "Возвышаясь над прохладным горным источником в деревне Хыдырбей, это многовековое платановое дерево дает тень оживленному местному рынку специй и трав.",
+      "nl": "Uittorenend boven een koele bergbron in het dorp Hıdırbey, biedt deze eeuwenoude plataan schaduw aan een levendige lokale markt met specerijen en kruiden.",
+      "lt": "Iškilęs virš vėsaus kalno šaltinio Hıdırbey kaimas, šis šimtmečių senumo platanas suteikia pavėsį gyvybingam vietiniam prieskonių ir žolelių turgui."
+    },
+    "insiderTip": {
+      "tr": "Titus Tüneli → Vakıflı Köyü → Musa Ağacı üçlüsünü tek bir yarım günlük Samandağ rotasında birleştir.",
+      "en": "Combine Titus Tunnel, Vakıflı Village, and Moses Tree into one effortless half-day Samandağ loop.",
+      "de": "Verbinden Sie den Titus-Tunnel, das Dorf Vakıflı und den Moses-Baum zu einer mühelosen halbtägigen Samandağ-Runde.",
+      "pl": "Połącz Tunel Tytusa, wieś Vakıflı i Drzewo Mojżesza w jedną łatwą, półdniową pętlę wokół Samandağ.",
+      "ru": "Объедините туннель Тита, деревню Вакифлы и Дерево Моисея в один легкий полудневный маршрут по Самандагу.",
+      "nl": "Combineer de Titus-tunnel, het Vakıflı-dorp en de Mozes-boom tot een moeiteloze halve dag Samandağ-lus.",
+      "lt": "Sujunkite Tito tunelį, Vakıflı kaimą ir Mozės medį į vieną lengvą pusės dienos Samandağ ratą."
+    },
+    "tags": {
+      "tr": [
+        "Anıt Ağaç",
+        "Doğa",
+        "Efsane"
+      ],
+      "en": [
+        "Ancient Tree",
+        "Nature",
+        "Legend"
+      ],
+      "de": [
+        "Uralter Baum",
+        "Natur",
+        "Legende"
+      ],
+      "pl": [
+        "Starożytne Drzewo",
+        "Przyroda",
+        "Legenda"
+      ],
+      "ru": [
+        "Древнее дерево",
+        "Природа",
+        "Легенда"
+      ],
+      "nl": [
+        "Oude Boom",
+        "Natuur",
+        "Legende"
+      ],
+      "lt": [
+        "Senovinis medis",
+        "Gamta",
+        "Legenda"
+      ]
+    }
+  },
+  {
+    "id": "hatay-payas-kulliyesi",
+    "cityId": "hatay",
+    "name": {
+      "tr": "Payas Sokullu Mehmet Paşa Külliyesi",
+      "en": "Payas Sokullu Mehmet Pasha Complex",
+      "de": "Payas Sokullu Mehmet Pascha Komplex",
+      "pl": "Kompleks Paszy Sokullu Mehmeta w Payas",
+      "ru": "Комплекс Сокуллу Мехмет-паши в Паясе",
+      "nl": "Payas Sokullu Mehmet Pasha-complex",
+      "lt": "Payas Sokullu Mehmet pašos kompleksas"
+    },
+    "category": "historical",
+    "neighborhood": "Payas",
+    "lat": 36.7524,
+    "lng": 36.2039,
+    "rating": 4.8,
+    "reviewCount": 3900,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "08:30 - 19:00",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Mimar Sinan'ın 1574 tarihli muhteşem kervansaray, arasta, hamam ve 1.350 yıllık zeytin ağacını barındıran külliyesi.",
+      "en": "1574 Mimar Sinan caravanserai & covered bazaar housing a living 1,350-year-old olive tree.",
+      "de": "Karawanserei & gedeckter Basar von Mimar Sinan aus dem Jahr 1574, in dem ein 1.350 Jahre alter, lebendiger Olivenbaum steht.",
+      "pl": "Karawanseraj i zadaszony bazar Mimara Sinana z 1574 roku, w którym mieści się żywe, 1350-letnie drzewo oliwne.",
+      "ru": "Караван-сарай и крытый базар архитектора Мимара Синана 1574 года, где растет живое 1350-летнее оливковое дерево.",
+      "nl": "1574 Mimar Sinan karavanserai en overdekte bazaar met een levende olijfboom van 1.350 jaar oud.",
+      "lt": "1574 m. Mimar Sinan karavansarajus ir dengtas bazaras, kuriame auga gyvas 1350 metų senumo alyvmedis."
+    },
+    "description": {
+      "tr": "Hac yolu üzerindeki en görkemli Osmanlı menzil külliyelerinden biri olan yapı, Mimar Sinan'ın simetrik taş işçiliğini ve avlusunda hâlâ meyve veren 1.350 yıllık zeytin ağacını korur.",
+      "en": "Designed by master architect Mimar Sinan along the historic pilgrimage road, this grand stone complex shelters a 1,350-year-old fruit-bearing olive tree.",
+      "de": "Dieser vom Meisterarchitekten Mimar Sinan an der historischen Pilgerstraße entworfene große Steincomplex schützt einen 1.350 Jahre alten, fruchttragenden Olivenbaum.",
+      "pl": "Zaprojektowany przez mistrza architekta Mimara Sinana wzdłuż historycznego szlaku pielgrzymkowego, ten wielki kamienny kompleks chroni 1350-letnie drzewo oliwne rodzące owoce.",
+      "ru": "Спроектированный великим архитектором Мимаром Синаном вдоль исторического паломнического пути, этот величественный каменный комплекс укрывает плодоносящее 1350-летнее оливковое дерево.",
+      "nl": "Ontworpen door meesterarchitect Mimar Sinan langs de historische pelgrimsroute, biedt dit grandioze stenen complex beschutting aan een vruchtdragende olijfboom van 1.350 jaar oud.",
+      "lt": "Suprojektuotas meistro architekto Mimaro Sinano istorinio piligrimų kelio pakraštyje, šis didingas akmeninis kompleksas saugo 1350 metų senumo vaisius vedantį alyvmedį."
+    },
+    "insiderTip": {
+      "tr": "Külliyenin hemen karşısındaki tarihi Payas Kalesi'ni de 5 dakikalık yürüyüşle gezebilirsin.",
+      "en": "Historic Payas Castle sits right across the street—easy to visit both together.",
+      "de": "Die historische Payas-Burg liegt direkt gegenüber – beide lassen sich leicht zusammen besuchen.",
+      "pl": "Historyczny zamek Payas znajduje się tu an przeciwko – łatwo odwiedzić oba miejsca naraz.",
+      "ru": "Исторический замок Паяс находится прямо через дорогу — их легко посетить вместе.",
+      "nl": "Het historische kasteel van Payas ligt direct aan de overkant – gemakkelijk om beide samen te bezoeken.",
+      "lt": "Istorinė Payas pilis yra tiesiai kitoje gatvės pusėje – lengva aplankyti abu kartu."
+    },
+    "tags": {
+      "tr": [
+        "Mimar Sinan",
+        "Osmanlı",
+        "Kervansaray"
+      ],
+      "en": [
+        "Mimar Sinan",
+        "Ottoman",
+        "Caravanserai"
+      ],
+      "de": [
+        "Mimar Sinan",
+        "Osmanisch",
+        "Karawanserei"
+      ],
+      "pl": [
+        "Mimar Sinan",
+        "Osmański",
+        "Karawanseraj"
+      ],
+      "ru": [
+        "Мимар Синан",
+        "Османский",
+        "Караван-сарай"
+      ],
+      "nl": [
+        "Mimar Sinan",
+        "Ottomaans",
+        "Karavanserai"
+      ],
+      "lt": [
+        "Mimar Sinan",
+        "Osmanų",
+        "Karavansarajus"
+      ]
+    }
+  },
+  {
+    "id": "hatay-issos",
+    "cityId": "hatay",
+    "name": {
+      "tr": "İssos Antik Kenti (Epiphaneia)",
+      "en": "Issus (Epiphaneia) Ancient City",
+      "de": "Antike Stadt Issus (Epiphaneia)",
+      "pl": "Starożytne miasto Issus (Epifaneia)",
+      "ru": "Древний город Исс (Эпифания)",
+      "nl": "Antieke stad Issus (Epiphaneia)",
+      "lt": "Issus (Epiphaneia) senovinis miestas"
+    },
+    "category": "historical",
+    "neighborhood": "Erzin",
+    "lat": 36.9686,
+    "lng": 36.1319,
+    "rating": 4.5,
+    "reviewCount": 1800,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "08:00 - 18:00",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Büyük İskender'in Pers Kralı III. Darius'u yendiği tarihi İssos ovasındaki Roma su kemerleri ve sütunlu cadde.",
+      "en": "Roman aqueducts and colonnaded ruins on the historic plain where Alexander the Great defeated Darius III.",
+      "de": "Römische Aquädukte und säulengeschmückte Ruinen auf der historischen Ebene, wo Alexander der Große Darius III. besiegte.",
+      "pl": "Rzymskie akwedukty i kolumnowe ruiny na historycznej równinie, gdzie Aleksander Wielki pokonał Dariusza III.",
+      "ru": "Римские акведуки и колоннады руин на исторической равнине, где Александр Македонский победил Дария III.",
+      "nl": "Romeinse aquaducten en zuilengalerijruïnes op de historische vlakte waar Alexander de Grote Darius III versloeg.",
+      "lt": "Romėnų akvedukai ir kolonų griuvėsiai istorinėje lygumoje, kur Aleksandras Didysis nugalėjo Darijų III."
+    },
+    "description": {
+      "tr": "MÖ 333'teki ünlü İssos Savaşı'nın yaşandığı bölgede yer alan antik kent, ayakta duran görkemli Roma su kemerleri, hamam kalıntıları ve tiyatrosuyla tarih meraklılarını cezbeder.",
+      "en": "Set near the battlefield of 333 BC, the ruins of Epiphaneia preserve impressive Roman aqueduct arches, bathhouses, and a colonnaded street.",
+      "de": "Nahe dem Schlachtfeld von 333 v. Chr. gelegen, bewahren die Ruinen von Epiphaneia beeindruckende römische Aquäduktbögen, Badehäuser und eine Säulenstraße.",
+      "pl": "Położone w pobliżu pola bitwy z 333 r. p.n.e., ruiny Epifaneji zachowują imponujące łuki rzymskiego akweduktu, łaźnie i ulicę z kolumnadą.",
+      "ru": "Расположенные недалеко от поля битвы 333 г. до н.э., руины Эпифании сохранили впечатляющие арки римского акведука, бани и улицу с колоннадой.",
+      "nl": "Gelegen nabij het slagveld van 333 v.Chr., bewaren de ruïnes van Epiphaneia indrukwekkende Romeinse aquaductbogen, badhuizen en een straat met zuilen.",
+      "lt": "Įsikūrę 333 m. pr. Kr. mūšio lauko paribyje, Epiphaneia griuvėsiai saugo įspūdingas romėnų akveduko arkas, pirtis ir gatvę su kolonomis."
+    },
+    "insiderTip": {
+      "tr": "Narenciye bahçelerinin ortasındaki Roma su kemerleri bahar aylarında portakal çiçeği kokusuyla eşsizdir.",
+      "en": "In spring, the Roman aqueduct arches rise straight out of fragrant blooming orange groves.",
+      "de": "Im Frühling ragen die Bögen des römischen Aquädukts direkt aus duftenden, blühenden Orangenwiesen hervor.",
+      "pl": "Wiosną łuki rzymskiego akweduktu wznoszą się prosto z pachnących, kwitnących gajów pomarańczowych.",
+      "ru": "Весной арки римского акведука поднимаются прямо среди ароматных цветущих апельсиновых рощ.",
+      "nl": "In de lente rijzen de bogen van het Romeinse aquaduct direct op uit geurige, bloeiende sinaasappelboomgaarden.",
+      "lt": "Pavasarį romėnų akveduko arkos kyla tiesiai iš kvepiančių žydinčių apelsinų giraičių."
+    },
+    "tags": {
+      "tr": [
+        "Büyük İskender",
+        "Roma",
+        "Su Kemeri"
+      ],
+      "en": [
+        "Alexander the Great",
+        "Roman",
+        "Aqueduct"
+      ],
+      "de": [
+        "Alexander der Große",
+        "Römisch",
+        "Aquädukt"
+      ],
+      "pl": [
+        "Aleksander Wielki",
+        "Rzymski",
+        "Akwedukt"
+      ],
+      "ru": [
+        "Александр Македонский",
+        "Римский",
+        "Акведук"
+      ],
+      "nl": [
+        "Alexander de Grote",
+        "Romeins",
+        "Aquaduct"
+      ],
+      "lt": [
+        "Aleksandras Didysis",
+        "Romėnų",
+        "Akvedukas"
+      ]
+    }
+  },
+  {
+    "id": "kayseri-kapuzbasi",
+    "cityId": "kayseri",
+    "name": {
+      "tr": "Kapuzbaşı Şelaleleri (Aladağlar)",
+      "en": "Kapuzbaşı Waterfalls (Aladağlar)",
+      "de": "Kapuzbaşı-Wasserfälle (Aladağlar)",
+      "pl": "Wodospady Kapuzbaşı (Aladağlar)",
+      "ru": "Водопады Капузбаши (Аладаглар)",
+      "nl": "Kapuzbaşı Watervallen (Aladağlar)",
+      "lt": "Kapuzbaşı kriokliai (Aladağlar)"
+    },
+    "category": "nature",
+    "neighborhood": "Yahyalı",
+    "lat": 37.7782,
+    "lng": 35.3941,
+    "rating": 4.9,
+    "reviewCount": 7800,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Milli park girişi",
+      "en": "National park entry",
+      "de": "Nationalparkeingang",
+      "pl": "Wejście do parku narodowego",
+      "ru": "Вход в национальный парк",
+      "nl": "Ingang nationaal park",
+      "lt": "Nacionalinio parko įėjimas"
+    },
+    "hours": "08:00 - 20:00",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "70 metre yükseklikteki dik kaya yüzünden doğrudan fışkıran 7 dev şelale; dünyanın en yüksek ikinci takım şelalesi.",
+      "en": "Seven thunderous waterfalls bursting straight out of a 70-meter cliff face in Aladağlar National Park.",
+      "de": "Sieben donnernde Wasserfälle, die im Aladağlar-Nationalpark direkt aus einer 70 Meter hohen Felswand entspringen.",
+      "pl": "Siedem grzmiących wodospadów wybuchających prosto z 70-metrowej ściany klifu w Parku Narodowym Aladağlar.",
+      "ru": "Семь грохочущих водопадов, бьющих прямо из 70-метровой скалы в национальном парке Аладаглар.",
+      "nl": "Zeven donderende watervallen die rechtstreeks uit een 70 meter hoge klifwand barsten in het Aladağlar Nationaal Park.",
+      "lt": "Septyni griausmingi kriokliai, išsiveržiantys tiesiai iš 70 metrų uolos sienos Aladağlar nacionaliniame parke."
+    },
+    "description": {
+      "tr": "Aladağlar Milli Parkı sınırlarındaki Kapuzbaşı Şelaleleri, kar sularının kaya çatlaklarından gürül gürül fışkırmasıyla oluşan Türkiye'nin en görkemli doğa harikalarından biridir.",
+      "en": "Fed by melting Aladağlar snowpack, these seven towering cascades erupt directly from vertical rock walls with breathtaking force.",
+      "de": "Gespeist von schmelzendem Aladağlar-Schnee brechen diese sieben gewaltigen Kaskaden mit atemberaubender Wucht direkt aus vertikalen Felswänden hervor.",
+      "pl": "Zasilane topniejącym śniegiem Aladağlar, te siedem potężnych kaskad wybucha bezpośrednio ze pionowych ścian skalnych z zapierającą dech w piersiach siłą.",
+      "ru": "Питаймые тающими снегами Аладаглара, эти семь возвышающихся каскадов извергаются прямо из вертикальных скальных стен с захватывающей дух силой.",
+      "nl": "Gevoed door smeltende Aladağlar-sneeuw barsten deze zeven torenhoge watervallen met adembenemende kracht direct uit verticale rotswanden.",
+      "lt": "Maitinami tirpstančio Aladağlar sniego, šie septyni milžiniški kriokliai kvapą gniaužiančia jėga įsiveržia tiesiai iš vertikalių uolų sienų."
+    },
+    "insiderTip": {
+      "tr": "En gür aktığı dönem Mayıs-Temmuz arasıdır; şelale serpintisi ıslattığı için ince bir yağmurluk al.",
+      "en": "Flow peaks from May to July—bring a light rain shell for the refreshing mist at the base.",
+      "de": "Der Wasserandrang erreicht seinen Höhepunkt von Mai bis Juli – bringen Sie eine leichte Regenjacke für den erfrischenden Sprühnebel am Fuß mit.",
+      "pl": "Natężenie przepływu osiąga szczyt od maja do lipca – weź lekką kurtkę przeciwdeszczową na odświeżającą mgiełkę u podstawy.",
+      "ru": "Пик потока воды приходится на май–июль — захватите легкий дождевик для освежающего тумана у подножия.",
+      "nl": "De waterstroom piekt van mei tot juli – neem een lichte regenjas mee voor de verfrissende nevel onderaan.",
+      "lt": "Srauto pikas būna nuo gegužės iki liepos – pasiimkite lengvą lietpaltį, kad pajustumėte gaivią dulksną apačioje."
+    },
+    "tags": {
+      "tr": [
+        "Şelale",
+        "Milli Park",
+        "Doğa Harikası"
+      ],
+      "en": [
+        "Waterfall",
+        "National Park",
+        "Nature"
+      ],
+      "de": [
+        "Wasserfall",
+        "Nationalpark",
+        "Natur"
+      ],
+      "pl": [
+        "Wodospad",
+        "Park Narodowy",
+        "Przyroda"
+      ],
+      "ru": [
+        "Водопад",
+        "Национальный парк",
+        "Природа"
+      ],
+      "nl": [
+        "Waterval",
+        "Nationaal Park",
+        "Natuur"
+      ],
+      "lt": [
+        "Krioklys",
+        "Nacionalinis parkas",
+        "Gamta"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/KayseriSelale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "kayseri-kultepe",
+    "cityId": "kayseri",
+    "name": {
+      "tr": "Kültepe (Kaniş-Karum) Ören Yeri",
+      "en": "Kültepe (Kanesh-Karum) Archaeological Site",
+      "de": "Archäologische Stätte Kültepe (Kanesh-Karum)",
+      "pl": "Stanowisko archeologiczne Kültepe (Kanesh-Karum)",
+      "ru": "Археологический памятник Кюльтепе (Канеш-Карум)",
+      "nl": "Archeologische site Kültepe (Kanesh-Karum)",
+      "lt": "Kültepės (Kanešo-Karumo) archeologinė vietovė"
+    },
+    "category": "historical",
+    "neighborhood": "Kocasinan",
+    "lat": 38.8502,
+    "lng": 35.6352,
+    "rating": 4.6,
+    "reviewCount": 2300,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "08:30 - 17:30",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Anadolu'da yazının ilk kez kullanıldığı 4.000 yıllık Asur ticaret kolonisi ve UNESCO Dünya Belleği tabletleri.",
+      "en": "4,000-year-old Assyrian trading hub where writing first arrived in Anatolia (UNESCO Memory of the World).",
+      "de": "Ein 4.000 Jahre altes assyrisches Handelszentrum, in dem die Schrift nach Anatolien kam (UNESCO-Weltdokumentenerbe).",
+      "pl": "4000-letnie asyryjskie centrum handlowe, do którego po raz pierwszy dotarło pismo w Anatolii (Pamięć Świata UNESCO).",
+      "ru": "4000-летний ассирийский торговый центр, куда впервые прибыла письменность в Анатолии (программа ЮНЕСКО «Память мира»).",
+      "nl": "Een 4.000 jaar oud Assyrisch handelscentrum waar het schriftsysteem voor het eerst in Anatolië arriveerde (UNESCO Memory of the World).",
+      "lt": "4000 metų senumo asirų prekybos centras, į kurį Anatolijoje pirmą kartą atkeliavo raštas (UNESCO „Pasaulio atmintis“)."
+    },
+    "description": {
+      "tr": "23.500'den fazla çivi yazılı kil tabletin çıkarıldığı Kültepe, Anadolu'nun ilk yazılı tarihinin başladığı yerdir; krallık sarayları ve tüccar evlerinin temelleri bugün gezilebilmektedir.",
+      "en": "Site of over 23,500 cuneiform clay tablets, Kültepe marks the dawn of written history in Anatolia with excavated palaces and merchant quarters.",
+      "de": "Mit über 23.500 Keilschrifttafeln markiert Kültepe den Beginn der geschriebenen Geschichte in Anatolien, mit ausgegrabenen Palästen und Händlervierteln.",
+      "pl": "Miejsce zawierające ponad 23 500 tabliczek z pismem klinowym; Kültepe wyznacza początek historii pisanej w Anatolii z odkrytymi pałacami i dzielnicami handlowymi.",
+      "ru": "Кюльтепе, где обнаружено более 23 500 клинописных глиняных табличек, знаменует собой зарю письменной истории в Анатолии с раскопанными дворцами и кварталами купцов.",
+      "nl": "Als locatie van meer dan 23.500 kleitabletten met spijkerschrift markeert Kültepe het begin van de geschreven geschiedenis in Anatolië, met opgegraven paleizen en koopmanswijken.",
+      "lt": "Kültepėje rasta daugiau nei 23 500 dantiraščio molinių lentelių; ši vietovė žymi rašytinės istorijos Anatolijoje pradžią su iškasinėtais rūmais ir pirklių kvartalais."
+    },
+    "insiderTip": {
+      "tr": "Ören yerini gezdikten sonra Kayseri Kalesi içindeki Arkeoloji Müzesi'nde Kültepe tabletlerinin orijinallerini gör.",
+      "en": "Pair with the Kayseri Archaeology Museum inside Kayseri Castle to see the original 4,000-year-old cuneiform tablets.",
+      "de": "Kombinieren Sie dies mit dem Archäologischen Museum Kayseri in der Festung von Kayseri, um die originalen 4.000 Jahre alten Keilschrifttafeln zu sehen.",
+      "pl": "Połącz wizytę z Muzeum Archeologicznym w Kayseri wewnątrz zamku Kayseri, aby zobaczyć oryginalne 4000-letnie tabliczki klinowe.",
+      "ru": "Совметите посещение с Археологическим музеем Кайсери внутри замка Кайсери, чтобы увидеть оригинальные клинописные таблички возрастом 4000 лет.",
+      "nl": "Combineer dit met het Kayseri Archeologiemuseum in het kasteel van Kayseri om de originele 4.000 jaar oude spijkerschrifttabletten te bekijken.",
+      "lt": "Sujunkite apsilankymą su Kayseri archeologijos muziejumi Kayseri tvirtovėje, kad pamatytumėte originalias 4000 metų senumo dantiraščio lenteles."
+    },
+    "tags": {
+      "tr": [
+        "UNESCO",
+        "Arkeoloji",
+        "Anadolu Tarihi"
+      ],
+      "en": [
+        "UNESCO",
+        "Archaeology",
+        "Ancient"
+      ],
+      "de": [
+        "UNESCO",
+        "Archäologie",
+        "Antike"
+      ],
+      "pl": [
+        "UNESCO",
+        "Archeologia",
+        "Starożytny"
+      ],
+      "ru": [
+        "ЮНЕСКО",
+        "Археология",
+        "Древний"
+      ],
+      "nl": [
+        "UNESCO",
+        "Archeologie",
+        "Antiek"
+      ],
+      "lt": [
+        "UNESCO",
+        "Archeologija",
+        "Senovinis"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Fountain_in_Kanesh_Karum_01-2.jpg/1280px-Fountain_in_Kanesh_Karum_01-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "kayseri-soganli-vadisi",
+    "cityId": "kayseri",
+    "name": {
+      "tr": "Soğanlı Vadisi ve Kaya Kiliseleri",
+      "en": "Soğanlı Valley & Rock-Cut Churches",
+      "de": "Soğanlı-Tal & Felsenkirchen",
+      "pl": "Dolina Soğanlı i wykute w skale kościoły",
+      "ru": "Долина Соганлы и высеченные в скале церкви",
+      "nl": "Soğanlı-vallei & in de rotsen uitgehouwen kerken",
+      "lt": "Soğanlı slėnis ir uolose iškaltos bažnyčios"
+    },
+    "category": "historical",
+    "neighborhood": "Yeşilhisar",
+    "lat": 38.3422,
+    "lng": 35.0372,
+    "rating": 4.7,
+    "reviewCount": 3400,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart geçerli",
+      "en": "MuseumPass valid",
+      "de": "MuseumPass gültig",
+      "pl": "MuseumPass ważny",
+      "ru": "MuseumPass действителен",
+      "nl": "MuseumPass geldig",
+      "lt": "„MuseumPass“ galioja"
+    },
+    "hours": "08:30 - 18:00",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "Kapadokya'nın sakin ve keşfedilmemiş kapısı; freskli kaya kiliseleri, güvercinlikler ve ünlü bez bebekler.",
+      "en": "Peaceful, uncrowded gateway to Cappadocia with frescoed rock-cut churches, dovecotes, and handmade rag dolls.",
+      "de": "Friedliches, wenig überlaufenes Tor nach Kappadokien mit freskenverzierten Felsenkirchen, Taubenhäusern und handgefertigten Stoffpuppen.",
+      "pl": "Spokojna, mało zatłoczona brama do Kapadocji z ozdobionymi freskami wykutymi w skale kościołami, gołębnikami i ręcznie robionymi szmacianymi lalkami.",
+      "ru": "Тихий, нелюдный вход в Каппадокию с расписанными фресками скальными церквями, голубятнями и тряпичными куклами ручной работы.",
+      "nl": "Vredige, rustige toegangspoort tot Kappadocië met met fresco's versierde rotskerken, duiventillen en handgemaakte lapjespoppen.",
+      "lt": "Ramūs, nelankomi vartai į Kapadokiją su freskomis puoštomis uolų bažnyčiomis, balandidėmis ir rankų darbo skudurėlių lėlėmis."
+    },
+    "description": {
+      "tr": "Karabaş, Kubbeli ve Yılanlı gibi 50'den fazla kaya kilisesine ev sahipliği yapan Soğanlı Vadisi, kalabalıktan uzak yürüyüş rotası ve sabahları yükselen sıcak hava balonlarıyla büyüleyicidir.",
+      "en": "Home to over 50 rock-carved Byzantine churches—including Karabaş and Kubbeli—Soğanlı offers serene valley walks and morning hot-air balloons.",
+      "de": "Heimat von über 50 in den Fels gehauenenen byzantinischen Kirchen – darunter Karabaş und Kubbeli –, bietet Soğanlı ruhige Talspaziergänge und morgendliche Heißluftballons.",
+      "pl": "Dom ponad 50 bizantyjskich kościołów wykutych w skale – w tym Karabaş i Kubbeli – Soğanlı oferuje spokojne spacery po dolinie i poranne loty balonem.",
+      "ru": "Соганлы, где находится более 50 высеченных в скале византийских церквей (включая Карабаш и Куббели), предлагает спокойные прогулки по долине и утренние полеты на воздушных шарах.",
+      "nl": "Met meer dan 50 in de rotsen uitgehouwen Byzantijnse kerken – waaronder Karabaş en Kubbeli – biedt Soğanlı serene wandeltochten door de vallei en ochtendballonvluchten.",
+      "lt": "Soğanlı, kurioje yra daugiau nei 50 uolose iškaltų bizantinių bažnyčių (įskaitant Karabaş ir Kubbeli), siūlo ramius pasivaikščiojimus slėniu ir rytinius oro balionus."
+    },
+    "insiderTip": {
+      "tr": "Vadi girişindeki köy kadınlarının el yapımı meşhur Soğanlı bez bebeklerinden hatıra alabilirsin.",
+      "en": "Pick up an iconic handmade Soğanlı cloth doll from the local village women at the valley entrance.",
+      "de": "Kaufen Sie am Tal-Eingang von den Dorffrauen eine ikonische, handgefertigte Soğanlı-Stoffpuppe.",
+      "pl": "Kup kultową, ręcznie robioną szmacianą lalkę Soğanlı od miejscowych wiejskich kobiet przy wejściu do doliny.",
+      "ru": "Приобретите культовую тряпичную куклу Соганлы ручной работы у местных деревенских женщин у входа в долину.",
+      "nl": "Koop een iconische, handgemaakte Soğanlı-stoffendop bij de lokale dorpsvrouwen bij de ingang van de vallei.",
+      "lt": "Prie slėnio įėjimo iš vietinių kaimo moterų įsigykite kultinę rankų darbo Soğanlı medžiaginę lėlę."
+    },
+    "tags": {
+      "tr": [
+        "Kapadokya",
+        "Kaya Kilisesi",
+        "Vadi"
+      ],
+      "en": [
+        "Cappadocia",
+        "Rock Churches",
+        "Valley"
+      ],
+      "de": [
+        "Kappadokien",
+        "Felsenkirchen",
+        "Tal"
+      ],
+      "pl": [
+        "Kapadocja",
+        "Kościoły wykute w skale",
+        "Dolina"
+      ],
+      "ru": [
+        "Каппадокия",
+        "Скальные церкви",
+        "Долина"
+      ],
+      "nl": [
+        "Kappadocië",
+        "Rotskerken",
+        "Vallei"
+      ],
+      "lt": [
+        "Kapadokija",
+        "Uolų bažnyčios",
+        "Slėnis"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Soganli_Valley_Cappadocia.JPG/1280px-Soganli_Valley_Cappadocia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "kayseri-kalesi",
+    "cityId": "kayseri",
+    "name": {
+      "tr": "Kayseri Kalesi ve Tarihi Kapalı Çarşı",
+      "en": "Kayseri Castle & Historic Grand Bazaar",
+      "de": "Festung Kayseri & Historischer Großer Basar",
+      "pl": "Zamek Kayseri i Historyczny Wielki Bazar",
+      "ru": "Замок Кайсери и исторический Гранд-базар",
+      "nl": "Kasteel van Kayseri & Historische Grote Bazaar",
+      "lt": "Kayseri tvirtovė ir istorinis Didysis bazaras"
+    },
+    "category": "culture",
+    "neighborhood": "Cumhuriyet Meydanı, Melikgazi",
+    "lat": 38.7209,
+    "lng": 35.4892,
+    "rating": 4.7,
+    "reviewCount": 10400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Kale avlusu ücretsiz, müze MüzeKart",
+      "en": "Courtyard free, museum MuseumPass",
+      "de": "Innenhof frei, Museum mit MuseumPass",
+      "pl": "Dziedziniec bezpłatny, muzeum z MuseumPass",
+      "ru": "Вход во двор свободный, музей по MuseumPass",
+      "nl": "Binnenplaats gratis, museum met MuseumPass",
+      "lt": "Kiemas nemokamas, muziejus su „MuseumPass“"
+    },
+    "hours": "09:00 - 19:00",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Siyah bazalt taşlı görkemli Roma-Selçuklu kalesi, içindeki Arkeoloji Müzesi ve pastırmacılar çarşısı.",
+      "en": "Black-basalt Roman-Seljuk fortress housing the Archaeology Museum, steps from Kayseri's famous pastırma bazaar.",
+      "de": "Eine römisch-seldschukische Festung aus schwarzem Basalt, die das Archäologische Museum beherbergt, nur wenige Schritte von Kayseris berühmtem Pastırma-Basar entfernt.",
+      "pl": "Rzymsko-seldżucka twierdza z czarnego bazaltu mieszcząca Muzeum Archeologiczne, kilka kroków od słynnego bazaru pastırma w Kayseri.",
+      "ru": "Римско-сельджукская крепость из черного базальта, в которой располагается Археологический музей, в двух шагах от знаменитого базара пастурмы в Кайсери.",
+      "nl": "Een zwart-basalten Romeins-Seldjoekse vesting met het Archeologiemuseum, op een steenworp afstand van de beroemde pastırma-bazaar van Kayseri.",
+      "lt": "Juodojo bazalto romėnų-seldžiukų tvirtovė, kurioje įsikūręs Archeologijos muziejus, vos už kelių žingsnių nuo garsiojo Kayseri pastirmos bazaro."
+    },
+    "description": {
+      "tr": "6. yüzyılda Bizanslılarca inşa edilip Selçuklularca güçlendirilen 18 burçlu Kayseri Kalesi, bugün kültür-sanat merkezi ve müze olarak hizmet verir; hemen yanında 500 yıllık Kapalı Çarşı uzanır.",
+      "en": "Built in dark volcanic basalt with 18 towers, Kayseri Castle now hosts a vibrant museum complex right beside the 500-year-old covered bazaar.",
+      "de": "Aus dunklem Vulkanbasalt mit 18 Türmen erbaut, beherbergt die Festung Kayseri heute einen lebendigen Museumskomplex direkt neben dem 500 Jahre alten überdachten Basar.",
+      "pl": "Zbudowany z ciemnego wulkanicznego bazaltu z 18 wieżami, zamek w Kayseri mieści obecnie tętniący życiem kompleks muzealny tuż obok 500-letniego zadaszonego bazaru.",
+      "ru": "Построенный из темного вулканического базальта с 18 башнями, замок Кайсери теперь принимает оживленный музейный комплекс прямо рядом с 500-летним крытым базаром.",
+      "nl": "Gebouwd van donker vulkanisch basalt met 18 torens, herbergt het kasteel van Kayseri nu een levendig museumcomplex direct naast de 500 jaar oude overdekte bazaar.",
+      "lt": "Pastatyta iš tamsaus vulkaninio bazalto su 18 bokštų, Kayseri tvirtovė dabar talpina gyvybingą muziejų kompleksą šalia 500 metų senumo dengto bazaro."
+    },
+    "insiderTip": {
+      "tr": "Kale karşısındaki pastırmacılardan vakumlu çemensiz veya çemenli Kayseri pastırması ve sucuk tadımı yapabilirsin.",
+      "en": "Sample authentic Kayseri pastırma and sucuk in the historic spice bazaar right across from the castle.",
+      "de": "Probieren Sie authentisches Kayseri-Pastırma und -Sucuk im historischen Gewürzbasar direkt gegenüber der Festung.",
+      "pl": "Skosztuj autentycznego Kayseri pastırma i sucuk na historycznym bazarze przypraw tuż naprzeciwko zamku.",
+      "ru": "Попробуйте настоящую пастурму и суджук Кайсери на историческом рынке специй прямо напротив замка.",
+      "nl": "Proef authentieke Kayseri pastırma en sucuk in de historische kruidenbazaar recht tegenover het kasteel.",
+      "lt": "Pagardinkite autentišką Kayseri pastirmą ir sučuką istoriniame prieskonių bazare, esančiame tiesiai priešais tvirtovę."
+    },
+    "tags": {
+      "tr": [
+        "Kale",
+        "Çarşı",
+        "Pastırma"
+      ],
+      "en": [
+        "Castle",
+        "Bazaar",
+        "Food"
+      ],
+      "de": [
+        "Burg",
+        "Basar",
+        "Essen"
+      ],
+      "pl": [
+        "Zamek",
+        "Bazar",
+        "Jedzenie"
+      ],
+      "ru": [
+        "Замок",
+        "Базар",
+        "Еда"
+      ],
+      "nl": [
+        "Kasteel",
+        "Bazaar",
+        "Eten"
+      ],
+      "lt": [
+        "Pilis",
+        "Bazaras",
+        "Maistas"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Fortress_of_Kayseri_01.jpg/1280px-Fortress_of_Kayseri_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "kayseri-talas",
+    "cityId": "kayseri",
+    "name": {
+      "tr": "Tarihi Talas ve Ali Saip Paşa Sokağı",
+      "en": "Historic Talas & Stone Mansions",
+      "de": "Historisches Talas & Steinvillen",
+      "pl": "Historyczne Talas i kamienne rezydencje",
+      "ru": "Исторический Талас и каменные особняки",
+      "nl": "Historisch Talas & Stenen Landhuizen",
+      "lt": "Istorinis Talas ir akmeniniai dvarai"
+    },
+    "category": "culture",
+    "neighborhood": "Talas",
+    "lat": 38.6869,
+    "lng": 35.5536,
+    "rating": 4.6,
+    "reviewCount": 4100,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "Gün boyu / All day",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Erciyes eteklerinde 19. yüzyıl taş konakları, Arnavut kaldırımlı sokaklar ve butik kafeler.",
+      "en": "19th-century carved-stone mansions, cobblestone lanes, and cozy cafes on the foothills of Mount Erciyes.",
+      "de": "Aus Stein geschnitzte Villen aus dem 19. Jahrhundert, Kopfsteinpflastergassen und gemütliche Cafés am Fuße des Mount Erciyes.",
+      "pl": "XIX-wieczne rezydencje z ciosanego kamienia, brukowane uliczki i przytulne kawiarnie u podnóża góry Erciyes.",
+      "ru": "Высеченные из камня особняки XIX века, мощеные улочки и уютные кафе у подножия горы Эрджиес.",
+      "nl": "19e-eeuwse gehouwen stenen herenhuizen, geplaveide straatjes en gezellige cafés aan de voet van de berg Erciyes.",
+      "lt": "XIX a. tašytų akmenų dvarai, grįstos gatvelės ir jaukios kavinės Erciyes kalno papėdėje."
+    },
+    "description": {
+      "tr": "Osmanlı döneminde Türk, Rum ve Ermeni ustaların birlikte şekillendirdiği Yukarı Talas, özellikle Ali Saip Paşa Sokağı'ndaki tarihi taş evleri ve sanat galerileriyle Kayseri'nin en fotojenik semtidir.",
+      "en": "Upper Talas preserves 19th-century stone architecture along cobblestone Ali Saip Pasha Street, now lined with boutique cafes and art studios.",
+      "de": "Ober-Talas bewahrt die Steinarchitektur des 19. Jahrhunderts entlang der gepflasterten Ali-Saip-Pasha-Straße, die heute von Boutique-Cafés und Kunststudios gesäumt ist.",
+      "pl": "Górne Talas zachowuje XIX-wieczną architekturę kamienną wzdłuż brukowanej ulicy Ale Saipa Pashy, obecnie pełnej kawiarni butikowych i studiów artystycznych.",
+      "ru": "В Верхнем Таласе сохранилась каменная архитектура XIX века вдоль мощеной улицы Али Саип-паши, где сегодня работают бутик-кафе и арт-студии.",
+      "nl": "Upper Talas behoudt 19e-eeuwse stenen architectuur langs de geplaveide Ali Saip Pasha-straat, nu omzoomd door boetiekcafés en kunststudio's.",
+      "lt": "Aukštutiniame Talase išsaugota XIX a. akmeninė architektūra palei grįstą Ali Saip Pasha gatvę, kurią dabar puošia butikinės kavinės ir meno studijos."
+    },
+    "insiderTip": {
+      "tr": "Akşamüstü saatlerinde taş sokaklarda yürüyüp Erciyes'in kızıl gün batımını izle.",
+      "en": "Stroll the stone lanes at golden hour for crisp views of Mount Erciyes glowing pink.",
+      "de": "Schlendern Sie in der goldenen Stunde durch die Steingassen und genießen Sie den klaren Blick auf den rosa leuchtenden Mount Erciyes.",
+      "pl": "Przejdź się kamiennymi uliczkami w złotej godzinie, aby podziwiać wyraźne widoki na góry Erciyes świecące różowym blaskiem.",
+      "ru": "Прогуляйтесь по каменным улочкам в золотой час, чтобы насладиться четкими видами розовеющей от заката горы Эрджиес.",
+      "nl": "Wandel tijdens het gouden uur door de stenen straatjes voor een schitterend uitzicht op de roze gloeiende berg Erciyes.",
+      "lt": "Pasivaikščiokite akmeninėmis gatvelėmis auksine valanda, kad pamatytumėte ryškų rožiniu atspalviu švytintį Erciyes kalną."
+    },
+    "tags": {
+      "tr": [
+        "Tarihi Sokak",
+        "Taş Konak",
+        "Kafe"
+      ],
+      "en": [
+        "Old Street",
+        "Stone Mansions",
+        "Cafes"
+      ],
+      "de": [
+        "Alte Straße",
+        "Steinvillen",
+        "Cafés"
+      ],
+      "pl": [
+        "Stara ulica",
+        "Kamienne rezydencje",
+        "Kawiarnie"
+      ],
+      "ru": [
+        "Старая улица",
+        "Каменные особняки",
+        "Кафе"
+      ],
+      "nl": [
+        "Oude Straat",
+        "Stenen Herenhuizen",
+        "Cafés"
+      ],
+      "lt": [
+        "Senoji gatvė",
+        "Akmeniniai dvarai",
+        "Kavinės"
+      ]
+    }
+  },
+  {
+    "id": "kayseri-sultan-sazligi",
+    "cityId": "kayseri",
+    "name": {
+      "tr": "Sultan Sazlığı Milli Parkı",
+      "en": "Sultan Marshes National Park",
+      "de": "Nationalpark Sultan-Sümpfe",
+      "pl": "Park Narodowy Mokradeł Sułtana",
+      "ru": "Национальный парк Султан Сазлыгы",
+      "nl": "Sultan Marshes Nationaal Park",
+      "lt": "Sultono pelkių nacionalinis parkas"
+    },
+    "category": "nature",
+    "neighborhood": "Yeşilhisar / Develi",
+    "lat": 38.3292,
+    "lng": 35.2806,
+    "rating": 4.6,
+    "reviewCount": 2900,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Ekonomik giriş ücreti",
+      "en": "Budget entry fee",
+      "de": "Günstiger Eintritt",
+      "pl": "Niski bilet wstępu",
+      "ru": "Недорогой входной билет",
+      "nl": "Goedkope toegangsprijs",
+      "lt": "Nedidelis įėjimo mokestis"
+    },
+    "hours": "08:00 - 19:00",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "Erciyes Dağı fonunda 300'den fazla kuş türü, flamingolar, ahşap yürüyüş iskeleleri ve tekne gezisi.",
+      "en": "300+ bird species, flamingos, and wooden boardwalks framed by snow-capped Mount Erciyes.",
+      "de": "Über 300 Vogelarten, Flamingos und hölzerne Stege vor der Kulisse des schneebedeckten Mount Erciyes.",
+      "pl": "Ponad 300 gatunków ptaków, flamingi i drewniane kładki w otoczeniu ośnieżonej góry Erciyes.",
+      "ru": "Более 300 видов птиц, фламинго и деревянные мостки на фоне заснеженной горы Эрджиес.",
+      "nl": "300+ vogelsoorten, flamingo's en houten vlonders omlijst door de besneeuwde berg Erciyes.",
+      "lt": "Daugiau nei 300 paukščių rūšių, flamingai ir mediniai takai, apsupti sniegu pasipuošusio Erciyes kalno."
+    },
+    "description": {
+      "tr": "Tatlı ve tuzlu su ekosistemlerini bir arada barındıran nadir sulak alanlardan Sultan Sazlığı, kuş gözlem kuleleri ve sazlıklar arasında yapılan sandal turlarıyla doğa fotoğrafçılarının gözdesidir.",
+      "en": "A rare twin fresh-and-saltwater wetland hosting over 300 bird species, complete with wooden observation towers and tranquil reed-boat rides.",
+      "de": "Ein seltenes Feuchtgebiet aus Süß- und Salzwasser mit über 300 Vogelarten, komplett mit hölzernen Aussichtstürmen und ruhigen Schilfbootfahrten.",
+      "pl": "Rzadki bliźniaczy obszar wodno-błotny słodko- i słonowodny, goszczący ponad 300 gatunków ptaków, uzupełniony drewnianymi wieżami obserwacyjnymi i spokojnymi rejsami łodziami trzcinowymi.",
+      "ru": "Редкий пресноводно-соленый водно-болотный угодье, где обитает более 300 видов птиц, с деревянными смотровыми вышками и спокойными прогулками на лодках по камышам.",
+      "nl": "Een zeldzaam tweelingmoeras van zoet en zout water met meer dan 300 vogelsoorten, compleet met houten uitkijktorens en rustige tochten met rietboten.",
+      "lt": "Retas dvigubas gėlo ir sūraus vandens šlapžemių draustinis, kuriame gyvena daugiau nei 300 paukščių rūšių, su mediniais stebėjimo bokštais ir ramiomis kelionėmis nendrinių valčių plaukiojimui."
+    },
+    "insiderTip": {
+      "tr": "Dürbün veya telefoto lens al; sabah erken saatlerde Erciyes'in sudaki yansıması ve flamingolar harika görünür.",
+      "en": "Bring binoculars at sunrise to catch flamingos and Mount Erciyes reflected in the glassy marsh waters.",
+      "de": "Nehmen Sie bei Sonnenaufgang ein Fernglas mit, um Flamingos und den im glatten Sumpfwasser spiegelnden Mount Erciyes zu beobachten.",
+      "pl": "Przynieś lornetkę o wschodzie słońca, aby zobaczyć flamingi i górę Erciyes odbijające się w lśniących wodach mokradeł.",
+      "ru": "Возьмите с собой бинокль на рассвете, чтобы увидеть фламинго и гору Эрджиес, отражающиеся в зеркальной глади болотных вод.",
+      "nl": "Neem bij zonsopgang een verrekijker mee om flamingo's en de berg Erciyes weerspiegeld te zien in het glazen moeraswater.",
+      "lt": "Saulėtekio metu pasiimkite žiūronus, kad pamatytumėte flamingus ir stikliniame pelkės vandenyje atsispindintį Erciyes kalną."
+    },
+    "tags": {
+      "tr": [
+        "Milli Park",
+        "Kuş Gözlemi",
+        "Flamingo"
+      ],
+      "en": [
+        "National Park",
+        "Birdwatching",
+        "Flamingos"
+      ],
+      "de": [
+        "Nationalpark",
+        "Vogelbeobachtung",
+        "Flamingos"
+      ],
+      "pl": [
+        "Park Narodowy",
+        "Obserwowanie ptaków",
+        "Flamingi"
+      ],
+      "ru": [
+        "Национальный парк",
+        "Наблюдение за птицами",
+        "Фламинго"
+      ],
+      "nl": [
+        "Nationaal Park",
+        "Vogeltjeskijken",
+        "Flamingo's"
+      ],
+      "lt": [
+        "Nacionalinis parkas",
+        "Paukščių stebėjimas",
+        "Flamingai"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Winter_Time_in_Sultan_Reedy.jpg/1280px-Winter_Time_in_Sultan_Reedy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "erzurum-tortum-selalesi",
+    "cityId": "erzurum",
+    "name": {
+      "tr": "Tortum Şelalesi ve Tortum Gölü",
+      "en": "Tortum Waterfall & Tortum Lake",
+      "de": "Tortum-Wasserfall & Tortum-See",
+      "pl": "Wodospad Tortum i jezioro Tortum",
+      "ru": "Водопад Тортум и озеро Тортум",
+      "nl": "Tortum Waterval & Tortum Meer",
+      "lt": "Tortumo krioklys ir Tortumo ežeras"
+    },
+    "category": "nature",
+    "neighborhood": "Uzundere",
+    "lat": 40.6606,
+    "lng": 41.6672,
+    "rating": 4.8,
+    "reviewCount": 7400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "08:00 - 20:00",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "48 metre yükseklikten gökkuşağı oluşturarak dökülen Türkiye'nin en büyük şelalelerinden biri.",
+      "en": "One of Turkey's largest waterfalls, plunging 48 meters amid permanent rainbows in a dramatic canyon.",
+      "de": "Einer der größten Wasserfälle der Türkei, der 48 Meter tief inmitten permanenter Regenbögen in eine dramatische Schlucht stürzt.",
+      "pl": "Jeden z największych wodospadów w Turcji, spadający z wysokości 48 metrów wśród permanentnych tęcz w dramatycznym kanonie.",
+      "ru": "Один из крупнейших водопадов Турции, низвергающийся с высоты 48 метров посреди постоянных радуг в живописном каньоне.",
+      "nl": "Een van Turkije's grootste watervallen, die 48 meter naar beneden stort te midden van permanente regenboogkleuren in een dramatische kloof.",
+      "lt": "Vienas didžiausių Turkijos krioklių, besiveržiantis 48 metrų aukštyje tarp nuolatinių vaivorykščių įspūdingame kanjone."
+    },
+    "description": {
+      "tr": "18. yüzyıldaki heyelanla oluşan zümrüt yeşili Tortum Gölü'nün ucundan 48 metre aşağıya dökülen Tortum Şelalesi, ahşap seyir balkonları ve serin su sisiyle büyüleyici bir doğa şölenidir.",
+      "en": "Spilling from emerald Tortum Lake down a 48-meter sheer drop, Tortum Waterfall features stepped wooden balconies right beside the roaring cascade.",
+      "de": "Der Tortum-Wasserfall ergießt sich aus dem smaragdgrünen Tortum-See über einen 48 Meter hohen Steilabsturz und bietet hölzerne Aussichtsbalkone direkt neben dem tosenden Strom.",
+      "pl": "Wypływający ze szmaragdowego jezioro Tortum i spadający z 48-metrowego pionowego urwiska wodospad Tortum posiada tarasowe drewniane balkony tuż obok ryczącej kaskady.",
+      "ru": "Вытекая из изумрудного озера Тортум и падая с отвесного обрыва высотой 48 метров, водопад Тортум располагает ступенчатыми деревянными балконами прямо у бушующего каскада.",
+      "nl": "De Tortum-waterval stort zich vanuit het smaragdgroene Tortum-meer over een loodrechte val van 48 meter en heeft houten uitkijkbalkons vlakbij de brullende cascade.",
+      "lt": "Iš smaragdinio Tortumo ežero išsiveržiantis ir 48 metrų stataus skardžio žemyn krintantis Tortumo krioklys turi pakopinius medinius balkones tiesiai šalia riaumojančio kaskado."
+    },
+    "insiderTip": {
+      "tr": "Mayıs ve Haziran aylarında karların erimesiyle en görkemli halini alır; göl kenarındaki cam seyir terasına da mutlaka uğra.",
+      "en": "Most powerful in May and June during snowmelt—also stop at the glass skywalk overlooking Tortum Lake.",
+      "de": "Am mächtigsten im Mai und Juni während der Schneeschmelze – machen Sie auch Halt am Glas-Skywalk mit Blick auf den Tortum-See.",
+      "pl": "Najpotężniejszy w maju i czerwcu podczas topnienia śniegu – zatrzymaj się także na szklanej kładce z widokiem na jezioro Tortum.",
+      "ru": "Наиболее полноводен в мае и июне во время таяния снега — также загляните на стеклянный небесный мост с видом на озеро Тортум.",
+      "nl": "Het krachtigst in mei en juni tijdens de sneeuwsmelt – stop ook bij de glazen skywalk met uitzicht op het Tortum-meer.",
+      "lt": "Galingiausias gegužės ir birželio mėnesiais per sniego tirpsmą – taip pat užsukite prie stiklinio tiltelio, nuo kurio atsiveria vaizdas į Tortumo ežerą."
+    },
+    "tags": {
+      "tr": [
+        "Şelale",
+        "Göl",
+        "Doğa Harikası"
+      ],
+      "en": [
+        "Waterfall",
+        "Lake",
+        "Nature"
+      ],
+      "de": [
+        "Wasserfall",
+        "See",
+        "Natur"
+      ],
+      "pl": [
+        "Wodospad",
+        "Jezioro",
+        "Przyroda"
+      ],
+      "ru": [
+        "Водопад",
+        "Озеро",
+        "Природа"
+      ],
+      "nl": [
+        "Waterval",
+        "Meer",
+        "Natuur"
+      ],
+      "lt": [
+        "Krioklys",
+        "Ežeras",
+        "Gamta"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Tortum_Waterfalls.JPG/1280px-Tortum_Waterfalls.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "erzurum-narman-peribacalari",
+    "cityId": "erzurum",
+    "name": {
+      "tr": "Narman Peribacaları (Kırmızı Periler Diyarı)",
+      "en": "Narman Red Fairy Chimneys",
+      "de": "Rote Feenkamine von Narman",
+      "pl": "Czerwone Baśniowe Kominów Narman",
+      "ru": "Красные сказочные дымоходы Нарман",
+      "nl": "Narman Rode Sneeuw- en aardpiramides",
+      "lt": "Narmano raudonosios pasakų kaminų uolos"
+    },
+    "category": "nature",
+    "neighborhood": "Narman",
+    "lat": 40.3439,
+    "lng": 41.8891,
+    "rating": 4.7,
+    "reviewCount": 4200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "24 saat / 24/7",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Kızıl renkli kumtaşı kanyonları ve peribacalarıyla ABD'deki Büyük Kanyon'u andıran UNESCO Geçici Listesi doğa harikası.",
+      "en": "Rust-red sandstone canyons and fairy chimneys reminiscent of Arizona's Bryce Canyon (UNESCO tentative).",
+      "de": "Rostrote Sandsteinschluchten und Feenkamine, die an den Bryce Canyon in Arizona erinnern (UNESCO-Tentativliste).",
+      "pl": "Rdzawoczerwone kaniony z piaskowca i baśniowe kominy przypominające kanion Bryce w Arizonie (wstępna lista UNESCO).",
+      "ru": "Ржаво-красные песчаниковые каньоны и сказочные дымоходы, напоминающие каньон Брайс в Аризоне (предварительный список ЮНЕСКО).",
+      "nl": "Roestrode zandsteenkloven en aardpiramides die doen denken aan Bryce Canyon in Arizona (UNESCO tentatieve lijst).",
+      "lt": "Rūdžių raudonumo smiltainio kanjonai ir pasakų kaminai, primenantys Arizonos Braiso kanjoną (UNESCO preliminarus sąrašas)."
+    },
+    "description": {
+      "tr": "Demir oksit nedeniyle kıpkırmızı renge bürünen Narman Peribacaları, rüzgar ve su erozyonuyla milyonlarca yılda şekillenmiş benzersiz bir jeopark alanıdır.",
+      "en": "Colored vivid terracotta-red by iron oxide, Narman's sculpted hoodoos and canyons form a surreal geopark unlike anywhere else in Turkey.",
+      "de": "Durch Eisenoxid in leuchtendes Terrakottarot gefärbt, bilden Narmans skulpturale Erdpyramiden und Schluchten einen surrealen Geopark, der in der Türkei seinesgleichen sucht.",
+      "pl": "Zabarwione na żywy terakotowczerwony kolor przez tlenek żelaza, rzeźbione formacje skalne i kaniony Narman tworzą surrealistyczny geopark, jakiego nie ma nigdzie indziej w Turcji.",
+      "ru": "Окрашенные оксидом железа в яркий терракотово-красный цвет скалы-худу и каньоны Нармана образуют сюрреалистический геопарк, не имеющий аналогов во всей Турции.",
+      "nl": "Gekleurd in levendig terracotta-rood door ijzeroxide, vormen Narman's gebeeldhouwde hoodoos en canyons een surreëel geopark dat nergens anders in Turkije te vinden is.",
+      "lt": "Dėl geležies oksido nuspalvintos ryškiai terakotos raudonumo, Narmano skulptūrinės uolos ir kanjonai sudaro siurrealistišką geoparką, nepanašų į jokį kitą Turkijoje."
+    },
+    "insiderTip": {
+      "tr": "Gün batımına yakın saatlerde kızıl kayalar alev gibi parlar; Tortum Şelalesi ile aynı gün rotasına sığar.",
+      "en": "Sunset turns the red rock formations fiery crimson—easy to pair with Tortum Waterfall on a day trip.",
+      "de": "Der Sonnenuntergang färbt die roten Felsformationen feuerrot – lässt sich gut mit einem Tagesausflug zum Tortum-Wasserfall verbinden.",
+      "pl": "Zachód słońca nadaje formacjom czerwonych skał ognistoczerwoną barwę – idealne połączenie z wodospadem Tortum podczas jednodniowej wycieczki.",
+      "ru": "Закат окрашивает красные скальные образования в огненно-красный цвет — его легко совместить с водопадом Тортум в рамках однодневной поездки.",
+      "nl": "De zonsondergang verandert de rode rotsformaties in vurige karmozijn—goed te combineren met de Tortum-waterval tijdens een dagtrip.",
+      "lt": "Saulėlydis nudažo raudonas uolų formacijas ugningai raudona spalva – puikiai tinka derinti su Tortumo kriokliu per vienos dienos išvyką."
+    },
+    "tags": {
+      "tr": [
+        "Peribacaları",
+        "Jeopark",
+        "Fotoğraf"
+      ],
+      "en": [
+        "Fairy Chimneys",
+        "Geopark",
+        "Photography"
+      ],
+      "de": [
+        "Feenkamine",
+        "Geopark",
+        "Fotografie"
+      ],
+      "pl": [
+        "Bajkowe Komin",
+        "Geopark",
+        "Fotografia"
+      ],
+      "ru": [
+        "Сказочные трубы",
+        "Геопарк",
+        "Фотография"
+      ],
+      "nl": [
+        "Schoorsteenvormige rotsformaties",
+        "Geopark",
+        "Fotografie"
+      ],
+      "lt": [
+        "Pasakų kaminai",
+        "Geoparkas",
+        "Fotografija"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Narman_peri_bacalar%C4%B1_Erzurum.jpg/1280px-Narman_peri_bacalar%C4%B1_Erzurum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "erzurum-yakutiye-medresesi",
+    "cityId": "erzurum",
+    "name": {
+      "tr": "Yakutiye Medresesi (Türk-İslam Eserleri Müzesi)",
+      "en": "Yakutiye Madrasa & Museum",
+      "de": "Yakutiye-Madrese & Museum",
+      "pl": "Madrasa i muzeum Yakutiye",
+      "ru": "Медресе Якутие и музей",
+      "nl": "Yakutiye Madrassa & Museum",
+      "lt": "Jakutijės medresė ir muziejus"
+    },
+    "category": "museum",
+    "neighborhood": "Yakutiye",
+    "lat": 39.9062,
+    "lng": 41.2721,
+    "rating": 4.7,
+    "reviewCount": 6800,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart geçerli",
+      "en": "MuseumPass valid",
+      "de": "MuseumPass gültig",
+      "pl": "MuseumPass ważny",
+      "ru": "MuseumPass действителен",
+      "nl": "MuseumPass geldig",
+      "lt": "„MuseumPass“ galioja"
+    },
+    "hours": "08:30 - 17:30",
+    "durationMinutes": 45,
+    "shortDesc": {
+      "tr": "1310 yapımı İlhanlı dönemi başyapıtı; turkuaz çinili minaresi ve taş kabartmalı taç kapısıyla Erzurum'un kalbi.",
+      "en": "1310 Ilkhanid masterpiece famed for its turquoise-tiled minaret, carved stone portal, and ethnographic museum.",
+      "de": "Ein 1310 erbautes Ilchane-Meisterwerk, bekannt für sein türkisgefliestes Minarett, das geschnitzte Steinportal und das ethnografische Museum.",
+      "pl": "Arcydzieło z okresu ilchanidzkiego z 1310 roku, słynące z minaretu pokrytego turkusowymi kafelkami, rzeźbionego kamiennego portalowego i muzeum etnograficznego.",
+      "ru": "Шедевр ильханидской эпохи 1310 года, славящийся своим минаретом с бирюзовой плиткой, резным каменным порталом и этнографическим музеем.",
+      "nl": "Een 1310 Ilkhanaidisch meesterwerk, beroemd om zijn met turkoois betegelde minaret, gesneden stenen portaal en etnografisch museum.",
+      "lt": "1310 m. ilchanidų šedevras,garsėjantis turkiu papuoštu minaretu, raižytu akmeniniu portalas ir etnografiniu muziejumi."
+    },
+    "description": {
+      "tr": "Anadolu'nun en büyük kapalı avlulu medreselerinden biri olan Yakutiye, kapısındaki hayat ağacı, çift başlı kartal ve pars kabartmalarıyla orta çağ taş sanatının zirvesidir.",
+      "en": "One of Anatolia's largest enclosed-courtyard madrasas, adorned with intricate Tree of Life, double-headed eagle, and leopard reliefs.",
+      "de": "Eine der größten Hofmadrasas Anatoliens, verziert mit filigranen Lebensbaum-, Doppeladler- und Leopardenreliefs.",
+      "pl": "Jedna z największych madras z zamkniętym dziedzińcem w Anatolii, ozdobiona skomplikowanymi reliefami Drzewa Życia, dwugłowego orła i lamparta.",
+      "ru": "Одно из крупнейших медресе Анатолии с закрытым двором, украшенное сложными рельефами Древа Жизни, двуглавого орла и леопарда.",
+      "nl": "Een van Anatolië's grootste madrassa's met gesloten binnenplaats, versierd met ingewikkelde reliëfs van de levensboom, de dubbelkoppige adelaar en de luipaard.",
+      "lt": "Viena didžiausių Anatolijos uždarų kiemų medresių, papuošta sudėtingais Gyvybės medžio, dvigalvių erelių ir leopardų reljefais."
+    },
+    "insiderTip": {
+      "tr": "Cumhuriyet Caddesi'nin tam merkezinde; çıktıktan sonra hemen yakında gerçek Erzurum cağ kebabı yiyebilirsin.",
+      "en": "Right on central Cumhuriyet Avenue—perfect to pair with a famous Erzurum cağ kebabı lunch nearby.",
+      "de": "Direkt an der zentralen Cumhuriyet-Allee – perfekt in Kombination mit einem berühmten Cağ-Kebab-Mittagessen in der Nähe.",
+      "pl": "Tuż przy centralnej alei Cumhuriyet – idealne miejsce na przerwę na słynny obiad z kebabu cağ w okolicy.",
+      "ru": "Прямо на центральном проспекте Джумхуриет — идеально сочетается с обедом из знаменитого эрзурумского кебаба каг неподалеку.",
+      "nl": "Midden op de centrale Cumhuriyet-laan—perfect te combineren met een beroemde Erzurum cağ kebab-lunch in de buurt.",
+      "lt": "Pačiame centriniame Cumhuriyet prospekte – puikiai tinka derinti su garsiais Erzurumo cağ kebabais pietums netoliese."
+    },
+    "tags": {
+      "tr": [
+        "Medrese",
+        "Müze",
+        "Mimari"
+      ],
+      "en": [
+        "Madrasa",
+        "Museum",
+        "Architecture"
+      ],
+      "de": [
+        "Madrasa",
+        "Museum",
+        "Architektur"
+      ],
+      "pl": [
+        "Madrasa",
+        "Muzeum",
+        "Architektura"
+      ],
+      "ru": [
+        "Медресе",
+        "Музей",
+        "Архитектура"
+      ],
+      "nl": [
+        "Madrassa",
+        "Museum",
+        "Architectuur"
+      ],
+      "lt": [
+        "Medresė",
+        "Muziejus",
+        "Architektūra"
+      ]
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Erzurum_Kalesi_-_Yakutiye%2C_Erzurum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "erzurum-kalesi-tepsi-minare",
+    "cityId": "erzurum",
+    "name": {
+      "tr": "Erzurum Kalesi ve Saat Kulesi (Tepsi Minare)",
+      "en": "Erzurum Castle & Tepsi Minare Clock Tower",
+      "de": "Erzurum-Burg & Tepsi-Minare-Uhrturm",
+      "pl": "Zamek w Erzurum i wieża zegarowa Tepsi Minare",
+      "ru": "Эрзурумская крепость и часовая башня Тепси Минаре",
+      "nl": "Erzurum Kasteel & Tepsi Minare Klokkentoren",
+      "lt": "Erzurumo pilis ir Tepsi Minare laikrodžio bokštas"
+    },
+    "category": "historical",
+    "neighborhood": "Yakutiye",
+    "lat": 39.9094,
+    "lng": 41.2768,
+    "rating": 4.7,
+    "reviewCount": 4900,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Ekonomik giriş ücreti",
+      "en": "Budget entry fee",
+      "de": "Günstiger Eintritt",
+      "pl": "Niski bilet wstępu",
+      "ru": "Недорогой входной билет",
+      "nl": "Goedkope toegangsprijs",
+      "lt": "Nedidelis įėjimo mokestis"
+    },
+    "hours": "09:00 - 18:00",
+    "durationMinutes": 50,
+    "shortDesc": {
+      "tr": "5. yüzyıldan kalma kale surları, 12. yüzyıl Saltuklu Tepsi Minare Saat Kulesi ve tüm Erzurum ovası manzarası.",
+      "en": "5th-century citadel and 12th-century Saltukid brick clock tower with panoramic views of Erzurum and Palandöken.",
+      "de": "Eine Zitadelle aus dem 5. Jahrhundert und ein seldschukischer Backsteinuhrturm aus dem 12. Jahrhundert mit Panoramablick auf Erzurum und Palandöken.",
+      "pl": "Cytadela z V wieku i XII-wieczna seldżucka ceglana wieża zegarowa z panoramicznym widokiem na Erzurum i Palandöken.",
+      "ru": "Цитадель V века и сельджукская кирпичная часовая башня XII века с панорамными видами на Эрзурум и Паландёкен.",
+      "nl": "5e-eeuwse citadel en 12e-eeuwse Saltukidische bakstenen klokkentoren met panoramisch uitzicht over Erzurum en Palandöken.",
+      "lt": "V a. citadelse ir XII a. saltukidų plytų laikrodžio bokštas su panoraminiais vaizdais į Erzurumą ir Palandökeną."
+    },
+    "description": {
+      "tr": "Bizans İmparatoru II. Theodosius tarafından temeli atılan iç kale, Saltuklu döneminden kalma Tepsi Minare ve Kale Mescidi ile kentin en hakim tarihi tepesidir.",
+      "en": "Founded in the 5th century and crowned by the 12th-century Saltukid Tepsi Minare, the citadel overlooks the entire Erzurum plateau.",
+      "de": "Im 5. Jahrhundert gegründet und gekrönt vom saltukidischen Tepsi-Minarett aus dem 12. Jahrhundert, überblickt die Zitadelle das gesamte Erzurum-Plateau.",
+      "pl": "Założona w V wieku i ukoronowana XII-wiecznym seldżuckim minaretem Tepsi, cytadela góruje nad całą wyżyną Erzurum.",
+      "ru": "Основанная в V веке и увенчанная сельджукским минаретом Тепси XII века, цитадель возвышается над всем плато Эрзурум.",
+      "nl": "Gesticht in de 5e eeuw en bekroond door de 12e-eeuwse Saltukidische Tepsi Minare, kijkt de citadel uit over het gehele Erzurum-plateau.",
+      "lt": "Įkurta V a. ir vainikuota XII a. saltukidų Tepsi Minare, citadeli atsiveria vaizdas į visą Erzurumo plynaukštę."
+    },
+    "insiderTip": {
+      "tr": "Çifte Minareli Medrese'ye 3 dakika yürüme mesafesinde; karlı günlerde Palandöken fonlu manzarası muhteşemdir.",
+      "en": "A 3-minute walk from Twin Minaret Madrasa—snowy winter views toward Mount Palandöken are unforgettable.",
+      "de": "Nur 3 Gehminuten von der Doppelminarett-Madrasa entfernt – die winterlichen Schneeblicke auf den Berg Palandöken sind unvergesslich.",
+      "pl": "3 minuty spacerem od Madrasy z Dwiema Minaretami – zimowe widoki na górę Palandöken są niezapomniane.",
+      "ru": "В 3 минутах ходьбы от медресе с двойным минаретом — зимние виды на гору Паландёкен незабываемы.",
+      "nl": "Op 3 minuten lopen van de Dubbele Minaret Madrassa—het winterse uitzicht op de berg Palandöken is onvergetelijk.",
+      "lt": "3 minutės pėsčiomis nuo Dvigubo minareto medresės – žiemiški vaizdai į Palandökeno kalną yra nepamirštami."
+    },
+    "tags": {
+      "tr": [
+        "Kale",
+        "Manzara",
+        "Saltuklu"
+      ],
+      "en": [
+        "Castle",
+        "Views",
+        "History"
+      ],
+      "de": [
+        "Burg",
+        "Ausblicke",
+        "Geschichte"
+      ],
+      "pl": [
+        "Zamek",
+        "Widoki",
+        "Historia"
+      ],
+      "ru": [
+        "Замок",
+        "Виды",
+        "История"
+      ],
+      "nl": [
+        "Kasteel",
+        "Uitzichten",
+        "Geschiedenis"
+      ],
+      "lt": [
+        "Pilis",
+        "Vaizdai",
+        "Istorija"
+      ]
+    }
+  },
+  {
+    "id": "erzurum-tashan",
+    "cityId": "erzurum",
+    "name": {
+      "tr": "Taşhan (Rüstem Paşa Bedesteni & Oltu Taşı Çarşısı)",
+      "en": "Taşhan (Oltu Stone Bazaar)",
+      "de": "Taşhan (Oltu-Stein-Basar)",
+      "pl": "Taşhan (Bazar Kamienia Oltu)",
+      "ru": "Ташхан (Базар камня олту)",
+      "nl": "Taşhan (Oltu-steen Bazaar)",
+      "lt": "Tašhanas (Oltu akmens turgus)"
+    },
+    "category": "culture",
+    "neighborhood": "Yakutiye",
+    "lat": 39.9078,
+    "lng": 41.2741,
+    "rating": 4.6,
+    "reviewCount": 5100,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "08:30 - 19:00",
+    "durationMinutes": 45,
+    "shortDesc": {
+      "tr": "1561 yapımı Mimar Sinan eseri taş kervansaray; dünyaca ünlü Erzurum Oltu taşı tespih ve takı ustalarının adresi.",
+      "en": "1561 Mimar Sinan stone caravanserai housing Erzurum's famed black Oltu jet-stone artisans.",
+      "de": "Eine steinerne Karawanserei von Mimar Sinan aus dem Jahr 1561, in der die Handwerker des berühmten schwarzen Oltu-Gagatsteins von Erzurum arbeiten.",
+      "pl": "Kamienny karawanseraj Mimar Sinana z 1561 roku, w którym mieszczą się warsztaty słynnych rzemieślników czarnego gagatu z Oltu.",
+      "ru": "Каменный караван-сарай Мимара Синана 1561 года, где работают мастера знаменитого черного гагата из Олту.",
+      "nl": "Een stenen karavanserai van Mimar Sinan uit 1561 waarin de beroemde zwarte Oltu-gatssteenambachtslieden van Erzurum gevestigd zijn.",
+      "lt": "1561 m. Mimaro Sinano akmeninis karavanserajus, kuriame įsikūrę garsieji Erzurumo juodojo Oltu akmens amatininkai."
+    },
+    "description": {
+      "tr": "Sadrazam Rüstem Paşa tarafından Mimar Sinan'a yaptırılan iki katlı taş han, bugün Erzurum'un simgesi siyah Oltu taşı işleyen onlarca atölyeye ve tarihi çay ocağına ev sahipliği yapar.",
+      "en": "Built in 1561 by Mimar Sinan, this two-story stone caravanserai is the premier place to watch artisans carve shiny black Oltu stone jewelry and prayer beads.",
+      "de": "Diese 1561 von Mimar Sinan erbaute zweistöckige Steinkarawanserei ist der beste Ort, um Handwerkern beim Schnitzen von glänzend schwarzem Oltu-Steinschmuck und Gebetsketten zuzusehen.",
+      "pl": "Zbudowany w 1561 roku przez Mimar Sinana dwupiętrowy kamienny karawanseraj to najlepsze miejsce, by podziwiać rzemieślników rzeźbiących błyszczącą czarną biżuterię z kamienia Oltu oraz różańce.",
+      "ru": "Построенный в 1561 году Мимаром Синаном двухэтажный каменный караван-сарай — лучшее место, чтобы понаблюдать за мастерами, вырезающими блестящие черные украшения из камня олту и чётки.",
+      "nl": "Gebouwd in 1561 door Mimar Sinan, is deze stenen karavanserai met twee verdiepingen de ultieme plek om ambachtslieden te zien die glanzende zwarte Oltu-stenen sieraden en rozenkransen snijden.",
+      "lt": "Pastatytas 1561 m. Mimaro Sinano, šis dviejų aukštų akmeninis karavanserajus yra geriausia vieta stebėti amatininkus, raižančius blizgančius juodus Oltu akmens papuošalus ir rožinius."
+    },
+    "insiderTip": {
+      "tr": "Gerçek Oltu taşını anlamak için ustaların avludaki küçük atölyelerinden sertifikalı el işi parçalar bakabilirsin.",
+      "en": "Chat with the master carvers in the courtyard workshops to learn how to spot genuine hand-carved Oltu stone.",
+      "de": "Unterhalten Sie sich mit den Meistern in den Hofwerkstätten, um zu lernen, wie man echten, handgeschnitzten Oltu-Stein erkennt.",
+      "pl": "Porozmawiaj z mistrzami rzeźbiarstwa w warsztatach na dziedzińcu, aby dowiedzieć się, jak rozpoznać prawdziwy, ręcznie rzeźbiony kamień Oltu.",
+      "ru": "Пообщайтесь с мастерами-резчиками в мастерских во внутреннем дворе, чтобы узнать, как отличить настоящий резной камень олту.",
+      "nl": "Praat met de meester-snijders in de werkplaatsen op de binnenplaats om te leren hoe je echte, met de hand gesneden Oltu-steen herkent.",
+      "lt": "Pasikalbėkite su meistrais drožėjais kiemo dirbtuvėse, kad sužinotumėte, kaip atpažinti tikrą rankų darbo Oltu akmenį."
+    },
+    "tags": {
+      "tr": [
+        "Mimar Sinan",
+        "Oltu Taşı",
+        "Çarşı"
+      ],
+      "en": [
+        "Mimar Sinan",
+        "Oltu Stone",
+        "Bazaar"
+      ],
+      "de": [
+        "Mimar Sinan",
+        "Oltu-Stein",
+        "Basar"
+      ],
+      "pl": [
+        "Mimar Sinan",
+        "Kamień Oltu",
+        "Bazar"
+      ],
+      "ru": [
+        "Мимар Синан",
+        "Камень олту",
+        "Базар"
+      ],
+      "nl": [
+        "Mimar Sinan",
+        "Oltu-steen",
+        "Bazaar"
+      ],
+      "lt": [
+        "Mimar Sinan",
+        "Oltu akmuo",
+        "Bazaras"
+      ]
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Erzurum-Ta%C5%9Fhan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "erzurum-kongre-binasi",
+    "cityId": "erzurum",
+    "name": {
+      "tr": "Erzurum Kongre Binası (Resim ve Heykel Müzesi)",
+      "en": "Erzurum Congress Building",
+      "de": "Erzurum-Kongressgebäude",
+      "pl": "Budynek Kongresu w Erzurum",
+      "ru": "Здание конгресса в Эрзуруме",
+      "nl": "Erzurum Congresgebouw",
+      "lt": "Erzurumo kongresų rūmai"
+    },
+    "category": "museum",
+    "neighborhood": "Yakutiye",
+    "lat": 39.9039,
+    "lng": 41.2686,
+    "rating": 4.8,
+    "reviewCount": 4400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "09:00 - 17:00 (Pzt kapalı / Mon closed)",
+    "durationMinutes": 45,
+    "shortDesc": {
+      "tr": "23 Temmuz 1919'da Kurtuluş Savaşı'nın temellerinin atıldığı, orijinal kongre salonunu koruyan tarihi bina.",
+      "en": "Historic 1919 building where the pivotal Erzurum Congress laid the foundation of modern Turkey.",
+      "de": "Historisches Gebäude von 1919, in dem der entscheidende Erzurum-Kongress den Grundstein für die moderne Türkei legte.",
+      "pl": "Historyczny budynek z 1919 roku, w którym kluczowy Kongres w Erzurum położył fundamenty pod nowoczesną Turcję.",
+      "ru": "Историческое здание 1919 года, где судьбоносный Эрзурумский конгресс заложил основы современной Турции.",
+      "nl": "Historisch gebouw uit 1919 waar het cruciale Congres van Erzurum de basis legde voor het moderne Turkije.",
+      "lt": "Istorinis 1919 m. pastatas, kuriame lemiamas Erzurumo kongresas padėjo šiuolaikinės Turkijos pamatus."
+    },
+    "description": {
+      "tr": "Mustafa Kemal Atatürk'ün başkanlığında toplanan Erzurum Kongresi'nin yapıldığı tarihi salon, orijinal sıraları, delegelerin fotoğrafları ve döneme ait belgelerle müze olarak ziyaret edilebilir.",
+      "en": "Preserves the original assembly hall where Mustafa Kemal Atatürk chaired the July 1919 Erzurum Congress, complete with historic documents and gallery rooms.",
+      "de": "Bewahrt den originalen Versammlungssaal, in dem Mustafa Kemal Atatürk im Juli 1919 den Kongress von Erzurum leitete, komplett mit historischen Dokumenten und Galerieräumen.",
+      "pl": "Zachowuje oryginalną salę obrad, w której Mustafa Kemal Atatürk przewodniczył Kongresowi w Erzurum w lipcu 1919 roku, wraz z historycznymi dokumentami i salami galeriowymi.",
+      "ru": "Сохраняет оригинальный зал заседаний, где Мустафа Кемаль Ататюрк председательствовал на Эрзурумском конгрессе в июле 1919 года, вместе с историческими документами и залами галерей.",
+      "nl": "Bewaart de originele vergaderzaal waar Mustafa Kemal Atatürk in juli 1919 leiding gaf aan het Congres van Erzurum, compleet met historische documenten en galerijzalen.",
+      "lt": "Išsaugojo originalią posėdžių salę, kurioje Mustafa Kemal Atatürk pirmininkavo 1919 m. liepos mėn. Erzurumo kongresui, kartu su istoriniais dokumentais ir galerijos salėmis."
+    },
+    "insiderTip": {
+      "tr": "Yakutiye Medresesi'ne 5 dakika yürüme mesafesinde; giriş ücretsiz ve tarihi atmosferi çok etkileyici.",
+      "en": "A 5-minute walk from Yakutiye Madrasa—free entry and deeply atmospheric.",
+      "de": "5 Gehminuten von der Yakutiye-Madrese entfernt – Eintritt frei und eine sehr stimmungsvolle Atmosphäre.",
+      "pl": "5 minut spacerem od Madrasy Yakutiye – wstęp wolny, niezwykła atmosfera.",
+      "ru": "В 5 минутах ходьбы от медресе Якутие — вход бесплатный, атмосфера очень колоритная.",
+      "nl": "Op 5 minuten lopen van de Yakutiye Madrassa—gratis toegang en een sfeervolle ambiance.",
+      "lt": "5 minutės pėsčiomis nuo Jakutijės medresės – įėjimas nemokamas, atmosfera labai įtraukianti."
+    },
+    "tags": {
+      "tr": [
+        "Cumhuriyet Tarihi",
+        "Müze",
+        "Tarih"
+      ],
+      "en": [
+        "Modern History",
+        "Museum",
+        "Heritage"
+      ],
+      "de": [
+        "Moderne Geschichte",
+        "Museum",
+        "Kulturerbe"
+      ],
+      "pl": [
+        "Nowoczesna historia",
+        "Muzeum",
+        "Dziedzictwo"
+      ],
+      "ru": [
+        "Современная история",
+        "Музей",
+        "Наследие"
+      ],
+      "nl": [
+        "Moderne geschiedenis",
+        "Museum",
+        "Erfgoed"
+      ],
+      "lt": [
+        "Šiuolaikinė istorija",
+        "Muziejus",
+        "Paveldas"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Gun-erzurum-niva-1916-11.jpg/1280px-Gun-erzurum-niva-1916-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "van-muradiye-selalesi",
+    "cityId": "van",
+    "name": {
+      "tr": "Muradiye Şelalesi",
+      "en": "Muradiye Waterfall",
+      "de": "Muradiye-Wasserfall",
+      "pl": "Wodospad Muradiye",
+      "ru": "Водопад Мурадие",
+      "nl": "Muradiye-waterval",
+      "lt": "Muradijės krioklys"
+    },
+    "category": "nature",
+    "neighborhood": "Muradiye",
+    "lat": 39.0566,
+    "lng": 43.7575,
+    "rating": 4.7,
+    "reviewCount": 6300,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "24 saat / 24/7",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Tendürek Dağı'ndan doğan Bend-i Mahi Çayı'nın 18 metreden döküldüğü, asma köprülü dört mevsim güzel şelale.",
+      "en": "Picturesque 18-meter waterfall with a wooden suspension bridge—lush in summer and frozen solid in winter.",
+      "de": "Malerischer, 18 Meter hoher Wasserfall mit einer Hängebrücke aus Holz – üppig grün im Sommer und komplett zugefroren im Winter.",
+      "pl": "Malowniczy 18-metrowy wodospad z drewnianym wiszącym mostem – bujny latem i całkowicie zamarznięty zimą.",
+      "ru": "Живописный 18-метровый водопад с деревянным подвесным мостом — буйный летом и полностью замерзший зимой.",
+      "nl": "Schilderachtige waterval van 18 meter hoog met een houten hangbrug—weelderig in de zomer en volledig bevroren in de winter.",
+      "lt": "Vaizdingas 18 metrų krioklys su mediniu pakabinamu tiltu – vešlus vasarą ir visiškai užšalęs žiemą."
+    },
+    "description": {
+      "tr": "Van merkezine 80 km mesafedeki Muradiye Şelalesi, üzerindeki sallanan asma köprüsü, baharda gürül gürül akan suları ve kışın tamamen donarak oluşturduğu buz sarkıtlarıyla ünlüdür.",
+      "en": "Located 80 km northeast of Van, Muradiye Waterfall enchants visitors year-round—from roaring spring cascades to giant frozen ice curtains in winter.",
+      "de": "Der 80 km nordöstlich von Van gelegene Muradiye-Wasserfall verzaubert Besucher das ganze Jahr über – von rauschenden Frühlingskaskaden bis hin zu riesigen gefrorenen Eisvorhängen im Winter.",
+      "pl": "Położony 80 km na północny wschód od Wan wodospad Muradiye zachwyca przez cały rok – od hucznych wiosennych kaskad po gigantyczne lodowe kurtyny zimą.",
+      "ru": "Расположенный в 80 км к северо-востоку от Вана, водопад Мурадие очаровывает посетителей круглый год: от бурлящих весенних каскадов до гигантских ледяных занавесей зимой.",
+      "nl": "Gelegen op 80 km ten noordoosten van Van, betovert de Muradiye-waterval het hele jaar door bezoekers—van bulderende voorjaarscascades tot gigantische bevroren ijsgordijnen in de winter.",
+      "lt": "80 km į šiaurės rytus nuo Vano esantis Muradijės krioklys džiugina lankytojus ištisus metus – nuo ​​iauraujančių pavasario kaskadų iki milžiniškų ledo užuolaidų žiemą."
+    },
+    "insiderTip": {
+      "tr": "Asma köprüden karşı yakaya geçip şelalenin tam karşısından fotoğraf çek; kışın donmuş hali de efsanedir.",
+      "en": "Cross the suspension footbridge for the best front-facing photo of the falls.",
+      "de": "Überqueren Sie die Hängebrücke für das beste Foto des Wasserfalls von vorne.",
+      "pl": "Przejdź przez wiszącą kładkę, aby zrobić najlepsze zdjęcie wodospadu od przodu.",
+      "ru": "Пройдите по подвесному пешеходному мосту, чтобы сделать лучшее фото водопада спереди.",
+      "nl": "Steek de hangvoetgangersbrug over voor de beste foto van de waterval van voren.",
+      "lt": "Pereikite per pakabinamą pėsčiųjų tiltą, kad padarytumėte geriausią nuotrauką iš priekio."
+    },
+    "tags": {
+      "tr": [
+        "Şelale",
+        "Doğa",
+        "Asma Köprü"
+      ],
+      "en": [
+        "Waterfall",
+        "Nature",
+        "Bridge"
+      ],
+      "de": [
+        "Wasserfall",
+        "Natur",
+        "Brücke"
+      ],
+      "pl": [
+        "Wodospad",
+        "Przyroda",
+        "Most"
+      ],
+      "ru": [
+        "Водопад",
+        "Природа",
+        "Мост"
+      ],
+      "nl": [
+        "Waterval",
+        "Natuur",
+        "Brug"
+      ],
+      "lt": [
+        "Krioklys",
+        "Gamta",
+        "Tiltas"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Muradiye_Falls_1.JPG/1280px-Muradiye_Falls_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "van-hosap-kalesi",
+    "cityId": "van",
+    "name": {
+      "tr": "Hoşap Kalesi",
+      "en": "Hoşap Castle",
+      "de": "Burg Hoşap",
+      "pl": "Zamek Hoşap",
+      "ru": "Крепость Хошап",
+      "nl": "Hoşap Kasteel",
+      "lt": "Hošapo pilis"
+    },
+    "category": "historical",
+    "neighborhood": "Gürpınar",
+    "lat": 38.3168,
+    "lng": 43.8016,
+    "rating": 4.8,
+    "reviewCount": 4100,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "08:30 - 18:00",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "1643'te sarp bir kayalığın zirvesine kondurulmuş, masalsı silueti ve orijinal demir kapısıyla görkemli kale.",
+      "en": "Fairytale 1643 cliff-top fortress perched dramatically on a sheer crag above the Hoşap River.",
+      "de": "Märchenhafte Festung aus dem Jahr 1643, dramatisch auf einem steilen Felsen über dem Fluss Hoşap thronend.",
+      "pl": "Bajkowa twierdza z 1643 roku usytuowana dramatycznie na stromej skale nad rzeką Hoşap.",
+      "ru": "Сказочная крепость 1643 года, драматически расположившаяся на отвесной скале над рекой Хошап.",
+      "nl": "Sprookjesachtig 1643 vesting op een klif, dramatisch gelegen op een steile rots boven de Hoşap-rivier.",
+      "lt": "Pasakiška 1643 m. tvirtovė ant uolos, dramatiškai įsikūrusi antstatesnio skardžio virš Hošapo upės."
+    },
+    "description": {
+      "tr": "Mahmudi Beylerinden Sarı Süleyman tarafından 1643'te yaptırılan Hoşap Kalesi, İran-Anadolu yolu üzerindeki en çarpıcı siluetlerden birine, aslan kabartmalı taç kapıya ve 360 odaya sahiptir.",
+      "en": "Built in 1643 along the historic Iran-Anatolia trade route, Hoşap Castle rises like a fantasy citadel with an ornate lion-carved portal and original iron gates.",
+      "de": "Die an der historischen Handelsroute Iran-Anatolien erbaute Burg Hoşap erhebt sich wie eine Fantasiezitadelle mit einem reich verzierten, mit Löwen versehenen Portal und originalen eisernen Toren.",
+      "pl": "Zbudowany w 1643 roku wzdłuż historycznego szlaku handlowego Iran-Anatolia zamek Hoşap wznosi się jak fantastyczna cytadela z ozdobnym portalem ozdobionym rzeźbami lwów i oryginalnymi żelaznymi bramami.",
+      "ru": "Построенная в 1643 году вдоль исторического торгового пути Иран-Анатолия, крепость Хошап возвышается как фантастическая цитадель с богато украшенным львиным порталом и оригинальными железными воротами.",
+      "nl": "Gebouwd in 1643 langs de historische handelsroute Iran-Anatolië, rijst het Hoşap-kasteel op als een fantasiecitadell met een sierlijk portaal met leeuwenreliëfs en originele ijzeren poorten.",
+      "lt": "Pastatyta 1643 m. palei istorinį Irano-Anatolijos prekybos kelią, Hošapo pilis iškyla kaip fantastiška citadeli su puošniu liūtų raižytu portalu ir originaliais geležiniais vartais."
+    },
+    "insiderTip": {
+      "tr": "Çavuştepe Kalesi ile aynı yol (Hakkari yolu) üzerinde; ikisini tek bir yarım günlük gezide rahatça görebilirsin.",
+      "en": "On the same highway as Çavuştepe Fortress—combine both easily in one half-day trip from Van.",
+      "de": "An derselben Straße wie die Festung Çavuştepe – beides lässt sich wunderbar zu einem halbtägigen Ausflug von Van aus verbinden.",
+      "pl": "Przy tej samej trasie co twierdza Çavuştepe – oba obiekty można łatwo połączyć w jedną wycieczkę półdniową z Wan.",
+      "ru": "На той же трассе, что и крепость Чавуштепе — их легко объединить в одну полудневную поездку из Вана.",
+      "nl": "Aan dezelfde snelweg als het Çavuştepe-fort—combineer beide gemakkelijk in een halve dagtrip vanuit Van.",
+      "lt": "Tuo pačiu keliu kaip ir Čavuštepės tvirtovė – abu objektus lengva suderinti į vieną pusės dienos išvyką iš Vano."
+    },
+    "tags": {
+      "tr": [
+        "Kale",
+        "Tarihi",
+        "Manzara"
+      ],
+      "en": [
+        "Castle",
+        "Historical",
+        "Views"
+      ],
+      "de": [
+        "Burg",
+        "Historisch",
+        "Ausblicke"
+      ],
+      "pl": [
+        "Zamek",
+        "Historyczny",
+        "Widoki"
+      ],
+      "ru": [
+        "Замок",
+        "Исторический",
+        "Виды"
+      ],
+      "nl": [
+        "Kasteel",
+        "Historisch",
+        "Uitzichten"
+      ],
+      "lt": [
+        "Pilis",
+        "Istorinis",
+        "Vaizdai"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hosap-castle_%2817%29.jpg/1280px-Hosap-castle_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "van-kedisi-villasi",
+    "cityId": "van",
+    "name": {
+      "tr": "Van Kedisi Villası (YYÜ Araştırma Merkezi)",
+      "en": "Van Cat Villa (Research Center)",
+      "de": "Van-Katzen-Villa (Forschungszentrum)",
+      "pl": "Willa Kotów Wan (Centrum Badawcze)",
+      "ru": "Вилла ванских кошек (Научный центр)",
+      "nl": "Van Katten Villa (Onderzoekscentrum)",
+      "lt": "Vano kačių vila (Tyrimų centras)"
+    },
+    "category": "culture",
+    "neighborhood": "Tuşba",
+    "lat": 38.5679,
+    "lng": 43.2839,
+    "rating": 4.7,
+    "reviewCount": 5900,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Sembolik giriş ücreti",
+      "en": "Symbolic entry fee",
+      "de": "Symbolischer Eintrittspreis",
+      "pl": "Symboliczna opłata za wstęp",
+      "ru": "Символическая плата за вход",
+      "nl": "Symbolische toegangsprijs",
+      "lt": "Simbolinis įėjimo mokestis"
+    },
+    "hours": "09:00 - 17:00",
+    "durationMinutes": 45,
+    "shortDesc": {
+      "tr": "Biri mavi biri kehribar gözlü, suyu seven bembeyaz Van kedilerini doğal ortamlarında görebileceğin koruma merkezi.",
+      "en": "Official conservation villa where you can meet Turkey's famous odd-eyed, water-loving white Van cats.",
+      "de": "Offizielle Schutzvilla, in der Sie die berühmten türkischen, verschiedenäugigen und wasserliebenden weißen Van-Katzen treffen können.",
+      "pl": "Oficjalna willa ochronna, w której można spotkać słynne w Turcji białe koty z różnymi tęczówkami, uwielbiające wodę.",
+      "ru": "Официальная охранная вилла, где можно встретить знаменитых турецких белых ванских кошек с разными глазами, любящих воду.",
+      "nl": "Officiële behoudsvilla waar je Turkije's beroemde waterminnende witte Van-katten met verschillende ogen kunt ontmoeten.",
+      "lt": "Oficiali apsaugos vila, kurioje galite sutikti garsiąsias Turkijos skirtingų akių spalvų, vandenį mėgstančias baltąsias Vano kates."
+    },
+    "description": {
+      "tr": "Van Yüzüncü Yıl Üniversitesi kampüsünde Van Gölü kıyısında yer alan Kedi Villası, nesli koruma altındaki safkan Van kedilerini yakından görüp sevebileceğin en keyifli duraktır.",
+      "en": "Set by Lake Van on the university campus, this sanctuary protects purebred Van cats renowned for their snow-white coats and mismatched blue-and-amber eyes.",
+      "de": "Am Ufer des Vansees auf dem Universitätsgelände gelegen, schützt dieses Refugium reinrassige Van-Katzen, die für ihr schneeweißes Fell und ihre ungleichen blau-bernsteinfarbenen Augen bekannt sind.",
+      "pl": "Położone nad jeziorem Wan na terenie kampusu uniwersyteckiego sanktuarium chroni czystorasowe koty Wan, słynące ze śnieżnobiałej sierści i różnych oczu – niebieskiego i bursztynowego.",
+      "ru": "Расположенный у озера Ван на территории университетского кампуса, этот заповедник защищает породистых ванских кошек, известных своей белоснежной шерстью и разными глазами (голубым и янтарным).",
+      "nl": "Gelegen aan het vanmeer op de universiteitscampus, beschermt dit heiligdom raszuivere Van-katten die bekend staan om hun sneeuwwitte vacht en ongelijkmatige blauw-met-amberkleurige ogen.",
+      "lt": "Įsikūręs prie Vano ezeras universiteto kampuse, šis draustinis saugo grynaveisles Vano kates, garsėjančias sniego baltumo kailiu ir nevienodomis mėlynomis bei gintarinėmis akimis."
+    },
+    "insiderTip": {
+      "tr": "Özellikle yaz aylarında kedilerin küçük havuzlarda yüzüşünü izlemek çok eğlencelidir; kapıdan kedi maması alabilirsin.",
+      "en": "Visit on warm days to see the cats playing by their pools—small bags of cat treats are available at the entrance.",
+      "de": "Besuchen Sie das Zentrum an warmen Tagen, um die Katzen an ihren Teichen spielen zu sehen – kleine Tüten mit Katzens Leckerlis sind am Eingang erhältlich.",
+      "pl": "Odwiedź w ciepłe dni, aby zobaczyć koty bawiące się przy basenach – przy wejściu dostępne są małe torebki z przysmakami dla kotów.",
+      "ru": "Посетите в теплые дни, чтобы увидеть, как кошки играют у своих бассейнов — у входа можно купить небольшие пакетики с лакомствами для кошек.",
+      "nl": "Bezoek op warme dagen om de katten bij hun zwembaden te zien spelen—kleine zakjes kattenkoekjes zijn verkrijgbaar bij de ingang.",
+      "lt": "Apsilankykite šiltomis dienomis, kad pamatytumėte, kaip katės žaidžia prie baseinų – prie įėjimo galima įsigyti nedidelių maišelių su kačių skanėstais."
+    },
+    "tags": {
+      "tr": [
+        "Van Kedisi",
+        "Aile",
+        "Kültür"
+      ],
+      "en": [
+        "Van Cat",
+        "Family",
+        "Culture"
+      ],
+      "de": [
+        "Van-Katze",
+        "Familie",
+        "Kultur"
+      ],
+      "pl": [
+        "Kot Wan",
+        "Rodzina",
+        "Kultura"
+      ],
+      "ru": [
+        "Ванская кошка",
+        "Семья",
+        "Культура"
+      ],
+      "nl": [
+        "Van-kat",
+        "Familie",
+        "Cultuur"
+      ],
+      "lt": [
+        "Vano katė",
+        "Šeima",
+        "Kultūra"
+      ]
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/PIper_the_Turkish_Van_cat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "van-cavustepe",
+    "cityId": "van",
+    "name": {
+      "tr": "Çavuştepe (Sardurihinili) Urartu Kalesi",
+      "en": "Çavuştepe Urartian Fortress",
+      "de": "Urartäische Festung Çavuştepe",
+      "pl": "Twierdza Urartyjska Çavuştepe",
+      "ru": "Урартская крепость Чавуштепе",
+      "nl": "Çavuştepe Urartisch Fort",
+      "lt": "Čavuštepės urartų tvirtovė"
+    },
+    "category": "historical",
+    "neighborhood": "Gürpınar",
+    "lat": 38.3529,
+    "lng": 43.4578,
+    "rating": 4.7,
+    "reviewCount": 2200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "08:30 - 18:00",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "MÖ 764'te Urartu Kralı II. Sarduri'nin kurduğu, çivi yazılı tapınağı ve 2.800 yıllık taş işçiliğiyle ünlü kale.",
+      "en": "2,800-year-old Urartian royal fortress famous for its cuneiform temple inscriptions and precision basalt masonry.",
+      "de": "2.800 Jahre alte urartäische Königsfestung, berühmt für ihre Keilschrift-Tempelinschriften und präzises Basaltmauerwerk.",
+      "pl": "Licząca 2800 lat urartyjska twierdza królewska, słynąca z inskrypcji świątynnych w piśmie klinowym i precyzyjnego muru bazaltowego.",
+      "ru": "Урартская королевская крепость возрастом 2800 лет, известная своими клинописными храмовыми надписями и точной базальтовой кладкой.",
+      "nl": "2.800 jaar oud Urartæisch koninklijk fort, beroemd om zijn spijkerschrift-tempelinscripties en nauwkeurig basaltmetselwerk.",
+      "lt": "2800 metų senumo Urartų karališkoji tvirtovė, garsi savo šventyklos įrašais dantiraščiu ir tiksliu bazalto mūru."
+    },
+    "description": {
+      "tr": "Gürpınar Ovası'na hakim iki tepe üzerine kurulu Çavuştepe, Urartu uygarlığının su sarnıçlarını, dev erzak küplerini ve Haldi/İrmuşini tapınağının çivi yazılı kitabelerini korur.",
+      "en": "Built by Urartian King Sarduri II around 764 BC, Çavuştepe preserves giant storage pithoi, royal cisterns, and crisp cuneiform stone inscriptions.",
+      "de": "Erbaut vom urartäischen König Sarduri II. um 764 v. Chr., bewahrt Çavuştepe riesige Vorratsgefäße (Pithoi), königliche Zisternen und präzise Keilschriften in Stein.",
+      "pl": "Zbudowana przez urartyjskiego króla Sarduriego II około 764 roku p.n.e., Çavuştepe zachowała gigantyczne pithoi (naczynia do przechowywania), królewskie cysterny i wyraźne inskrypcje klinowe w kamieniu.",
+      "ru": "Построенная урартским царем Сардури II около 764 г. до н.э., Чавуштепе сохранила гигантские сосуды для хранения (питои), царские цистерны и четкие клинописные надписи на камне.",
+      "nl": "Gebouwd door de Urartæische koning Sarduri II rond 764 v.Chr., bewaart Çavuştepe reusachtige voorraadvaten (pithoi), koninklijke cisternen en heldere spijkerschriftinscripties in steen.",
+      "lt": "Pastatyta Urartų karaliaus Sardurio II apie 764 m. pr. Kr., Čavuštepė išsaugojo milžiniškus maisto saugojimo ąsočius (pitos), karališkas cisternas ir aiškius dantiraščio įrašus akmenyje."
+    },
+    "insiderTip": {
+      "tr": "Kalenin ünlü bekçisi Mehmet Kuşman (dünyada Urartuca okuyabilen sayılı isimlerden) oradaysa çivi yazılarını ondan dinle!",
+      "en": "Look for the carved basalt cuneiform inscriptions at the temple entrance—still razor-sharp after 2,750 years.",
+      "de": "Achten Sie auf die gemeißelten Basalt-Keilschriften am Tempel Eingang – nach 2.750 Jahren immer noch messerscharf.",
+      "pl": "Szukaj wyrytych bazaltowych inskrypcji klinowych przy wejściu do świątyni – wciąż ostrych jak brzytwa po 2750 latach.",
+      "ru": "Ищите вырезанные базальтовые клинописные надписи у входа в храм — они до сих пор остры как бритва спустя 2750 лет.",
+      "nl": "Let op de uitgehouwen basalt-spijkerschriftinscripties bij de ingang van de tempel – na 2.750 jaar nog steeds vlijmscherp.",
+      "lt": "Ieškokite iškaltų bazalto dantiraščio įrašų prie šventyklos įėjimo – praėjus 2750 metų jie vis dar yra itin ryškūs."
+    },
+    "tags": {
+      "tr": [
+        "Urartu",
+        "Arkeoloji",
+        "Kale"
+      ],
+      "en": [
+        "Urartian",
+        "Archaeology",
+        "Fortress"
+      ],
+      "de": [
+        "Urartäisch",
+        "Archäologie",
+        "Festung"
+      ],
+      "pl": [
+        "Urartyjski",
+        "Archeologia",
+        "Twierdza"
+      ],
+      "ru": [
+        "Урартский",
+        "Археология",
+        "Крепость"
+      ],
+      "nl": [
+        "Urartæisch",
+        "Archeologie",
+        "Fort"
+      ],
+      "lt": [
+        "Urartų",
+        "Archeologija",
+        "Tvirtovė"
+      ]
+    }
+  },
+  {
+    "id": "van-ercek-golu",
+    "cityId": "van",
+    "name": {
+      "tr": "Erçek Gölü Kuş Cenneti",
+      "en": "Lake Erçek Flamingo Sanctuary",
+      "de": "Erçek-See Flamingoschutzgebiet",
+      "pl": "Rezerwat Flamingów nad jeziorem Erçek",
+      "ru": "Заповедник фламинго на озере Эрчек",
+      "nl": "Erçektmeer Flamingoreservaat",
+      "lt": "Erčeko ežero flamingų draustinis"
+    },
+    "category": "nature",
+    "neighborhood": "İpekyolu",
+    "lat": 38.6656,
+    "lng": 43.5621,
+    "rating": 4.6,
+    "reviewCount": 1900,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "24 saat / 24/7",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Türkiye'deki 450 kuş türünün neredeyse yarısına ve binlerce pembe flamingoya ev sahipliği yapan sodalı göl.",
+      "en": "Soda lake hosting thousands of pink flamingos and nearly half of all bird species recorded in Turkey.",
+      "de": "Sodasee, der Tausende rosa Flamingos und fast die Hälfte aller in der Türkei registrierten Vogelarten beherbergt.",
+      "pl": "Jezioro sodowe będące domem dla tysięcy różowych flamingów i prawie połowy wszystkich gatunków ptaków odnotowanych w Turcji.",
+      "ru": "Содовое озеро, где обитают тысячи розовых фламинго и почти половина всех видов птиц, зарегистрированных в Турции.",
+      "nl": "Sodameer dat duizenden roze flamingo's herbergt en bijna de helft van alle vogelsoorten die in Turkije zijn waargenomen.",
+      "lt": "Soda ežeras, kuriame gyvena tūkstančiai rausvų flamingų ir beveik pusė visų Turkijoje užfiksuotų paukščių rūšių."
+    },
+    "description": {
+      "tr": "Van merkezine 30 km uzaklıktaki Erçek Gölü, özellikle Nisan-Kasım arasında binlerce flamingonun mola verdiği, sakin ve büyüleyici bir doğa gözlem alanıdır.",
+      "en": "Just 30 km east of Van, Lake Erçek turns pink with thousands of migrating flamingos between April and November.",
+      "de": "Nur 30 km östlich von Van färbt sich der Erçek-See zwischen April und November durch tausende wandernde Flamingos rosa.",
+      "pl": "Zaledwie 30 km na wschód od Van, jezioro Erçek staje się różowe od tysięcy migrujących flamingów w okresie od kwietnia do listopada.",
+      "ru": "Всего в 30 км к востоку от Вана озеро Эрчек становится розовым от тысяч мигрирующих фламинго в период с апреля по ноябрь.",
+      "nl": "Slechts 30 km ten oosten van Van kleurt het Erçektmeer roze door duizenden migrerende flamingo's tussen april en november.",
+      "lt": "Tik 30 km į rytus nuo Vano, Erčeko ežeras nuo balandžio iki lapkričio mėn. nusidažo rožine spalva dėl tūkstančių migruojančių flamingų."
+    },
+    "insiderTip": {
+      "tr": "Sonbaharda (Eylül-Ekim) flamingo yoğunluğu zirve yapar; gün batımında göl kıyısı fotoğraf için harikadır.",
+      "en": "Flamingo numbers peak in September–October; visit near sunset for dramatic reflections.",
+      "de": "Die Flamingo-Zahlen erreichen im September und Oktober ihren Höchststand; besuchen Sie den See kurz vor Sonnenuntergang für dramatische Spiegelungen.",
+      "pl": "Liczba flamingów osiąga szczyt we wrześniu i październiku; odwiedź je w okolicach zachodu słońca, aby zobaczyć dramatyczne odbicia.",
+      "ru": "Пик численности фламинго приходится на сентябрь–октябрь; посетите озеро ближе к закату для создания эффектных отражений.",
+      "nl": "Het aantal flamingo's bereikt zijn hoogtepunt in september-oktober; bezoek het meer vlak voor zonsondergang voor dramatische weerspiegelingen.",
+      "lt": "Flamingų skaičius pasiekia piko lygį rugsėjo–spalio mėnesiais; apsilankykite netoli saulėlydžio, kad pamatytumėte įspūdingus atspindžius."
+    },
+    "tags": {
+      "tr": [
+        "Flamingo",
+        "Göl",
+        "Doğa"
+      ],
+      "en": [
+        "Flamingos",
+        "Lake",
+        "Nature"
+      ],
+      "de": [
+        "Flamingos",
+        "See",
+        "Natur"
+      ],
+      "pl": [
+        "Flamingi",
+        "Jezioro",
+        "Przyroda"
+      ],
+      "ru": [
+        "Фламинго",
+        "Озеро",
+        "Природа"
+      ],
+      "nl": [
+        "Flamingo's",
+        "Meer",
+        "Natuur"
+      ],
+      "lt": [
+        "Flamingai",
+        "Ežeras",
+        "Gamta"
+      ]
+    }
+  },
+  {
+    "id": "van-vanadokya",
+    "cityId": "van",
+    "name": {
+      "tr": "Vanadokya (Yavuzlar Peribacaları)",
+      "en": "Vanadokya (Başkale Fairy Chimneys)",
+      "de": "Vanadokya (Başkale Feenkamine)",
+      "pl": "Vanadokya (Kominowe Skały Başkale)",
+      "ru": "Ванадокья (Скальные образования Башкале)",
+      "nl": "Vanadokya (Başkale Elfenbankjes)",
+      "lt": "Vanadokija (Baškalės uolų stulpai)"
+    },
+    "category": "nature",
+    "neighborhood": "Başkale",
+    "lat": 38.0751,
+    "lng": 44.1325,
+    "rating": 4.7,
+    "reviewCount": 1600,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Kostenlos",
+      "pl": "Bezpłatnie",
+      "ru": "Бесплатно",
+      "nl": "Gratis",
+      "lt": "Nemokamai"
+    },
+    "hours": "24 saat / 24/7",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Yiğit Dağı'nın volkanik tüflerinden oluşmuş 17.000 peribacası ve 35 mağaralık gizli 'Doğu'nun Kapadokyası'.",
+      "en": "Hidden 'Cappadocia of the East' with thousands of volcanic fairy chimneys and ancient rock-cut caves.",
+      "de": "Verstecktes „Kappadokien des Ostens“ mit tausenden vulkanischen Feenkaminen und antiken Felsenhöhlen.",
+      "pl": "Ukryta „Kapadocja Wschodu” z tysiącami wulkanicznych kominów wróżek i starożytnymi jaskiniami wykutymi w skale.",
+      "ru": "Скрытая «Каппадокия Востока» с тысячами вулканических скал-останцев и древними пещерами, высеченными в скалах.",
+      "nl": "Verstopte 'Cappadocië van het Oosten' met duizenden vulkanische aardpiramides en oude in de rotsen uitgehouwen grotten.",
+      "lt": "Paslėptoji „Rytų Kapadokija“ su tūkstančiais vulkaninių uolų stulpų ir senoviniais uolose iškaltais urvais."
+    },
+    "description": {
+      "tr": "Başkale'nin Yavuzlar Köyü'nde 20 km'lik alana yayılan Vanadokya, volkanik tüflerin yağmur ve rüzgarla oyulması sonucu oluşmuş binlerce peribacası ve tünelle keşfedilmeyi bekleyen bir doğa harikasıdır.",
+      "en": "Spreading across 20 km in Başkale, Vanadokya features dramatic volcanic spires, natural tunnels, and cliff caves far off the usual tourist trail.",
+      "de": "Vanadokya erstreckt sich über 20 km in Başkale und bietet dramatische Vulkanspitzen, natürliche Tunnel und Klippenhöhlen abseits der üblichen Touristenpfade.",
+      "pl": "Rozciągająca się na długości 20 km w Başkale, Vanadokya charakteryzuje się dramatycznymi wulkanicznymi iglicami, naturalnymi tunelami i jaskiniami klifowymi z dala od zwykłych szlaków turystycznych.",
+      "ru": "Простираясь на 20 км в районе Башкале, Ванадокья поражает воображение драматическими вулканическими шпилями, естественными туннелями и пещерами в скалах вдали от обычных туристических маршрутов.",
+      "nl": "Vanadokya, dat zich over 20 km uitstrekt in Başkale, beschikt over dramatische vulkanische pieken, natuurlijke tunnels en klifgrotten ver buiten de gebaande toeristische paden.",
+      "lt": "Besitęsianti 20 km Baškalėje, Vanadokija pasižymi įspūdingomis vulkaninėmis smailėmis, natūraliais tuneliais ir uolų urvais toli nuo įprastų turistinių takų."
+    },
+    "insiderTip": {
+      "tr": "Hoşap Kalesi rotasını devam ettirerek ulaşabilirsin; öğleden sonra ışığı tüf kayalarda derin gölgeler oluşturur.",
+      "en": "Extend your Hoşap Castle road trip to reach Vanadokya in late afternoon light.",
+      "de": "Verlängern Sie Ihren Roadtrip zum Schloss Hoşap, um Vanadokya im späten Nachmittagslicht zu erreichen.",
+      "pl": "Przedłuż swoją wycieczkę samochodową do zamku Hoşap, aby dotrzeć do Vanadokyi w świetle późnego popołudnia.",
+      "ru": "Продлите свою поездку к замку Хошап, чтобы добраться до Ванадокьи в свете позднего полудня.",
+      "nl": "Verleng je roadtrip naar Hoşap Castle om Vanadokya in het late namiddaglicht te bereiken.",
+      "lt": "Pratęskite savo kelionę automobiliu iki Hošapo pilies, kad pasiektumėte Vanadokiją vėlyvos popietės šviesoje."
+    },
+    "tags": {
+      "tr": [
+        "Peribacaları",
+        "Keşif",
+        "Doğa"
+      ],
+      "en": [
+        "Fairy Chimneys",
+        "Offbeat",
+        "Nature"
+      ],
+      "de": [
+        "Feenkamine",
+        "Abseits der ausgetretenen Pfade",
+        "Natur"
+      ],
+      "pl": [
+        "Bajkowe Komin",
+        "Poza utartym szlakiem",
+        "Przyroda"
+      ],
+      "ru": [
+        "Сказочные трубы",
+        "В стороне от проторенных дорог",
+        "Природа"
+      ],
+      "nl": [
+        "Schoorsteenvormige rotsformaties",
+        "Buiten de gebaande paden",
+        "Natuur"
+      ],
+      "lt": [
+        "Pasakų kaminai",
+        "Nuošalus",
+        "Gamta"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Vanadokya.jpg/1280px-Vanadokya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   }
 ]
