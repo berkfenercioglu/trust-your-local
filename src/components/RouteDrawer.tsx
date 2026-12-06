@@ -1,5 +1,6 @@
 "use client";
 
+import { t } from "@/lib/i18n";
 import { useState } from "react";
 import {
   ArrowDown,
@@ -67,7 +68,7 @@ export default function RouteDrawer({
         language === "tr"
           ? `${city.name.tr} Gezi Rotam — Trust Your Local`
           : `My ${city.name.en} Route — Trust Your Local`,
-      text: `${city.name[language]} (${stops.length} ${language === "tr" ? "durak" : "stops"}):\n${stopNames}\n${shareUrl}`,
+      text: `${city.name[language]} (${stops.length} ${t(language, {"tr":"durak","en":"stops","de":"Stopps","pl":"przystanki","ru":"остановки","nl":"stops","lt":"stotelės"})}):\n${stopNames}\n${shareUrl}`,
       url: shareUrl,
     });
     if (result === "copied" || result === "shared") {
@@ -92,11 +93,11 @@ export default function RouteDrawer({
             </div>
             <div>
               <h2 className="font-[family-name:var(--font-display)] text-lg font-bold text-[#14212E]">
-                {language === "tr" ? "Gezi Rotam" : "My Day Route"}
+                {t(language, {"tr":"Gezi Rotam","en":"My Day Route","de":"Meine Tagesroute","pl":"Moja trasa dnia","ru":"Маршрут на день","nl":"Mijn dagroute","lt":"Mano dienos maršrutas"})}
               </h2>
               <p className="text-xs text-slate-500">
                 {city.name[language]} • {stops.length}{" "}
-                {language === "tr" ? "durak" : "stops"}
+                {t(language, {"tr":"durak","en":"stops","de":"Stopps","pl":"przystanki","ru":"остановки","nl":"stops","lt":"stotelės"})}
               </p>
             </div>
           </div>
@@ -116,7 +117,7 @@ export default function RouteDrawer({
             <div className="rounded-xl bg-white p-2.5 border border-slate-200/70">
               <div className="flex items-center gap-1 text-[10px] font-semibold uppercase text-slate-400">
                 <Footprints className="w-3 h-3 text-[#D95D39]" />
-                {language === "tr" ? "Mesafe" : "Distance"}
+                {t(language, {"tr":"Mesafe","en":"Distance","de":"Entfernung","pl":"Odległość","ru":"Расстояние","nl":"Afstand","lt":"Atstumas"})}
               </div>
               <div className="mt-0.5 text-sm font-bold text-[#14212E]">
                 {stops.length > 1 ? `${stats.distanceKm.toFixed(1)} km` : "—"}
@@ -127,16 +128,12 @@ export default function RouteDrawer({
               <div className="flex items-center gap-1 text-[10px] font-semibold uppercase text-slate-400">
                 <Clock className="w-3 h-3 text-[#1B6B84]" />
                 {stats.isDriving
-                  ? language === "tr"
-                    ? "Araçla"
-                    : "Driving"
-                  : language === "tr"
-                    ? "Yürüyüş"
-                    : "Walking"}
+                  ? t(language, {"tr":"Araçla","en":"Driving","de":"Mit dem Auto","pl":"Samochodem","ru":"На машине","nl":"Autorijden","lt":"Automobiliu"})
+                  : t(language, {"tr":"Yürüyüş","en":"Walking","de":"Zu Fuß","pl":"Pieszo","ru":"Пешком","nl":"Lopen","lt":"Pėsčiomis"})}
               </div>
               <div className="mt-0.5 text-sm font-bold text-[#14212E]">
                 {stops.length > 1
-                  ? `${stats.travelMinutes} ${language === "tr" ? "dk" : "min"}`
+                  ? `${stats.travelMinutes} ${t(language, {"tr":"dk","en":"min","de":"Min.","pl":"min","ru":"мин","nl":"min","lt":"min."})}`
                   : "—"}
               </div>
             </div>
@@ -144,10 +141,10 @@ export default function RouteDrawer({
             <div className="rounded-xl bg-white p-2.5 border border-slate-200/70">
               <div className="flex items-center gap-1 text-[10px] font-semibold uppercase text-slate-400">
                 <Clock className="w-3 h-3 text-amber-600" />
-                {language === "tr" ? "Gezi Süresi" : "Explore"}
+                {t(language, {"tr":"Gezi Süresi","en":"Explore","de":"Entdecken","pl":"Odkryj","ru":"Обзор","nl":"Verkennen","lt":"Naršyti"})}
               </div>
               <div className="mt-0.5 text-sm font-bold text-[#14212E]">
-                ~{totalHours} {language === "tr" ? "saat" : "hrs"}
+                ~{totalHours} {t(language, {"tr":"saat","en":"hrs","de":"Std.","pl":"godz.","ru":"ч","nl":"uur","lt":"val."})}
               </div>
             </div>
           </div>
@@ -161,14 +158,10 @@ export default function RouteDrawer({
                 <RouteIcon className="w-7 h-7" />
               </div>
               <h3 className="text-base font-bold text-[#14212E]">
-                {language === "tr"
-                  ? "Henüz rotana durak eklemedin"
-                  : "No stops in your route yet"}
+                {t(language, {"tr":"Henüz rotana durak eklemedin","en":"No stops in your route yet","de":"Noch keine Stopps in Ihrer Route","pl":"Brak przystanków na trasie","ru":"В вашем маршруте пока нет остановок","nl":"Nog geen stops in je route","lt":"Jūsų maršrute dar nėra stotelių"})}
               </h3>
               <p className="mt-1.5 text-xs leading-relaxed text-slate-500 max-w-xs">
-                {language === "tr"
-                  ? "Beğendiğin mekan kartlarındaki '+ Rota' butonuna basarak haritada bağlantılı kendi gezi planını oluşturabilirsin."
-                  : "Tap '+ Trip' on any place card to build your custom walking route right on the interactive map."}
+                {t(language, {"tr":"Beğendiğin mekan kartlarındaki '+ Rota' butonuna basarak haritada bağlantılı kendi gezi planını oluşturabilirsin.","en":"Tap '+ Trip' on any place card to build your custom walking route right on the interactive map.","de":"Tippen Sie auf jeder Karte auf „+ Reise“, um Ihre individuelle Wanderroute direkt auf der interaktiven Karte zu erstellen.","pl":"Stuknij „+ Wycieczka” na dowolnej karcie miejsca, aby utworzyć własną trasę spacerową bezpośrednio na interaktywnej mapie.","ru":"Нажмите «+ Поездка» на карточке любого места, чтобы составить свой пешеходный маршрут прямо на интерактивной карте.","nl":"Tik op '+ Reis' op een plaatskaart om je eigen wandelroute direct op de interactieve kaart te bouwen.","lt":"Bakstelėkite „+ Kelionė“ ant bet kurios vietos kortelės, kad sukurtumėte savo pasivaikščiojimo maršrutą tiesiai interaktyviame žemėlapyje."})}
               </p>
             </div>
           ) : (
@@ -202,7 +195,7 @@ export default function RouteDrawer({
                         <span>•</span>
                         <span>
                           ~{stop.durationMinutes}{" "}
-                          {language === "tr" ? "dk" : "min"}
+                          {t(language, {"tr":"dk","en":"min","de":"Min.","pl":"min","ru":"мин","nl":"min","lt":"min."})}
                         </span>
                       </div>
                     </button>
@@ -254,18 +247,14 @@ export default function RouteDrawer({
                 <>
                   <Check className="w-4 h-4 text-emerald-600" />
                   <span className="text-emerald-700">
-                    {language === "tr"
-                      ? "Rota Linki Kopyalandı!"
-                      : "Route Link Copied!"}
+                    {t(language, {"tr":"Rota Linki Kopyalandı!","en":"Route Link Copied!","de":"Routen-Link kopiert!","pl":"Skopiowano link do trasy!","ru":"Ссылка на маршрут скопирована!","nl":"Routelink gekopieerd!","lt":"Maršruto nuoroda nukopijuota!"})}
                   </span>
                 </>
               ) : (
                 <>
                   <Share2 className="w-4 h-4" />
                   <span>
-                    {language === "tr"
-                      ? "Rotayı Paylaş / Başka Cihazda Aç"
-                      : "Share Route / Open on Another Device"}
+                    {t(language, {"tr":"Rotayı Paylaş / Başka Cihazda Aç","en":"Share Route / Open on Another Device","de":"Route teilen / Auf anderem Gerät öffnen","pl":"Udostępnij trasę / Otwórz na innym urządzeniu","ru":"Поделиться маршрутом / Открыть на другом устройстве","nl":"Deel route / Open op ander apparaat","lt":"Bendrinti maršrutą / Atidaryti kitame įrenginyje"})}
                   </span>
                 </>
               )}
@@ -279,16 +268,12 @@ export default function RouteDrawer({
             >
               <ExternalLink className="w-4 h-4" />
               <span>
-                {language === "tr"
-                  ? "Google Maps'te Tüm Rotayı Başlat"
-                  : "Open Full Route in Google Maps"}
+                {t(language, {"tr":"Google Maps'te Tüm Rotayı Başlat","en":"Open Full Route in Google Maps","de":"Komplette Route in Google Maps öffnen","pl":"Otwórz pełną trasę w Mapach Google","ru":"Открыть весь маршрут в Google Картах","nl":"Open volledige route in Google Maps","lt":"Atidaryti visą maršrutą „Google Maps“"})}
               </span>
             </a>
 
             <p className="text-center text-[10.5px] leading-snug text-slate-400 px-1 pt-0.5">
-              {language === "tr"
-                ? "Rotan bu cihazda saklanır — başka telefonda veya PC'de açmak için paylaşım linkini kendine gönderebilirsin."
-                : "Saved on this device — send yourself the share link to open this route on any phone or computer."}
+              {t(language, {"tr":"Rotan bu cihazda saklanır — başka telefonda veya PC'de açmak için paylaşım linkini kendine gönderebilirsin.","en":"Saved on this device — send yourself the share link to open this route on any phone or computer.","de":"Auf diesem Gerät gespeichert — senden Sie sich den Freigabe-Link, um diese Route auf jedem Telefon oder Computer zu öffnen.","pl":"Zapisano na tym urządzeniu — wyślij sobie link, aby otworzyć tę trasę na dowolnym telefonie lub komputerze.","ru":"Сохранено на этом устройстве — отправьте себе ссылку, чтобы открыть этот маршрут на любом телефоне или компьютере.","nl":"Opgeslagen op dit apparaat — stuur jezelf de deellink om deze route op elke telefoon of computer te openen.","lt":"Išsaugota šiame įrenginyje – persiųskite sau nuorodą, kad atidarytumėte šį maršrutą bet kuriame telefone ar kompiuteryje."})}
             </p>
 
             <button
@@ -296,7 +281,7 @@ export default function RouteDrawer({
               onClick={onClearRoute}
               className="w-full rounded-xl py-1.5 text-xs font-semibold text-slate-500 transition hover:bg-rose-50 hover:text-rose-600 cursor-pointer"
             >
-              {language === "tr" ? "Bu Şehrin Rotasını Temizle" : "Clear Route"}
+              {t(language, {"tr":"Bu Şehrin Rotasını Temizle","en":"Clear Route","de":"Route löschen","pl":"Wyczyść trasę","ru":"Очистить маршрут","nl":"Route wissen","lt":"Išvalyti maršrutą"})}
             </button>
           </div>
         )}

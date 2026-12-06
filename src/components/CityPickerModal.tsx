@@ -1,5 +1,6 @@
 "use client";
 
+import { t } from "@/lib/i18n";
 import { useMemo, useState } from "react";
 import { BookOpen, MapPin, Search, X } from "lucide-react";
 import { REGIONS } from "@/data/cities";
@@ -55,14 +56,10 @@ export default function CityPickerModal({
         <div className="flex items-center justify-between border-b border-slate-200/80 bg-white px-5 py-4">
           <div>
             <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#14212E]">
-              {language === "tr"
-                ? "Türkiye’nin 81 İlini Keşfet"
-                : "Explore All 81 Provinces of Turkey"}
+              {t(language, {"tr":"Türkiye’nin 81 İlini Keşfet","en":"Explore All 81 Provinces of Turkey","de":"Alle 81 Provinzen der Türkei entdecken","pl":"Odkryj wszystkie 81 prowincji Turcji","ru":"Исследуйте все 81 провинцию Турции","nl":"Verken alle 81 provincies van Turkije","lt":"Naršykite visas 81 Turkijos provincijas"})}
             </h2>
             <p className="text-xs text-slate-500 mt-0.5">
-              {language === "tr"
-                ? "Şehir adı veya plaka kodu (ör. 20, 34, 63) ile arayın ya da bölgeye göre filtreleyin."
-                : "Search by city name or plate code (e.g. 20, 34, 63), or filter by region."}
+              {t(language, {"tr":"Şehir adı veya plaka kodu (ör. 20, 34, 63) ile arayın ya da bölgeye göre filtreleyin.","en":"Search by city name or plate code (e.g. 20, 34, 63), or filter by region.","de":"Nach Stadtname oder Kfz-Kennzeichen suchen (z. B. 20, 34, 63) oder nach Region filtern.","pl":"Szukaj według nazwy miasta lub kodu tablicy (np. 20, 34, 63) lub filtruj według regionu.","ru":"Поиск по названию города или коду (напр. 20, 34, 63) или фильтр по региону.","nl":"Zoek op stadsnaam of kentekencode (bijv. 20, 34, 63), of filter op regio.","lt":"Ieškokite pagal miesto pavadinimą arba valstybinį kodą (pvz., 20, 34, 63) arba filtruokite pagal regioną."})}
             </p>
           </div>
 
@@ -86,9 +83,7 @@ export default function CityPickerModal({
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={
-                language === "tr"
-                  ? "İl adı veya plaka ara... (Denizli, 20, Mardin, Trabzon)"
-                  : "Search province or plate code... (Denizli, 20, Mardin)"
+                t(language, {"tr":"İl adı veya plaka ara... (Denizli, 20, Mardin, Trabzon)","en":"Search province or plate code... (Denizli, 20, Mardin)","de":"Provinz oder Kfz-Kennzeichen suchen... (Denizli, 20, Mardin)","pl":"Szukaj prowincji lub kodu... (Denizli, 20, Mardin)","ru":"Поиск провинции или кода... (Денизли, 20, Мардин)","nl":"Zoek provincie of kentekencode... (Denizli, 20, Mardin)","lt":"Ieškoti provincijos ar kodo... (Denizli, 20, Mardin)"})
               }
               className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-10 pr-9 text-sm text-[#14212E] placeholder:text-slate-400 outline-none focus:border-[#D95D39] focus:ring-2 focus:ring-[#D95D39]/15"
             />
@@ -141,9 +136,7 @@ export default function CityPickerModal({
           {filteredCities.length === 0 ? (
             <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center">
               <p className="text-sm font-bold text-[#14212E]">
-                {language === "tr"
-                  ? "Aramanıza uygun şehir bulunamadı."
-                  : "No matching provinces found."}
+                {t(language, {"tr":"Aramanıza uygun şehir bulunamadı.","en":"No matching provinces found.","de":"Keine passenden Provinzen gefunden.","pl":"Nie znaleziono pasujących prowincji.","ru":"Совпадений не найдено.","nl":"Geen overeenkomende provincies gevonden.","lt":"Atitinkančių provincijų nerasta."})}
               </p>
             </div>
           ) : (

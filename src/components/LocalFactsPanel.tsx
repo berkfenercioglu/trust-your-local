@@ -1,5 +1,6 @@
 "use client";
 
+import { t } from "@/lib/i18n";
 import { useState } from "react";
 import {
   Check,
@@ -100,7 +101,7 @@ export default function LocalFactsPanel({
   const handleCopyFact = async (fact: LocalFact) => {
     hapticTap("medium");
     const prefix =
-      language === "tr" ? "Biliyor muydun?" : "Did you know?";
+      t(language, {"tr":"Biliyor muydun?","en":"Did you know?","de":"Wussten Sie schon?","pl":"Czy wiesz, że?","ru":"А вы знали?","nl":"Wist je dat?","lt":"Ar žinojote?"});
     const text = `${prefix} ${getFactHook(fact, language)}\n\n${getFactDetail(fact, language)}\n— Trust Your Local (${city.name[language]})`;
     const result = await nativeShare({
       title: `Trust Your Local — ${city.name[language]}`,
@@ -182,15 +183,13 @@ export default function LocalFactsPanel({
         <div className="flex items-center gap-2">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-[11px] font-bold text-[#C8522E] ring-1 ring-orange-200/70">
             <Flame className="w-3.5 h-3.5 text-[#F56A00]" />
-            {language === "tr"
-              ? "Sofrada Satılacak Bilgiler"
-              : "Dinner-Table Trivia"}
+            {t(language, {"tr":"Sofrada Satılacak Bilgiler","en":"Dinner-Table Trivia","de":"Esstisch-Trivia","pl":"Ciekawostki przy stole","ru":"Факты за обеденным столом","nl":"Dinetrivia","lt":"Stalo smulkmenos"})}
           </span>
 
           {saveStatus === "saved" && (
             <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-1 text-[11px] font-bold text-emerald-700 ring-1 ring-emerald-200">
               <Check className="w-3 h-3" />
-              {language === "tr" ? "Kaydedildi" : "Saved"}
+              {t(language, {"tr":"Kaydedildi","en":"Saved","de":"Gespeichert","pl":"Zapisane","ru":"Сохранено","nl":"Opgeslagen","lt":"Išsaugota"})}
             </span>
           )}
         </div>
@@ -209,12 +208,8 @@ export default function LocalFactsPanel({
               <Edit3 className="w-3.5 h-3.5" />
               <span>
                 {isManageMode
-                  ? language === "tr"
-                    ? "Bitti"
-                    : "Done"
-                  : language === "tr"
-                    ? "Düzenle"
-                    : "Edit"}
+                  ? t(language, {"tr":"Bitti","en":"Done","de":"Fertig","pl":"Gotowe","ru":"Готово","nl":"Klaar","lt":"Atlikta"})
+                  : t(language, {"tr":"Düzenle","en":"Edit","de":"Bearbeiten","pl":"Edytuj","ru":"Изменить","nl":"Bewerken","lt":"Redaguoti"})}
               </span>
             </button>
 
@@ -225,7 +220,7 @@ export default function LocalFactsPanel({
             >
               <Plus className="w-3.5 h-3.5" />
               <span>
-                {language === "tr" ? "Bilgi Ekle" : "Add Fact"}
+                {t(language, {"tr":"Bilgi Ekle","en":"Add Fact","de":"Fakt hinzufügen","pl":"Dodaj fakt","ru":"Добавить факт","nl":"Feit toevoegen","lt":"Pridėti faktą"})}
               </span>
             </button>
           </div>
@@ -244,9 +239,7 @@ export default function LocalFactsPanel({
                 ? language === "tr"
                   ? `${city.name.tr} İçin Yeni Ortam Bilgisi Ekle`
                   : `Add Fun Fact for ${city.name.en}`
-                : language === "tr"
-                  ? "Bilgiyi Düzenle"
-                  : "Edit Fact"}
+                : t(language, {"tr":"Bilgiyi Düzenle","en":"Edit Fact","de":"Fakt bearbeiten","pl":"Edytuj fakt","ru":"Редактировать факт","nl":"Feit bewerken","lt":"Redaguoti faktą"})}
             </h3>
             <button
               type="button"
@@ -260,7 +253,7 @@ export default function LocalFactsPanel({
           {/* Tag Presets */}
           <div>
             <label className="block text-[11px] font-semibold text-slate-600 mb-1.5">
-              {language === "tr" ? "Bilgi Kategorisi" : "Category Tag"}
+              {t(language, {"tr":"Bilgi Kategorisi","en":"Category Tag","de":"Kategorie-Tag","pl":"Tag kategorii","ru":"Тег категории","nl":"Categorietag","lt":"Kategorijos žyma"})}
             </label>
             <div className="flex flex-wrap gap-1.5 mb-2">
               {TAG_PRESETS.map((preset) => {
@@ -300,9 +293,7 @@ export default function LocalFactsPanel({
 
           <div>
             <label className="block text-[11px] font-semibold text-slate-600 mb-1">
-              {language === "tr"
-                ? "Vurucu Başlık (İlk Cümle) *"
-                : "Punchy Hook Headline *"}
+              {t(language, {"tr":"Vurucu Başlık (İlk Cümle) *","en":"Punchy Hook Headline *","de":"Einprägsame Überschrift *","pl":"Chwytliwy nagłówek *","ru":"Яркий заголовок *","nl":"Pakkende kop *","lt":"Patraukli antraštė *"})}
             </label>
             <input
               type="text"
@@ -318,9 +309,7 @@ export default function LocalFactsPanel({
 
           <div>
             <label className="block text-[11px] font-semibold text-slate-600 mb-1">
-              {language === "tr"
-                ? "Açıklama / Hikayesi *"
-                : "Story / Explanation *"}
+              {t(language, {"tr":"Açıklama / Hikayesi *","en":"Story / Explanation *","de":"Geschichte / Erklärung *","pl":"Historia / Wyjaśnienie *","ru":"История / Объяснение *","nl":"Verhaal / Uitleg *","lt":"Istorija / Paaiškinimas *"})}
             </label>
             <textarea
               rows={3}
@@ -336,9 +325,7 @@ export default function LocalFactsPanel({
 
           <div>
             <label className="block text-[11px] font-semibold text-slate-600 mb-1">
-              {language === "tr"
-                ? "Haritadaki İlgili Mekan (Opsiyonel)"
-                : "Related Map Spot (Optional)"}
+              {t(language, {"tr":"Haritadaki İlgili Mekan (Opsiyonel)","en":"Related Map Spot (Optional)","de":"Verknüpfter Kartenpunkt (Optional)","pl":"Powiązane miejsce na mapie (Opcjonalnie)","ru":"Связанная точка на карте (Необязательно)","nl":"Gekoppelde kaartlocatie (Optioneel)","lt":"Susijęs žemėlapio taškas (pasirinktinai)"})}
             </label>
             <select
               value={draft.relatedPlaceId}
@@ -348,7 +335,7 @@ export default function LocalFactsPanel({
               className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs text-[#14212E] outline-none focus:border-[#D95D39]"
             >
               <option value="">
-                {language === "tr" ? "— Bağlantı yok —" : "— None —"}
+                {t(language, {"tr":"— Bağlantı yok —","en":"— None —","de":"— Keine —","pl":"— Brak —","ru":"— Нет —","nl":"— Geen —","lt":"— Nėra —"})}
               </option>
               {cityPlaces.map((p) => (
                 <option key={p.id} value={p.id}>
@@ -371,9 +358,7 @@ export default function LocalFactsPanel({
                 <ChevronDown className="w-3.5 h-3.5" />
               )}
               <span>
-                {language === "tr"
-                  ? "İngilizce çeviri ekle (opsiyonel)"
-                  : "English translation (optional)"}
+                {t(language, {"tr":"İngilizce çeviri ekle (opsiyonel)","en":"English translation (optional)","de":"Englische Übersetzung (optional)","pl":"Tłumaczenie na angielski (opcjonalnie)","ru":"Перевод на английский (необязательно)","nl":"Engelse vertaling (optioneel)","lt":"Angliškas vertimas (nebūtina)"})}
               </span>
             </button>
 
@@ -407,7 +392,7 @@ export default function LocalFactsPanel({
               onClick={() => setFormMode("closed")}
               className="rounded-xl px-3.5 py-2 text-xs font-semibold text-slate-500 hover:bg-slate-100 cursor-pointer"
             >
-              {language === "tr" ? "Vazgeç" : "Cancel"}
+              {t(language, {"tr":"Vazgeç","en":"Cancel","de":"Abbrechen","pl":"Anuluj","ru":"Отмена","nl":"Annuleren","lt":"Atšaukti"})}
             </button>
             <button
               type="submit"
@@ -415,7 +400,7 @@ export default function LocalFactsPanel({
               className="inline-flex items-center gap-1.5 rounded-xl bg-[#D95D39] px-4 py-2 text-xs font-bold text-white shadow-sm hover:bg-[#c24d2b] disabled:opacity-50 cursor-pointer"
             >
               <Save className="w-3.5 h-3.5" />
-              <span>{language === "tr" ? "Bilgiyi Kaydet" : "Save Fact"}</span>
+              <span>{t(language, {"tr":"Bilgiyi Kaydet","en":"Save Fact","de":"Fakt speichern","pl":"Zapisz fakt","ru":"Сохранить факт","nl":"Feit opslaan","lt":"Išsaugoti faktą"})}</span>
             </button>
           </div>
         </form>
@@ -455,7 +440,7 @@ export default function LocalFactsPanel({
                 >
                   <Shuffle className="w-3.5 h-3.5" />
                   <span>
-                    {language === "tr" ? "Başka Bilgi Çek" : "Next Fact"}
+                    {t(language, {"tr":"Başka Bilgi Çek","en":"Next Fact","de":"Nächster Fakt","pl":"Następny fakt","ru":"Следующий факт","nl":"Volgend feit","lt":"Kitas faktas"})}
                   </span>
                 </button>
               )}
@@ -469,14 +454,14 @@ export default function LocalFactsPanel({
                   <>
                     <Check className="w-3.5 h-3.5 text-emerald-300" />
                     <span>
-                      {language === "tr" ? "Kopyalandı!" : "Copied!"}
+                      {t(language, {"tr":"Kopyalandı!","en":"Copied!","de":"Kopiert!","pl":"Skopiowano!","ru":"Скопировано!","nl":"Gekopieerd!","lt":"Nukopijuota!"})}
                     </span>
                   </>
                 ) : (
                   <>
                     <Copy className="w-3.5 h-3.5" />
                     <span>
-                      {language === "tr" ? "Paylaş / Kopyala" : "Copy"}
+                      {t(language, {"tr":"Kopyala","en":"Copy","de":"Kopieren","pl":"Kopiuj","ru":"Копировать","nl":"Kopiëren","lt":"Kopijuoti"})}
                     </span>
                   </>
                 )}
@@ -500,9 +485,7 @@ export default function LocalFactsPanel({
       ) : (
         <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center">
           <p className="text-sm font-bold text-[#14212E]">
-            {language === "tr"
-              ? "Bu şehir için henüz ortam bilgisi eklenmemiş."
-              : "No fun facts added for this city yet."}
+            {t(language, {"tr":"Bu şehir için henüz ortam bilgisi eklenmemiş.","en":"No fun facts added for this city yet.","de":"Für diese Stadt wurden noch keine Fun Facts hinzugefügt.","pl":"Brak ciekawostek dla tego miasta.","ru":"Для этого города пока нет интересных фактов.","nl":"Nog geen leuke weetjes toegevoegd voor deze stad.","lt":"Šiam miestui dar nepridėta jokių įdomių faktų."})}
           </p>
           {isAdmin && (
             <button
@@ -511,7 +494,7 @@ export default function LocalFactsPanel({
               className="mt-3 inline-flex items-center gap-1.5 rounded-xl bg-[#D95D39] px-4 py-2 text-xs font-bold text-white cursor-pointer"
             >
               <Plus className="w-3.5 h-3.5" />
-              {language === "tr" ? "İlk Bilgiyi Ekle" : "Add First Fact"}
+              {t(language, {"tr":"İlk Bilgiyi Ekle","en":"Add First Fact","de":"Ersten Fakt hinzufügen","pl":"Dodaj pierwszy fakt","ru":"Добавить первый факт","nl":"Eerste feit toevoegen","lt":"Pridėti pirmą faktą"})}
             </button>
           )}
         </div>
@@ -576,7 +559,7 @@ export default function LocalFactsPanel({
                           e.stopPropagation();
                           handleCopyFact(fact);
                         }}
-                        title={language === "tr" ? "Kopyala" : "Copy"}
+                        title={t(language, {"tr":"Kopyala","en":"Copy","de":"Kopieren","pl":"Kopiuj","ru":"Копировать","nl":"Kopiëren","lt":"Kopijuoti"})}
                         className="flex h-7 w-7 items-center justify-center rounded-lg text-slate-400 hover:bg-slate-100 hover:text-[#14212E] cursor-pointer"
                       >
                         {copiedId === fact.id ? (

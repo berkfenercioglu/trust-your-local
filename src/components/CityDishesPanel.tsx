@@ -1,5 +1,6 @@
 "use client";
 
+import { t } from "@/lib/i18n";
 import { useState } from "react";
 import {
   Award,
@@ -193,7 +194,7 @@ export default function CityDishesPanel({
           {saveStatus === "saved" && (
             <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-1 text-[11px] font-bold text-emerald-700 ring-1 ring-emerald-200">
               <Check className="w-3 h-3" />
-              {language === "tr" ? "Kaydedildi" : "Saved"}
+              {t(language, {"tr":"Kaydedildi","en":"Saved","de":"Gespeichert","pl":"Zapisane","ru":"Сохранено","nl":"Opgeslagen","lt":"Išsaugota"})}
             </span>
           )}
         </div>
@@ -212,12 +213,8 @@ export default function CityDishesPanel({
               <Edit3 className="w-3.5 h-3.5" />
               <span>
                 {isManageMode
-                  ? language === "tr"
-                    ? "Bitti"
-                    : "Done"
-                  : language === "tr"
-                    ? "Düzenle"
-                    : "Edit"}
+                  ? t(language, {"tr":"Bitti","en":"Done","de":"Fertig","pl":"Gotowe","ru":"Готово","nl":"Klaar","lt":"Atlikta"})
+                  : t(language, {"tr":"Düzenle","en":"Edit","de":"Bearbeiten","pl":"Edytuj","ru":"Изменить","nl":"Bewerken","lt":"Redaguoti"})}
               </span>
             </button>
 
@@ -227,7 +224,7 @@ export default function CityDishesPanel({
               className="inline-flex items-center gap-1 rounded-xl bg-[#D95D39] px-3 py-1.5 text-[11px] font-bold text-white shadow-sm shadow-[#D95D39]/25 transition hover:bg-[#c24d2b] cursor-pointer"
             >
               <Plus className="w-3.5 h-3.5" />
-              <span>{language === "tr" ? "Yemek Ekle" : "Add Dish"}</span>
+              <span>{t(language, {"tr":"Yemek Ekle","en":"Add Dish","de":"Gericht hinzufügen","pl":"Dodaj danie","ru":"Добавить блюдо","nl":"Gerecht toevoegen","lt":"Pridėti patiekalą"})}</span>
             </button>
           </div>
         )}
@@ -245,9 +242,7 @@ export default function CityDishesPanel({
                 ? language === "tr"
                   ? `${city.name.tr} İçin Yöresel Lezzet Ekle`
                   : `Add Famous Dish for ${city.name.en}`
-                : language === "tr"
-                  ? "Yemek Bilgisini Düzenle"
-                  : "Edit Dish"}
+                : t(language, {"tr":"Yemek Bilgisini Düzenle","en":"Edit Dish","de":"Gericht bearbeiten","pl":"Edytuj danie","ru":"Редактировать блюдо","nl":"Gerecht bewerken","lt":"Redaguoti patiekalą"})}
             </h3>
             <button
               type="button"
@@ -260,7 +255,7 @@ export default function CityDishesPanel({
 
           <div>
             <label className="block text-[11px] font-semibold text-slate-600 mb-1">
-              {language === "tr" ? "Yemek / Lezzet Adı *" : "Dish Name *"}
+              {t(language, {"tr":"Yemek / Lezzet Adı *","en":"Dish Name *","de":"Name des Gerichts *","pl":"Nazwa dania *","ru":"Название блюда *","nl":"Naam gerecht *","lt":"Patiekalo pavadinimas *"})}
             </label>
             <input
               type="text"
@@ -277,7 +272,7 @@ export default function CityDishesPanel({
           {/* Type Selector */}
           <div>
             <label className="block text-[11px] font-semibold text-slate-600 mb-1.5">
-              {language === "tr" ? "Tür" : "Type"}
+              {t(language, {"tr":"Tür","en":"Type","de":"Typ","pl":"Typ","ru":"Тип","nl":"Type","lt":"Tipas"})}
             </label>
             <div className="flex flex-wrap gap-1.5">
               {DISH_TYPES.map((t) => {
@@ -311,9 +306,7 @@ export default function CityDishesPanel({
             />
             <Award className="w-3.5 h-3.5 text-amber-600" />
             <span>
-              {language === "tr"
-                ? "Coğrafi İşaretli Ürün"
-                : "Geographical Indication Protected"}
+              {t(language, {"tr":"Coğrafi İşaretli Ürün","en":"Geographical Indication Protected","de":"Geschützte geografische Angabe","pl":"Chronione Oznaczenie Geograficzne","ru":"Защищенное географическое указание","nl":"Beschermde geografische aanduiding","lt":"Saugoma geografinė nuoroda"})}
             </span>
           </label>
 
@@ -322,18 +315,14 @@ export default function CityDishesPanel({
             <div className="flex items-center justify-between gap-2">
               <span className="inline-flex items-center gap-1.5 text-[11px] font-bold text-[#14212E]">
                 <Camera className="w-3.5 h-3.5 text-[#D95D39]" />
-                {language === "tr" ? "Gerçek Yemek Fotoğrafı" : "Dish Photo"}
+                {t(language, {"tr":"Gerçek Yemek Fotoğrafı","en":"Dish Photo","de":"Foto des Gerichts","pl":"Zdjęcie dania","ru":"Фото блюда","nl":"Foto van gerecht","lt":"Patiekalo nuotrauka"})}
               </span>
               <label className="inline-flex items-center gap-1 rounded-lg bg-[#14212E] px-2.5 py-1 text-[11px] font-bold text-white hover:bg-[#1f3347] cursor-pointer">
                 <Upload className="w-3 h-3" />
                 <span>
                   {isUploading
-                    ? language === "tr"
-                      ? "Yükleniyor..."
-                      : "Uploading..."
-                    : language === "tr"
-                      ? "Fotoğraf Yükle"
-                      : "Upload"}
+                    ? t(language, {"tr":"Yükleniyor...","en":"Uploading...","de":"Wird hochgeladen...","pl":"Przesyłanie...","ru":"Загрузка...","nl":"Uploaden...","lt":"Įkeliama..."})
+                    : t(language, {"tr":"Fotoğraf Yükle","en":"Upload","de":"Hochladen","pl":"Prześlij","ru":"Загрузить","nl":"Uploaden","lt":"Įkelti"})}
                 </span>
                 <input
                   type="file"
@@ -357,9 +346,7 @@ export default function CityDishesPanel({
 
           <div>
             <label className="block text-[11px] font-semibold text-slate-600 mb-1">
-              {language === "tr"
-                ? "Nedir / Neden Meşhur? *"
-                : "What is it & Why Famous? *"}
+              {t(language, {"tr":"Nedir / Neden Meşhur? *","en":"What is it & Why Famous? *","de":"Was ist es & Warum berühmt? *","pl":"Co to jest i dlaczego słynne? *","ru":"Что это и почему знаменито? *","nl":"Wat is het & Waarom beroemd? *","lt":"Kas tai ir kuo garsėja? *"})}
             </label>
             <textarea
               rows={2}
@@ -375,9 +362,7 @@ export default function CityDishesPanel({
 
           <div>
             <label className="block text-[11px] font-semibold text-slate-600 mb-1">
-              {language === "tr"
-                ? "Nasıl Yenir? (Yerel Ritüel)"
-                : "How Locals Eat It"}
+              {t(language, {"tr":"Nasıl Yenir? (Yerel Ritüel)","en":"How Locals Eat It","de":"Wie Einheimische es essen","pl":"Jak jedzą to lokalni mieszkańcy","ru":"Как это едят местные","nl":"Hoe de lokale bevolking het eet","lt":"Kaip tai valgo vietiniai"})}
             </label>
             <input
               type="text"
@@ -403,9 +388,7 @@ export default function CityDishesPanel({
                 <ChevronDown className="w-3.5 h-3.5" />
               )}
               <span>
-                {language === "tr"
-                  ? "İngilizce çeviri ekle (opsiyonel)"
-                  : "English translation (optional)"}
+                {t(language, {"tr":"İngilizce çeviri ekle (opsiyonel)","en":"English translation (optional)","de":"Englische Übersetzung (optional)","pl":"Tłumaczenie na angielski (opcjonalnie)","ru":"Перевод на английский (необязательно)","nl":"Engelse vertaling (optioneel)","lt":"Angliškas vertimas (nebūtina)"})}
               </span>
             </button>
 
@@ -439,7 +422,7 @@ export default function CityDishesPanel({
               onClick={() => setFormMode("closed")}
               className="rounded-xl px-3.5 py-2 text-xs font-semibold text-slate-500 hover:bg-slate-100 cursor-pointer"
             >
-              {language === "tr" ? "Vazgeç" : "Cancel"}
+              {t(language, {"tr":"Vazgeç","en":"Cancel","de":"Abbrechen","pl":"Anuluj","ru":"Отмена","nl":"Annuleren","lt":"Atšaukti"})}
             </button>
             <button
               type="submit"
@@ -447,7 +430,7 @@ export default function CityDishesPanel({
               className="inline-flex items-center gap-1.5 rounded-xl bg-[#D95D39] px-4 py-2 text-xs font-bold text-white shadow-sm hover:bg-[#c24d2b] disabled:opacity-50 cursor-pointer"
             >
               <Save className="w-3.5 h-3.5" />
-              <span>{language === "tr" ? "Kaydet" : "Save Dish"}</span>
+              <span>{t(language, {"tr":"Kaydet","en":"Save Dish","de":"Gericht speichern","pl":"Zapisz danie","ru":"Сохранить блюдо","nl":"Gerecht opslaan","lt":"Išsaugoti patiekalą"})}</span>
             </button>
           </div>
         </form>
@@ -457,9 +440,7 @@ export default function CityDishesPanel({
       {dishes.length === 0 ? (
         <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center">
           <p className="text-sm font-bold text-[#14212E]">
-            {language === "tr"
-              ? "Bu şehir için henüz yemek eklenmemiş."
-              : "No famous dishes added yet."}
+            {t(language, {"tr":"Bu şehir için henüz yemek eklenmemiş.","en":"No famous dishes added yet.","de":"Noch keine berühmten Gerichte hinzugefügt.","pl":"Nie dodano jeszcze słynnych dań.","ru":"Знаменитые блюда еще не добавлены.","nl":"Nog geen beroemde gerechten toegevoegd.","lt":"Garsių patiekalų dar nepridėta."})}
           </p>
           {isAdmin && (
             <button
@@ -468,7 +449,7 @@ export default function CityDishesPanel({
               className="mt-3 inline-flex items-center gap-1.5 rounded-xl bg-[#D95D39] px-4 py-2 text-xs font-bold text-white cursor-pointer"
             >
               <Plus className="w-3.5 h-3.5" />
-              {language === "tr" ? "İlk Yemeği Ekle" : "Add First Dish"}
+              {t(language, {"tr":"İlk Yemeği Ekle","en":"Add First Dish","de":"Erstes Gericht hinzufügen","pl":"Dodaj pierwsze danie","ru":"Добавить первое блюдо","nl":"Eerste gerecht toevoegen","lt":"Pridėti pirmą patiekalą"})}
             </button>
           )}
         </div>
@@ -511,9 +492,7 @@ export default function CityDishesPanel({
                       {dish.geoIndicated && (
                         <span className="inline-flex items-center gap-1 rounded-full bg-amber-400/95 px-2.5 py-1 text-[10px] font-extrabold text-[#14212E] shadow-sm">
                           <Award className="w-3 h-3" />
-                          {language === "tr"
-                            ? "Coğrafi İşaretli"
-                            : "Protected Origin"}
+                          {t(language, {"tr":"Coğrafi İşaretli","en":"Protected Origin","de":"Geschützter Ursprung","pl":"Chronione pochodzenie","ru":"Защищенное происхождение","nl":"Beschermde oorsprong","lt":"Saugoma kilmė"})}
                         </span>
                       )}
                     </div>
@@ -537,9 +516,7 @@ export default function CityDishesPanel({
                           {dish.geoIndicated && (
                             <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-bold text-amber-800 ring-1 ring-amber-200/70">
                               <Award className="w-3 h-3 text-amber-600" />
-                              {language === "tr"
-                                ? "Coğrafi İşaretli"
-                                : "Protected Origin"}
+                              {t(language, {"tr":"Coğrafi İşaretli","en":"Protected Origin","de":"Geschützter Ursprung","pl":"Chronione pochodzenie","ru":"Защищенное происхождение","nl":"Beschermde oorsprong","lt":"Saugoma kilmė"})}
                             </span>
                           )}
                         </div>
@@ -579,7 +556,7 @@ export default function CityDishesPanel({
                     <Sparkles className="w-3.5 h-3.5 shrink-0 text-[#D95D39] mt-0.5" />
                     <span className="leading-snug">
                       <strong className="text-[#B84726]">
-                        {language === "tr" ? "Nasıl yenir: " : "How to eat: "}
+                        {t(language, {"tr":"Nasıl yenir: ","en":"How to eat: ","de":"So wird es gegessen: ","pl":"Jak jeść: ","ru":"Как есть: ","nl":"Hoe te eten: ","lt":"Kaip valgyti: "})}
                       </strong>
                       {dish.howToEat[language]}
                     </span>

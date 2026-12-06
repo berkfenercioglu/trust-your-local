@@ -1,5 +1,6 @@
 "use client";
 
+import { t } from "@/lib/i18n";
 import { useEffect, useState } from "react";
 import {
   Camera,
@@ -73,7 +74,7 @@ export default function PlaceDetailSheet({
             <button
               type="button"
               onClick={onClose}
-              aria-label={language === "tr" ? "Kapat" : "Close"}
+              aria-label={t(language, {"tr":"Kapat","en":"Close","de":"Schließen","pl":"Zamknij","ru":"Закрыть","nl":"Sluiten","lt":"Uždaryti"})}
               className="absolute right-3.5 top-3.5 flex h-8 w-8 items-center justify-center rounded-full bg-white/90 text-[#14212E] shadow-md backdrop-blur-xs transition hover:bg-white cursor-pointer"
             >
               <X className="w-4 h-4" />
@@ -121,7 +122,7 @@ export default function PlaceDetailSheet({
               <button
                 type="button"
                 onClick={onClose}
-                aria-label={language === "tr" ? "Kapat" : "Close"}
+                aria-label={t(language, {"tr":"Kapat","en":"Close","de":"Schließen","pl":"Zamknij","ru":"Закрыть","nl":"Sluiten","lt":"Uždaryti"})}
                 className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-500 transition hover:bg-slate-200 hover:text-[#14212E] cursor-pointer"
               >
                 <X className="w-4 h-4" />
@@ -148,7 +149,7 @@ export default function PlaceDetailSheet({
             <div className="rounded-xl bg-[#FAF8F5] p-2.5 border border-slate-200/60">
               <div className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
                 <Ticket className="w-3 h-3" />
-                {language === "tr" ? "Giriş" : "Entry"}
+                {t(language, {"tr":"Giriş","en":"Entry","de":"Eintritt","pl":"Wejście","ru":"Вход","nl":"Entree","lt":"Įėjimas"})}
               </div>
               <div className="mt-1 text-xs font-bold text-[#14212E] leading-snug">
                 {place.entryFee[language]}
@@ -158,7 +159,7 @@ export default function PlaceDetailSheet({
             <div className="rounded-xl bg-[#FAF8F5] p-2.5 border border-slate-200/60">
               <div className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
                 <Clock className="w-3 h-3" />
-                {language === "tr" ? "Saatler" : "Hours"}
+                {t(language, {"tr":"Saatler","en":"Hours","de":"Öffnungszeiten","pl":"Godziny","ru":"Часы","nl":"Uren","lt":"Darbo valandos"})}
               </div>
               <div className="mt-1 text-xs font-bold text-[#14212E] leading-snug">
                 {place.hours}
@@ -168,10 +169,10 @@ export default function PlaceDetailSheet({
             <div className="rounded-xl bg-[#FAF8F5] p-2.5 border border-slate-200/60">
               <div className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
                 <Navigation className="w-3 h-3" />
-                {language === "tr" ? "Süre" : "Visit"}
+                {t(language, {"tr":"Süre","en":"Visit","de":"Besuch","pl":"Wizyta","ru":"Посетить","nl":"Bezoek","lt":"Apsilankymas"})}
               </div>
               <div className="mt-1 text-xs font-bold text-[#14212E] leading-snug">
-                ~{place.durationMinutes} {language === "tr" ? "dakika" : "mins"}
+                ~{place.durationMinutes} {t(language, {"tr":"dakika","en":"mins","de":"Min.","pl":"min","ru":"мин","nl":"min","lt":"min."})}
               </div>
             </div>
           </div>
@@ -186,7 +187,7 @@ export default function PlaceDetailSheet({
             <div className="flex items-center gap-1.5 text-xs font-bold text-[#B84726]">
               <Lightbulb className="w-4 h-4 shrink-0" />
               <span>
-                {language === "tr" ? "Yerel İpucu" : "Local Insider Tip"}
+                {t(language, {"tr":"Yerel İpucu","en":"Local Insider Tip","de":"Insider-Tipp","pl":"Lokalna wskazówka","ru":"Совет местного жителя","nl":"Lokale insidertip","lt":"Vietinio gido patarimas"})}
               </span>
             </div>
             <p className="mt-1.5 text-xs leading-relaxed text-[#6B3220]">
@@ -230,7 +231,7 @@ export default function PlaceDetailSheet({
                 <>
                   <Plus className="w-4 h-4" />
                   <span>
-                    {language === "tr" ? "Gezi Rotama Ekle" : "Add to My Trip"}
+                    {t(language, {"tr":"Gezi Rotama Ekle","en":"Add to My Trip","de":"Zur Reise hinzufügen","pl":"Dodaj do mojej wycieczki","ru":"В мою поездку","nl":"Toevoegen aan mijn reis","lt":"Pridėti prie kelionės"})}
                   </span>
                 </>
               )}
@@ -239,7 +240,7 @@ export default function PlaceDetailSheet({
             <button
               type="button"
               onClick={onToggleFavorite}
-              aria-label={language === "tr" ? "Favori" : "Favorite"}
+              aria-label={t(language, {"tr":"Favori","en":"Favorite","de":"Favorit","pl":"Ulubione","ru":"Избранное","nl":"Favoriet","lt":"Mėgstamiausias"})}
               className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border transition cursor-pointer ${
                 isFavorite
                   ? "border-rose-200 bg-rose-50 text-rose-500"
@@ -256,15 +257,13 @@ export default function PlaceDetailSheet({
               target="_blank"
               rel="noopener noreferrer"
               title={
-                language === "tr"
-                  ? "Google Maps'te yol tarifi aç"
-                  : "Open directions in Google Maps"
+                t(language, {"tr":"Google Maps'te yol tarifi aç","en":"Open directions in Google Maps","de":"In Google Maps öffnen","pl":"Otwórz wskazówki w Mapach Google","ru":"Открыть маршрут в Google Картах","nl":"Open route in Google Maps","lt":"Atidaryti nuorodas „Google Maps“"})
               }
               className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 text-xs font-bold text-[#14212E] transition hover:border-[#14212E] hover:bg-slate-50"
             >
               <ExternalLink className="w-3.5 h-3.5" />
               <span className="hidden sm:inline">
-                {language === "tr" ? "Yol Tarifi" : "Directions"}
+                {t(language, {"tr":"Yol Tarifi","en":"Directions","de":"Route","pl":"Trasa","ru":"Маршрут","nl":"Route","lt":"Maršrutas"})}
               </span>
             </a>
           </div>

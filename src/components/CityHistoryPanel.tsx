@@ -17,7 +17,7 @@ import {
   X,
 } from "lucide-react";
 import { City, CityHistory, HistoryEra, Language, Place } from "@/types/guide";
-import { pickText } from "@/lib/i18n";
+import { pickText, t } from "@/lib/i18n";
 
 interface CityHistoryPanelProps {
   city: City;
@@ -222,12 +222,12 @@ export default function CityHistoryPanel({
           {saveStatus === "saved" && (
             <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-1 text-[11px] font-bold text-emerald-700 ring-1 ring-emerald-200">
               <Check className="w-3 h-3" />
-              {language === "tr" ? "Kaydedildi" : "Saved"}
+              {t(language, {"tr":"Kaydedildi","en":"Saved","de":"Gespeichert","pl":"Zapisane","ru":"Сохранено","nl":"Opgeslagen","lt":"Išsaugota"})}
             </span>
           )}
           {saveStatus === "error" && (
             <span className="inline-flex items-center gap-1 rounded-full bg-rose-50 px-2.5 py-1 text-[11px] font-bold text-rose-700">
-              {language === "tr" ? "Kayıt hatası" : "Save error"}
+              {t(language, {"tr":"Kayıt hatası","en":"Save error","de":"Speicherfehler","pl":"Błąd zapisu","ru":"Ошибка сохранения","nl":"Opslagfout","lt":"Išsaugojimo klaida"})}
             </span>
           )}
         </div>
@@ -246,12 +246,8 @@ export default function CityHistoryPanel({
               <Edit3 className="w-3.5 h-3.5" />
               <span>
                 {isManageMode
-                  ? language === "tr"
-                    ? "Bitti"
-                    : "Done"
-                  : language === "tr"
-                    ? "Düzenle"
-                    : "Edit"}
+                  ? t(language, {"tr":"Bitti","en":"Done","de":"Fertig","pl":"Gotowe","ru":"Готово","nl":"Klaar","lt":"Atlikta"})
+                  : t(language, {"tr":"Düzenle","en":"Edit","de":"Bearbeiten","pl":"Edytuj","ru":"Изменить","nl":"Bewerken","lt":"Redaguoti"})}
               </span>
             </button>
 
@@ -262,7 +258,7 @@ export default function CityHistoryPanel({
             >
               <Plus className="w-3.5 h-3.5" />
               <span>
-                {language === "tr" ? "Tarih Bölümü Ekle" : "Add History Era"}
+                {t(language, {"tr":"Tarih Bölümü Ekle","en":"Add History Era","de":"Geschichtsepoche hinzufügen","pl":"Dodaj erę historyczną","ru":"Добавить историческую эпоху","nl":"Historisch tijdperk toevoegen","lt":"Pridėti istorinę erą"})}
               </span>
             </button>
           </div>
@@ -275,9 +271,7 @@ export default function CityHistoryPanel({
           <form onSubmit={handleSaveIntro} className="space-y-3">
             <div className="flex items-center justify-between">
               <h3 className="text-xs font-bold uppercase tracking-wider text-[#D95D39]">
-                {language === "tr"
-                  ? "Şehir Tarihçesi Girişini Düzenle"
-                  : "Edit History Overview"}
+                {t(language, {"tr":"Şehir Tarihçesi Girişini Düzenle","en":"Edit History Overview","de":"Geschichtsübersicht bearbeiten","pl":"Edytuj zarys historyczny","ru":"Редактировать обзор истории","nl":"Historisch overzicht bewerken","lt":"Redaguoti istorinę apžvalgą"})}
               </h3>
               <button
                 type="button"
@@ -290,7 +284,7 @@ export default function CityHistoryPanel({
 
             <div>
               <label className="block text-[11px] font-semibold text-slate-600 mb-1">
-                {language === "tr" ? "Kısa Rozet Başlığı" : "Heritage Tagline"}
+                {t(language, {"tr":"Kısa Rozet Başlığı","en":"Heritage Tagline","de":"Erbe-Slogan","pl":"Hasło dziedzictwa","ru":"Слоган наследия","nl":"Erfgoed-slogan","lt":"Paveldo šūkis"})}
               </label>
               <input
                 type="text"
@@ -303,7 +297,7 @@ export default function CityHistoryPanel({
 
             <div>
               <label className="block text-[11px] font-semibold text-slate-600 mb-1">
-                {language === "tr" ? "Giriş Paragrafı (TR)" : "Overview (TR)"}
+                {t(language, {"tr":"Giriş Paragrafı (TR)","en":"Overview (TR)","de":"Übersicht (TR)","pl":"Przegląd (TR)","ru":"Обзор (TR)","nl":"Overzicht (TR)","lt":"Apžvalga (TR)"})}
               </label>
               <textarea
                 rows={4}
@@ -316,9 +310,7 @@ export default function CityHistoryPanel({
 
             <div>
               <label className="block text-[11px] font-semibold text-slate-500 mb-1">
-                {language === "tr"
-                  ? "İngilizce Giriş (Opsiyonel)"
-                  : "English Overview (Optional)"}
+                {t(language, {"tr":"İngilizce Giriş (Opsiyonel)","en":"English Overview (Optional)","de":"Englische Übersicht (Optional)","pl":"Angielski przegląd (Opcjonalnie)","ru":"Обзор на английском (Необязательно)","nl":"Engels overzicht (Optioneel)","lt":"Angliška apžvalga (pasirinktinai)"})}
               </label>
               <textarea
                 rows={2}
@@ -335,7 +327,7 @@ export default function CityHistoryPanel({
                 onClick={() => setIsEditingIntro(false)}
                 className="rounded-xl px-3 py-1.5 text-xs font-semibold text-slate-500 hover:bg-slate-100 cursor-pointer"
               >
-                {language === "tr" ? "Vazgeç" : "Cancel"}
+                {t(language, {"tr":"Vazgeç","en":"Cancel","de":"Abbrechen","pl":"Anuluj","ru":"Отмена","nl":"Annuleren","lt":"Atšaukti"})}
               </button>
               <button
                 type="submit"
@@ -343,7 +335,7 @@ export default function CityHistoryPanel({
                 className="inline-flex items-center gap-1.5 rounded-xl bg-[#14212E] px-4 py-1.5 text-xs font-bold text-white hover:bg-[#22364a] disabled:opacity-50 cursor-pointer"
               >
                 <Save className="w-3.5 h-3.5" />
-                {language === "tr" ? "Kaydet" : "Save"}
+                {t(language, {"tr":"Kaydet","en":"Save","de":"Speichern","pl":"Zapisz","ru":"Сохранить","nl":"Opslaan","lt":"Išsaugoti"})}
               </button>
             </div>
           </form>
@@ -362,7 +354,7 @@ export default function CityHistoryPanel({
                   className="inline-flex items-center gap-1 rounded-lg bg-slate-100 px-2 py-1 text-[11px] font-semibold text-slate-600 hover:bg-[#FDF0EB] hover:text-[#D95D39] cursor-pointer"
                 >
                   <Edit3 className="w-3 h-3" />
-                  {language === "tr" ? "Metni Düzenle" : "Edit Intro"}
+                  {t(language, {"tr":"Metni Düzenle","en":"Edit Intro","de":"Intro bearbeiten","pl":"Edytuj wstęp","ru":"Редактировать интро","nl":"Intro bewerken","lt":"Redaguoti įvadą"})}
                 </button>
               )}
             </div>
@@ -385,9 +377,7 @@ export default function CityHistoryPanel({
                 ? language === "tr"
                   ? `${city.name.tr} İçin Yeni Tarih Dönemi Ekle`
                   : `Add New Historical Era for ${city.name.en}`
-                : language === "tr"
-                  ? "Tarih Dönemini Düzenle"
-                  : "Edit Historical Era"}
+                : t(language, {"tr":"Tarih Dönemini Düzenle","en":"Edit Historical Era","de":"Historische Epoche bearbeiten","pl":"Edytuj erę historyczną","ru":"Редактировать историческую эпоху","nl":"Historisch tijdperk bewerken","lt":"Redaguoti istorinę erpą"})}
             </h3>
             <button
               type="button"
@@ -401,7 +391,7 @@ export default function CityHistoryPanel({
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
             <div>
               <label className="block text-[11px] font-semibold text-slate-600 mb-1">
-                {language === "tr" ? "Dönem / Yıllar *" : "Period / Years *"}
+                {t(language, {"tr":"Dönem / Yıllar *","en":"Period / Years *","de":"Zeitraum / Jahre *","pl":"Okres / Lata *","ru":"Период / Годы *","nl":"Periode / Jaren *","lt":"Laikotarpis / Metai *"})}
               </label>
               <input
                 type="text"
@@ -417,9 +407,7 @@ export default function CityHistoryPanel({
 
             <div>
               <label className="block text-[11px] font-semibold text-slate-600 mb-1">
-                {language === "tr"
-                  ? "Haritadaki İlgili Mekan (Opsiyonel)"
-                  : "Related Map Spot (Optional)"}
+                {t(language, {"tr":"Haritadaki İlgili Mekan (Opsiyonel)","en":"Related Map Spot (Optional)","de":"Verknüpfter Kartenpunkt (Optional)","pl":"Powiązane miejsce na mapie (Opcjonalnie)","ru":"Связанная точка на карте (Необязательно)","nl":"Gekoppelde kaartlocatie (Optioneel)","lt":"Susijęs žemėlapio taškas (pasirinktinai)"})}
               </label>
               <select
                 value={draft.relatedPlaceId}
@@ -429,7 +417,7 @@ export default function CityHistoryPanel({
                 className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs text-[#14212E] outline-none focus:border-[#D95D39]"
               >
                 <option value="">
-                  {language === "tr" ? "— Bağlantı yok —" : "— None —"}
+                  {t(language, {"tr":"— Bağlantı yok —","en":"— None —","de":"— Keine —","pl":"— Brak —","ru":"— Нет —","nl":"— Geen —","lt":"— Nėra —"})}
                 </option>
                 {cityPlaces.map((p) => (
                   <option key={p.id} value={p.id}>
@@ -442,7 +430,7 @@ export default function CityHistoryPanel({
 
           <div>
             <label className="block text-[11px] font-semibold text-slate-600 mb-1">
-              {language === "tr" ? "Dönem Başlığı *" : "Era Title *"}
+              {t(language, {"tr":"Dönem Başlığı *","en":"Era Title *","de":"Epochentitel *","pl":"Tytuł ery *","ru":"Название эпохи *","nl":"Titel tijdperk *","lt":"Eros pavadinimas *"})}
             </label>
             <input
               type="text"
@@ -458,7 +446,7 @@ export default function CityHistoryPanel({
 
           <div>
             <label className="block text-[11px] font-semibold text-slate-600 mb-1">
-              {language === "tr" ? "Tarihçe Anlatımı *" : "Historical Story *"}
+              {t(language, {"tr":"Tarihçe Anlatımı *","en":"Historical Story *","de":"Historische Geschichte *","pl":"Historia historyczna *","ru":"Исторический рассказ *","nl":"Historisch verhaal *","lt":"Istorinė pasakojimas *"})}
             </label>
             <textarea
               rows={4}
@@ -474,9 +462,7 @@ export default function CityHistoryPanel({
 
           <div>
             <label className="block text-[11px] font-semibold text-slate-600 mb-1">
-              {language === "tr"
-                ? "Öne Çıkan Tarihi Not / Biliyor muydunuz? (Opsiyonel)"
-                : "Highlight / Fun Fact (Optional)"}
+              {t(language, {"tr":"Öne Çıkan Tarihi Not / Biliyor muydunuz? (Opsiyonel)","en":"Highlight / Fun Fact (Optional)","de":"Highlight / Fun Fact (Optional)","pl":"Ciekawostka / Hit (Opcjonalnie)","ru":"Факт / Изюминка (Необязательно)","nl":"Highlight / Weetje (Optioneel)","lt":"Svarbiausia / Įdomus faktas (pasirinktinai)"})}
             </label>
             <input
               type="text"
@@ -502,9 +488,7 @@ export default function CityHistoryPanel({
                 <ChevronDown className="w-3.5 h-3.5" />
               )}
               <span>
-                {language === "tr"
-                  ? "İngilizce çeviri ekle (opsiyonel — boş bırakılabilir)"
-                  : "English translation fields (optional)"}
+                {t(language, {"tr":"İngilizce çeviri ekle (opsiyonel — boş bırakılabilir)","en":"English translation fields (optional)","de":"Englische Übersetzungsfelder (optional)","pl":"Pola tłumaczenia na angielski (opcjonalnie)","ru":"Поля перевода на английский (необязательно)","nl":"Engelse vertaalvelden (optioneel)","lt":"Anglų kalbos vertimo laukai (pasirinktinai)"})}
               </span>
             </button>
 
@@ -556,7 +540,7 @@ export default function CityHistoryPanel({
               onClick={() => setFormMode("closed")}
               className="rounded-xl px-3.5 py-2 text-xs font-semibold text-slate-500 hover:bg-slate-100 cursor-pointer"
             >
-              {language === "tr" ? "Vazgeç" : "Cancel"}
+              {t(language, {"tr":"Vazgeç","en":"Cancel","de":"Abbrechen","pl":"Anuluj","ru":"Отмена","nl":"Annuleren","lt":"Atšaukti"})}
             </button>
             <button
               type="submit"
@@ -566,12 +550,8 @@ export default function CityHistoryPanel({
               <Save className="w-3.5 h-3.5" />
               <span>
                 {isSaving
-                  ? language === "tr"
-                    ? "Kaydediliyor..."
-                    : "Saving..."
-                  : language === "tr"
-                    ? "Tarihçeye Kaydet"
-                    : "Save to Timeline"}
+                  ? t(language, {"tr":"Kaydediliyor...","en":"Saving...","de":"Speichern...","pl":"Zapisywanie...","ru":"Сохранение...","nl":"Opslaan...","lt":"Saugoma..."})
+                  : t(language, {"tr":"Tarihçeye Kaydet","en":"Save to Timeline","de":"Zur Zeitleiste hinzufügen","pl":"Zapisz na osi czasu","ru":"Сохранить на шкалу времени","nl":"Opslaan in tijdlijn","lt":"Išsaugoti laiko juostoje"})}
               </span>
             </button>
           </div>
