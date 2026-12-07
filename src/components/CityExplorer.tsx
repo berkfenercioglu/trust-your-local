@@ -1515,11 +1515,15 @@ export default function CityExplorer() {
                   </button>
                 </div>
               ) : (
-                filteredPlaces.map((place) => {
+                filteredPlaces.map((place, idx) => {
                   const routeIdx = currentCityRouteIds.indexOf(place.id);
+                  const showPartnerAfter =
+                    idx === 2 ||
+                    (filteredPlaces.length < 3 &&
+                      idx === filteredPlaces.length - 1);
                   return (
+                    <div key={place.id}>
                     <PlaceCard
-                      key={place.id}
                       place={place}
                       language={language}
                       isSelected={selectedPlaceId === place.id}
@@ -1557,20 +1561,20 @@ export default function CityExplorer() {
                         handleDeletePlace(place.id);
                       }}
                     />
+                    {showPartnerAfter && (
+                      <TravelerEssentialsCard
+                        language={language}
+                        cityName={activeCity.name.en}
+                        compact
+                      />
+                    )}
+                    </div>
                   );
                 })
               )}
             </div>
               </>
             )}
-            <div className="px-4 pb-3">
-              <TravelerEssentialsCard
-                language={language}
-                cityName={activeCity.name.en}
-                compact
-              />
-            </div>
-
             {/* Subtle Legal / Brand Footer (KVKK & GDPR links) */}
             <footer className="border-t border-slate-200/70 px-4 py-4 pb-20 lg:pb-5 text-[11px] text-slate-400 flex flex-wrap items-center justify-between gap-2">
               <span>© {new Date().getFullYear()} Trust Your Local</span>

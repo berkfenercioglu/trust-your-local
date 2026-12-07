@@ -659,6 +659,8 @@ export default function HomeLanding({
           </div>
         </section>
 
+        <TravelerEssentialsCard language={language} />
+
         {/* 6-Pillar Feature Highlights */}
         <section className="border-y border-slate-200/70 bg-white/80">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 py-12">
@@ -882,8 +884,6 @@ export default function HomeLanding({
             </div>
           </div>
         </section>
-
-        <TravelerEssentialsCard language={language} />
 
         {/* All 81 Provinces Directory */}
         <section className="mx-auto max-w-6xl px-4 sm:px-6 py-12">
