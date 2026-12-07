@@ -265,13 +265,13 @@ export default function HomeLanding({
 
                 <p className="max-w-xl text-sm sm:text-base leading-relaxed text-slate-600">
                   {t(language, {
-                    tr: "81 il için interaktif harita, gerçek fotoğraf ve yerel tüyolarla seçilmiş mekanlar, yöresel lezzetler, şehir tarihçeleri, ortam bilgileri, toplu ulaşım kartları ve TCMB resmi döviz kalkanı tek ekranda.",
-                    en: "Interactive maps across all 81 provinces, real-photo curated landmarks, local dishes, chronological histories, conversation-starter facts, public transit cards, and an official Central Bank FX scam shield.",
-                    de: "Interaktive Karten für alle 81 Provinzen, handverlesene Orte mit echten Fotos, regionale Spezialitäten, Stadtgeschichten, Insider-Fakten, ÖPNV-Karten und offizieller Wechselkurs-Schutz der Zentralbank.",
-                    pl: "Interaktywne mapy wszystkich 81 prowincji, wyselekcjonowane miejsca z prawdziwymi zdjęciami, lokalna kuchnia, historia miast, ciekawostki, karty komunikacji miejskiej i oficjalna tarcza kursów walut.",
-                    ru: "Интерактивные карты всех 81 провинции, проверенные места с реальными фото, местная кухня, история городов, интересные факты, транспортные карты и официальный курс ЦБ.",
-                    nl: "Interactieve kaarten van alle 81 provincies, geselecteerde plekken met echte foto's, lokale gerechten, stadsgeschiedenis, leuke weetjes, OV-kaarten en officiële wisselkoersen.",
-                    lt: "Interaktyvūs visų 81 provincijų žemėlapiai, atrinktos vietos su tikromis nuotraukomis, vietinė virtuvė, miestų istorija, įdomūs faktai, transporto kortelės ir oficialūs valiutų kursai.",
+                    tr: "Merhaba, ben Packer! 81 ilde turist tuzaklarından uzak, gerçek fotoğraflı mekanlar, yöresel tatlar, ulaşım kartları ve canlı TCMB döviz kalkanıyla Türkiye’yi birlikte keşfedelim.",
+                    en: "Hi, I’m Packer! Let’s explore all 81 provinces of Turkey together—real-photo local spots, regional food, transit cards, and a live Central Bank FX scam shield, zero tourist traps.",
+                    de: "Hi, ich bin Packer! Entdecken wir gemeinsam alle 81 Provinzen der Türkei – echte lokale Orte, regionale Küche, ÖPNV-Karten und Live-Wechselkurse ganz ohne Touristenfallen.",
+                    pl: "Cześć, jestem Packer! Odkryjmy razem wszystkie 81 prowincji Turcji – sprawdzone lokalne miejsca, kuchnia regionalna, karty komunikacji i oficjalne kursy walut bez pułapek.",
+                    ru: "Привет, я Пакер! Давай вместе откроем все 81 провинцию Турции — честные местные места, кухня, транспортные карты и официальный курс ЦБ без туристических ловушек.",
+                    nl: "Hoi, ik ben Packer! Laten we samen alle 81 provincies van Turkije ontdekken – echte lokale plekken, streekgerechten, OV-kaarten en live wisselkoersen zonder toeristenvallen.",
+                    lt: "Labas, aš Packer! Atraskime kartu visas 81 Turkijos provincijas – tikros vietinės vietos, tradicinė virtuvė, transporto kortelės ir oficialūs valiutų kursai be spąstų turistams.",
                   })}
                 </p>
 
@@ -420,70 +420,40 @@ export default function HomeLanding({
                 </div>
               </div>
 
-              {/* Right Visual Editorial Collage */}
+              {/* Right Visual — Meet Packer Hero Showcase */}
               <div className="lg:col-span-5">
-                <div className="relative rounded-3xl border border-slate-200/90 bg-white p-3 shadow-xl shadow-slate-900/8">
-                  {/* Primary Denizli Cartoon Card */}
-                  <button
-                    type="button"
-                    onClick={() => onSelectCity("denizli")}
-                    className="group relative block w-full overflow-hidden rounded-2xl text-left cursor-pointer"
-                  >
-                    <img
-                      src="/images/cities/denizli.jpg"
-                      alt="Denizli — Trust Your Local"
-                      className="h-56 sm:h-64 w-full object-cover transition duration-500 group-hover:scale-[1.03]"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0F2233]/90 via-[#0F2233]/25 to-transparent" />
-                    <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-2.5 py-1 text-[11px] font-extrabold text-[#0F2233] shadow-xs">
-                      <span className="inline-flex h-4 w-4 items-center justify-center rounded-full bg-[#D95D39] text-[9px] text-white">
-                        20
-                      </span>
+                <div className="relative rounded-3xl border border-slate-200/90 bg-white p-4 shadow-xl shadow-slate-900/8">
+                  <div className="relative flex flex-col items-center justify-center overflow-hidden rounded-2xl bg-gradient-to-b from-[#FFFDFB] via-[#FDF5F0]/55 to-[#FAF8F5] px-4 pt-5 pb-4 text-center border border-[#F3D8C8]/70">
+                    <div className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1 text-[11px] font-extrabold text-[#B84726] ring-1 ring-[#F3D8C8] shadow-2xs">
                       <span>
                         {t(language, {
-                          tr: "Başlangıç Şehri • Denizli",
-                          en: "Featured Start • Denizli",
-                          de: "Empfohlener Start • Denizli",
-                          pl: "Polecany start • Denizli",
-                  ru: "Избранный старт • Денизли",
-                  nl: "Uitgelichte start • Denizli",
-                  lt: "Rekomenduojama pradžia • Denizli",
+                          tr: "Packer ile Tanış! 🐾",
+                          en: "Meet Packer! 🐾",
+                          de: "Lern Packer kennen! 🐾",
+                          pl: "Poznaj Packera! 🐾",
+                          ru: "Познакомься с Пакером! 🐾",
+                          nl: "Maak kennis met Packer! 🐾",
+                          lt: "Susipažink su Packer! 🐾",
                         })}
                       </span>
                     </div>
-                    <div className="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-2 text-white">
-                      <div>
-                        <div className="font-[family-name:var(--font-display)] text-xl font-bold leading-tight">
-                          Denizli &amp; Pamukkale
-                        </div>
-                        <div className="mt-0.5 text-xs text-white/80">
-                          {placesCountByCity["denizli"] ?? 0}{" "}
-                          {t(language, {
-                            tr: "mekan",
-                            en: "places",
-                            de: "Orte",
-                            pl: "miejsc",
-                  ru: "мест",
-                  nl: "plaatsen",
-                  lt: "vietos",
-                          })}{" "}
-                          • {dishesCountByCity["denizli"] ?? 0}{" "}
-                          {t(language, {
-                            tr: "yöresel yemek",
-                            en: "local dishes",
-                            de: "lokale Gerichte",
-                            pl: "lokalne dania",
-                  ru: "местных блюд",
-                  nl: "lokale gerechten",
-                  lt: "vietiniai patiekalai",
-                          })}
-                        </div>
-                      </div>
-                      <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#D95D39] text-white shadow-sm transition group-hover:translate-x-0.5">
-                        <ArrowRight className="w-4 h-4" />
-                      </span>
-                    </div>
-                  </button>
+                    <img
+                      src="/images/packer-wave.jpg"
+                      alt="Packer — Trust Your Local"
+                      className="mt-2 h-52 w-52 sm:h-60 sm:w-60 object-contain mix-blend-multiply select-none transition duration-300 hover:scale-[1.03]"
+                    />
+                    <p className="mt-1 max-w-xs text-xs font-medium leading-snug text-[#6B3220]">
+                      {t(language, {
+                        tr: "81 ilde turist tuzaklarından uzak, en samimi yerel tavsiyeler benden sorulur!",
+                        en: "Your friendly calico buddy for honest local tips across all 81 provinces!",
+                        de: "Dein freundlicher Reisebegleiter für ehrliche lokale Tipps in allen 81 Provinzen!",
+                        pl: "Twój przyjazny koci przewodnik po lokalnych perełkach w całych 81 prowincjach!",
+                        ru: "Твой дружелюбный кот-гид с честными местными советами по всем 81 провинциям!",
+                        nl: "Jouw gezellige reismaatje voor eerlijke lokale tips in alle 81 provincies!",
+                        lt: "Tavo draugiškas kelionių bičiulis su tikrais vietiniais patarimais visose 81 provincijose!",
+                      })}
+                    </p>
+                  </div>
 
                   {/* Mini Stat Row */}
                   <div className="mt-3 grid grid-cols-3 gap-2">
@@ -534,39 +504,6 @@ export default function HomeLanding({
                   lt: "Vietiniai patiekalai",
                         })}
                       </div>
-                    </div>
-                  </div>
-
-                  {/* Meet Packer Greeting Strip */}
-                  <div className="mt-3 flex items-center gap-3 rounded-2xl border border-[#F3D8C8] bg-[#FDF5F0] px-3.5 py-2.5">
-                    <img
-                      src="/images/packer-wave.jpg"
-                      alt="Packer — Trust Your Local"
-                      className="h-14 w-14 shrink-0 rounded-2xl bg-white object-cover ring-2 ring-[#F56A00]/30 shadow-xs"
-                    />
-                    <div className="min-w-0">
-                      <div className="text-xs font-extrabold text-[#B84726]">
-                        {t(language, {
-                          tr: "Packer ile Tanış! 🐾",
-                          en: "Meet Packer! 🐾",
-                          de: "Lern Packer kennen! 🐾",
-                          pl: "Poznaj Packera! 🐾",
-                          ru: "Познакомься с Пакером! 🐾",
-                          nl: "Maak kennis met Packer! 🐾",
-                          lt: "Susipažink su Packer! 🐾",
-                        })}
-                      </div>
-                      <p className="mt-0.5 text-[11px] leading-snug text-[#6B3220]">
-                        {t(language, {
-                          tr: "81 ilde turist tuzaklarından uzak, en samimi yerel tavsiyeler benden sorulur.",
-                          en: "Your friendly calico travel buddy for honest local tips across all 81 provinces.",
-                          de: "Dein freundlicher Reisebegleiter für ehrliche lokale Tipps in allen 81 Provinzen.",
-                          pl: "Twój przyjazny koci przewodnik po lokalnych perełkach w całych 81 prowincjach.",
-                          ru: "Твой дружелюбный кот-гид с честными местными советами по всем 81 провинциям.",
-                          nl: "Jouw gezellige reismaatje voor eerlijke lokale tips in alle 81 provincies.",
-                          lt: "Tavo draugiškas kelionių bičiulis su tikrais vietiniais patarimais visose 81 provincijose.",
-                        })}
-                      </p>
                     </div>
                   </div>
                 </div>
