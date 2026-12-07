@@ -536,6 +536,39 @@ export default function HomeLanding({
                       </div>
                     </div>
                   </div>
+
+                  {/* Meet Packer Greeting Strip */}
+                  <div className="mt-3 flex items-center gap-3 rounded-2xl border border-[#F3D8C8] bg-[#FDF5F0] px-3.5 py-2.5">
+                    <img
+                      src="/images/packer-wave.jpg"
+                      alt="Packer — Trust Your Local"
+                      className="h-14 w-14 shrink-0 rounded-2xl bg-white object-cover ring-2 ring-[#F56A00]/30 shadow-xs"
+                    />
+                    <div className="min-w-0">
+                      <div className="text-xs font-extrabold text-[#B84726]">
+                        {t(language, {
+                          tr: "Packer ile Tanış! 🐾",
+                          en: "Meet Packer! 🐾",
+                          de: "Lern Packer kennen! 🐾",
+                          pl: "Poznaj Packera! 🐾",
+                          ru: "Познакомься с Пакером! 🐾",
+                          nl: "Maak kennis met Packer! 🐾",
+                          lt: "Susipažink su Packer! 🐾",
+                        })}
+                      </div>
+                      <p className="mt-0.5 text-[11px] leading-snug text-[#6B3220]">
+                        {t(language, {
+                          tr: "81 ilde turist tuzaklarından uzak, en samimi yerel tavsiyeler benden sorulur.",
+                          en: "Your friendly calico travel buddy for honest local tips across all 81 provinces.",
+                          de: "Dein freundlicher Reisebegleiter für ehrliche lokale Tipps in allen 81 Provinzen.",
+                          pl: "Twój przyjazny koci przewodnik po lokalnych perełkach w całych 81 prowincjach.",
+                          ru: "Твой дружелюбный кот-гид с честными местными советами по всем 81 провинциям.",
+                          nl: "Jouw gezellige reismaatje voor eerlijke lokale tips in alle 81 provincies.",
+                          lt: "Tavo draugiškas kelionių bičiulis su tikrais vietiniais patarimais visose 81 provincijose.",
+                        })}
+                      </p>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
