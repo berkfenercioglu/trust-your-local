@@ -182,9 +182,9 @@ export default function LocalFactsPanel({
       {/* Top Toolbar */}
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2">
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-[11px] font-bold text-[#C8522E] ring-1 ring-orange-200/70">
-            <PackerMascot size={20} />
-            {t(language, {"tr":"Biliyor muydun?","en":"Did You Know?","de":"Wusstest du schon?","pl":"Czy wiesz, że?","ru":"Знаете ли вы?","nl":"Wist je dat?","lt":"Ar žinojote?"})}
+          <span className="inline-flex items-center gap-2 rounded-full bg-orange-50 pl-1.5 pr-3.5 py-1 text-xs font-extrabold text-[#C8522E] ring-1 ring-orange-200/80">
+            <PackerMascot size={30} />
+            {t(language, {"tr":"Packer’la Biliyor muydun?","en":"Did You Know? with Packer","de":"Wusstest du schon? mit Packer","pl":"Czy wiesz, że? z Packerem","ru":"Знаете ли вы? с Пакером","nl":"Wist je dat? met Packer","lt":"Ar žinojote? su Packer"})}
           </span>
 
           {saveStatus === "saved" && (

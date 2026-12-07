@@ -22,6 +22,7 @@ import { City, Language, RegionId } from "@/types/guide";
 import { t } from "@/lib/i18n";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import TravelerEssentialsCard from "@/components/TravelerEssentialsCard";
+import PackerMascot from "@/components/PackerMascot";
 
 type SidebarTab = "places" | "dishes" | "history" | "facts" | "transit";
 
@@ -201,8 +202,8 @@ export default function HomeLanding({
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
               {/* Left Copy & Instant City Search */}
               <div className="lg:col-span-7 space-y-6">
-                <div className="inline-flex items-center gap-2 rounded-full border border-[#D95D39]/25 bg-[#FDF0EB] px-3.5 py-1.5 text-xs font-bold text-[#B84726]">
-                  <Sparkles className="w-3.5 h-3.5" />
+                <div className="inline-flex items-center gap-2 rounded-full border border-[#D95D39]/25 bg-[#FDF0EB] pl-1.5 pr-3.5 py-1 text-xs font-bold text-[#B84726]">
+                  <PackerMascot size={28} />
                   <span>
                     {t(language, {
                       tr: "Türkiye’nin 81 İli • %100 Yerel Rehber",

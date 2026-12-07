@@ -183,17 +183,27 @@ export default function PlaceDetailSheet({
             {place.description[language]}
           </p>
 
-          {/* Insider Tip Callout */}
-          <div className="mt-4 rounded-2xl bg-[#FDF5F0] border border-[#F3D8C8] p-3.5">
-            <div className="flex items-center gap-2 text-xs font-bold text-[#B84726]">
-              <PackerMascot size={24} />
-              <span>
-                Packer · {t(language, {"tr":"Yerel İpucu","en":"Local Insider Tip","de":"Insider-Tipp","pl":"Lokalna wskazówka","ru":"Совет местного жителя","nl":"Lokale insidertip","lt":"Vietinio gido patarimas"})}
-              </span>
+          {/* Insider Tip Callout — Packer's Tip */}
+          <div className="mt-4 rounded-2xl bg-[#FDF5F0] border border-[#F3D8C8] p-4">
+            <div className="flex items-start gap-3">
+              <PackerMascot size={46} />
+              <div className="min-w-0 flex-1">
+                <div className="text-xs font-extrabold text-[#B84726]">
+                  {t(language, {
+                    tr: "Packer’dan Tavsiye",
+                    en: "Packer’s Local Tip",
+                    de: "Packers Insider-Tipp",
+                    pl: "Rada od Packera",
+                    ru: "Совет от Пакера",
+                    nl: "Tip van Packer",
+                    lt: "Packer patarimas",
+                  })}
+                </div>
+                <p className="mt-1 text-xs leading-relaxed text-[#6B3220]">
+                  {place.insiderTip[language]}
+                </p>
+              </div>
             </div>
-            <p className="mt-1.5 text-xs leading-relaxed text-[#6B3220]">
-              {place.insiderTip[language]}
-            </p>
           </div>
 
           {/* Tags */}
