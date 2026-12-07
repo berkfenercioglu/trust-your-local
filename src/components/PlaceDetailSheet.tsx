@@ -1,6 +1,7 @@
 "use client";
 
 import { t } from "@/lib/i18n";
+import PackerMascot from "./PackerMascot";
 import { useEffect, useState } from "react";
 import {
   Camera,
@@ -184,10 +185,10 @@ export default function PlaceDetailSheet({
 
           {/* Insider Tip Callout */}
           <div className="mt-4 rounded-2xl bg-[#FDF5F0] border border-[#F3D8C8] p-3.5">
-            <div className="flex items-center gap-1.5 text-xs font-bold text-[#B84726]">
-              <Lightbulb className="w-4 h-4 shrink-0" />
+            <div className="flex items-center gap-2 text-xs font-bold text-[#B84726]">
+              <PackerMascot size={24} />
               <span>
-                {t(language, {"tr":"Yerel İpucu","en":"Local Insider Tip","de":"Insider-Tipp","pl":"Lokalna wskazówka","ru":"Совет местного жителя","nl":"Lokale insidertip","lt":"Vietinio gido patarimas"})}
+                Packer · {t(language, {"tr":"Yerel İpucu","en":"Local Insider Tip","de":"Insider-Tipp","pl":"Lokalna wskazówka","ru":"Совет местного жителя","nl":"Lokale insidertip","lt":"Vietinio gido patarimas"})}
               </span>
             </div>
             <p className="mt-1.5 text-xs leading-relaxed text-[#6B3220]">
