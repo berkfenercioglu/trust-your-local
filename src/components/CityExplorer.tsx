@@ -1209,7 +1209,7 @@ export default function CityExplorer({
                 >
                   <Flame className="w-3.5 h-3.5 text-[#F56A00] shrink-0" />
                   <span className="truncate">
-                    {t(language, {"tr":"Ortam","en":"Facts","de":"Fakten","pl":"Fakty","ru":"Факты","nl":"Feiten","lt":"Faktai"})}
+                    {t(language, {"tr":"Biliyor muydun?","en":"Did You Know?","de":"Wusstest du?","pl":"Czy wiesz?","ru":"Знаете ли вы?","nl":"Wist je dat?","lt":"Ar žinojote?"})}
                   </span>
                 </button>
 

@@ -796,13 +796,13 @@ export default function HomeLanding({
                 </div>
                 <h3 className="mt-3.5 text-sm font-bold text-[#0F2233]">
                   {t(language, {
-                    tr: `Ortam Bilgisi (${totalFacts} Yerel Gerçek)`,
-                    en: `Fun Facts (${totalFacts} Local Secrets)`,
-                    de: `Insider-Fakten (${totalFacts} lokale Geheimnisse)`,
-                    pl: `Ciekawostki (${totalFacts} lokalnych faktów)`,
-                  ru: `Интересные факты (${totalFacts} местных секретов)`,
-                  nl: `Leuke weetjes (${totalFacts} lokale geheimen)`,
-                  lt: `Įdomūs faktai (${totalFacts} vietinės paslaptys)`,
+                    tr: `Biliyor muydun? (${totalFacts} Yerel Gerçek)`,
+                    en: `Did You Know? (${totalFacts} Local Facts)`,
+                    de: `Wusstest du schon? (${totalFacts} Fakten)`,
+                    pl: `Czy wiesz, że? (${totalFacts} faktów)`,
+                    ru: `Знаете ли вы? (${totalFacts} фактов)`,
+                    nl: `Wist je dat? (${totalFacts} feiten)`,
+                    lt: `Ar žinojote? (${totalFacts} faktų)`,
                   })}
                 </h3>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-600">

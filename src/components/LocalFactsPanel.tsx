@@ -183,7 +183,7 @@ export default function LocalFactsPanel({
         <div className="flex items-center gap-2">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-[11px] font-bold text-[#C8522E] ring-1 ring-orange-200/70">
             <Flame className="w-3.5 h-3.5 text-[#F56A00]" />
-            {t(language, {"tr":"Sofrada Satılacak Bilgiler","en":"Dinner-Table Trivia","de":"Esstisch-Trivia","pl":"Ciekawostki przy stole","ru":"Факты за обеденным столом","nl":"Dinetrivia","lt":"Stalo smulkmenos"})}
+            {t(language, {"tr":"Biliyor muydun?","en":"Did You Know?","de":"Wusstest du schon?","pl":"Czy wiesz, że?","ru":"Знаете ли вы?","nl":"Wist je dat?","lt":"Ar žinojote?"})}
           </span>
 
           {saveStatus === "saved" && (
