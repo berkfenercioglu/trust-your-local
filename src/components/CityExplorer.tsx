@@ -31,6 +31,7 @@ import {
 import { CATEGORIES, CITIES, PLACES } from "@/data/cities";
 import { t } from "@/lib/i18n";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
+import TravelerEssentialsCard from "@/components/TravelerEssentialsCard";
 import initialDishesData from "@/data/city-dishes.json";
 import initialFactsData from "@/data/city-facts.json";
 import initialHistoriesData from "@/data/city-histories.json";
@@ -1562,6 +1563,14 @@ export default function CityExplorer() {
             </div>
               </>
             )}
+            <div className="px-4 pb-3">
+              <TravelerEssentialsCard
+                language={language}
+                cityName={activeCity.name.en}
+                compact
+              />
+            </div>
+
             {/* Subtle Legal / Brand Footer (KVKK & GDPR links) */}
             <footer className="border-t border-slate-200/70 px-4 py-4 pb-20 lg:pb-5 text-[11px] text-slate-400 flex flex-wrap items-center justify-between gap-2">
               <span>© {new Date().getFullYear()} Trust Your Local</span>

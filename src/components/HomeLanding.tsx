@@ -21,6 +21,7 @@ import { REGIONS } from "@/data/cities";
 import { City, Language, RegionId } from "@/types/guide";
 import { t } from "@/lib/i18n";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
+import TravelerEssentialsCard from "@/components/TravelerEssentialsCard";
 
 type SidebarTab = "places" | "dishes" | "history" | "facts" | "transit";
 
@@ -881,6 +882,8 @@ export default function HomeLanding({
             </div>
           </div>
         </section>
+
+        <TravelerEssentialsCard language={language} />
 
         {/* All 81 Provinces Directory */}
         <section className="mx-auto max-w-6xl px-4 sm:px-6 py-12">
