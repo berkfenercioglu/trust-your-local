@@ -24,10 +24,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const cityPages: MetadataRoute.Sitemap = CITIES.map((city) => ({
-    url: `${baseUrl}/?city=${city.id}`,
+    url: `${baseUrl}/city/${city.id}`,
     lastModified: new Date(),
     changeFrequency: "weekly",
-    priority: 0.8,
+    priority: 0.9,
   }));
 
   return [...staticPages, ...cityPages];

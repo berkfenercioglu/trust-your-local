@@ -102,10 +102,18 @@ const DEFAULT_ROUTES: Record<string, string[]> = {
   istanbul: ["ist-ayasofya", "ist-yerebatan", "ist-kapalicarsi"],
 };
 
-export default function CityExplorer() {
-  const [viewMode, setViewMode] = useState<"home" | "city">("home");
+export default function CityExplorer({
+  initialCityId,
+}: {
+  initialCityId?: string;
+} = {}) {
+  const [viewMode, setViewMode] = useState<"home" | "city">(
+    initialCityId ? "city" : "home"
+  );
   const [language, setLanguage] = useState<Language>("tr");
-  const [activeCityId, setActiveCityId] = useState<string>("denizli");
+  const [activeCityId, setActiveCityId] = useState<string>(
+    initialCityId || "denizli"
+  );
   const [sidebarTab, setSidebarTab] = useState<
     "places" | "dishes" | "history" | "facts" | "transit"
   >("places");
