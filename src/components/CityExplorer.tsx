@@ -36,7 +36,10 @@ import initialDishesData from "@/data/city-dishes.json";
 import initialFactsData from "@/data/city-facts.json";
 import initialHistoriesData from "@/data/city-histories.json";
 import initialTransitData from "@/data/city-transit.json";
-import { syncMobileBannerAd } from "@/lib/admob";
+import {
+  requestIosTrackingIfNeeded,
+  syncMobileBannerAd,
+} from "@/lib/admob";
 import { PrivacyPreferences } from "@/lib/consent";
 import { haversineDistanceKm } from "@/lib/geo";
 import { getApiUrl, hapticTap, requestUserLocation } from "@/lib/native";
@@ -330,6 +333,13 @@ export default function CityExplorer({
   );
 
   // Initialize & sync native iOS/Android AdMob adaptive bottom banner after privacy preference loads
+  useEffect(() => {
+    const attTimer = setTimeout(() => {
+      void requestIosTrackingIfNeeded();
+    }, 800);
+    return () => clearTimeout(attTimer);
+  }, []);
+
   useEffect(() => {
     if (!hasPrivacyDecision) return;
     void syncMobileBannerAd({ allowPersonalizedAds });

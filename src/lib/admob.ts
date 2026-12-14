@@ -34,6 +34,28 @@ function setBannerHeightCssVar(heightPx: number) {
   );
 }
 
+let attRequested = false;
+
+/**
+ * Prompt iOS App Tracking Transparency (ATT) right after launch (when active),
+ * before any ad SDK initialization or tracking data collection.
+ */
+export async function requestIosTrackingIfNeeded(): Promise<void> {
+  if (typeof window === "undefined" || attRequested) return;
+  try {
+    if (!Capacitor.isNativePlatform() || Capacitor.getPlatform() !== "ios") {
+      return;
+    }
+    attRequested = true;
+    const status = await AdMob.trackingAuthorizationStatus();
+    if (status.status === "notDetermined") {
+      await AdMob.requestTrackingAuthorization();
+    }
+  } catch {
+    // Ignore on unsupported platforms
+  }
+}
+
 export async function syncMobileBannerAd(options: {
   allowPersonalizedAds: boolean;
 }): Promise<void> {

@@ -56,6 +56,11 @@ export function getGoogleMapsDirectionsUrl(place: Place): string {
   return `https://www.google.com/maps/dir/?api=1&destination=${place.lat},${place.lng}`;
 }
 
+export function getAppleMapsDirectionsUrl(place: Place): string {
+  const label = encodeURIComponent(place.name.en || place.name.tr);
+  return `https://maps.apple.com/?daddr=${place.lat},${place.lng}&q=${label}&dirflg=d`;
+}
+
 export function getGoogleMapsMultiStopUrl(stops: Place[]): string {
   if (stops.length === 0) return "https://www.google.com/maps";
   if (stops.length === 1) return getGoogleMapsDirectionsUrl(stops[0]);

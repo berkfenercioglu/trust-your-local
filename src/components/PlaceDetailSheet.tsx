@@ -18,7 +18,10 @@ import {
   X,
 } from "lucide-react";
 import { CATEGORY_MAP } from "@/data/cities";
-import { getGoogleMapsDirectionsUrl } from "@/lib/geo";
+import {
+  getAppleMapsDirectionsUrl,
+  getGoogleMapsDirectionsUrl,
+} from "@/lib/geo";
 import { Language, Place } from "@/types/guide";
 import { CategoryIcon } from "./CategoryIcon";
 
@@ -264,18 +267,27 @@ export default function PlaceDetailSheet({
             </button>
 
             <a
+              href={getAppleMapsDirectionsUrl(place)}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Apple Maps"
+              className="inline-flex h-10 items-center gap-1.5 rounded-xl bg-[#14212E] px-3 text-xs font-bold text-white transition hover:bg-[#1f3347]"
+            >
+              <Navigation className="w-3.5 h-3.5" />
+              <span>Apple Maps</span>
+            </a>
+
+            <a
               href={getGoogleMapsDirectionsUrl(place)}
               target="_blank"
               rel="noopener noreferrer"
               title={
                 t(language, {"tr":"Google Maps'te yol tarifi aç","en":"Open directions in Google Maps","de":"In Google Maps öffnen","pl":"Otwórz wskazówki w Mapach Google","ru":"Открыть маршрут в Google Картах","nl":"Open route in Google Maps","lt":"Atidaryti nuorodas „Google Maps“"})
               }
-              className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 text-xs font-bold text-[#14212E] transition hover:border-[#14212E] hover:bg-slate-50"
+              className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 text-xs font-bold text-[#14212E] transition hover:border-[#14212E] hover:bg-slate-50"
             >
               <ExternalLink className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">
-                {t(language, {"tr":"Yol Tarifi","en":"Directions","de":"Route","pl":"Trasa","ru":"Маршрут","nl":"Route","lt":"Maršrutas"})}
-              </span>
+              <span className="hidden sm:inline">Google Maps</span>
             </a>
           </div>
         </div>
