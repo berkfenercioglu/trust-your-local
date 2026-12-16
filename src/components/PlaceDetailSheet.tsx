@@ -29,9 +29,11 @@ interface PlaceDetailSheetProps {
   place: Place | null;
   language: Language;
   isFavorite: boolean;
+  isVisited?: boolean;
   routeNumber: number | null;
   onClose: () => void;
   onToggleFavorite: () => void;
+  onToggleVisited?: () => void;
   onToggleRoute: () => void;
 }
 
@@ -39,9 +41,11 @@ export default function PlaceDetailSheet({
   place,
   language,
   isFavorite,
+  isVisited = false,
   routeNumber,
   onClose,
   onToggleFavorite,
+  onToggleVisited,
   onToggleRoute,
 }: PlaceDetailSheetProps) {
   const [imgError, setImgError] = useState(false);
@@ -253,6 +257,29 @@ export default function PlaceDetailSheet({
                 </>
               )}
             </button>
+
+            {onToggleVisited && (
+              <button
+                type="button"
+                onClick={onToggleVisited}
+                title={t(language, {
+                  tr: isVisited ? "Ziyaret edildi" : "Ziyaret ettim olarak işaretle",
+                  en: isVisited ? "Visited" : "Mark as Visited",
+                  de: isVisited ? "Besucht" : "Als besucht markieren",
+                  pl: isVisited ? "Odwiedzone" : "Oznacz jako odwiedzone",
+                  ru: isVisited ? "Посещено" : "Отметить посещение",
+                  nl: isVisited ? "Bezocht" : "Markeer als bezocht",
+                  lt: isVisited ? "Aplankyta" : "Pažymėti kaip aplankytą",
+                })}
+                className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border transition cursor-pointer ${
+                  isVisited
+                    ? "border-emerald-200 bg-emerald-50 text-emerald-600"
+                    : "border-slate-200 bg-white text-slate-500 hover:border-emerald-200 hover:text-emerald-600"
+                }`}
+              >
+                <Check className="w-4 h-4" />
+              </button>
+            )}
 
             <button
               type="button"

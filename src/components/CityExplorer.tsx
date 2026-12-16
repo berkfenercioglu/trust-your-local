@@ -112,11 +112,40 @@ export default function CityExplorer({
 }: {
   initialCityId?: string;
 } = {}) {
+  const isNativeBuild = process.env.NEXT_PUBLIC_IS_NATIVE_BUILD === "1";
   const [viewMode, setViewMode] = useState<"home" | "city">(
-    initialCityId ? "city" : "home"
+    initialCityId || isNativeBuild ? "city" : "home"
   );
   const [language, setLanguage] = useState<Language>("en");
   const [showLangOnboarding, setShowLangOnboarding] = useState<boolean>(false);
+  const [visitedIds, setVisitedIds] = useState<string[]>([]);
+
+  useEffect(() => {
+    try {
+      const savedVisited = localStorage.getItem("tyl_visited_v1");
+      if (savedVisited) {
+        const parsed = JSON.parse(savedVisited);
+        if (Array.isArray(parsed)) setVisitedIds(parsed);
+      }
+    } catch {
+      // Ignore storage errors
+    }
+  }, []);
+
+  const toggleVisited = useCallback((placeId: string) => {
+    void hapticLight();
+    setVisitedIds((prev) => {
+      const next = prev.includes(placeId)
+        ? prev.filter((id) => id !== placeId)
+        : [...prev, placeId];
+      try {
+        localStorage.setItem("tyl_visited_v1", JSON.stringify(next));
+      } catch {
+        // Ignore
+      }
+      return next;
+    });
+  }, []);
 
   useEffect(() => {
     try {
@@ -1697,6 +1726,9 @@ export default function CityExplorer({
             isFavorite={
               selectedPlace ? favorites.includes(selectedPlace.id) : false
             }
+            isVisited={
+              selectedPlace ? visitedIds.includes(selectedPlace.id) : false
+            }
             routeNumber={
               selectedPlace && currentCityRouteIds.includes(selectedPlace.id)
                 ? currentCityRouteIds.indexOf(selectedPlace.id) + 1
@@ -1705,6 +1737,9 @@ export default function CityExplorer({
             onClose={() => setSelectedPlaceId(null)}
             onToggleFavorite={() => {
               if (selectedPlace) toggleFavorite(selectedPlace.id);
+            }}
+            onToggleVisited={() => {
+              if (selectedPlace) toggleVisited(selectedPlace.id);
             }}
             onToggleRoute={() => {
               if (selectedPlace) toggleRouteStop(selectedPlace.id);
