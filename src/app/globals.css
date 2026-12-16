@@ -298,3 +298,30 @@ html[data-theme="dark"] .bg-slate-100\/80 {
 html[data-theme="dark"] .text-slate-400 {
   color: #94a3b8 !important;
 }
+
+/* Fix emerald FX card, amber rating badges, and partner card gradient in dark mode */
+html[data-theme="dark"] .bg-emerald-50\/60,
+html[data-theme="dark"] .bg-emerald-50 {
+  background-color: #0d2922 !important;
+  border-color: #164e3f !important;
+}
+html[data-theme="dark"] .text-emerald-800,
+html[data-theme="dark"] .text-emerald-700 {
+  color: #34d399 !important;
+}
+
+html[data-theme="dark"] .bg-amber-50 {
+  background-color: #2b2110 !important;
+  border-color: #5c4318 !important;
+}
+html[data-theme="dark"] .text-amber-700,
+html[data-theme="dark"] .text-amber-800 {
+  color: #fbbf24 !important;
+}
+
+html[data-theme="dark"] .from-\[\#FAF8F5\],
+html[data-theme="dark"] .to-white {
+  background-color: #132232 !important;
+  --tw-gradient-from: #132232 !important;
+  --tw-gradient-to: #0f1d2c !important;
+}
