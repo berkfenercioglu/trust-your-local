@@ -586,9 +586,15 @@ export default function InteractiveMap({
           >
             <RouteIcon className="w-3.5 h-3.5" />
             <span>
-              {language === "tr"
-                ? `Rotayı Göster (${activeCityRouteCount})`
-                : `Fit Route (${activeCityRouteCount})`}
+              {t(language, {
+                tr: `Rotayı Göster (${activeCityRouteCount})`,
+                en: `Fit Route (${activeCityRouteCount})`,
+                de: `Route zeigen (${activeCityRouteCount})`,
+                pl: `Pokaż trasę (${activeCityRouteCount})`,
+                ru: `Показать маршрут (${activeCityRouteCount})`,
+                nl: `Toon route (${activeCityRouteCount})`,
+                lt: `Rodyti maršrutą (${activeCityRouteCount})`,
+              })}
             </span>
           </button>
         )}
@@ -600,11 +606,15 @@ export default function InteractiveMap({
         <span>
           {isTurkeyOverview
             ? t(language, {"tr":"Türkiye 81 İl — Haritadan herhangi bir ile tıklayın","en":"All 81 Turkish Provinces — Click any pin to explore","de":"Alle 81 türkischen Provinzen – Klicken Sie auf einen Pin zum Erkunden","pl":"Wszystkie 81 prowincji Turcji – Kliknij pin, aby odkryć","ru":"Все 81 провинция Турции — Нажмите на метку, чтобы исследовать","nl":"Alle 81 Turkse provincies — Klik op een speld om te verkennen","lt":"Visos 81 Turkijos provincijos – Spustelėkite bet kurį smeigtuką, kad naršytumėte"})
-            : `${places.length} ${
-                language === "tr"
-                  ? `${city.name.tr} noktası haritada`
-                  : `spots in ${city.name.en}`
-              }`}
+            : `${places.length} ${t(language, {
+                tr: `${city.name.tr} noktası haritada`,
+                en: `spots in ${city.name.en}`,
+                de: `Orte in ${city.name.en}`,
+                pl: `miejsc w ${city.name.en}`,
+                ru: `мест в ${city.name.en}`,
+                nl: `plekken in ${city.name.en}`,
+                lt: `vietos (${city.name.en})`,
+              })}`}
         </span>
       </div>
     </div>

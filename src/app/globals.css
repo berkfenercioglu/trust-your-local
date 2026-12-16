@@ -325,3 +325,13 @@ html[data-theme="dark"] .to-white {
   --tw-gradient-from: #132232 !important;
   --tw-gradient-to: #0f1d2c !important;
 }
+
+/* Dark mode sidebar tab container & photo category pill contrast */
+html[data-theme="dark"] .bg-\[\#F1ECE4\],
+html[data-theme="dark"] .bg-\[\#F5F2EC\] {
+  background-color: #0f1d2c !important;
+}
+html[data-theme="dark"] .backdrop-blur-xs[style*="color:"] {
+  color: #f8fafc !important;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}

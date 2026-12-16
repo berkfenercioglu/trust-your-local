@@ -1332,11 +1332,15 @@ export default function CityExplorer({
                   type="text"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder={
-                    language === "tr"
-                      ? `${activeCity.name.tr} içinde mekan, semt veya etiket ara...`
-                      : `Search spots, neighborhoods or tags in ${activeCity.name.en}...`
-                  }
+                  placeholder={t(language, {
+                    tr: `${activeCity.name.tr} içinde mekan, semt veya etiket ara...`,
+                    en: `Search spots, neighborhoods or tags in ${activeCity.name.en}...`,
+                    de: `Orte, Viertel oder Tags in ${activeCity.name.en} suchen...`,
+                    pl: `Szukaj miejsc, dzielnic lub tagów w ${activeCity.name.en}...`,
+                    ru: `Поиск мест, районов или тегов в ${activeCity.name.en}...`,
+                    nl: `Zoek plekken, wijken of tags in ${activeCity.name.en}...`,
+                    lt: `Ieškoti vietų, rajonų ar žymų (${activeCity.name.en})...`,
+                  })}
                   className="w-full rounded-xl border border-slate-200/90 bg-white py-2.5 pl-10 pr-9 text-xs font-medium text-[#14212E] placeholder:text-slate-400 shadow-2xs outline-none transition focus:border-[#D95D39] focus:ring-2 focus:ring-[#D95D39]/15"
                 />
                 {searchQuery && (
