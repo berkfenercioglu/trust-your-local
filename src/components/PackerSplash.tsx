@@ -11,8 +11,8 @@ export default function PackerSplash() {
       .then(({ SplashScreen }) => SplashScreen.hide().catch(() => {}))
       .catch(() => {});
 
-    const t1 = setTimeout(() => setPhase("exit"), 1800);
-    const t2 = setTimeout(() => setPhase("done"), 2300);
+    const t1 = setTimeout(() => setPhase("exit"), 1450);
+    const t2 = setTimeout(() => setPhase("done"), 1900);
     return () => {
       clearTimeout(t1);
       clearTimeout(t2);
@@ -77,7 +77,7 @@ export default function PackerSplash() {
             style={{
               backgroundColor: "#0F2233",
               animation:
-                "tylIconSpring 0.75s cubic-bezier(0.34, 1.56, 0.64, 1) 0.2s both",
+                "tylIconSpring 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) 0s both",
             }}
           >
             <img
@@ -91,7 +91,7 @@ export default function PackerSplash() {
             className="overflow-hidden whitespace-nowrap"
             style={{
               animation:
-                "tylWordmarkReveal 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both",
+                "tylWordmarkReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both",
             }}
           >
             <div className="font-[family-name:var(--font-display)] text-[1.75rem] font-bold leading-tight tracking-tight text-white">
