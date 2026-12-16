@@ -33,6 +33,7 @@ import { isValidLanguage, t } from "@/lib/i18n";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import ThemeToggle from "@/components/ThemeToggle";
 import LanguageOnboardingModal from "@/components/LanguageOnboardingModal";
+import PackerSplash from "@/components/PackerSplash";
 import TravelerEssentialsCard from "@/components/TravelerEssentialsCard";
 import initialDishesData from "@/data/city-dishes.json";
 import initialFactsData from "@/data/city-facts.json";
@@ -133,7 +134,7 @@ export default function CityExplorer({
   }, []);
 
   const toggleVisited = useCallback((placeId: string) => {
-    void hapticLight();
+    void hapticTap();
     setVisitedIds((prev) => {
       const next = prev.includes(placeId)
         ? prev.filter((id) => id !== placeId)
@@ -967,6 +968,7 @@ export default function CityExplorer({
   if (viewMode === "home") {
     return (
       <>
+        <PackerSplash />
         <HomeLanding
           cities={citiesState}
           placesCountByCity={placeCountsByCity}
@@ -1033,6 +1035,7 @@ export default function CityExplorer({
 
   return (
     <div className="flex h-[100dvh] w-full flex-col overflow-hidden bg-[#FAF8F5]">
+      <PackerSplash />
       {/* Top Navigation Header */}
       <header className="z-[500] shrink-0 border-b border-slate-200/80 bg-white safe-top">
         <div className="flex h-16 items-center justify-between gap-1.5 sm:gap-3 px-2.5 sm:px-4 lg:px-6">
