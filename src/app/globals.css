@@ -269,3 +269,32 @@ html[data-theme="dark"] .to-\[\#F4EFE8\] {
   --tw-gradient-via: #0f1d2c !important;
   --tw-gradient-to: #132232 !important;
 }
+
+/* Keep Trust Your Local logo crisp & readable on dark header */
+html[data-theme="dark"] img[src="/images/logo.png"] {
+  background-color: #faf8f5;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+/* Keep Meet Packer card clean warm-cream with high-contrast dark text */
+html[data-theme="dark"] .from-\[\#FFFDFB\] {
+  background: #faf8f5 !important;
+  --tw-gradient-from: #faf8f5 !important;
+  --tw-gradient-via: #faf8f5 !important;
+  --tw-gradient-to: #faf8f5 !important;
+}
+html[data-theme="dark"] .from-\[\#FFFDFB\] p {
+  color: #4a2518 !important;
+}
+
+/* Fix dark mode tab bar contrast */
+html[data-theme="dark"] .bg-\[\#F4EFE8\]\/80,
+html[data-theme="dark"] .bg-\[\#F4EFE8\]\/90,
+html[data-theme="dark"] .bg-slate-100\/80 {
+  background-color: #0f1d2c !important;
+}
+
+html[data-theme="dark"] .text-slate-400 {
+  color: #94a3b8 !important;
+}

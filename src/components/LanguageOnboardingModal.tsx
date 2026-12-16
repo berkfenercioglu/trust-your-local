@@ -33,7 +33,10 @@ export default function LanguageOnboardingModal({
         </p>
 
         <div className="mt-5 grid grid-cols-2 gap-2">
-          {SUPPORTED_LANGUAGES.map((item) => (
+          {[
+            ...SUPPORTED_LANGUAGES.filter((l) => l.code === "en"),
+            ...SUPPORTED_LANGUAGES.filter((l) => l.code !== "en"),
+          ].map((item) => (
             <button
               key={item.code}
               type="button"
