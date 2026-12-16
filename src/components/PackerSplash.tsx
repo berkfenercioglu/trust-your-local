@@ -6,6 +6,11 @@ export default function PackerSplash() {
   const [phase, setPhase] = useState<"show" | "exit" | "done">("show");
 
   useEffect(() => {
+    // Hide native Capacitor splash immediately so our animated splash is visible on Android/iOS
+    import("@capacitor/splash-screen")
+      .then(({ SplashScreen }) => SplashScreen.hide().catch(() => {}))
+      .catch(() => {});
+
     try {
       if (sessionStorage.getItem("tyl_splash_seen") === "1") {
         setPhase("done");
@@ -16,8 +21,8 @@ export default function PackerSplash() {
       // ignore storage errors
     }
 
-    const t1 = setTimeout(() => setPhase("exit"), 1450);
-    const t2 = setTimeout(() => setPhase("done"), 1950);
+    const t1 = setTimeout(() => setPhase("exit"), 1750);
+    const t2 = setTimeout(() => setPhase("done"), 2250);
     return () => {
       clearTimeout(t1);
       clearTimeout(t2);

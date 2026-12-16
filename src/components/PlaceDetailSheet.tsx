@@ -233,7 +233,7 @@ export default function PlaceDetailSheet({
             <button
               type="button"
               onClick={onToggleRoute}
-              className={`flex-1 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-xs font-bold transition cursor-pointer ${
+              className={`flex-1 min-w-0 h-10 inline-flex items-center justify-center gap-1.5 rounded-xl px-3 text-xs font-bold whitespace-nowrap transition cursor-pointer ${
                 routeNumber
                   ? "bg-emerald-600 text-white hover:bg-emerald-700"
                   : "bg-[#D95D39] text-white shadow-md shadow-[#D95D39]/25 hover:bg-[#c24d2b]"
@@ -241,18 +241,18 @@ export default function PlaceDetailSheet({
             >
               {routeNumber ? (
                 <>
-                  <Check className="w-4 h-4" />
-                  <span>
+                  <Check className="w-4 h-4 shrink-0" />
+                  <span className="truncate">
                     {language === "tr"
                       ? `Rotanda (#${routeNumber})`
-                      : `In Your Trip (#${routeNumber})`}
+                      : `In Trip (#${routeNumber})`}
                   </span>
                 </>
               ) : (
                 <>
-                  <Plus className="w-4 h-4" />
-                  <span>
-                    {t(language, {"tr":"Gezi Rotama Ekle","en":"Add to My Trip","de":"Zur Reise hinzufügen","pl":"Dodaj do mojej wycieczki","ru":"В мою поездку","nl":"Toevoegen aan mijn reis","lt":"Pridėti prie kelionės"})}
+                  <Plus className="w-4 h-4 shrink-0" />
+                  <span className="truncate">
+                    {t(language, {"tr":"Rotama Ekle","en":"Add to Trip","de":"Zur Reise","pl":"Do trasy","ru":"В маршрут","nl":"Naar reis","lt":"Į kelionę"})}
                   </span>
                 </>
               )}
@@ -296,16 +296,29 @@ export default function PlaceDetailSheet({
               />
             </button>
 
-            <a
-              href={getAppleMapsDirectionsUrl(place)}
-              target="_blank"
-              rel="noopener noreferrer"
-              title="Apple Maps"
-              className="inline-flex h-10 items-center gap-1.5 rounded-xl bg-[#14212E] px-3 text-xs font-bold text-white transition hover:bg-[#1f3347]"
-            >
-              <Navigation className="w-3.5 h-3.5" />
-              <span>Apple Maps</span>
-            </a>
+            {typeof navigator !== "undefined" && /Android/i.test(navigator.userAgent) ? (
+              <a
+                href={getDirectionsUrl(place)}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Google Maps"
+                className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-xl bg-[#14212E] px-3 text-xs font-bold text-white whitespace-nowrap transition hover:bg-[#1f3347]"
+              >
+                <Navigation className="w-3.5 h-3.5 shrink-0" />
+                <span>Maps</span>
+              </a>
+            ) : (
+              <a
+                href={getAppleMapsDirectionsUrl(place)}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Apple Maps"
+                className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-xl bg-[#14212E] px-3 text-xs font-bold text-white whitespace-nowrap transition hover:bg-[#1f3347]"
+              >
+                <Navigation className="w-3.5 h-3.5 shrink-0" />
+                <span>Apple Maps</span>
+              </a>
+            )}
 
             <a
               href={getGoogleMapsDirectionsUrl(place)}

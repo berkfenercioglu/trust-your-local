@@ -289,6 +289,7 @@ html[data-theme="dark"] .from-\[\#FFFDFB\] p {
 }
 
 /* Fix dark mode tab bar contrast */
+html[data-theme="dark"] .bg-\[\#F3F0EB\],
 html[data-theme="dark"] .bg-\[\#F4EFE8\]\/80,
 html[data-theme="dark"] .bg-\[\#F4EFE8\]\/90,
 html[data-theme="dark"] .bg-slate-100\/80 {

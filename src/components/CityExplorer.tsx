@@ -1079,7 +1079,7 @@ export default function CityExplorer({
               title={
                 t(language, {"tr":"TCMB Günlük Döviz Kurları","en":"Official Central Bank Exchange Rates","de":"Offizielle Zentralbank-Wechselkurse","pl":"Oficjalne kursy Banku Centralnego","ru":"Официальные курсы ЦБ","nl":"Officiële wisselkoersen Centrale Bank","lt":"Oficialūs Centrinio banko valiutų kursai"})
               }
-              className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-50 px-2 sm:px-3 py-1.5 sm:py-2 text-xs font-bold text-emerald-800 ring-1 ring-emerald-200/80 transition hover:bg-emerald-100 cursor-pointer"
+              className="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-emerald-50 px-2 sm:px-3 py-1.5 sm:py-2 text-xs font-bold text-emerald-800 ring-1 ring-emerald-200/80 transition hover:bg-emerald-100 cursor-pointer"
             >
               <Banknote className="w-4 h-4 text-emerald-700" />
               <span className="hidden sm:inline">
@@ -1090,7 +1090,7 @@ export default function CityExplorer({
             <button
               type="button"
               onClick={() => setIsRouteDrawerOpen(true)}
-              className="relative inline-flex items-center gap-1 sm:gap-1.5 rounded-xl bg-[#FDF0EB] px-2 sm:px-3 py-1.5 sm:py-2 text-xs font-bold text-[#B84726] ring-1 ring-[#D95D39]/20 transition hover:bg-[#FBE4DA] cursor-pointer"
+              className="relative hidden sm:inline-flex items-center gap-1 sm:gap-1.5 rounded-xl bg-[#FDF0EB] px-2 sm:px-3 py-1.5 sm:py-2 text-xs font-bold text-[#B84726] ring-1 ring-[#D95D39]/20 transition hover:bg-[#FBE4DA] cursor-pointer"
             >
               <RouteIcon className="w-4 h-4" />
               <span className="hidden sm:inline">
