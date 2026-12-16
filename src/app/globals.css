@@ -200,3 +200,72 @@ body {
   background: rgba(37, 99, 235, 0.28);
   animation: poi-pulse 2s infinite;
 }
+
+/* =========================================================
+   Trust Your Local — Midnight Navy Dark Mode (data-theme="dark")
+   ========================================================= */
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body {
+  background-color: #0b1622;
+  color: #f1f5f9;
+}
+
+html[data-theme="dark"] .bg-white,
+html[data-theme="dark"] .bg-white\/95,
+html[data-theme="dark"] .bg-white\/90,
+html[data-theme="dark"] .bg-white\/80 {
+  background-color: #132232 !important;
+}
+
+html[data-theme="dark"] .bg-\[\#FAF8F5\],
+html[data-theme="dark"] .bg-\[\#F8F6F2\],
+html[data-theme="dark"] .bg-\[\#F4EFE8\],
+html[data-theme="dark"] .bg-slate-50,
+html[data-theme="dark"] .bg-slate-100 {
+  background-color: #0b1622 !important;
+}
+
+html[data-theme="dark"] .bg-\[\#FDF5F0\],
+html[data-theme="dark"] .bg-\[\#FDF0EB\] {
+  background-color: #241914 !important;
+}
+
+html[data-theme="dark"] .border-slate-100,
+html[data-theme="dark"] .border-slate-200,
+html[data-theme="dark"] .border-slate-200\/90,
+html[data-theme="dark"] .border-slate-200\/80,
+html[data-theme="dark"] .border-slate-200\/70 {
+  border-color: #1e3349 !important;
+}
+
+html[data-theme="dark"] .border-\[\#F3D8C8\] {
+  border-color: #4a2c1d !important;
+}
+
+html[data-theme="dark"] .text-\[\#0F2233\],
+html[data-theme="dark"] .text-\[\#14212E\],
+html[data-theme="dark"] .text-slate-900,
+html[data-theme="dark"] .text-slate-800,
+html[data-theme="dark"] .text-slate-700 {
+  color: #f1f5f9 !important;
+}
+
+html[data-theme="dark"] .text-slate-600,
+html[data-theme="dark"] .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+html[data-theme="dark"] .text-\[\#6B3220\] {
+  color: #fed7aa !important;
+}
+
+html[data-theme="dark"] .from-white,
+html[data-theme="dark"] .via-\[\#FAF8F5\],
+html[data-theme="dark"] .to-\[\#F4EFE8\] {
+  --tw-gradient-from: #0b1622 !important;
+  --tw-gradient-via: #0f1d2c !important;
+  --tw-gradient-to: #132232 !important;
+}

@@ -21,6 +21,7 @@ import { REGIONS } from "@/data/cities";
 import { City, Language, RegionId } from "@/types/guide";
 import { t } from "@/lib/i18n";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
+import ThemeToggle from "@/components/ThemeToggle";
 import TravelerEssentialsCard from "@/components/TravelerEssentialsCard";
 import PackerMascot from "@/components/PackerMascot";
 
@@ -185,6 +186,7 @@ export default function HomeLanding({
               </span>
             </button>
 
+            <ThemeToggle />
             <LanguageSwitcher lang={language} onChange={onChangeLanguage} />
           </div>
         </div>

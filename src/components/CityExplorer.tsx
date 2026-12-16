@@ -29,8 +29,10 @@ import {
   X,
 } from "lucide-react";
 import { CATEGORIES, CITIES, PLACES } from "@/data/cities";
-import { t } from "@/lib/i18n";
+import { isValidLanguage, t } from "@/lib/i18n";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
+import ThemeToggle from "@/components/ThemeToggle";
+import LanguageOnboardingModal from "@/components/LanguageOnboardingModal";
 import TravelerEssentialsCard from "@/components/TravelerEssentialsCard";
 import initialDishesData from "@/data/city-dishes.json";
 import initialFactsData from "@/data/city-facts.json";
@@ -113,7 +115,31 @@ export default function CityExplorer({
   const [viewMode, setViewMode] = useState<"home" | "city">(
     initialCityId ? "city" : "home"
   );
-  const [language, setLanguage] = useState<Language>("tr");
+  const [language, setLanguage] = useState<Language>("en");
+  const [showLangOnboarding, setShowLangOnboarding] = useState<boolean>(false);
+
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem("tyl_lang");
+      if (isValidLanguage(saved)) {
+        setLanguage(saved);
+      } else {
+        setShowLangOnboarding(true);
+      }
+    } catch {
+      // Ignore storage errors
+    }
+  }, []);
+
+  const handleLanguageChange = useCallback((next: Language) => {
+    setLanguage(next);
+    setShowLangOnboarding(false);
+    try {
+      localStorage.setItem("tyl_lang", next);
+    } catch {
+      // Ignore
+    }
+  }, []);
   const [activeCityId, setActiveCityId] = useState<string>(
     initialCityId || "denizli"
   );
@@ -921,7 +947,7 @@ export default function CityExplorer({
           totalDishes={totalDishesCount}
           totalFacts={totalFactsCount}
           language={language}
-          onChangeLanguage={setLanguage}
+          onChangeLanguage={handleLanguageChange}
           onSelectCity={handleCityChange}
           onOpenCityPicker={() => setIsCityPickerOpen(true)}
           onOpenCurrency={() => setIsCurrencyOpen(true)}
@@ -965,6 +991,12 @@ export default function CityExplorer({
           onCloseModal={() => setIsPrivacyModalOpen(false)}
           onPreferencesChange={handlePrivacyPrefsChange}
           onDataErased={handlePrivacyDataErased}
+        />
+
+        {/* First-Visit Language Picker with Packer */}
+        <LanguageOnboardingModal
+          isOpen={showLangOnboarding}
+          onSelect={handleLanguageChange}
         />
       </>
     );
@@ -1039,7 +1071,8 @@ export default function CityExplorer({
               )}
             </button>
 
-            <LanguageSwitcher lang={language} onChange={setLanguage} />
+            <ThemeToggle />
+            <LanguageSwitcher lang={language} onChange={handleLanguageChange} />
 
             {process.env.NEXT_PUBLIC_IS_NATIVE_BUILD !== "1" && isAdmin && (
               <button
@@ -1675,37 +1708,143 @@ export default function CityExplorer({
           />
         </section>
 
-        {/* Mobile Floating List/Map Toggle Pill (lifted cleanly above AdMob banner) */}
+        {/* Native Mobile Bottom Navigation Bar (lifted cleanly above AdMob banner) */}
         {!selectedPlace && (
-          <div
-            className="fixed left-1/2 -translate-x-1/2 z-[600] lg:hidden"
-            style={{ bottom: "calc(1.25rem + var(--admob-banner-height, 0px))" }}
+          <nav
+            aria-label="Mobile Navigation"
+            className="fixed inset-x-0 z-[600] border-t border-slate-200/90 bg-white/95 backdrop-blur-md lg:hidden shadow-[0_-4px_20px_rgba(15,34,51,0.08)]"
+            style={{
+              bottom: "var(--admob-banner-height, 0px)",
+              paddingBottom: "env(safe-area-inset-bottom, 0px)",
+            }}
           >
-            <button
-              type="button"
-              onClick={() =>
-                setMobileView((v) => (v === "list" ? "map" : "list"))
-              }
-              className="flex items-center gap-2 rounded-full bg-[#14212E] px-5 py-3 text-xs font-bold text-white shadow-xl shadow-slate-950/30 ring-1 ring-white/15 transition active:scale-95 cursor-pointer"
-            >
-              {mobileView === "list" ? (
-                <>
-                  <MapIcon className="w-4 h-4 text-[#F4A261]" />
-                  <span>
-                    {t(language, {"tr":"Haritada Gör","en":"Show Map","de":"Karte anzeigen","pl":"Pokaż mapę","ru":"Показать карту","nl":"Toon kaart","lt":"Rodyti žemėlapį"})}
-                  </span>
-                </>
-              ) : (
-                <>
-                  <List className="w-4 h-4 text-[#F4A261]" />
-                  <span>
-                    {t(language, {"tr":"Listeye Dön","en":"Show List","de":"Liste anzeigen","pl":"Pokaż listę","ru":"Показать список","nl":"Toon lijst","lt":"Rodyti sąrašą"})}
-                  </span>
-                </>
-              )}
-            </button>
-          </div>
+            <div className="grid grid-cols-5 items-center px-1 py-1.5">
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileView("list");
+                  setSidebarTab("places");
+                }}
+                className={`flex flex-col items-center justify-center gap-0.5 rounded-xl py-1 text-[10px] font-bold transition cursor-pointer ${
+                  mobileView === "list" && sidebarTab === "places"
+                    ? "text-[#D95D39]"
+                    : "text-slate-500"
+                }`}
+              >
+                <Compass className="h-5 w-5" />
+                <span>
+                  {t(language, {
+                    tr: "Keşfet",
+                    en: "Explore",
+                    de: "Entdecken",
+                    pl: "Odkryj",
+                    ru: "Обзор",
+                    nl: "Ontdek",
+                    lt: "Atrask",
+                  })}
+                </span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setMobileView("map")}
+                className={`flex flex-col items-center justify-center gap-0.5 rounded-xl py-1 text-[10px] font-bold transition cursor-pointer ${
+                  mobileView === "map" ? "text-[#D95D39]" : "text-slate-500"
+                }`}
+              >
+                <MapIcon className="h-5 w-5" />
+                <span>
+                  {t(language, {
+                    tr: "Harita",
+                    en: "Map",
+                    de: "Karte",
+                    pl: "Mapa",
+                    ru: "Карта",
+                    nl: "Kaart",
+                    lt: "Žemėlapis",
+                  })}
+                </span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileView("list");
+                  setSidebarTab("dishes");
+                }}
+                className={`flex flex-col items-center justify-center gap-0.5 rounded-xl py-1 text-[10px] font-bold transition cursor-pointer ${
+                  mobileView === "list" && sidebarTab === "dishes"
+                    ? "text-[#D95D39]"
+                    : "text-slate-500"
+                }`}
+              >
+                <Utensils className="h-5 w-5" />
+                <span>
+                  {t(language, {
+                    tr: "Yemek",
+                    en: "Food",
+                    de: "Essen",
+                    pl: "Jedzenie",
+                    ru: "Еда",
+                    nl: "Eten",
+                    lt: "Maistas",
+                  })}
+                </span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setIsRouteDrawerOpen(true)}
+                className="relative flex flex-col items-center justify-center gap-0.5 rounded-xl py-1 text-[10px] font-bold text-slate-500 transition hover:text-[#D95D39] cursor-pointer"
+              >
+                <div className="relative">
+                  <RouteIcon className="h-5 w-5" />
+                  {currentCityRouteStops.length > 0 && (
+                    <span className="absolute -right-2 -top-1 inline-flex h-4 min-w-4 items-center justify-center rounded-full bg-[#D95D39] px-1 text-[9px] font-extrabold text-white">
+                      {currentCityRouteStops.length}
+                    </span>
+                  )}
+                </div>
+                <span>
+                  {t(language, {
+                    tr: "Rotam",
+                    en: "Trip",
+                    de: "Route",
+                    pl: "Trasa",
+                    ru: "Маршрут",
+                    nl: "Reis",
+                    lt: "Kelionė",
+                  })}
+                </span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setIsCurrencyOpen(true)}
+                className="flex flex-col items-center justify-center gap-0.5 rounded-xl py-1 text-[10px] font-bold text-slate-500 transition hover:text-emerald-600 cursor-pointer"
+              >
+                <Banknote className="h-5 w-5" />
+                <span>
+                  {t(language, {
+                    tr: "Döviz",
+                    en: "FX",
+                    de: "Kurse",
+                    pl: "Waluty",
+                    ru: "Курсы",
+                    nl: "Koers",
+                    lt: "Valiuta",
+                  })}
+                </span>
+              </button>
+            </div>
+          </nav>
         )}
+
+        {/* First-Visit Language Picker with Packer */}
+        <LanguageOnboardingModal
+          isOpen={showLangOnboarding}
+          onSelect={handleLanguageChange}
+        />
       </main>
 
       {/* Route Planner Drawer */}
