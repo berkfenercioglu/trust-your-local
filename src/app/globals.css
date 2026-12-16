@@ -296,6 +296,13 @@ html[data-theme="dark"] .bg-slate-100\/80 {
   background-color: #0f1d2c !important;
 }
 
+/* Soften harsh bright ring outlines on filter pills in dark mode */
+html[data-theme="dark"] .ring-slate-200\/90,
+html[data-theme="dark"] .ring-slate-200\/80,
+html[data-theme="dark"] .ring-slate-200 {
+  --tw-ring-color: rgba(148, 163, 184, 0.2) !important;
+}
+
 html[data-theme="dark"] .text-slate-400 {
   color: #94a3b8 !important;
 }

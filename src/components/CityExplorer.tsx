@@ -1424,7 +1424,7 @@ export default function CityExplorer({
               </div>
 
               {/* Secondary Quick Filters */}
-              <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
+              <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-0.5">
                 <button
                   type="button"
                   onClick={handleLocateMe}
