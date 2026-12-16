@@ -109,7 +109,8 @@ export async function syncMobileBannerAd(options: {
     if (!listenersBound) {
       listenersBound = true;
       AdMob.addListener(BannerAdPluginEvents.SizeChanged, (size) => {
-        setBannerHeightCssVar(size?.height ?? 0);
+        const h = size?.height ?? 0;
+        setBannerHeightCssVar(h > 0 ? h + 8 : 0);
       });
       AdMob.addListener(BannerAdPluginEvents.FailedToLoad, () => {
         setBannerHeightCssVar(0);
@@ -138,7 +139,7 @@ export async function syncMobileBannerAd(options: {
     currentBannerActive = true;
     currentBannerNpa = npa;
     // Reserve typical adaptive banner height until SizeChanged confirms exact pixels
-    setBannerHeightCssVar(56);
+    setBannerHeightCssVar(68);
   } catch (err) {
     console.warn("AdMob banner initialization skipped:", err);
     setBannerHeightCssVar(0);

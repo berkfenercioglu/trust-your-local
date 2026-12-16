@@ -56,7 +56,10 @@ export default function PlaceDetailSheet({
   const showImage = Boolean(place.imageUrl) && !imgError;
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-[700] lg:absolute lg:inset-x-auto lg:bottom-5 lg:left-5 lg:w-[410px] pointer-events-auto">
+    <div
+      className="fixed inset-x-0 z-[700] lg:absolute lg:inset-x-auto lg:bottom-5 lg:left-5 lg:w-[410px] pointer-events-auto"
+      style={{ bottom: "calc(var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))" }}
+    >
       {/* Mobile backdrop */}
       <div
         onClick={onClose}
