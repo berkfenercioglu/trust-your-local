@@ -6,10 +6,10 @@ const config: CapacitorConfig = {
   webDir: "out",
   ios: {
     contentInset: "always",
-    backgroundColor: "#FAF8F5",
+    backgroundColor: "#0F2233",
   },
   android: {
-    backgroundColor: "#FAF8F5",
+    backgroundColor: "#0F2233",
     allowMixedContent: false,
   },
   plugins: {

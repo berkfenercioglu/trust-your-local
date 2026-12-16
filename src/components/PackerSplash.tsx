@@ -11,18 +11,8 @@ export default function PackerSplash() {
       .then(({ SplashScreen }) => SplashScreen.hide().catch(() => {}))
       .catch(() => {});
 
-    try {
-      if (sessionStorage.getItem("tyl_splash_seen") === "1") {
-        setPhase("done");
-        return;
-      }
-      sessionStorage.setItem("tyl_splash_seen", "1");
-    } catch {
-      // ignore storage errors
-    }
-
-    const t1 = setTimeout(() => setPhase("exit"), 1750);
-    const t2 = setTimeout(() => setPhase("done"), 2250);
+    const t1 = setTimeout(() => setPhase("exit"), 1800);
+    const t2 = setTimeout(() => setPhase("done"), 2300);
     return () => {
       clearTimeout(t1);
       clearTimeout(t2);
@@ -33,7 +23,7 @@ export default function PackerSplash() {
 
   return (
     <div
-      className={`fixed inset-0 z-[1000] flex items-center justify-center overflow-hidden bg-[#0F2233] transition-all duration-500 ease-[cubic-bezier(0.76,0,0.24,1)] ${
+      className={`fixed inset-0 z-[99999] flex items-center justify-center overflow-hidden bg-[#0F2233] transition-all duration-500 ease-[cubic-bezier(0.76,0,0.24,1)] ${
         phase === "exit"
           ? "opacity-0 -translate-y-6 scale-[1.03] pointer-events-none"
           : "opacity-100 translate-y-0 scale-100"
