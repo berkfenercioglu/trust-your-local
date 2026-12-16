@@ -43653,5 +43653,3463 @@
     },
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/102_Buruciye.07.2006_resize.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "adiyaman-arsameia",
+    "cityId": "adiyaman",
+    "name": {
+      "tr": "Arsameia Antik Kenti (Kommagene Yazlık Başkenti)",
+      "en": "Arsameia Ancient City (Commagene Capital)",
+      "de": "Arsameia Ancient City (Commagene Capital)",
+      "pl": "Arsameia Ancient City (Commagene Capital)",
+      "ru": "Arsameia Ancient City (Commagene Capital)",
+      "nl": "Arsameia Ancient City (Commagene Capital)",
+      "lt": "Arsameia Ancient City (Commagene Capital)"
+    },
+    "category": "historical",
+    "neighborhood": "Kahta",
+    "lat": 37.9472,
+    "lng": 38.6561,
+    "rating": 4.8,
+    "reviewCount": 3800,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart geçerli",
+      "en": "MuseumPass valid",
+      "de": "MuseumPass valid",
+      "pl": "MuseumPass valid",
+      "ru": "MuseumPass valid",
+      "nl": "MuseumPass valid",
+      "lt": "MuseumPass valid"
+    },
+    "hours": "08:00 - 18:00",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Kral I. Antiochos'un Herakles ile tokalaştığı dev kabartma ve Anadolu'nun en uzun Grekçe kitabesi.",
+      "en": "Summer capital of Commagene famed for the King Antiochus–Heracles relief and Anatolia's longest Greek inscription.",
+      "de": "Summer capital of Commagene famed for the King Antiochus–Heracles relief and Anatolia's longest Greek inscription.",
+      "pl": "Summer capital of Commagene famed for the King Antiochus–Heracles relief and Anatolia's longest Greek inscription.",
+      "ru": "Summer capital of Commagene famed for the King Antiochus–Heracles relief and Anatolia's longest Greek inscription.",
+      "nl": "Summer capital of Commagene famed for the King Antiochus–Heracles relief and Anatolia's longest Greek inscription.",
+      "lt": "Summer capital of Commagene famed for the King Antiochus–Heracles relief and Anatolia's longest Greek inscription."
+    },
+    "description": {
+      "tr": "Nemrut Dağı yolundaki Arsameia, Kommagene Krallığı'nın tören ve yazlık başkentiydi. 158 metrelik kayaya oyulmuş kutsal tüneli ve kusursuz korunmuş tokalaşma steliyle büyüleyicidir.",
+      "en": "Perched along the road to Mount Nemrut, Arsameia preserves a monumental handshake relief of King Antiochus and Heracles plus a 158m rock-cut tunnel.",
+      "de": "Perched along the road to Mount Nemrut, Arsameia preserves a monumental handshake relief of King Antiochus and Heracles plus a 158m rock-cut tunnel.",
+      "pl": "Perched along the road to Mount Nemrut, Arsameia preserves a monumental handshake relief of King Antiochus and Heracles plus a 158m rock-cut tunnel.",
+      "ru": "Perched along the road to Mount Nemrut, Arsameia preserves a monumental handshake relief of King Antiochus and Heracles plus a 158m rock-cut tunnel.",
+      "nl": "Perched along the road to Mount Nemrut, Arsameia preserves a monumental handshake relief of King Antiochus and Heracles plus a 158m rock-cut tunnel.",
+      "lt": "Perched along the road to Mount Nemrut, Arsameia preserves a monumental handshake relief of King Antiochus and Heracles plus a 158m rock-cut tunnel."
+    },
+    "insiderTip": {
+      "tr": "Nemrut gün batımına çıkarken mutlaka 45 dakika önce burada dur; biletin Nemrut ile aynı rota üstünde.",
+      "en": "Stop here 45 minutes before heading up to Mount Nemrut for sunset—it's right on the scenic approach road.",
+      "de": "Stop here 45 minutes before heading up to Mount Nemrut for sunset—it's right on the scenic approach road.",
+      "pl": "Stop here 45 minutes before heading up to Mount Nemrut for sunset—it's right on the scenic approach road.",
+      "ru": "Stop here 45 minutes before heading up to Mount Nemrut for sunset—it's right on the scenic approach road.",
+      "nl": "Stop here 45 minutes before heading up to Mount Nemrut for sunset—it's right on the scenic approach road.",
+      "lt": "Stop here 45 minutes before heading up to Mount Nemrut for sunset—it's right on the scenic approach road."
+    },
+    "tags": {
+      "tr": [
+        "Kommagene",
+        "Antik Kent",
+        "Kabartma"
+      ],
+      "en": [
+        "Commagene",
+        "Ancient",
+        "Relief"
+      ],
+      "de": [
+        "Commagene",
+        "Ancient",
+        "Relief"
+      ],
+      "pl": [
+        "Commagene",
+        "Ancient",
+        "Relief"
+      ],
+      "ru": [
+        "Commagene",
+        "Ancient",
+        "Relief"
+      ],
+      "nl": [
+        "Commagene",
+        "Ancient",
+        "Relief"
+      ],
+      "lt": [
+        "Commagene",
+        "Ancient",
+        "Relief"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Arsameia_%284955068809%29.jpg/960px-Arsameia_%284955068809%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons · Klearchos Kapoutsis from Santorini, Greece"
+  },
+  {
+    "id": "adiyaman-karakus-tumulusu",
+    "cityId": "adiyaman",
+    "name": {
+      "tr": "Karakuş Tümülüsü (Kadınlar Anıt Mezarı)",
+      "en": "Karakuş Tumulus (Royal Mausoleum)",
+      "de": "Karakuş Tumulus (Royal Mausoleum)",
+      "pl": "Karakuş Tumulus (Royal Mausoleum)",
+      "ru": "Karakuş Tumulus (Royal Mausoleum)",
+      "nl": "Karakuş Tumulus (Royal Mausoleum)",
+      "lt": "Karakuş Tumulus (Royal Mausoleum)"
+    },
+    "category": "historical",
+    "neighborhood": "Kahta",
+    "lat": 37.8686,
+    "lng": 38.5875,
+    "rating": 4.7,
+    "reviewCount": 4200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "24 saat / 24/7",
+    "durationMinutes": 35,
+    "shortDesc": {
+      "tr": "Kommagene kraliyet kadınları için yapılan, tepesinde kartal heykeli bulunan 2000 yıllık anıt mezar.",
+      "en": "2,000-year-old royal burial mound crowned by a Doric eagle column honoring Commagene queens.",
+      "de": "2,000-year-old royal burial mound crowned by a Doric eagle column honoring Commagene queens.",
+      "pl": "2,000-year-old royal burial mound crowned by a Doric eagle column honoring Commagene queens.",
+      "ru": "2,000-year-old royal burial mound crowned by a Doric eagle column honoring Commagene queens.",
+      "nl": "2,000-year-old royal burial mound crowned by a Doric eagle column honoring Commagene queens.",
+      "lt": "2,000-year-old royal burial mound crowned by a Doric eagle column honoring Commagene queens."
+    },
+    "description": {
+      "tr": "Kral II. Mithridates'in annesi İsas adına yaptırdığı 30 metrelik tümülüs, çevresindeki dor sütunları ve tepesindeki kartal heykeliyle Nemrut Milli Parkı'nın giriş kapısıdır.",
+      "en": "Built for the women of the Commagene dynasty, this 30m hilltop tumulus is framed by soaring stone columns topped with an eagle sculpture.",
+      "de": "Built for the women of the Commagene dynasty, this 30m hilltop tumulus is framed by soaring stone columns topped with an eagle sculpture.",
+      "pl": "Built for the women of the Commagene dynasty, this 30m hilltop tumulus is framed by soaring stone columns topped with an eagle sculpture.",
+      "ru": "Built for the women of the Commagene dynasty, this 30m hilltop tumulus is framed by soaring stone columns topped with an eagle sculpture.",
+      "nl": "Built for the women of the Commagene dynasty, this 30m hilltop tumulus is framed by soaring stone columns topped with an eagle sculpture.",
+      "lt": "Built for the women of the Commagene dynasty, this 30m hilltop tumulus is framed by soaring stone columns topped with an eagle sculpture."
+    },
+    "insiderTip": {
+      "tr": "Nemrut rotasının ilk durağıdır; gün batımına 2 saat kala Cendere Köprüsü ile birleştirerek gez.",
+      "en": "Make it your first stop on the Nemrut circuit, pairing it with Cendere Bridge 15 minutes away.",
+      "de": "Make it your first stop on the Nemrut circuit, pairing it with Cendere Bridge 15 minutes away.",
+      "pl": "Make it your first stop on the Nemrut circuit, pairing it with Cendere Bridge 15 minutes away.",
+      "ru": "Make it your first stop on the Nemrut circuit, pairing it with Cendere Bridge 15 minutes away.",
+      "nl": "Make it your first stop on the Nemrut circuit, pairing it with Cendere Bridge 15 minutes away.",
+      "lt": "Make it your first stop on the Nemrut circuit, pairing it with Cendere Bridge 15 minutes away."
+    },
+    "tags": {
+      "tr": [
+        "Tümülüs",
+        "Kommagene",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Tumulus",
+        "Commagene",
+        "Free"
+      ],
+      "de": [
+        "Tumulus",
+        "Commagene",
+        "Free"
+      ],
+      "pl": [
+        "Tumulus",
+        "Commagene",
+        "Free"
+      ],
+      "ru": [
+        "Tumulus",
+        "Commagene",
+        "Free"
+      ],
+      "nl": [
+        "Tumulus",
+        "Commagene",
+        "Free"
+      ],
+      "lt": [
+        "Tumulus",
+        "Commagene",
+        "Free"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Tumulus_of_Karakus_01.jpg/960px-Tumulus_of_Karakus_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons · Bernard Gagnon"
+  },
+  {
+    "id": "adiyaman-perre-antik-kenti",
+    "cityId": "adiyaman",
+    "name": {
+      "tr": "Perre Antik Kenti ve Kaya Mezarları",
+      "en": "Perre Ancient City & Rock Necropolis",
+      "de": "Perre Ancient City & Rock Necropolis",
+      "pl": "Perre Ancient City & Rock Necropolis",
+      "ru": "Perre Ancient City & Rock Necropolis",
+      "nl": "Perre Ancient City & Rock Necropolis",
+      "lt": "Perre Ancient City & Rock Necropolis"
+    },
+    "category": "historical",
+    "neighborhood": "Örenli, Merkez",
+    "lat": 37.7819,
+    "lng": 38.3086,
+    "rating": 4.6,
+    "reviewCount": 3100,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart geçerli",
+      "en": "MuseumPass valid",
+      "de": "MuseumPass valid",
+      "pl": "MuseumPass valid",
+      "ru": "MuseumPass valid",
+      "nl": "MuseumPass valid",
+      "lt": "MuseumPass valid"
+    },
+    "hours": "08:00 - 17:30",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Şehir merkezine 5 km mesafede yüzlerce kayaya oyulmuş Roma mezar odası ve antik Roma çeşmesi.",
+      "en": "Vast Roman rock-cut necropolis with over 200 carved tomb chambers and a still-flowing Roman fountain.",
+      "de": "Vast Roman rock-cut necropolis with over 200 carved tomb chambers and a still-flowing Roman fountain.",
+      "pl": "Vast Roman rock-cut necropolis with over 200 carved tomb chambers and a still-flowing Roman fountain.",
+      "ru": "Vast Roman rock-cut necropolis with over 200 carved tomb chambers and a still-flowing Roman fountain.",
+      "nl": "Vast Roman rock-cut necropolis with over 200 carved tomb chambers and a still-flowing Roman fountain.",
+      "lt": "Vast Roman rock-cut necropolis with over 200 carved tomb chambers and a still-flowing Roman fountain."
+    },
+    "description": {
+      "tr": "Kommagene'nin beş büyük kentinden biri olan Perre, kireçtaşı kayalara oyulmuş 200'den fazla mezar odası ve 2000 yıldır suyu akan antik Roma Çeşmesi ile merkezdeki en kolay ulaşılır ören yeridir.",
+      "en": "One of Commagene's five major cities, Perre features hundreds of terraced rock-cut tombs and an ancient Roman spring fountain still flowing today.",
+      "de": "One of Commagene's five major cities, Perre features hundreds of terraced rock-cut tombs and an ancient Roman spring fountain still flowing today.",
+      "pl": "One of Commagene's five major cities, Perre features hundreds of terraced rock-cut tombs and an ancient Roman spring fountain still flowing today.",
+      "ru": "One of Commagene's five major cities, Perre features hundreds of terraced rock-cut tombs and an ancient Roman spring fountain still flowing today.",
+      "nl": "One of Commagene's five major cities, Perre features hundreds of terraced rock-cut tombs and an ancient Roman spring fountain still flowing today.",
+      "lt": "One of Commagene's five major cities, Perre features hundreds of terraced rock-cut tombs and an ancient Roman spring fountain still flowing today."
+    },
+    "insiderTip": {
+      "tr": "Sabah serinliğinde gez; güneş kayalara vurduğunda mezar odalarının fotoğrafı harika çıkar.",
+      "en": "Visit in the morning light when the warm limestone rock tombs glow for photography.",
+      "de": "Visit in the morning light when the warm limestone rock tombs glow for photography.",
+      "pl": "Visit in the morning light when the warm limestone rock tombs glow for photography.",
+      "ru": "Visit in the morning light when the warm limestone rock tombs glow for photography.",
+      "nl": "Visit in the morning light when the warm limestone rock tombs glow for photography.",
+      "lt": "Visit in the morning light when the warm limestone rock tombs glow for photography."
+    },
+    "tags": {
+      "tr": [
+        "Kaya Mezarları",
+        "Roma",
+        "Antik Kent"
+      ],
+      "en": [
+        "Rock Tombs",
+        "Roman",
+        "Ancient"
+      ],
+      "de": [
+        "Rock Tombs",
+        "Roman",
+        "Ancient"
+      ],
+      "pl": [
+        "Rock Tombs",
+        "Roman",
+        "Ancient"
+      ],
+      "ru": [
+        "Rock Tombs",
+        "Roman",
+        "Ancient"
+      ],
+      "nl": [
+        "Rock Tombs",
+        "Roman",
+        "Ancient"
+      ],
+      "lt": [
+        "Rock Tombs",
+        "Roman",
+        "Ancient"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Perre_%285000980156%29.jpg/960px-Perre_%285000980156%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons · Klearchos Kapoutsis from Santorini, Greece"
+  },
+  {
+    "id": "adiyaman-yeni-kale",
+    "cityId": "adiyaman",
+    "name": {
+      "tr": "Yeni Kale (Kahta Kalesi)",
+      "en": "Yeni Kale (Kahta Citadel)",
+      "de": "Yeni Kale (Kahta Citadel)",
+      "pl": "Yeni Kale (Kahta Citadel)",
+      "ru": "Yeni Kale (Kahta Citadel)",
+      "nl": "Yeni Kale (Kahta Citadel)",
+      "lt": "Yeni Kale (Kahta Citadel)"
+    },
+    "category": "historical",
+    "neighborhood": "Kocahisar, Kahta",
+    "lat": 37.9497,
+    "lng": 38.6514,
+    "rating": 4.7,
+    "reviewCount": 2400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "08:30 - 18:00",
+    "durationMinutes": 45,
+    "shortDesc": {
+      "tr": "Kahta Çayı kanyonuna bakan sarp kayalık üzerinde Kommagene ve Memlük döneminden kalma görkemli kale.",
+      "en": "Dramatic cliffside citadel overlooking the Kahta River gorge, rebuilt by the Mamluks atop Commagene foundations.",
+      "de": "Dramatic cliffside citadel overlooking the Kahta River gorge, rebuilt by the Mamluks atop Commagene foundations.",
+      "pl": "Dramatic cliffside citadel overlooking the Kahta River gorge, rebuilt by the Mamluks atop Commagene foundations.",
+      "ru": "Dramatic cliffside citadel overlooking the Kahta River gorge, rebuilt by the Mamluks atop Commagene foundations.",
+      "nl": "Dramatic cliffside citadel overlooking the Kahta River gorge, rebuilt by the Mamluks atop Commagene foundations.",
+      "lt": "Dramatic cliffside citadel overlooking the Kahta River gorge, rebuilt by the Mamluks atop Commagene foundations."
+    },
+    "description": {
+      "tr": "Arsameia'nın hemen karşısındaki dik kayalıkta yükselen Yeni Kale; çarşısı, camisi, zindanı, güvercinliği ve nehre inen gizli su yoluyla Ortaçağ savunma mimarisinin etkileyici bir örneğidir.",
+      "en": "Directly across the canyon from Arsameia, this soaring fortress preserves Mamluk towers, a pigeon post, and a secret water tunnel down to the river.",
+      "de": "Directly across the canyon from Arsameia, this soaring fortress preserves Mamluk towers, a pigeon post, and a secret water tunnel down to the river.",
+      "pl": "Directly across the canyon from Arsameia, this soaring fortress preserves Mamluk towers, a pigeon post, and a secret water tunnel down to the river.",
+      "ru": "Directly across the canyon from Arsameia, this soaring fortress preserves Mamluk towers, a pigeon post, and a secret water tunnel down to the river.",
+      "nl": "Directly across the canyon from Arsameia, this soaring fortress preserves Mamluk towers, a pigeon post, and a secret water tunnel down to the river.",
+      "lt": "Directly across the canyon from Arsameia, this soaring fortress preserves Mamluk towers, a pigeon post, and a secret water tunnel down to the river."
+    },
+    "insiderTip": {
+      "tr": "Kanyonun karşı yamacından Yeni Kale'nin siluetini mutlaka fotoğrafla!",
+      "en": "Snap a wide shot from the opposite canyon rim for the most dramatic view of the fortress perched on sheer rock.",
+      "de": "Snap a wide shot from the opposite canyon rim for the most dramatic view of the fortress perched on sheer rock.",
+      "pl": "Snap a wide shot from the opposite canyon rim for the most dramatic view of the fortress perched on sheer rock.",
+      "ru": "Snap a wide shot from the opposite canyon rim for the most dramatic view of the fortress perched on sheer rock.",
+      "nl": "Snap a wide shot from the opposite canyon rim for the most dramatic view of the fortress perched on sheer rock.",
+      "lt": "Snap a wide shot from the opposite canyon rim for the most dramatic view of the fortress perched on sheer rock."
+    },
+    "tags": {
+      "tr": [
+        "Kale",
+        "Kanyon",
+        "Memlük"
+      ],
+      "en": [
+        "Castle",
+        "Canyon",
+        "Medieval"
+      ],
+      "de": [
+        "Castle",
+        "Canyon",
+        "Medieval"
+      ],
+      "pl": [
+        "Castle",
+        "Canyon",
+        "Medieval"
+      ],
+      "ru": [
+        "Castle",
+        "Canyon",
+        "Medieval"
+      ],
+      "nl": [
+        "Castle",
+        "Canyon",
+        "Medieval"
+      ],
+      "lt": [
+        "Castle",
+        "Canyon",
+        "Medieval"
+      ]
+    }
+  },
+  {
+    "id": "adiyaman-muzesi",
+    "cityId": "adiyaman",
+    "name": {
+      "tr": "Adıyaman Arkeoloji Müzesi",
+      "en": "Adıyaman Archaeology Museum",
+      "de": "Adıyaman Archaeology Museum",
+      "pl": "Adıyaman Archaeology Museum",
+      "ru": "Adıyaman Archaeology Museum",
+      "nl": "Adıyaman Archaeology Museum",
+      "lt": "Adıyaman Archaeology Museum"
+    },
+    "category": "museum",
+    "neighborhood": "Merkez",
+    "lat": 37.7647,
+    "lng": 38.2764,
+    "rating": 4.5,
+    "reviewCount": 2100,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart geçerli",
+      "en": "MuseumPass valid",
+      "de": "MuseumPass valid",
+      "pl": "MuseumPass valid",
+      "ru": "MuseumPass valid",
+      "nl": "MuseumPass valid",
+      "lt": "MuseumPass valid"
+    },
+    "hours": "08:30 - 17:00",
+    "durationMinutes": 50,
+    "shortDesc": {
+      "tr": "Atatürk Barajı kurtarma kazılarından ve Kommagene döneminden çıkarılan paha biçilmez heykeller ve mozaikler.",
+      "en": "Rich collection of Commagene sculptures, Roman mosaics, and artifacts rescued from the Euphrates valley.",
+      "de": "Rich collection of Commagene sculptures, Roman mosaics, and artifacts rescued from the Euphrates valley.",
+      "pl": "Rich collection of Commagene sculptures, Roman mosaics, and artifacts rescued from the Euphrates valley.",
+      "ru": "Rich collection of Commagene sculptures, Roman mosaics, and artifacts rescued from the Euphrates valley.",
+      "nl": "Rich collection of Commagene sculptures, Roman mosaics, and artifacts rescued from the Euphrates valley.",
+      "lt": "Rich collection of Commagene sculptures, Roman mosaics, and artifacts rescued from the Euphrates valley."
+    },
+    "description": {
+      "tr": "Paleolitik çağdan Kommagene ve Roma dönemine kadar Fırat havzasının 40.000 yıllık tarihini sergileyen müze, Nemrut öncesi bölgeyi anlamak için en iyi başlangıç noktasıdır.",
+      "en": "Spanning Paleolithic tools to Commagene royal relics, this compact museum provides essential context before visiting Mount Nemrut.",
+      "de": "Spanning Paleolithic tools to Commagene royal relics, this compact museum provides essential context before visiting Mount Nemrut.",
+      "pl": "Spanning Paleolithic tools to Commagene royal relics, this compact museum provides essential context before visiting Mount Nemrut.",
+      "ru": "Spanning Paleolithic tools to Commagene royal relics, this compact museum provides essential context before visiting Mount Nemrut.",
+      "nl": "Spanning Paleolithic tools to Commagene royal relics, this compact museum provides essential context before visiting Mount Nemrut.",
+      "lt": "Spanning Paleolithic tools to Commagene royal relics, this compact museum provides essential context before visiting Mount Nemrut."
+    },
+    "insiderTip": {
+      "tr": "Müze bahçesindeki antik lahitler ve kabartmaları gezip ardından hemen yakındaki Oturakçı Pazarı'na geç.",
+      "en": "Explore the open-air sarcophagus garden, then walk over to the nearby Oturakçı Bazaar for local carpets.",
+      "de": "Explore the open-air sarcophagus garden, then walk over to the nearby Oturakçı Bazaar for local carpets.",
+      "pl": "Explore the open-air sarcophagus garden, then walk over to the nearby Oturakçı Bazaar for local carpets.",
+      "ru": "Explore the open-air sarcophagus garden, then walk over to the nearby Oturakçı Bazaar for local carpets.",
+      "nl": "Explore the open-air sarcophagus garden, then walk over to the nearby Oturakçı Bazaar for local carpets.",
+      "lt": "Explore the open-air sarcophagus garden, then walk over to the nearby Oturakçı Bazaar for local carpets."
+    },
+    "tags": {
+      "tr": [
+        "Müze",
+        "Arkeoloji",
+        "Kommagene"
+      ],
+      "en": [
+        "Museum",
+        "Archaeology",
+        "Commagene"
+      ],
+      "de": [
+        "Museum",
+        "Archaeology",
+        "Commagene"
+      ],
+      "pl": [
+        "Museum",
+        "Archaeology",
+        "Commagene"
+      ],
+      "ru": [
+        "Museum",
+        "Archaeology",
+        "Commagene"
+      ],
+      "nl": [
+        "Museum",
+        "Archaeology",
+        "Commagene"
+      ],
+      "lt": [
+        "Museum",
+        "Archaeology",
+        "Commagene"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Wettergott_Adiyaman_2-1.jpg/960px-Wettergott_Adiyaman_2-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons · Klaus-Peter Simon"
+  },
+  {
+    "id": "adiyaman-oturakci-pazari",
+    "cityId": "adiyaman",
+    "name": {
+      "tr": "Tarihi Oturakçı Pazarı ve Kervansaray Kahvesi",
+      "en": "Historic Oturakçı Bazaar & Kervansaray Coffee",
+      "de": "Historic Oturakçı Bazaar & Kervansaray Coffee",
+      "pl": "Historic Oturakçı Bazaar & Kervansaray Coffee",
+      "ru": "Historic Oturakçı Bazaar & Kervansaray Coffee",
+      "nl": "Historic Oturakçı Bazaar & Kervansaray Coffee",
+      "lt": "Historic Oturakçı Bazaar & Kervansaray Coffee"
+    },
+    "category": "culture",
+    "neighborhood": "Merkez",
+    "lat": 37.7625,
+    "lng": 38.2788,
+    "rating": 4.6,
+    "reviewCount": 3500,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "09:00 - 20:00",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "El dokuması kilimler, Nemrut heykelleri, Besni üzümü ve meşhur 7 karışımlı Adıyaman Kervansaray kahvesi.",
+      "en": "Atmospheric traditional bazaar for handwoven kilims, Besni grapes, and famous 7-spice Adıyaman Kervansaray coffee.",
+      "de": "Atmospheric traditional bazaar for handwoven kilims, Besni grapes, and famous 7-spice Adıyaman Kervansaray coffee.",
+      "pl": "Atmospheric traditional bazaar for handwoven kilims, Besni grapes, and famous 7-spice Adıyaman Kervansaray coffee.",
+      "ru": "Atmospheric traditional bazaar for handwoven kilims, Besni grapes, and famous 7-spice Adıyaman Kervansaray coffee.",
+      "nl": "Atmospheric traditional bazaar for handwoven kilims, Besni grapes, and famous 7-spice Adıyaman Kervansaray coffee.",
+      "lt": "Atmospheric traditional bazaar for handwoven kilims, Besni grapes, and famous 7-spice Adıyaman Kervansaray coffee."
+    },
+    "description": {
+      "tr": "Adıyaman'ın kalbindeki tarihi Oturakçı Pazarı, el emeği halı-kilim tezgahları, baharatçılar ve yöresel çiğ köfte ustalarıyla şehrin en samimi yerel atmosferini yaşatır.",
+      "en": "The beating heart of old Adıyaman, packed with kilim weavers, spice stalls, and cafes serving aromatic Kervansaray coffee.",
+      "de": "The beating heart of old Adıyaman, packed with kilim weavers, spice stalls, and cafes serving aromatic Kervansaray coffee.",
+      "pl": "The beating heart of old Adıyaman, packed with kilim weavers, spice stalls, and cafes serving aromatic Kervansaray coffee.",
+      "ru": "The beating heart of old Adıyaman, packed with kilim weavers, spice stalls, and cafes serving aromatic Kervansaray coffee.",
+      "nl": "The beating heart of old Adıyaman, packed with kilim weavers, spice stalls, and cafes serving aromatic Kervansaray coffee.",
+      "lt": "The beating heart of old Adıyaman, packed with kilim weavers, spice stalls, and cafes serving aromatic Kervansaray coffee."
+    },
+    "insiderTip": {
+      "tr": "Akşamüstü otantik etsiz Adıyaman çiğ köftesi yiyip üstüne menengiçli Kervansaray kahvesi içmeden dönme!",
+      "en": "Try authentic hand-kneaded Adıyaman çiğ köfte followed by a cup of creamy pistachio-spiced Kervansaray coffee.",
+      "de": "Try authentic hand-kneaded Adıyaman çiğ köfte followed by a cup of creamy pistachio-spiced Kervansaray coffee.",
+      "pl": "Try authentic hand-kneaded Adıyaman çiğ köfte followed by a cup of creamy pistachio-spiced Kervansaray coffee.",
+      "ru": "Try authentic hand-kneaded Adıyaman çiğ köfte followed by a cup of creamy pistachio-spiced Kervansaray coffee.",
+      "nl": "Try authentic hand-kneaded Adıyaman çiğ köfte followed by a cup of creamy pistachio-spiced Kervansaray coffee.",
+      "lt": "Try authentic hand-kneaded Adıyaman çiğ köfte followed by a cup of creamy pistachio-spiced Kervansaray coffee."
+    },
+    "tags": {
+      "tr": [
+        "Çarşı",
+        "Kahve",
+        "Yerel Kültür"
+      ],
+      "en": [
+        "Bazaar",
+        "Coffee",
+        "Local Culture"
+      ],
+      "de": [
+        "Bazaar",
+        "Coffee",
+        "Local Culture"
+      ],
+      "pl": [
+        "Bazaar",
+        "Coffee",
+        "Local Culture"
+      ],
+      "ru": [
+        "Bazaar",
+        "Coffee",
+        "Local Culture"
+      ],
+      "nl": [
+        "Bazaar",
+        "Coffee",
+        "Local Culture"
+      ],
+      "lt": [
+        "Bazaar",
+        "Coffee",
+        "Local Culture"
+      ]
+    }
+  },
+  {
+    "id": "isparta-kovada-golu",
+    "cityId": "isparta",
+    "name": {
+      "tr": "Kovada Gölü Milli Parkı",
+      "en": "Kovada Lake National Park",
+      "de": "Kovada Lake National Park",
+      "pl": "Kovada Lake National Park",
+      "ru": "Kovada Lake National Park",
+      "nl": "Kovada Lake National Park",
+      "lt": "Kovada Lake National Park"
+    },
+    "category": "nature",
+    "neighborhood": "Eğirdir",
+    "lat": 37.6383,
+    "lng": 30.8686,
+    "rating": 4.8,
+    "reviewCount": 5400,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Milli Park giriş ücreti",
+      "en": "National Park entry fee",
+      "de": "National Park entry fee",
+      "pl": "National Park entry fee",
+      "ru": "National Park entry fee",
+      "nl": "National Park entry fee",
+      "lt": "National Park entry fee"
+    },
+    "hours": "08:00 - 20:00",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "Sonbaharda altın ve kızıl yaprakların göle yansıdığı, ahşap yürüyüş parkurlu masalsı milli park.",
+      "en": "Serene forested lake national park celebrated for mirror-like autumn foliage reflections and wooden lakeside trails.",
+      "de": "Serene forested lake national park celebrated for mirror-like autumn foliage reflections and wooden lakeside trails.",
+      "pl": "Serene forested lake national park celebrated for mirror-like autumn foliage reflections and wooden lakeside trails.",
+      "ru": "Serene forested lake national park celebrated for mirror-like autumn foliage reflections and wooden lakeside trails.",
+      "nl": "Serene forested lake national park celebrated for mirror-like autumn foliage reflections and wooden lakeside trails.",
+      "lt": "Serene forested lake national park celebrated for mirror-like autumn foliage reflections and wooden lakeside trails."
+    },
+    "description": {
+      "tr": "Eğirdir Gölü'nün devamı olan Kovada Gölü, yüzlerce ağaç türü, kuş gözlem noktaları ve gölü saran sakin yürüyüş yollarıyla Göller Yöresi'nin en huzurlu doğa kaçamağıdır.",
+      "en": "Connected to Lake Eğirdir, Kovada Lake is a tranquil haven of oak forests, birdwatching hides, and easy lakeside walking paths.",
+      "de": "Connected to Lake Eğirdir, Kovada Lake is a tranquil haven of oak forests, birdwatching hides, and easy lakeside walking paths.",
+      "pl": "Connected to Lake Eğirdir, Kovada Lake is a tranquil haven of oak forests, birdwatching hides, and easy lakeside walking paths.",
+      "ru": "Connected to Lake Eğirdir, Kovada Lake is a tranquil haven of oak forests, birdwatching hides, and easy lakeside walking paths.",
+      "nl": "Connected to Lake Eğirdir, Kovada Lake is a tranquil haven of oak forests, birdwatching hides, and easy lakeside walking paths.",
+      "lt": "Connected to Lake Eğirdir, Kovada Lake is a tranquil haven of oak forests, birdwatching hides, and easy lakeside walking paths."
+    },
+    "insiderTip": {
+      "tr": "Özellikle Ekim-Kasım aylarında sonbahar renkleri inanılmazdır; göl kenarındaki ahşap iskelede fotoğraf çek.",
+      "en": "Autumn (October–November) turns the forest gold and crimson—head to the wooden pier for postcard reflections.",
+      "de": "Autumn (October–November) turns the forest gold and crimson—head to the wooden pier for postcard reflections.",
+      "pl": "Autumn (October–November) turns the forest gold and crimson—head to the wooden pier for postcard reflections.",
+      "ru": "Autumn (October–November) turns the forest gold and crimson—head to the wooden pier for postcard reflections.",
+      "nl": "Autumn (October–November) turns the forest gold and crimson—head to the wooden pier for postcard reflections.",
+      "lt": "Autumn (October–November) turns the forest gold and crimson—head to the wooden pier for postcard reflections."
+    },
+    "tags": {
+      "tr": [
+        "Milli Park",
+        "Göl",
+        "Doğa Yürüyüşü"
+      ],
+      "en": [
+        "National Park",
+        "Lake",
+        "Hiking"
+      ],
+      "de": [
+        "National Park",
+        "Lake",
+        "Hiking"
+      ],
+      "pl": [
+        "National Park",
+        "Lake",
+        "Hiking"
+      ],
+      "ru": [
+        "National Park",
+        "Lake",
+        "Hiking"
+      ],
+      "nl": [
+        "National Park",
+        "Lake",
+        "Hiking"
+      ],
+      "lt": [
+        "National Park",
+        "Lake",
+        "Hiking"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Lake_Kovada.jpg/960px-Lake_Kovada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons · Spica-Vega Photo Arts Banu Nazikcan"
+  },
+  {
+    "id": "isparta-yazili-kanyon",
+    "cityId": "isparta",
+    "name": {
+      "tr": "Yazılı Kanyon Tabiat Parkı (Aziz Pavlus Yolu)",
+      "en": "Yazılı Canyon Nature Park (St. Paul Trail)",
+      "de": "Yazılı Canyon Nature Park (St. Paul Trail)",
+      "pl": "Yazılı Canyon Nature Park (St. Paul Trail)",
+      "ru": "Yazılı Canyon Nature Park (St. Paul Trail)",
+      "nl": "Yazılı Canyon Nature Park (St. Paul Trail)",
+      "lt": "Yazılı Canyon Nature Park (St. Paul Trail)"
+    },
+    "category": "nature",
+    "neighborhood": "Sütçüler",
+    "lat": 37.4658,
+    "lng": 30.9353,
+    "rating": 4.8,
+    "reviewCount": 4900,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Tabiat Parkı giriş ücreti",
+      "en": "Nature Park entry fee",
+      "de": "Nature Park entry fee",
+      "pl": "Nature Park entry fee",
+      "ru": "Nature Park entry fee",
+      "nl": "Nature Park entry fee",
+      "lt": "Nature Park entry fee"
+    },
+    "hours": "08:00 - 19:30",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "Buz gibi turkuaz kaynak suları, kaya üstüne kazınmış filozof Epiktetos'un 'Özgür İnsan' şiiri ve antik kral yolu.",
+      "en": "Turquoise spring-fed canyon featuring philosopher Epictetus's 'Free Man' rock inscription along the ancient St. Paul Trail.",
+      "de": "Türkisfarbene, quellgespeiste Schlucht mit der Felsinschrift des Philosophen Epiktet („Freier Mensch“) am antiken Paulusweg.",
+      "pl": "Turkusowy kanów zasilany źródłami, z inskrypcją skalną filozofa Epikteta „Wolny Człowiek” wzdłuż starożytnego Szlaku św. Pawła.",
+      "ru": "Бирюзовый каньон с родниковым питанием, где вдоль древней Тропы апостола Павла находится высеченная в скале надпись философа Эпиктета «Свободный человек».",
+      "nl": "Turquoise, door bronnen gevoede kloof met de rotsinscriptie 'Vrije Mens' van de filosoof Epictetus langs het antieke Pauluspad.",
+      "lt": "Turkio spalvos šaltinių maitinamas kanjonas, kuriame prie senojo Šv. Pauliaus tako yra filosofo Epikteto uolos įrašas „Laisvas žmogus“."
+    },
+    "description": {
+      "tr": "Tarihi Kral Yolu ve Aziz Pavlus yürüyüş rotası üstündeki Yazılı Kanyon, adını kaya duvarına oyulmuş antik Grekçe özgürlük şiirinden alır. Yazın serinlemek için doğal havuzlarıyla ünlüdür.",
+      "en": "Carved by crystal-clear mountain springs, Yazılı Canyon takes its name from an ancient Greek poem on freedom inscribed right into the cliff wall.",
+      "de": "Eingegraben von kristallklaren Bergquellen verdankt das Yazılı-Tal seinen Namen einem antiken griechischen Gedicht über die Freiheit, das direkt in die Felswand gemeißelt ist.",
+      "pl": "Wyrzeźbiony przez krystalicznie czyste górskie źródła, Kanon Yazılı zawdzięcza swą nazwę starożytnogreckiemu wierszowi o wolności wyrytemu bezpośrednio w ścianie klifu.",
+      "ru": "Высеченный кристально чистыми горными родниками, каньон Язылы получил свое название благодаря древнегреческому стихотворению о свободе, высеченному прямо на стене утеса.",
+      "nl": "Gekerfd door kristalheldere bergbronnen, ontleent de Yazılı-kloof zijn naam aan een oud-Griekse vrijheidsgedicht dat direct in de klifwand is gegraveerd.",
+      "lt": "Krištolo skaidrumo kalnų šaltinių išraižytas Jazılı kanjonas savo pavadinimą gavo nuo senovės graikų poemos apie laisvę, iškaltos tiesiai uolos sienoje."
+    },
+    "insiderTip": {
+      "tr": "Kanyon içindeki şelale havuzlarına girmek için deniz ayakkabısı al; su yazın bile buz gibidir!",
+      "en": "Bring water shoes if you want to wade into the crystal-clear canyon pools—the spring water stays icy even in July.",
+      "de": "Bringen Sie Wasserschuhe mit, wenn Sie in die kristallklaren Schluchtpools waten möchten – das Quellwasser bleibt selbst im Juli Eiskalt.",
+      "pl": "Weź buty do wody, jeśli chcesz wejść do krystalicznie czystych basenów kanionu – woda źródlana pozostaje lodowata nawet w lipcu.",
+      "ru": "Возьмите аквашузы, если хотите искупаться в кристально чистых бассейнах каньона — родниковая вода остается ледяной даже в июле.",
+      "nl": "Neem waterschoenen mee als je in de kristalheldere kloofzwembaden wilt waden – het bronwater blijft zelfs in juli ijskoud.",
+      "lt": "Atsineškite vandens batus, jei norite bristi į krištolo skaidrumo kanjono baseinus – šaltinio vanduo išlieka ledinis net liepos mėnesį."
+    },
+    "tags": {
+      "tr": [
+        "Kanyon",
+        "Tarihi Rota",
+        "Doğa"
+      ],
+      "en": [
+        "Canyon",
+        "Historic Trail",
+        "Nature"
+      ],
+      "de": [
+        "Canyon",
+        "Historischer Wanderweg",
+        "Natur"
+      ],
+      "pl": [
+        "Canyon",
+        "Historyczny szlak",
+        "Przyroda"
+      ],
+      "ru": [
+        "Canyon",
+        "Историческая тропа",
+        "Природа"
+      ],
+      "nl": [
+        "Canyon",
+        "Historische route",
+        "Natuur"
+      ],
+      "lt": [
+        "Canyon",
+        "Istorinis takas",
+        "Gamta"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "isparta-pisidia-antiocheia",
+    "cityId": "isparta",
+    "name": {
+      "tr": "Pisidia Antiocheia Antik Kenti (Yalvaç)",
+      "en": "Pisidian Antioch Ancient City (Yalvaç)",
+      "de": "Antike Stadt Antiochia in Pisidien (Yalvaç)",
+      "pl": "Starożytne miasto Antioch Pizydyjski (Yalvaç)",
+      "ru": "Древний город Писидийская Антиохия (Ялвач)",
+      "nl": "Antieke stad Antiochië in Pisidië (Yalvaç)",
+      "lt": "Antikinis Pisidijos Antiochijos miestas (Jalvačas)"
+    },
+    "category": "historical",
+    "neighborhood": "Yalvaç",
+    "lat": 38.3056,
+    "lng": 31.1889,
+    "rating": 4.7,
+    "reviewCount": 2800,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart geçerli",
+      "en": "MuseumPass valid",
+      "de": "MuseumPass valid",
+      "pl": "MuseumPass valid",
+      "ru": "MuseumPass valid",
+      "nl": "MuseumPass valid",
+      "lt": "MuseumPass valid"
+    },
+    "hours": "08:30 - 17:30",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Aziz Pavlus'un ilk resmi vaazını verdiği antik Roma kolonisi; Augustus Tapınağı, tiyatro ve su kemerleri.",
+      "en": "Major Roman colony where St. Paul preached his first recorded sermon, featuring the Temple of Augustus and aqueducts.",
+      "de": "Bedeutende Römische Kolonie, in der der Heilige Paulus seine erste überlieferte Predigt hielt, mit Augustus-Tempel und Aquädukten.",
+      "pl": "Ważna kolonia rzymská, w której św. Paweł wygłosił swoje pierwsze zapisane kazanie; znajduje się tu Świątynia Augusta i akwedukty.",
+      "ru": "Крупная римская колония, где апостол Павел произнес свою первую записанную проповедь; здесь сохранились храм Августа и акведуки.",
+      "nl": "Belangrijke Romeinse kolonie waar Paulus zijn eerste opgetekende preek hield, met de Tempel van Augustus en aquaducten.",
+      "lt": "Svarbi romėnų kolonija, kurioje šv. Paulius pasakė savo pirmąjį užregistruotą pamokslą, su Augusto šventykla ir akvedukais."
+    },
+    "description": {
+      "tr": "Sultan Dağları eteklerinde kurulu Pisidia Antiocheia, sütunlu caddeleri, görkemli Augustus Tapınağı ve Aziz Pavlus Kilisesi kalıntılarıyla Anadolu'nun en önemli Roma kentlerindendir.",
+      "en": "Set beneath the Sultan Mountains, this expansive Roman city preserves colonnaded streets, an ancient theater, and the Basilica of St. Paul.",
+      "de": "Am Fuß des Sultan-Gebirges gelegen, bewahrt diese weitläufige römische Stadt säulengeschmückte Straßen, ein antikes Theater und die Basilika des Hl. Paulus.",
+      "pl": "Położone u podnóża Gór Sułtańskich, to rozległe rzymskie miasto zachowało ulice z kolumnadami, starożytny teatr oraz bazylikę św. Pawła.",
+      "ru": "Расположенный у подножия Султанских гор, этот обширный римский город сохранил колоннады улиц, античный театр и базилику св. Павла.",
+      "nl": "Gelegen aan de voet van het Sultangebergte, bewaart deze uitgestrekte Romeinse stad straat met zuilen, een antiek theater en de Basiliek van Sint-Paulus.",
+      "lt": "Įsikūręs po Sultono kalnais, šis didžiulis romėnų miestas išsaugojo kolonadas, senovinį teatrą ir šv. Pauliaus baziliką."
+    },
+    "insiderTip": {
+      "tr": "Ören yerinden sonra Yalvaç merkezdeki tarihi Çınaraltı'nda dinlenip Yalvaç Müzesini de gör.",
+      "en": "Pair the ruins with the charming Yalvaç Museum and a tea break under the centuries-old plane tree in town.",
+      "de": "Kombinieren Sie die Ruinen mit dem charmanten Yalvaç-Museum und einer Teepause unter der jahrhundertealten Platane im Ort.",
+      "pl": "Połącz zwiedzanie ruin z wizytą w uroczym muzeum w Yalvaç i przerwą na herbatę pod wielowiekowym platanem w mieście.",
+      "ru": "Совместите осмотр руин с посещением очаровательного музея Ялвача и чаепитием под многовековым платаном в городе.",
+      "nl": "Combineer de ruïnes met het charmante Yalvaç Museum en een theepauze onder de eeuwenoude plattegrondboom in het stadje.",
+      "lt": "Sujunkite griuvėsių lankymą su jaukiu Jalvačo muziejumi ir arbatos pertraukėle po šimtmečių senumo platanu mieste."
+    },
+    "tags": {
+      "tr": [
+        "Antik Kent",
+        "Roma",
+        "Aziz Pavlus"
+      ],
+      "en": [
+        "Ancient City",
+        "Roman",
+        "St. Paul"
+      ],
+      "de": [
+        "Antike Stadt",
+        "Roman",
+        "Heiliger Paulus"
+      ],
+      "pl": [
+        "Starożytne miasto",
+        "Roman",
+        "Św. Paweł"
+      ],
+      "ru": [
+        "Древний город",
+        "Roman",
+        "Апостол Павел"
+      ],
+      "nl": [
+        "Antieke stad",
+        "Roman",
+        "Sint-Paulus"
+      ],
+      "lt": [
+        "Senovinis miestas",
+        "Roman",
+        "Šv. Paulius"
+      ]
+    }
+  },
+  {
+    "id": "isparta-davraz-kayak",
+    "cityId": "isparta",
+    "name": {
+      "tr": "Davraz Dağı ve Kayak Merkezi",
+      "en": "Mount Davraz & Ski Resort",
+      "de": "Berg Davraz & Skigebiet",
+      "pl": "Góra Davraz i Ośrodek Narciarski",
+      "ru": "Гора Давраз и горнолыжный курорт",
+      "nl": "Berg Davraz & Skigebied",
+      "lt": "Davrazo kalnas ir slidinėjimo kurortas"
+    },
+    "category": "nature",
+    "neighborhood": "Çobanisa",
+    "lat": 37.7564,
+    "lng": 30.7525,
+    "rating": 4.6,
+    "reviewCount": 5100,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "Teleferik / skipass ücretli",
+      "en": "Lift / ski pass paid",
+      "de": "Lift / Skipass kostenpflichtig",
+      "pl": "Wyciąg / karnet narciarski płatny",
+      "ru": "Подъемник / ски-пасс оплачивается отдельно",
+      "nl": "Lift / skipas betalend",
+      "lt": "Keltuvas / slidinėjimo pasas mokamas"
+    },
+    "hours": "09:00 - 17:00",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "Eğirdir Gölü manzaralı 2635 metrelik karlı pistler; kışın kayak, yazın serin yayla ve teleferik keyfi.",
+      "en": "2,635m alpine peak overlooking Lake Eğirdir—popular for winter skiing and cool summer chairlift panoramas.",
+      "de": "2.635 m hoher Alpengipfel mit Blick auf den Eğirdir-See – beliebt für Wintersport und kühle Sommer-Sessellift-Panoramen.",
+      "pl": "Alpejski szczyt o wysokości 2635 m n.p.m. z widokiem na jezioro Eğirdir – popularny zimą narciarsko, a latem ze względu na chłodne panoramy z wyciągu krzesełkowego.",
+      "ru": "Альпийская вершина высотой 2635 м с видом на озеро Эгирдир — популярна для зимнего катания и панорамных поездок на кресельном подъемнике летом.",
+      "nl": "2.635 meter hoge alpiene piek die uitkijkt over het Eğirdir-meer – populair voor wintersport en koele zomerse stoeltjesliftpanorama's.",
+      "lt": "2 635 m alpinė viršūnė, iš kurios atsiveria vaizdas į Egirdiro ežerą – populiari žiemos slidinėjimui ir vėsioms vasaros keltuvo panoramoms."
+    },
+    "description": {
+      "tr": "Antalya'ya sadece 2 saat mesafedeki Davraz, toz karı ve Eğirdir Gölü'ne bakan eşsiz pistleriyle Akdeniz'in en sevilen kayak ve doğa sporları merkezidir.",
+      "en": "Just two hours from Antalya, Davraz combines powdery winter slopes with sweeping views over Lake Eğirdir.",
+      "de": "Nur zwei Stunden von Antalya entfernt, verbindet Davraz pulvrige Winterhänge mit weiten Aussichten über den Eğirdir-See.",
+      "pl": "Zaledwie dwie godziny od Antalyi, Davraz łączy puszyste zimowe stoki z rozległymi widokami na jezioro Eğirdir.",
+      "ru": "Всего в двух часах езды от Анталии Давраз сочетает в себе пушистые зимние склоны и панорамные виды на озеро Эгирдир.",
+      "nl": "Op slechts twee uur van Antalya combineert Davraz poederachtige winterpistes met weidse uitzichten over het Eğirdir-meer.",
+      "lt": "Vos už dviejų valandų kelio nuo Antalijos, Davraz derina purius žiemos šlaitus su plačiais vaizdais į Egirdiro ežerą."
+    },
+    "insiderTip": {
+      "tr": "Kayak yapmasan bile telesiyejle zirveye çıkıp Eğirdir Gölü'ne karşı sıcak salep iç!",
+      "en": "Even if you don't ski, ride the chairlift to the ridge for panoramic views of Lake Eğirdir.",
+      "de": "Selbst wenn Sie nicht ski fahren, bringt Sie der Sessellift auf den Bergrücken für Panoramablicke auf den Eğirdir-See.",
+      "pl": "Nawet jeśli nie jeździsz na nartach, wjedź wyciągiem krzesełkowym na grzbiet, aby podziwiać panoramiczne widoki na jezioro Eğirdir.",
+      "ru": "Даже если вы не катаетесь на лыжах, поднимитесь на кресельном подъемнике на хребет, чтобы полюбоваться панорамными видами на озеро Эгирдир.",
+      "nl": "Zelfs als je niet skiet, brengt de stoeltjeslift je naar de bergkam voor een panoramisch uitzicht over het Eğirdir-meer.",
+      "lt": "Net jei neslidinėjate, pakilkite keltuvu iki keteros, kad pamatytumėte panoramines Egirdiro ežero apylinkes."
+    },
+    "tags": {
+      "tr": [
+        "Kayak",
+        "Dağ",
+        "Manzara"
+      ],
+      "en": [
+        "Skiing",
+        "Mountain",
+        "Views"
+      ],
+      "de": [
+        "Skifahren",
+        "Berg",
+        "Aussichten"
+      ],
+      "pl": [
+        "Narciarstwo",
+        "Góra",
+        "Widoki"
+      ],
+      "ru": [
+        "Горные лыжи",
+        "Гора",
+        "Виды"
+      ],
+      "nl": [
+        "Skiën",
+        "Berg",
+        "Uitzichten"
+      ],
+      "lt": [
+        "Slidinėjimas",
+        "Kalnas",
+        "Vaizdai"
+      ]
+    }
+  },
+  {
+    "id": "isparta-egirdir-kalesi",
+    "cityId": "isparta",
+    "name": {
+      "tr": "Eğirdir Kalesi ve Dündar Bey Medresesi",
+      "en": "Eğirdir Castle & Dündar Bey Madrasa",
+      "de": "Burg Eğirdir & Dündar Bey Madrasa",
+      "pl": "Zamek Eğirdir i Medresa Dündara Beya",
+      "ru": "Крепость Эгирдир и медресе Дюндар-бей",
+      "nl": "Kasteel van Eğirdir & Dündar Bey Madrasa",
+      "lt": "Egirdiro pilis ir Dündar Bey medresė"
+    },
+    "category": "historical",
+    "neighborhood": "Eğirdir",
+    "lat": 37.8744,
+    "lng": 30.8519,
+    "rating": 4.7,
+    "reviewCount": 3900,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "09:00 - 21:00",
+    "durationMinutes": 50,
+    "shortDesc": {
+      "tr": "Gölün içine uzanan yarımadada Lidya döneminden kalma surlar ve 1301 tarihli Selçuklu kervansaray-medresesi.",
+      "en": "Lakeside peninsula fortress dating to Lydian times alongside the 1301 Seljuk Dündar Bey Madrasa bazaar.",
+      "de": "Festung auf einer Halbinsel am See aus lydischer Zeit neben dem Basar der Seldschuken-Medrese Dündar Bey aus dem Jahr 1301.",
+      "pl": "Twierdza na półwyspie nad jeziorem pochodząca z czasów Lidyjczyków, sąsiadująca z seldżucką medresą Dündara Beya z 1301 roku.",
+      "ru": "Крепость на полуострове у озера, восходящая к лидийским временам, рядом с сельджукским медресе Дюндар-бей 1301 года.",
+      "nl": "Fort op het schiereiland aan het meer uit de Lydische tijd, naast de Seldjoekse Dündar Bey-madrasa uit 1301.",
+      "lt": "Ežero pusiasalio tvirtovė, datuojama Lydijos laikais, šalia 1301 m. seldžiukų Dündar Bey medresės."
+    },
+    "description": {
+      "tr": "Eğirdir Gölü'nün mavi sularına uzanan yarımadayı koruyan kale surları ve hemen karşısındaki Dündar Bey Medresesi (Taş Medrese), bugün yerel el sanatları dükkanlarına ev sahipliği yapar.",
+      "en": "Guarding Eğirdir's scenic lakeside peninsula, the ancient citadel stands beside the 14th-century stone madrasa now housing local artisan shops.",
+      "de": "Die antike Zitadelle bewacht Eğirdirs malerische Halbinsel am See und steht neben der steinernen Medrese aus dem 14. Jahrhundert, die heute lokale Kunsthandwerksläden beherbergt.",
+      "pl": "Strzegąca malowniczego półwyspu Eğirdir nad jeziorem starożytna cytadela stoi obok XIV-wiecznej kamiennej medresy, w której obecnie mieszczą się sklepy lokalnych rzemieślników.",
+      "ru": "Охраняя живописный полуостров Эгирдир у озера, древняя цитадель стоит рядом с каменным медресе XIV века, где сегодня располагаются лавки местных ремесленников.",
+      "nl": "Wakt over Eğirdirs schilderachtige schiereiland aan het meer; de oude citadel staat naast de 14e-eeuwse stenen madrasa die nu lokale ambachtswinkels huisvest.",
+      "lt": "Sauganti vaizdingą Egirdiro ežero pusiasalį, senovinė citadelė stovi šalia XIV a. akmeninės medresės, kurioje dabar įsikūrę vietos amatininkų parduotuvės."
+    },
+    "insiderTip": {
+      "tr": "Gün batımında Yeşilada'ya doğru yürüyüp göl kenarında taze Eğirdir levreği (sazan/sudak) dene.",
+      "en": "Stroll out onto Yeşilada peninsula at sunset and try fresh grilled lake perch at a waterside restaurant.",
+      "de": "Spazieren Sie bei Sonnenuntergang auf die Halbinsel Yeşilada und probieren Sie frischen, gegrillten Flussbarsch in einem Restaurant am Wasser.",
+      "pl": "Wybierz się na spacer na półwysep Yeşilada o zachodzie słońca i skosztuj świeżego, grillowanego okonia jeziorowego w restauracji nad wodą.",
+      "ru": "Прогуляйтесь по полуострову Ешилада на закате и попробуйте свежего жареного озёрного окуня в ресторане у воды.",
+      "nl": "Maak bij zonsondergang een wandeling naar het schiereiland Yeşilada en proef verse gegrilde baars in een restaurant aan het water.",
+      "lt": "Saulėlydžio metu pasivaikščiokite po Ješilados pusiasalį ir pakrantės restorane paragaukite šviežio kepto ežero ešerio."
+    },
+    "tags": {
+      "tr": [
+        "Kale",
+        "Selçuklu",
+        "Göl Kenarı"
+      ],
+      "en": [
+        "Castle",
+        "Seljuk",
+        "Lakeside"
+      ],
+      "de": [
+        "Castle",
+        "Seldschuken",
+        "Am See"
+      ],
+      "pl": [
+        "Castle",
+        "Seldżuccy",
+        "Nad jeziorem"
+      ],
+      "ru": [
+        "Castle",
+        "Сельджуки",
+        "У озера"
+      ],
+      "nl": [
+        "Castle",
+        "Seldjoeken",
+        "Aan het meer"
+      ],
+      "lt": [
+        "Castle",
+        "Seldžiukai",
+        "Prie ežero"
+      ]
+    }
+  },
+  {
+    "id": "isparta-golcuk-tabiat-parki",
+    "cityId": "isparta",
+    "name": {
+      "tr": "Gölcük Krater Gölü Tabiat Parkı",
+      "en": "Gölcük Crater Lake Nature Park",
+      "de": "Gölcük Crater Lake Nature Park",
+      "pl": "Gölcük Crater Lake Nature Park",
+      "ru": "Gölcük Crater Lake Nature Park",
+      "nl": "Gölcük Crater Lake Nature Park",
+      "lt": "Gölcük Crater Lake Nature Park"
+    },
+    "category": "nature",
+    "neighborhood": "Merkez",
+    "lat": 37.7267,
+    "lng": 30.4956,
+    "rating": 4.6,
+    "reviewCount": 6200,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Tabiat Parkı giriş ücreti",
+      "en": "Nature Park entry fee",
+      "de": "Nature Park entry fee",
+      "pl": "Nature Park entry fee",
+      "ru": "Nature Park entry fee",
+      "nl": "Nature Park entry fee",
+      "lt": "Nature Park entry fee"
+    },
+    "hours": "07:00 - 22:00",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Isparta merkeze 15 dakika uzaklıkta çam ormanlarıyla çevrili 1380 metre rakımlı volkanik krater gölü.",
+      "en": "Pine-ringed volcanic crater lake at 1,380m elevation, just 15 minutes from downtown Isparta.",
+      "de": "Pine-ringed volcanic crater lake at 1,380m elevation, just 15 minutes from downtown Isparta.",
+      "pl": "Pine-ringed volcanic crater lake at 1,380m elevation, just 15 minutes from downtown Isparta.",
+      "ru": "Pine-ringed volcanic crater lake at 1,380m elevation, just 15 minutes from downtown Isparta.",
+      "nl": "Pine-ringed volcanic crater lake at 1,380m elevation, just 15 minutes from downtown Isparta.",
+      "lt": "Pine-ringed volcanic crater lake at 1,380m elevation, just 15 minutes from downtown Isparta."
+    },
+    "description": {
+      "tr": "Türkiye'nin tek doğal maar krater göllerinden biri olan Gölcük, tertemiz çam havası, göl çevresi yürüyüş yolu ve piknik alanlarıyla Ispartalıların hafta sonu nefes alma noktasıdır.",
+      "en": "A serene volcanic maar crater lake encircled by fragrant pine forests and a 5km scenic walking loop.",
+      "de": "A serene volcanic maar crater lake encircled by fragrant pine forests and a 5km scenic walking loop.",
+      "pl": "A serene volcanic maar crater lake encircled by fragrant pine forests and a 5km scenic walking loop.",
+      "ru": "A serene volcanic maar crater lake encircled by fragrant pine forests and a 5km scenic walking loop.",
+      "nl": "A serene volcanic maar crater lake encircled by fragrant pine forests and a 5km scenic walking loop.",
+      "lt": "A serene volcanic maar crater lake encircled by fragrant pine forests and a 5km scenic walking loop."
+    },
+    "insiderTip": {
+      "tr": "Sabah erken saatlerde göl üstünde süzülen sis manzarası fotoğrafçılar için altın değerindedir.",
+      "en": "Early morning mist hovering over the crater lake makes for atmospheric landscape photography.",
+      "de": "Early morning mist hovering over the crater lake makes for atmospheric landscape photography.",
+      "pl": "Early morning mist hovering over the crater lake makes for atmospheric landscape photography.",
+      "ru": "Early morning mist hovering over the crater lake makes for atmospheric landscape photography.",
+      "nl": "Early morning mist hovering over the crater lake makes for atmospheric landscape photography.",
+      "lt": "Early morning mist hovering over the crater lake makes for atmospheric landscape photography."
+    },
+    "tags": {
+      "tr": [
+        "Krater Gölü",
+        "Çam Ormanı",
+        "Yürüyüş"
+      ],
+      "en": [
+        "Crater Lake",
+        "Pine Forest",
+        "Walk"
+      ],
+      "de": [
+        "Crater Lake",
+        "Pine Forest",
+        "Walk"
+      ],
+      "pl": [
+        "Crater Lake",
+        "Pine Forest",
+        "Walk"
+      ],
+      "ru": [
+        "Crater Lake",
+        "Pine Forest",
+        "Walk"
+      ],
+      "nl": [
+        "Crater Lake",
+        "Pine Forest",
+        "Walk"
+      ],
+      "lt": [
+        "Crater Lake",
+        "Pine Forest",
+        "Walk"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/G%C3%B6lc%C3%BCk_Do%C4%9Fa_Park%C4%B1_Uzaktan.jpg/960px-G%C3%B6lc%C3%BCk_Do%C4%9Fa_Park%C4%B1_Uzaktan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons · Gökçe hayko"
+  },
+  {
+    "id": "burdur-insuyu-magarasi",
+    "cityId": "burdur",
+    "name": {
+      "tr": "İnsuyu Mağarası (Türkiye'nin İlk Turistik Mağarası)",
+      "en": "İnsuyu Cave (Turkey's First Show Cave)",
+      "de": "İnsuyu Cave (Turkey's First Show Cave)",
+      "pl": "İnsuyu Cave (Turkey's First Show Cave)",
+      "ru": "İnsuyu Cave (Turkey's First Show Cave)",
+      "nl": "İnsuyu Cave (Turkey's First Show Cave)",
+      "lt": "İnsuyu Cave (Turkey's First Show Cave)"
+    },
+    "category": "nature",
+    "neighborhood": "Çatağıl, Merkez",
+    "lat": 37.6578,
+    "lng": 30.3711,
+    "rating": 4.5,
+    "reviewCount": 7100,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "Ekonomik giriş ücreti",
+      "en": "Budget entry fee",
+      "de": "Budget entry fee",
+      "pl": "Budget entry fee",
+      "ru": "Budget entry fee",
+      "nl": "Budget entry fee",
+      "lt": "Budget entry fee"
+    },
+    "hours": "09:00 - 18:00",
+    "durationMinutes": 45,
+    "shortDesc": {
+      "tr": "1965'te turizme açılan Türkiye'nin ilk mağarası; binlerce yıllık dev sarkıt-dikitler ve yeraltı galerileri.",
+      "en": "Opened in 1965 as Turkey's first show cave, featuring dramatic illuminated stalactites and limestone chambers.",
+      "de": "Opened in 1965 as Turkey's first show cave, featuring dramatic illuminated stalactites and limestone chambers.",
+      "pl": "Opened in 1965 as Turkey's first show cave, featuring dramatic illuminated stalactites and limestone chambers.",
+      "ru": "Opened in 1965 as Turkey's first show cave, featuring dramatic illuminated stalactites and limestone chambers.",
+      "nl": "Opened in 1965 as Turkey's first show cave, featuring dramatic illuminated stalactites and limestone chambers.",
+      "lt": "Opened in 1965 as Turkey's first show cave, featuring dramatic illuminated stalactites and limestone chambers."
+    },
+    "description": {
+      "tr": "Burdur-Antalya yolu üzerindeki 600 metrelik İnsuyu Mağarası, karbonatlı suların milyonlarca yılda şekillendirdiği görkemli sarkıt ve dikitleriyle yaz sıcağında serin bir mola noktasıdır.",
+      "en": "Easily reached off the Burdur–Antalya highway, this 600m limestone cavern stays cool year-round with dramatic travertine formations.",
+      "de": "Easily reached off the Burdur–Antalya highway, this 600m limestone cavern stays cool year-round with dramatic travertine formations.",
+      "pl": "Easily reached off the Burdur–Antalya highway, this 600m limestone cavern stays cool year-round with dramatic travertine formations.",
+      "ru": "Easily reached off the Burdur–Antalya highway, this 600m limestone cavern stays cool year-round with dramatic travertine formations.",
+      "nl": "Easily reached off the Burdur–Antalya highway, this 600m limestone cavern stays cool year-round with dramatic travertine formations.",
+      "lt": "Easily reached off the Burdur–Antalya highway, this 600m limestone cavern stays cool year-round with dramatic travertine formations."
+    },
+    "insiderTip": {
+      "tr": "İçerisi yazın bile 14°C civarında serindir; yanına ince bir hırka al.",
+      "en": "The cave stays a cool 14°C even in midsummer—bring a light jacket.",
+      "de": "The cave stays a cool 14°C even in midsummer—bring a light jacket.",
+      "pl": "The cave stays a cool 14°C even in midsummer—bring a light jacket.",
+      "ru": "The cave stays a cool 14°C even in midsummer—bring a light jacket.",
+      "nl": "The cave stays a cool 14°C even in midsummer—bring a light jacket.",
+      "lt": "The cave stays a cool 14°C even in midsummer—bring a light jacket."
+    },
+    "tags": {
+      "tr": [
+        "Mağara",
+        "Doğa",
+        "Sarkıt"
+      ],
+      "en": [
+        "Cave",
+        "Nature",
+        "Stalactites"
+      ],
+      "de": [
+        "Cave",
+        "Natur",
+        "Stalactites"
+      ],
+      "pl": [
+        "Cave",
+        "Przyroda",
+        "Stalactites"
+      ],
+      "ru": [
+        "Cave",
+        "Природа",
+        "Stalactites"
+      ],
+      "nl": [
+        "Cave",
+        "Natuur",
+        "Stalactites"
+      ],
+      "lt": [
+        "Cave",
+        "Gamta",
+        "Stalactites"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/%C4%B0nsuyu.jpg/960px-%C4%B0nsuyu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons · Acar54"
+  },
+  {
+    "id": "burdur-kibyra-antik-kenti",
+    "cityId": "burdur",
+    "name": {
+      "tr": "Kibyra Antik Kenti (Gladyatörler Şehri)",
+      "en": "Kibyra Ancient City (City of Gladiators)",
+      "de": "Kibyra Ancient City (City of Gladiators)",
+      "pl": "Kibyra Ancient City (City of Gladiators)",
+      "ru": "Kibyra Ancient City (City of Gladiators)",
+      "nl": "Kibyra Ancient City (City of Gladiators)",
+      "lt": "Kibyra Ancient City (City of Gladiators)"
+    },
+    "category": "historical",
+    "neighborhood": "Gölhisar",
+    "lat": 37.1603,
+    "lng": 29.4886,
+    "rating": 4.9,
+    "reviewCount": 3400,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart geçerli",
+      "en": "MuseumPass valid",
+      "de": "MuseumPass valid",
+      "pl": "MuseumPass valid",
+      "ru": "MuseumPass valid",
+      "nl": "MuseumPass valid",
+      "lt": "MuseumPass valid"
+    },
+    "hours": "08:30 - 17:30",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "UNESCO Geçici Listesi'nde 10.000 kişilik stadyum, Odeion'daki dünyaca ünlü Medusa mozaiği ve antik çeşme.",
+      "en": "UNESCO-tentative Roman city boasting a 10,000-seat gladiator stadium, a rare Medusa mosaic, and a restored monumental fountain.",
+      "de": "UNESCO-tentative Roman city boasting a 10,000-seat gladiator stadium, a rare Medusa mosaic, and a restored monumental fountain.",
+      "pl": "UNESCO-tentative Roman city boasting a 10,000-seat gladiator stadium, a rare Medusa mosaic, and a restored monumental fountain.",
+      "ru": "UNESCO-tentative Roman city boasting a 10,000-seat gladiator stadium, a rare Medusa mosaic, and a restored monumental fountain.",
+      "nl": "UNESCO-tentative Roman city boasting a 10,000-seat gladiator stadium, a rare Medusa mosaic, and a restored monumental fountain.",
+      "lt": "UNESCO-tentative Roman city boasting a 10,000-seat gladiator stadium, a rare Medusa mosaic, and a restored monumental fountain."
+    },
+    "description": {
+      "tr": "Gladyatör dövüşleriyle ünlenen Kibyra, renkli mermer parçalarından (opus sectile) yapılan eşsiz Medusa mozaiği ve 2000 yıl sonra yeniden suyu akan anıtsal çeşmesiyle Türkiye'nin gizli hazinesidir.",
+      "en": "Famed for its ancient gladiator games, Kibyra features a breathtaking opus sectile Medusa floor mosaic and an enormous hillside stadium.",
+      "de": "Famed for its ancient gladiator games, Kibyra features a breathtaking opus sectile Medusa floor mosaic and an enormous hillside stadium.",
+      "pl": "Famed for its ancient gladiator games, Kibyra features a breathtaking opus sectile Medusa floor mosaic and an enormous hillside stadium.",
+      "ru": "Famed for its ancient gladiator games, Kibyra features a breathtaking opus sectile Medusa floor mosaic and an enormous hillside stadium.",
+      "nl": "Famed for its ancient gladiator games, Kibyra features a breathtaking opus sectile Medusa floor mosaic and an enormous hillside stadium.",
+      "lt": "Famed for its ancient gladiator games, Kibyra features a breathtaking opus sectile Medusa floor mosaic and an enormous hillside stadium."
+    },
+    "insiderTip": {
+      "tr": "Medusa mozaiği kış aylarında koruma için örtülür; açık olduğu Mayıs–Ekim döneminde görmeye çalış!",
+      "en": "The Medusa mosaic is uncovered during warmer months (May–October) to protect it from frost.",
+      "de": "The Medusa mosaic is uncovered during warmer months (May–October) to protect it from frost.",
+      "pl": "The Medusa mosaic is uncovered during warmer months (May–October) to protect it from frost.",
+      "ru": "The Medusa mosaic is uncovered during warmer months (May–October) to protect it from frost.",
+      "nl": "The Medusa mosaic is uncovered during warmer months (May–October) to protect it from frost.",
+      "lt": "The Medusa mosaic is uncovered during warmer months (May–October) to protect it from frost."
+    },
+    "tags": {
+      "tr": [
+        "UNESCO",
+        "Medusa Mozaiği",
+        "Gladyatör"
+      ],
+      "en": [
+        "UNESCO",
+        "Medusa Mosaic",
+        "Gladiator"
+      ],
+      "de": [
+        "UNESCO",
+        "Medusa Mosaic",
+        "Gladiator"
+      ],
+      "pl": [
+        "UNESCO",
+        "Medusa Mosaic",
+        "Gladiator"
+      ],
+      "ru": [
+        "UNESCO",
+        "Medusa Mosaic",
+        "Gladiator"
+      ],
+      "nl": [
+        "UNESCO",
+        "Medusa Mosaic",
+        "Gladiator"
+      ],
+      "lt": [
+        "UNESCO",
+        "Medusa Mosaic",
+        "Gladiator"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kibyra_Theatre_9919.jpg/960px-Kibyra_Theatre_9919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons · Dosseman"
+  },
+  {
+    "id": "burdur-arkeoloji-muzesi",
+    "cityId": "burdur",
+    "name": {
+      "tr": "Burdur Arkeoloji Müzesi (Sagalassos Heykelleri)",
+      "en": "Burdur Archaeology Museum (Sagalassos Statues)",
+      "de": "Burdur Archaeology Museum (Sagalassos Statues)",
+      "pl": "Burdur Archaeology Museum (Sagalassos Statues)",
+      "ru": "Burdur Archaeology Museum (Sagalassos Statues)",
+      "nl": "Burdur Archaeology Museum (Sagalassos Statues)",
+      "lt": "Burdur Archaeology Museum (Sagalassos Statues)"
+    },
+    "category": "museum",
+    "neighborhood": "Merkez",
+    "lat": 37.7178,
+    "lng": 30.2869,
+    "rating": 4.8,
+    "reviewCount": 2900,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart geçerli",
+      "en": "MuseumPass valid",
+      "de": "MuseumPass valid",
+      "pl": "MuseumPass valid",
+      "ru": "MuseumPass valid",
+      "nl": "MuseumPass valid",
+      "lt": "MuseumPass valid"
+    },
+    "hours": "08:30 - 17:30",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Sagalassos'tan çıkarılan 5 metrelik İmparator Hadrian ve Marcus Aurelius heykelleri ile 9000 yıllık Hacılar eserleri.",
+      "en": "Home to colossal Roman emperors Hadrian & Marcus Aurelius from Sagalassos and 9,000-year-old Hacılar pottery.",
+      "de": "Home to colossal Roman emperors Hadrian & Marcus Aurelius from Sagalassos and 9,000-year-old Hacılar pottery.",
+      "pl": "Home to colossal Roman emperors Hadrian & Marcus Aurelius from Sagalassos and 9,000-year-old Hacılar pottery.",
+      "ru": "Home to colossal Roman emperors Hadrian & Marcus Aurelius from Sagalassos and 9,000-year-old Hacılar pottery.",
+      "nl": "Home to colossal Roman emperors Hadrian & Marcus Aurelius from Sagalassos and 9,000-year-old Hacılar pottery.",
+      "lt": "Home to colossal Roman emperors Hadrian & Marcus Aurelius from Sagalassos and 9,000-year-old Hacılar pottery."
+    },
+    "description": {
+      "tr": "Avrupa'nın en seçkin yerel arkeoloji müzelerinden biri sayılan Burdur Müzesi, Sagalassos ve Kibyra kazılarından çıkan devasa mermer heykelleri ve gladyatör frizlerini sergiler.",
+      "en": "One of Turkey's finest regional museums, displaying towering marble emperors from Sagalassos alongside Neolithic Hacılar figurines.",
+      "de": "One of Turkey's finest regional museums, displaying towering marble emperors from Sagalassos alongside Neolithic Hacılar figurines.",
+      "pl": "One of Turkey's finest regional museums, displaying towering marble emperors from Sagalassos alongside Neolithic Hacılar figurines.",
+      "ru": "One of Turkey's finest regional museums, displaying towering marble emperors from Sagalassos alongside Neolithic Hacılar figurines.",
+      "nl": "One of Turkey's finest regional museums, displaying towering marble emperors from Sagalassos alongside Neolithic Hacılar figurines.",
+      "lt": "One of Turkey's finest regional museums, displaying towering marble emperors from Sagalassos alongside Neolithic Hacılar figurines."
+    },
+    "insiderTip": {
+      "tr": "Sagalassos'a çıkmadan önce veya indikten sonra mutlaka uğra — heykellerin orijinalleri burada!",
+      "en": "Don't skip this before or after Sagalassos—the original colossal statues from the Antonine Nymphaeum are housed here.",
+      "de": "Don't skip this before or after Sagalassos—the original colossal statues from the Antonine Nymphaeum are housed here.",
+      "pl": "Don't skip this before or after Sagalassos—the original colossal statues from the Antonine Nymphaeum are housed here.",
+      "ru": "Don't skip this before or after Sagalassos—the original colossal statues from the Antonine Nymphaeum are housed here.",
+      "nl": "Don't skip this before or after Sagalassos—the original colossal statues from the Antonine Nymphaeum are housed here.",
+      "lt": "Don't skip this before or after Sagalassos—the original colossal statues from the Antonine Nymphaeum are housed here."
+    },
+    "tags": {
+      "tr": [
+        "Müze",
+        "Sagalassos",
+        "Heykel"
+      ],
+      "en": [
+        "Museum",
+        "Sagalassos",
+        "Sculpture"
+      ],
+      "de": [
+        "Museum",
+        "Sagalassos",
+        "Sculpture"
+      ],
+      "pl": [
+        "Museum",
+        "Sagalassos",
+        "Sculpture"
+      ],
+      "ru": [
+        "Museum",
+        "Sagalassos",
+        "Sculpture"
+      ],
+      "nl": [
+        "Museum",
+        "Sagalassos",
+        "Sculpture"
+      ],
+      "lt": [
+        "Museum",
+        "Sagalassos",
+        "Sculpture"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "burdur-lisinia-doga",
+    "cityId": "burdur",
+    "name": {
+      "tr": "Lisinia Doğa ve Lavanta Bahçeleri",
+      "en": "Lisinia Wildlife & Lavender Sanctuary",
+      "de": "Lisinia Wildlife & Lavender Sanctuary",
+      "pl": "Lisinia Wildlife & Lavender Sanctuary",
+      "ru": "Lisinia Wildlife & Lavender Sanctuary",
+      "nl": "Lisinia Wildlife & Lavender Sanctuary",
+      "lt": "Lisinia Wildlife & Lavender Sanctuary"
+    },
+    "category": "nature",
+    "neighborhood": "Karakent, Burdur Gölü",
+    "lat": 37.6744,
+    "lng": 30.1292,
+    "rating": 4.7,
+    "reviewCount": 2600,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "09:00 - 19:00",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Burdur Gölü kıyısında yaban hayatı rehabilitasyon merkezi ve susuz tarımla yetiştirilen mor lavanta tarlaları.",
+      "en": "Eco-friendly wildlife rehabilitation center and drought-resistant lavender fields overlooking Lake Burdur.",
+      "de": "Eco-friendly wildlife rehabilitation center and drought-resistant lavender fields overlooking Lake Burdur.",
+      "pl": "Eco-friendly wildlife rehabilitation center and drought-resistant lavender fields overlooking Lake Burdur.",
+      "ru": "Eco-friendly wildlife rehabilitation center and drought-resistant lavender fields overlooking Lake Burdur.",
+      "nl": "Eco-friendly wildlife rehabilitation center and drought-resistant lavender fields overlooking Lake Burdur.",
+      "lt": "Eco-friendly wildlife rehabilitation center and drought-resistant lavender fields overlooking Lake Burdur."
+    },
+    "description": {
+      "tr": "Burdur Gölü'nü kurtarmak için kurulan Lisinia Doğa projesi, yaralı yaban hayvanlarının tedavi edildiği alanlar ve Haziran–Temmuz'da morlara bürünen lavanta bahçeleriyle ilham verici bir duraktır.",
+      "en": "Created to protect Lake Burdur's ecosystem, Lisinia blends wildlife rescue with fragrant organic lavender fields.",
+      "de": "Created to protect Lake Burdur's ecosystem, Lisinia blends wildlife rescue with fragrant organic lavender fields.",
+      "pl": "Created to protect Lake Burdur's ecosystem, Lisinia blends wildlife rescue with fragrant organic lavender fields.",
+      "ru": "Created to protect Lake Burdur's ecosystem, Lisinia blends wildlife rescue with fragrant organic lavender fields.",
+      "nl": "Created to protect Lake Burdur's ecosystem, Lisinia blends wildlife rescue with fragrant organic lavender fields.",
+      "lt": "Created to protect Lake Burdur's ecosystem, Lisinia blends wildlife rescue with fragrant organic lavender fields."
+    },
+    "insiderTip": {
+      "tr": "Haziran sonu – Temmuz ortası lavantalar tam çiçekteyken uğra; doğal lavanta yağı ve gül suyu alabilirsin.",
+      "en": "Visit late June to mid-July for peak lavender blooms and pick up small-batch organic lavender oil.",
+      "de": "Visit late June to mid-July for peak lavender blooms and pick up small-batch organic lavender oil.",
+      "pl": "Visit late June to mid-July for peak lavender blooms and pick up small-batch organic lavender oil.",
+      "ru": "Visit late June to mid-July for peak lavender blooms and pick up small-batch organic lavender oil.",
+      "nl": "Visit late June to mid-July for peak lavender blooms and pick up small-batch organic lavender oil.",
+      "lt": "Visit late June to mid-July for peak lavender blooms and pick up small-batch organic lavender oil."
+    },
+    "tags": {
+      "tr": [
+        "Lavanta",
+        "Eko-Turizm",
+        "Burdur Gölü"
+      ],
+      "en": [
+        "Lavender",
+        "Eco-Tourism",
+        "Lake Burdur"
+      ],
+      "de": [
+        "Lavender",
+        "Eco-Tourism",
+        "Lake Burdur"
+      ],
+      "pl": [
+        "Lavender",
+        "Eco-Tourism",
+        "Lake Burdur"
+      ],
+      "ru": [
+        "Lavender",
+        "Eco-Tourism",
+        "Lake Burdur"
+      ],
+      "nl": [
+        "Lavender",
+        "Eco-Tourism",
+        "Lake Burdur"
+      ],
+      "lt": [
+        "Lavender",
+        "Eco-Tourism",
+        "Lake Burdur"
+      ]
+    }
+  },
+  {
+    "id": "burdur-tas-oda-konagi",
+    "cityId": "burdur",
+    "name": {
+      "tr": "Taş Oda Konağı (Etnografya Müzesi)",
+      "en": "Taş Oda Ottoman Mansion (Ethnography Museum)",
+      "de": "Taş Oda Ottoman Mansion (Ethnography Museum)",
+      "pl": "Taş Oda Ottoman Mansion (Ethnography Museum)",
+      "ru": "Taş Oda Ottoman Mansion (Ethnography Museum)",
+      "nl": "Taş Oda Ottoman Mansion (Ethnography Museum)",
+      "lt": "Taş Oda Ottoman Mansion (Ethnography Museum)"
+    },
+    "category": "culture",
+    "neighborhood": "Pazar, Merkez",
+    "lat": 37.7219,
+    "lng": 30.2897,
+    "rating": 4.6,
+    "reviewCount": 1500,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "08:30 - 17:00",
+    "durationMinutes": 35,
+    "shortDesc": {
+      "tr": "17. yüzyıldan kalma ahşap tavan süslemeleri ve kalem işleriyle Burdur'un en zarif Osmanlı sivil mimari örneği.",
+      "en": "17th-century Ottoman mansion celebrated for its intricately painted wooden ceilings and traditional Burdur rooms.",
+      "de": "17th-century Ottoman mansion celebrated for its intricately painted wooden ceilings and traditional Burdur rooms.",
+      "pl": "17th-century Ottoman mansion celebrated for its intricately painted wooden ceilings and traditional Burdur rooms.",
+      "ru": "17th-century Ottoman mansion celebrated for its intricately painted wooden ceilings and traditional Burdur rooms.",
+      "nl": "17th-century Ottoman mansion celebrated for its intricately painted wooden ceilings and traditional Burdur rooms.",
+      "lt": "17th-century Ottoman mansion celebrated for its intricately painted wooden ceilings and traditional Burdur rooms."
+    },
+    "description": {
+      "tr": "Burdur şehir merkezindeki tarihi Taş Oda Konağı, orijinal sedirli başodası, ahşap oymaları ve geleneksel yöresel kıyafet koleksiyonuyla 350 yıllık kent yaşamını canlandırır.",
+      "en": "Preserving 350 years of Anatolian domestic life, this historic mansion showcases hand-carved woodwork and floral ceiling frescoes.",
+      "de": "Preserving 350 years of Anatolian domestic life, this historic mansion showcases hand-carved woodwork and floral ceiling frescoes.",
+      "pl": "Preserving 350 years of Anatolian domestic life, this historic mansion showcases hand-carved woodwork and floral ceiling frescoes.",
+      "ru": "Preserving 350 years of Anatolian domestic life, this historic mansion showcases hand-carved woodwork and floral ceiling frescoes.",
+      "nl": "Preserving 350 years of Anatolian domestic life, this historic mansion showcases hand-carved woodwork and floral ceiling frescoes.",
+      "lt": "Preserving 350 years of Anatolian domestic life, this historic mansion showcases hand-carved woodwork and floral ceiling frescoes."
+    },
+    "insiderTip": {
+      "tr": "Konağın ardından merkezde meşhur Burdur şiş köftesi ve ceviz ezmesi tatmayı unutma!",
+      "en": "After visiting, head downtown for famous Burdur şiş (skewer meatballs) and walnut paste (ceviz ezmesi).",
+      "de": "After visiting, head downtown for famous Burdur şiş (skewer meatballs) and walnut paste (ceviz ezmesi).",
+      "pl": "After visiting, head downtown for famous Burdur şiş (skewer meatballs) and walnut paste (ceviz ezmesi).",
+      "ru": "After visiting, head downtown for famous Burdur şiş (skewer meatballs) and walnut paste (ceviz ezmesi).",
+      "nl": "After visiting, head downtown for famous Burdur şiş (skewer meatballs) and walnut paste (ceviz ezmesi).",
+      "lt": "After visiting, head downtown for famous Burdur şiş (skewer meatballs) and walnut paste (ceviz ezmesi)."
+    },
+    "tags": {
+      "tr": [
+        "Osmanlı Konağı",
+        "Etnografya",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Ottoman Mansion",
+        "Ethnography",
+        "Free"
+      ],
+      "de": [
+        "Ottoman Mansion",
+        "Ethnography",
+        "Free"
+      ],
+      "pl": [
+        "Ottoman Mansion",
+        "Ethnography",
+        "Free"
+      ],
+      "ru": [
+        "Ottoman Mansion",
+        "Ethnography",
+        "Free"
+      ],
+      "nl": [
+        "Ottoman Mansion",
+        "Ethnography",
+        "Free"
+      ],
+      "lt": [
+        "Ottoman Mansion",
+        "Ethnography",
+        "Free"
+      ]
+    }
+  },
+  {
+    "id": "burdur-serenler-tepesi",
+    "cityId": "burdur",
+    "name": {
+      "tr": "Serenler Tepesi Tabiat Parkı ve Göl Seyri",
+      "en": "Serenler Hill & Lake Burdur Panorama",
+      "de": "Serenler Hill & Lake Burdur Panorama",
+      "pl": "Serenler Hill & Lake Burdur Panorama",
+      "ru": "Serenler Hill & Lake Burdur Panorama",
+      "nl": "Serenler Hill & Lake Burdur Panorama",
+      "lt": "Serenler Hill & Lake Burdur Panorama"
+    },
+    "category": "nature",
+    "neighborhood": "Merkez",
+    "lat": 37.7031,
+    "lng": 30.2683,
+    "rating": 4.6,
+    "reviewCount": 2400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "08:00 - 23:00",
+    "durationMinutes": 50,
+    "shortDesc": {
+      "tr": "Burdur Gölü'nü ve şehri kuş bakışı izleyen, çam ağaçları içindeki seyir terası ve gün batımı noktası.",
+      "en": "Pine-shaded hilltop viewpoint offering sweeping bird's-eye sunsets over Lake Burdur and the city.",
+      "de": "Pine-shaded hilltop viewpoint offering sweeping bird's-eye sunsets over Lake Burdur and the city.",
+      "pl": "Pine-shaded hilltop viewpoint offering sweeping bird's-eye sunsets over Lake Burdur and the city.",
+      "ru": "Pine-shaded hilltop viewpoint offering sweeping bird's-eye sunsets over Lake Burdur and the city.",
+      "nl": "Pine-shaded hilltop viewpoint offering sweeping bird's-eye sunsets over Lake Burdur and the city.",
+      "lt": "Pine-shaded hilltop viewpoint offering sweeping bird's-eye sunsets over Lake Burdur and the city."
+    },
+    "description": {
+      "tr": "Şehir merkezine sadece 10 dakika mesafedeki Serenler Tepesi, ahşap seyir kulesi ve göle bakan çay bahçesiyle Burdur'da gün batımını izlemek için en sevilen noktadır.",
+      "en": "Ten minutes above downtown, Serenler Hill features a timber lookout tower and lakeside sunset views.",
+      "de": "Ten minutes above downtown, Serenler Hill features a timber lookout tower and lakeside sunset views.",
+      "pl": "Ten minutes above downtown, Serenler Hill features a timber lookout tower and lakeside sunset views.",
+      "ru": "Ten minutes above downtown, Serenler Hill features a timber lookout tower and lakeside sunset views.",
+      "nl": "Ten minutes above downtown, Serenler Hill features a timber lookout tower and lakeside sunset views.",
+      "lt": "Ten minutes above downtown, Serenler Hill features a timber lookout tower and lakeside sunset views."
+    },
+    "insiderTip": {
+      "tr": "Akşam gün batımından 30 dakika önce çık; gölün üstünde kızıl-mor renk cümbüşü oluşur.",
+      "en": "Arrive 30 minutes before sunset to watch the sky turn crimson over Lake Burdur.",
+      "de": "Arrive 30 minutes before sunset to watch the sky turn crimson over Lake Burdur.",
+      "pl": "Arrive 30 minutes before sunset to watch the sky turn crimson over Lake Burdur.",
+      "ru": "Arrive 30 minutes before sunset to watch the sky turn crimson over Lake Burdur.",
+      "nl": "Arrive 30 minutes before sunset to watch the sky turn crimson over Lake Burdur.",
+      "lt": "Arrive 30 minutes before sunset to watch the sky turn crimson over Lake Burdur."
+    },
+    "tags": {
+      "tr": [
+        "Seyir Tepesi",
+        "Gün Batımı",
+        "Manzara"
+      ],
+      "en": [
+        "Viewpoint",
+        "Sunset",
+        "Panorama"
+      ],
+      "de": [
+        "Viewpoint",
+        "Sunset",
+        "Panorama"
+      ],
+      "pl": [
+        "Viewpoint",
+        "Sunset",
+        "Panorama"
+      ],
+      "ru": [
+        "Viewpoint",
+        "Sunset",
+        "Panorama"
+      ],
+      "nl": [
+        "Viewpoint",
+        "Sunset",
+        "Panorama"
+      ],
+      "lt": [
+        "Viewpoint",
+        "Sunset",
+        "Panorama"
+      ]
+    }
+  },
+  {
+    "id": "afyon-ulu-camii",
+    "cityId": "afyonkarahisar",
+    "name": {
+      "tr": "Afyonkarahisar Ulu Camii (UNESCO Dünya Mirası)",
+      "en": "Afyonkarahisar Great Mosque (UNESCO)",
+      "de": "Afyonkarahisar Great Mosque (UNESCO)",
+      "pl": "Afyonkarahisar Great Mosque (UNESCO)",
+      "ru": "Afyonkarahisar Great Mosque (UNESCO)",
+      "nl": "Afyonkarahisar Great Mosque (UNESCO)",
+      "lt": "Afyonkarahisar Great Mosque (UNESCO)"
+    },
+    "category": "historical",
+    "neighborhood": "Cami Kebir, Merkez",
+    "lat": 38.7556,
+    "lng": 30.5319,
+    "rating": 4.9,
+    "reviewCount": 6800,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "08:00 - 21:00",
+    "durationMinutes": 35,
+    "shortDesc": {
+      "tr": "2023 UNESCO Dünya Mirası; 40 adet oyma ahşap direk (Kırk Direkli) üzerine oturan 1272 yapımı Selçuklu başyapıtı.",
+      "en": "UNESCO World Heritage 1272 Seljuk wooden hypostyle mosque supported by 40 hand-carved wooden columns.",
+      "de": "UNESCO World Heritage 1272 Seljuk wooden hypostyle mosque supported by 40 hand-carved wooden columns.",
+      "pl": "UNESCO World Heritage 1272 Seljuk wooden hypostyle mosque supported by 40 hand-carved wooden columns.",
+      "ru": "UNESCO World Heritage 1272 Seljuk wooden hypostyle mosque supported by 40 hand-carved wooden columns.",
+      "nl": "UNESCO World Heritage 1272 Seljuk wooden hypostyle mosque supported by 40 hand-carved wooden columns.",
+      "lt": "UNESCO World Heritage 1272 Seljuk wooden hypostyle mosque supported by 40 hand-carved wooden columns."
+    },
+    "description": {
+      "tr": "Anadolu'nun ahşap direkli camilerinin en görkemlilerinden biri olan 1272 tarihli Ulu Camii, hiç çivi kullanılmadan birbirine geçirilen 40 ahşap sütunu ve kalem işi mukarnas başlıklarıyla büyüleyicidir.",
+      "en": "Inscribed on the UNESCO World Heritage List in 2023, this 13th-century mosque stands on 40 intricately carved timber pillars with painted muqarnas capitals.",
+      "de": "Inscribed on the UNESCO World Heritage List in 2023, this 13th-century mosque stands on 40 intricately carved timber pillars with painted muqarnas capitals.",
+      "pl": "Inscribed on the UNESCO World Heritage List in 2023, this 13th-century mosque stands on 40 intricately carved timber pillars with painted muqarnas capitals.",
+      "ru": "Inscribed on the UNESCO World Heritage List in 2023, this 13th-century mosque stands on 40 intricately carved timber pillars with painted muqarnas capitals.",
+      "nl": "Inscribed on the UNESCO World Heritage List in 2023, this 13th-century mosque stands on 40 intricately carved timber pillars with painted muqarnas capitals.",
+      "lt": "Inscribed on the UNESCO World Heritage List in 2023, this 13th-century mosque stands on 40 intricately carved timber pillars with painted muqarnas capitals."
+    },
+    "insiderTip": {
+      "tr": "Kalenin hemen eteğindedir; cami çıkışında tarihi taş sokaklarda yürüyüp kaymaklı lokum ve sucuk tadımı yap.",
+      "en": "Right at the foot of the castle—stroll the historic quarter afterward for famous Afyon buffalo-cream lokum.",
+      "de": "Right at the foot of the castle—stroll the historic quarter afterward for famous Afyon buffalo-cream lokum.",
+      "pl": "Right at the foot of the castle—stroll the historic quarter afterward for famous Afyon buffalo-cream lokum.",
+      "ru": "Right at the foot of the castle—stroll the historic quarter afterward for famous Afyon buffalo-cream lokum.",
+      "nl": "Right at the foot of the castle—stroll the historic quarter afterward for famous Afyon buffalo-cream lokum.",
+      "lt": "Right at the foot of the castle—stroll the historic quarter afterward for famous Afyon buffalo-cream lokum."
+    },
+    "tags": {
+      "tr": [
+        "UNESCO",
+        "Selçuklu",
+        "Ahşap Mimari"
+      ],
+      "en": [
+        "UNESCO",
+        "Seljuk",
+        "Wooden Mosque"
+      ],
+      "de": [
+        "UNESCO",
+        "Seldschuken",
+        "Wooden Mosque"
+      ],
+      "pl": [
+        "UNESCO",
+        "Seldżuccy",
+        "Wooden Mosque"
+      ],
+      "ru": [
+        "UNESCO",
+        "Сельджуки",
+        "Wooden Mosque"
+      ],
+      "nl": [
+        "UNESCO",
+        "Seldjoeken",
+        "Wooden Mosque"
+      ],
+      "lt": [
+        "UNESCO",
+        "Seldžiukai",
+        "Wooden Mosque"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Afyonkarahisar_Ulu_Camii_Exterior_1881.jpg/960px-Afyonkarahisar_Ulu_Camii_Exterior_1881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons · Dosseman"
+  },
+  {
+    "id": "afyon-emre-golu",
+    "cityId": "afyonkarahisar",
+    "name": {
+      "tr": "Emre Gölü ve Frig Kral Yolu",
+      "en": "Emre Lake & Phrygian Royal Road",
+      "de": "Emre Lake & Phrygian Royal Road",
+      "pl": "Emre Lake & Phrygian Royal Road",
+      "ru": "Emre Lake & Phrygian Royal Road",
+      "nl": "Emre Lake & Phrygian Royal Road",
+      "lt": "Emre Lake & Phrygian Royal Road"
+    },
+    "category": "nature",
+    "neighborhood": "Döğer, İhsaniye",
+    "lat": 39.1069,
+    "lng": 30.4408,
+    "rating": 4.8,
+    "reviewCount": 4700,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "08:00 - 20:00",
+    "durationMinutes": 75,
+    "shortDesc": {
+      "tr": "Frig Vadisi'nin kalbinde kral kayıkları, sıcak hava balonları ve kıyısındaki antik kaya anıtlarıyla eşsiz göl.",
+      "en": "Heart of the Phrygian Valley with reed-lined waters, sunrise hot-air balloons, and ancient rock-cut monuments.",
+      "de": "Heart of the Phrygian Valley with reed-lined waters, sunrise hot-air balloons, and ancient rock-cut monuments.",
+      "pl": "Heart of the Phrygian Valley with reed-lined waters, sunrise hot-air balloons, and ancient rock-cut monuments.",
+      "ru": "Heart of the Phrygian Valley with reed-lined waters, sunrise hot-air balloons, and ancient rock-cut monuments.",
+      "nl": "Heart of the Phrygian Valley with reed-lined waters, sunrise hot-air balloons, and ancient rock-cut monuments.",
+      "lt": "Heart of the Phrygian Valley with reed-lined waters, sunrise hot-air balloons, and ancient rock-cut monuments."
+    },
+    "description": {
+      "tr": "3000 yıllık Frig Medeniyeti'nin kalbinde yer alan Emre Gölü, göl üzerinde yapılan tekne turları, gün doğumunda kalkan balonları ve kıyısındaki Kaya Kilisesi ile Kapadokya'ya sakin bir alternatiftir.",
+      "en": "Nestled inside the 3,000-year-old Phrygian Valley, Emre Lake offers peaceful boat rides, sunrise balloon views, and nearby rock-cut shrines.",
+      "de": "Nestled inside the 3,000-year-old Phrygian Valley, Emre Lake offers peaceful boat rides, sunrise balloon views, and nearby rock-cut shrines.",
+      "pl": "Nestled inside the 3,000-year-old Phrygian Valley, Emre Lake offers peaceful boat rides, sunrise balloon views, and nearby rock-cut shrines.",
+      "ru": "Nestled inside the 3,000-year-old Phrygian Valley, Emre Lake offers peaceful boat rides, sunrise balloon views, and nearby rock-cut shrines.",
+      "nl": "Nestled inside the 3,000-year-old Phrygian Valley, Emre Lake offers peaceful boat rides, sunrise balloon views, and nearby rock-cut shrines.",
+      "lt": "Nestled inside the 3,000-year-old Phrygian Valley, Emre Lake offers peaceful boat rides, sunrise balloon views, and nearby rock-cut shrines."
+    },
+    "insiderTip": {
+      "tr": "Ayazini Ören Yeri ile aynı gün gez; göl kenarındaki Frig Medeniyet Bahçesi'nde kahve molası ver.",
+      "en": "Combine with Ayazini Rock Village on the same day and grab a lakeside coffee at the Phrygian Civilization Garden.",
+      "de": "Combine with Ayazini Rock Village on the same day and grab a lakeside coffee at the Phrygian Civilization Garden.",
+      "pl": "Combine with Ayazini Rock Village on the same day and grab a lakeside coffee at the Phrygian Civilization Garden.",
+      "ru": "Combine with Ayazini Rock Village on the same day and grab a lakeside coffee at the Phrygian Civilization Garden.",
+      "nl": "Combine with Ayazini Rock Village on the same day and grab a lakeside coffee at the Phrygian Civilization Garden.",
+      "lt": "Combine with Ayazini Rock Village on the same day and grab a lakeside coffee at the Phrygian Civilization Garden."
+    },
+    "tags": {
+      "tr": [
+        "Frig Vadisi",
+        "Göl",
+        "Balon"
+      ],
+      "en": [
+        "Phrygian Valley",
+        "Lake",
+        "Balloons"
+      ],
+      "de": [
+        "Phrygian Valley",
+        "Lake",
+        "Balloons"
+      ],
+      "pl": [
+        "Phrygian Valley",
+        "Lake",
+        "Balloons"
+      ],
+      "ru": [
+        "Phrygian Valley",
+        "Lake",
+        "Balloons"
+      ],
+      "nl": [
+        "Phrygian Valley",
+        "Lake",
+        "Balloons"
+      ],
+      "lt": [
+        "Phrygian Valley",
+        "Lake",
+        "Balloons"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "afyon-mevlevihane",
+    "cityId": "afyonkarahisar",
+    "name": {
+      "tr": "Sultan Divani Mevlevihanesi Müzesi",
+      "en": "Sultan Divani Mevlevi Lodge Museum",
+      "de": "Sultan Divani Mevlevi Lodge Museum",
+      "pl": "Sultan Divani Mevlevi Lodge Museum",
+      "ru": "Sultan Divani Mevlevi Lodge Museum",
+      "nl": "Sultan Divani Mevlevi Lodge Museum",
+      "lt": "Sultan Divani Mevlevi Lodge Museum"
+    },
+    "category": "museum",
+    "neighborhood": "Merkez",
+    "lat": 38.7586,
+    "lng": 30.5333,
+    "rating": 4.7,
+    "reviewCount": 3200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "09:00 - 17:30",
+    "durationMinutes": 40,
+    "shortDesc": {
+      "tr": "Konya'dan sonra Anadolu'nun en önemli ikinci Mevlevihanesi; semahane, derviş hücreleri ve 40 hatimli aşure geleneği.",
+      "en": "Anatolia's second most important Mevlevi whirling dervish lodge after Konya, with a restored semahane and museum.",
+      "de": "Anatolia's second most important Mevlevi whirling dervish lodge after Konya, with a restored semahane and museum.",
+      "pl": "Anatolia's second most important Mevlevi whirling dervish lodge after Konya, with a restored semahane and museum.",
+      "ru": "Anatolia's second most important Mevlevi whirling dervish lodge after Konya, with a restored semahane and museum.",
+      "nl": "Anatolia's second most important Mevlevi whirling dervish lodge after Konya, with a restored semahane and museum.",
+      "lt": "Anatolia's second most important Mevlevi whirling dervish lodge after Konya, with a restored semahane and museum."
+    },
+    "description": {
+      "tr": "Mevlana'nın torunu Sultan Divani'nin türbesinin bulunduğu tarihi külliye, balmumu derviş canlandırmaları, ney-kudüm koleksiyonu ve huzurlu avlusuyla Afyon'un manevi kalbidir.",
+      "en": "Resting place of Rumi's descendant Sultan Divani, this tranquil lodge preserves a wooden whirling hall and dervish artifacts.",
+      "de": "Resting place of Rumi's descendant Sultan Divani, this tranquil lodge preserves a wooden whirling hall and dervish artifacts.",
+      "pl": "Resting place of Rumi's descendant Sultan Divani, this tranquil lodge preserves a wooden whirling hall and dervish artifacts.",
+      "ru": "Resting place of Rumi's descendant Sultan Divani, this tranquil lodge preserves a wooden whirling hall and dervish artifacts.",
+      "nl": "Resting place of Rumi's descendant Sultan Divani, this tranquil lodge preserves a wooden whirling hall and dervish artifacts.",
+      "lt": "Resting place of Rumi's descendant Sultan Divani, this tranquil lodge preserves a wooden whirling hall and dervish artifacts."
+    },
+    "insiderTip": {
+      "tr": "Ulu Camii'ye sadece 5 dakika yürüme mesafesindedir; iki noktayı tek yürüyüşte birleştir.",
+      "en": "Only a 5-minute walk from the UNESCO Great Mosque—easy to visit back-to-back.",
+      "de": "Only a 5-minute walk from the UNESCO Great Mosque—easy to visit back-to-back.",
+      "pl": "Only a 5-minute walk from the UNESCO Great Mosque—easy to visit back-to-back.",
+      "ru": "Only a 5-minute walk from the UNESCO Great Mosque—easy to visit back-to-back.",
+      "nl": "Only a 5-minute walk from the UNESCO Great Mosque—easy to visit back-to-back.",
+      "lt": "Only a 5-minute walk from the UNESCO Great Mosque—easy to visit back-to-back."
+    },
+    "tags": {
+      "tr": [
+        "Mevlevihane",
+        "Müze",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Mevlevi",
+        "Museum",
+        "Free"
+      ],
+      "de": [
+        "Mevlevi",
+        "Museum",
+        "Free"
+      ],
+      "pl": [
+        "Mevlevi",
+        "Museum",
+        "Free"
+      ],
+      "ru": [
+        "Mevlevi",
+        "Museum",
+        "Free"
+      ],
+      "nl": [
+        "Mevlevi",
+        "Museum",
+        "Free"
+      ],
+      "lt": [
+        "Mevlevi",
+        "Museum",
+        "Free"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Afyonkarahisar_Mevlevihanesi_Diorama_1807.jpg/960px-Afyonkarahisar_Mevlevihanesi_Diorama_1807.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons · Dosseman"
+  },
+  {
+    "id": "afyon-gazligol-termal",
+    "cityId": "afyonkarahisar",
+    "name": {
+      "tr": "Gazlıgöl ve Ömer-Gecek Termal Kaplıcaları",
+      "en": "Gazlıgöl & Afyon Thermal Hot Springs",
+      "de": "Gazlıgöl & Afyon Thermal Hot Springs",
+      "pl": "Gazlıgöl & Afyon Thermal Hot Springs",
+      "ru": "Gazlıgöl & Afyon Thermal Hot Springs",
+      "nl": "Gazlıgöl & Afyon Thermal Hot Springs",
+      "lt": "Gazlıgöl & Afyon Thermal Hot Springs"
+    },
+    "category": "nature",
+    "neighborhood": "Gazlıgöl / İhsaniye",
+    "lat": 38.9261,
+    "lng": 30.5019,
+    "rating": 4.7,
+    "reviewCount": 8400,
+    "priceLevel": "moderate",
+    "entryFee": {
+      "tr": "Tesis/hamam ücretli",
+      "en": "Spa / thermal bath paid",
+      "de": "Spa / thermal bath paid",
+      "pl": "Spa / thermal bath paid",
+      "ru": "Spa / thermal bath paid",
+      "nl": "Spa / thermal bath paid",
+      "lt": "Spa / thermal bath paid"
+    },
+    "hours": "08:00 - 22:00",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "Türkiye'nin termal başkenti Afyon'da Frigler ve Romalılardan beri şifa dağıtan mineral zengini sıcak sular.",
+      "en": "Turkey's thermal spa capital, famed for mineral-rich natural hot springs enjoyed since Phrygian and Roman times.",
+      "de": "Turkey's thermal spa capital, famed for mineral-rich natural hot springs enjoyed since Phrygian and Roman times.",
+      "pl": "Turkey's thermal spa capital, famed for mineral-rich natural hot springs enjoyed since Phrygian and Roman times.",
+      "ru": "Turkey's thermal spa capital, famed for mineral-rich natural hot springs enjoyed since Phrygian and Roman times.",
+      "nl": "Turkey's thermal spa capital, famed for mineral-rich natural hot springs enjoyed since Phrygian and Roman times.",
+      "lt": "Turkey's thermal spa capital, famed for mineral-rich natural hot springs enjoyed since Phrygian and Roman times."
+    },
+    "description": {
+      "tr": "50–65°C sıcaklığındaki doğal mineralli termal sularıyla ünlü Afyonkarahisar, hem tarihi hamamları hem de 5 yıldızlı termal spa tesisleriyle dört mevsim dinlenme merkezidir.",
+      "en": "Renowned for naturally heated 50–65°C mineral waters, Afyon's thermal resorts and historic bathhouses offer year-round relaxation.",
+      "de": "Renowned for naturally heated 50–65°C mineral waters, Afyon's thermal resorts and historic bathhouses offer year-round relaxation.",
+      "pl": "Renowned for naturally heated 50–65°C mineral waters, Afyon's thermal resorts and historic bathhouses offer year-round relaxation.",
+      "ru": "Renowned for naturally heated 50–65°C mineral waters, Afyon's thermal resorts and historic bathhouses offer year-round relaxation.",
+      "nl": "Renowned for naturally heated 50–65°C mineral waters, Afyon's thermal resorts and historic bathhouses offer year-round relaxation.",
+      "lt": "Renowned for naturally heated 50–65°C mineral waters, Afyon's thermal resorts and historic bathhouses offer year-round relaxation."
+    },
+    "insiderTip": {
+      "tr": "Frig Vadisi yürüyüşünün yorgunluğunu akşam sıcak termal havuzda atmak efsane hissettirir!",
+      "en": "Soak in the mineral hot springs in the evening after hiking the Phrygian Valley.",
+      "de": "Soak in the mineral hot springs in the evening after hiking the Phrygian Valley.",
+      "pl": "Soak in the mineral hot springs in the evening after hiking the Phrygian Valley.",
+      "ru": "Soak in the mineral hot springs in the evening after hiking the Phrygian Valley.",
+      "nl": "Soak in the mineral hot springs in the evening after hiking the Phrygian Valley.",
+      "lt": "Soak in the mineral hot springs in the evening after hiking the Phrygian Valley."
+    },
+    "tags": {
+      "tr": [
+        "Termal",
+        "Kaplıca",
+        "Spa"
+      ],
+      "en": [
+        "Thermal",
+        "Hot Springs",
+        "Spa"
+      ],
+      "de": [
+        "Thermal",
+        "Hot Springs",
+        "Spa"
+      ],
+      "pl": [
+        "Thermal",
+        "Hot Springs",
+        "Spa"
+      ],
+      "ru": [
+        "Thermal",
+        "Hot Springs",
+        "Spa"
+      ],
+      "nl": [
+        "Thermal",
+        "Hot Springs",
+        "Spa"
+      ],
+      "lt": [
+        "Thermal",
+        "Hot Springs",
+        "Spa"
+      ]
+    }
+  },
+  {
+    "id": "afyon-zafer-muzesi",
+    "cityId": "afyonkarahisar",
+    "name": {
+      "tr": "Zafer Müzesi (Başkomutanlık Karargahı)",
+      "en": "Victory Museum (1922 Headquarters)",
+      "de": "Victory Museum (1922 Headquarters)",
+      "pl": "Victory Museum (1922 Headquarters)",
+      "ru": "Victory Museum (1922 Headquarters)",
+      "nl": "Victory Museum (1922 Headquarters)",
+      "lt": "Victory Museum (1922 Headquarters)"
+    },
+    "category": "museum",
+    "neighborhood": "Merkez",
+    "lat": 38.7564,
+    "lng": 30.5386,
+    "rating": 4.8,
+    "reviewCount": 4100,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "08:30 - 17:00",
+    "durationMinutes": 45,
+    "shortDesc": {
+      "tr": "Büyük Taarruz'un yönetildiği tarihi iki katlı konak; Atatürk ve komutanların çalışma odaları ve harp haritaları.",
+      "en": "Historic 1922 military headquarters where Atatürk planned the Great Offensive, preserving original war maps and rooms.",
+      "de": "Historic 1922 military headquarters where Atatürk planned the Great Offensive, preserving original war maps and rooms.",
+      "pl": "Historic 1922 military headquarters where Atatürk planned the Great Offensive, preserving original war maps and rooms.",
+      "ru": "Historic 1922 military headquarters where Atatürk planned the Great Offensive, preserving original war maps and rooms.",
+      "nl": "Historic 1922 military headquarters where Atatürk planned the Great Offensive, preserving original war maps and rooms.",
+      "lt": "Historic 1922 military headquarters where Atatürk planned the Great Offensive, preserving original war maps and rooms."
+    },
+    "description": {
+      "tr": "1922 Büyük Taarruz'un planlandığı ve zafer emrinin verildiği tarihi belediye binası, bugün orijinal eşyaları ve dönemin fotoğraflarıyla Kurtuluş Savaşı'nın en anlamlı müzelerinden biridir.",
+      "en": "This stately historic building served as the command center during the 1922 Great Offensive and now displays original period artifacts.",
+      "de": "This stately historic building served as the command center during the 1922 Great Offensive and now displays original period artifacts.",
+      "pl": "This stately historic building served as the command center during the 1922 Great Offensive and now displays original period artifacts.",
+      "ru": "This stately historic building served as the command center during the 1922 Great Offensive and now displays original period artifacts.",
+      "nl": "This stately historic building served as the command center during the 1922 Great Offensive and now displays original period artifacts.",
+      "lt": "This stately historic building served as the command center during the 1922 Great Offensive and now displays original period artifacts."
+    },
+    "insiderTip": {
+      "tr": "Şehir meydanının tam göbeğindedir; çıkışta Uzun Çarşı'da manda kaymaklı ekmek kadayıfı ye!",
+      "en": "Right on the main square—walk into nearby Uzun Çarşı afterward for Afyon's famous buffalo-cream ekmek kadayıfı.",
+      "de": "Right on the main square—walk into nearby Uzun Çarşı afterward for Afyon's famous buffalo-cream ekmek kadayıfı.",
+      "pl": "Right on the main square—walk into nearby Uzun Çarşı afterward for Afyon's famous buffalo-cream ekmek kadayıfı.",
+      "ru": "Right on the main square—walk into nearby Uzun Çarşı afterward for Afyon's famous buffalo-cream ekmek kadayıfı.",
+      "nl": "Right on the main square—walk into nearby Uzun Çarşı afterward for Afyon's famous buffalo-cream ekmek kadayıfı.",
+      "lt": "Right on the main square—walk into nearby Uzun Çarşı afterward for Afyon's famous buffalo-cream ekmek kadayıfı."
+    },
+    "tags": {
+      "tr": [
+        "Tarih",
+        "Müze",
+        "Cumhuriyet"
+      ],
+      "en": [
+        "History",
+        "Museum",
+        "Republic"
+      ],
+      "de": [
+        "History",
+        "Museum",
+        "Republic"
+      ],
+      "pl": [
+        "History",
+        "Museum",
+        "Republic"
+      ],
+      "ru": [
+        "History",
+        "Museum",
+        "Republic"
+      ],
+      "nl": [
+        "History",
+        "Museum",
+        "Republic"
+      ],
+      "lt": [
+        "History",
+        "Museum",
+        "Republic"
+      ]
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/VictoryMuseumAfyonkarahsar.JPG/960px-VictoryMuseumAfyonkarahsar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons · CeeGee"
+  },
+  {
+    "id": "afyon-seydiler-peribacalari",
+    "cityId": "afyonkarahisar",
+    "name": {
+      "tr": "Seydiler Peri Bacaları ve Kırkinler Kayalıkları",
+      "en": "Seydiler Fairy Chimneys & Rock Dwellings",
+      "de": "Seydiler Fairy Chimneys & Rock Dwellings",
+      "pl": "Seydiler Fairy Chimneys & Rock Dwellings",
+      "ru": "Seydiler Fairy Chimneys & Rock Dwellings",
+      "nl": "Seydiler Fairy Chimneys & Rock Dwellings",
+      "lt": "Seydiler Fairy Chimneys & Rock Dwellings"
+    },
+    "category": "nature",
+    "neighborhood": "İscehisar",
+    "lat": 38.8875,
+    "lng": 30.7853,
+    "rating": 4.6,
+    "reviewCount": 2200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "24 saat / 24/7",
+    "durationMinutes": 50,
+    "shortDesc": {
+      "tr": "Afyon–Ankara yolu üzerinde şapkalı volkanik peri bacaları ve Roma-Bizans dönemi kayaya oyulmuş Kırkinler yerleşimi.",
+      "en": "Volcanic fairy chimneys and multi-story rock-cut Byzantine cliff dwellings along the scenic İscehisar valley.",
+      "de": "Volcanic fairy chimneys and multi-story rock-cut Byzantine cliff dwellings along the scenic İscehisar valley.",
+      "pl": "Volcanic fairy chimneys and multi-story rock-cut Byzantine cliff dwellings along the scenic İscehisar valley.",
+      "ru": "Volcanic fairy chimneys and multi-story rock-cut Byzantine cliff dwellings along the scenic İscehisar valley.",
+      "nl": "Volcanic fairy chimneys and multi-story rock-cut Byzantine cliff dwellings along the scenic İscehisar valley.",
+      "lt": "Volcanic fairy chimneys and multi-story rock-cut Byzantine cliff dwellings along the scenic İscehisar valley."
+    },
+    "description": {
+      "tr": "Volkanik tüf kayaların rüzgarla aşınmasıyla oluşan Seydiler Peri Bacaları, kalabalıktan uzak fotoğraf çekmek ve antik kaya odalarını keşfetmek isteyenler için gizli bir hazinedir.",
+      "en": "Sculpted by wind from volcanic tuff, Seydiler's fairy chimneys and rock-hewn chambers offer a crowd-free Cappadocia-like landscape.",
+      "de": "Sculpted by wind from volcanic tuff, Seydiler's fairy chimneys and rock-hewn chambers offer a crowd-free Cappadocia-like landscape.",
+      "pl": "Sculpted by wind from volcanic tuff, Seydiler's fairy chimneys and rock-hewn chambers offer a crowd-free Cappadocia-like landscape.",
+      "ru": "Sculpted by wind from volcanic tuff, Seydiler's fairy chimneys and rock-hewn chambers offer a crowd-free Cappadocia-like landscape.",
+      "nl": "Sculpted by wind from volcanic tuff, Seydiler's fairy chimneys and rock-hewn chambers offer a crowd-free Cappadocia-like landscape.",
+      "lt": "Sculpted by wind from volcanic tuff, Seydiler's fairy chimneys and rock-hewn chambers offer a crowd-free Cappadocia-like landscape."
+    },
+    "insiderTip": {
+      "tr": "Gün batımına yakın saatlerde tüf kayalar altın rengine bürünür; İscehisar mermer atölyeleri de hemen yakındadır.",
+      "en": "Golden hour turns the volcanic cones warm amber—zero crowds compared to Cappadocia.",
+      "de": "Golden hour turns the volcanic cones warm amber—zero crowds compared to Cappadocia.",
+      "pl": "Golden hour turns the volcanic cones warm amber—zero crowds compared to Cappadocia.",
+      "ru": "Golden hour turns the volcanic cones warm amber—zero crowds compared to Cappadocia.",
+      "nl": "Golden hour turns the volcanic cones warm amber—zero crowds compared to Cappadocia.",
+      "lt": "Golden hour turns the volcanic cones warm amber—zero crowds compared to Cappadocia."
+    },
+    "tags": {
+      "tr": [
+        "Peri Bacaları",
+        "Doğa",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Fairy Chimneys",
+        "Nature",
+        "Free"
+      ],
+      "de": [
+        "Fairy Chimneys",
+        "Natur",
+        "Free"
+      ],
+      "pl": [
+        "Fairy Chimneys",
+        "Przyroda",
+        "Free"
+      ],
+      "ru": [
+        "Fairy Chimneys",
+        "Природа",
+        "Free"
+      ],
+      "nl": [
+        "Fairy Chimneys",
+        "Natuur",
+        "Free"
+      ],
+      "lt": [
+        "Fairy Chimneys",
+        "Gamta",
+        "Free"
+      ]
+    }
+  },
+  {
+    "id": "aksaray-hasan-dagi",
+    "cityId": "aksaray",
+    "name": {
+      "tr": "Hasan Dağı (3268m Volkanik Zirve ve Yamaç Paraşütü)",
+      "en": "Mount Hasan (3,268m Volcanic Peak)",
+      "de": "Mount Hasan (3,268m Volcanic Peak)",
+      "pl": "Mount Hasan (3,268m Volcanic Peak)",
+      "ru": "Mount Hasan (3,268m Volcanic Peak)",
+      "nl": "Mount Hasan (3,268m Volcanic Peak)",
+      "lt": "Mount Hasan (3,268m Volcanic Peak)"
+    },
+    "category": "nature",
+    "neighborhood": "Helvadere",
+    "lat": 38.1264,
+    "lng": 34.1653,
+    "rating": 4.8,
+    "reviewCount": 4500,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "24 saat / 24/7",
+    "durationMinutes": 120,
+    "shortDesc": {
+      "tr": "Kapadokya'nın oluşumunu sağlayan 3268 metrelik ikiz zirveli sönmüş yanardağ; doğa yürüyüşü ve yamaç paraşütü merkezi.",
+      "en": "Iconic 3,268m twin-peaked volcano that helped form Cappadocia, famed for alpine trekking and paragliding.",
+      "de": "Iconic 3,268m twin-peaked volcano that helped form Cappadocia, famed for alpine trekking and paragliding.",
+      "pl": "Iconic 3,268m twin-peaked volcano that helped form Cappadocia, famed for alpine trekking and paragliding.",
+      "ru": "Iconic 3,268m twin-peaked volcano that helped form Cappadocia, famed for alpine trekking and paragliding.",
+      "nl": "Iconic 3,268m twin-peaked volcano that helped form Cappadocia, famed for alpine trekking and paragliding.",
+      "lt": "Iconic 3,268m twin-peaked volcano that helped form Cappadocia, famed for alpine trekking and paragliding."
+    },
+    "description": {
+      "tr": "Orta Anadolu'nun ikinci yüksek dağı olan Hasan Dağı, eteklerindeki Helvadere yaylası, antik Nora kalıntıları ve dünya şampiyonalarına ev sahipliği yapan yamaç paraşütü pistiyle doğa tutkunlarının gözdesidir.",
+      "en": "Central Anatolia's second-highest peak towers over Aksaray with alpine meadows, crisp spring water, and world-class paragliding.",
+      "de": "Central Anatolia's second-highest peak towers over Aksaray with alpine meadows, crisp spring water, and world-class paragliding.",
+      "pl": "Central Anatolia's second-highest peak towers over Aksaray with alpine meadows, crisp spring water, and world-class paragliding.",
+      "ru": "Central Anatolia's second-highest peak towers over Aksaray with alpine meadows, crisp spring water, and world-class paragliding.",
+      "nl": "Central Anatolia's second-highest peak towers over Aksaray with alpine meadows, crisp spring water, and world-class paragliding.",
+      "lt": "Central Anatolia's second-highest peak towers over Aksaray with alpine meadows, crisp spring water, and world-class paragliding."
+    },
+    "insiderTip": {
+      "tr": "Helvadere'deki buz gibi kaynak sularında yetişen alabalıklardan tadıp Hasan Dağı'na karşı çay iç!",
+      "en": "Stop in Helvadere village at the foot of the volcano for fresh mountain trout with dramatic peak views.",
+      "de": "Stop in Helvadere village at the foot of the volcano for fresh mountain trout with dramatic peak views.",
+      "pl": "Stop in Helvadere village at the foot of the volcano for fresh mountain trout with dramatic peak views.",
+      "ru": "Stop in Helvadere village at the foot of the volcano for fresh mountain trout with dramatic peak views.",
+      "nl": "Stop in Helvadere village at the foot of the volcano for fresh mountain trout with dramatic peak views.",
+      "lt": "Stop in Helvadere village at the foot of the volcano for fresh mountain trout with dramatic peak views."
+    },
+    "tags": {
+      "tr": [
+        "Yanardağ",
+        "Doğa",
+        "Yamaç Paraşütü"
+      ],
+      "en": [
+        "Volcano",
+        "Nature",
+        "Paragliding"
+      ],
+      "de": [
+        "Volcano",
+        "Natur",
+        "Paragliding"
+      ],
+      "pl": [
+        "Volcano",
+        "Przyroda",
+        "Paragliding"
+      ],
+      "ru": [
+        "Volcano",
+        "Природа",
+        "Paragliding"
+      ],
+      "nl": [
+        "Volcano",
+        "Natuur",
+        "Paragliding"
+      ],
+      "lt": [
+        "Volcano",
+        "Gamta",
+        "Paragliding"
+      ]
+    },
+    "mustSee": true
+  },
+  {
+    "id": "aksaray-narligol",
+    "cityId": "aksaray",
+    "name": {
+      "tr": "Narlıgöl Krater Gölü (Kalp Şeklinde Göl)",
+      "en": "Narlıgöl Heart-Shaped Crater Lake",
+      "de": "Narlıgöl Heart-Shaped Crater Lake",
+      "pl": "Narlıgöl Heart-Shaped Crater Lake",
+      "ru": "Narlıgöl Heart-Shaped Crater Lake",
+      "nl": "Narlıgöl Heart-Shaped Crater Lake",
+      "lt": "Narlıgöl Heart-Shaped Crater Lake"
+    },
+    "category": "nature",
+    "neighborhood": "Güzelyurt",
+    "lat": 38.3403,
+    "lng": 34.4561,
+    "rating": 4.7,
+    "reviewCount": 5800,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "24 saat / 24/7",
+    "durationMinutes": 45,
+    "shortDesc": {
+      "tr": "Tepeden bakıldığında kalp şeklini alan zümrüt yeşili termal krater gölü; Ihlara Vadisi'ne sadece 20 dakika.",
+      "en": "Emerald-green geothermal crater lake shaped like a heart from above, just 20 minutes from Ihlara Valley.",
+      "de": "Emerald-green geothermal crater lake shaped like a heart from above, just 20 minutes from Ihlara Valley.",
+      "pl": "Emerald-green geothermal crater lake shaped like a heart from above, just 20 minutes from Ihlara Valley.",
+      "ru": "Emerald-green geothermal crater lake shaped like a heart from above, just 20 minutes from Ihlara Valley.",
+      "nl": "Emerald-green geothermal crater lake shaped like a heart from above, just 20 minutes from Ihlara Valley.",
+      "lt": "Emerald-green geothermal crater lake shaped like a heart from above, just 20 minutes from Ihlara Valley."
+    },
+    "description": {
+      "tr": "Volkanik bir maar krateri içinde oluşan Narlıgöl, kükürtlü sıcak yeraltı sularıyla beslenir ve çevresindeki sarp kayalıklarla Kapadokya–Ihlara rotasının en fotojenik duraklarından biridir.",
+      "en": "Formed inside a volcanic maar crater and fed by mineral thermal springs, Narlıgöl is a dramatic photo stop between Ihlara and Cappadocia.",
+      "de": "Formed inside a volcanic maar crater and fed by mineral thermal springs, Narlıgöl is a dramatic photo stop between Ihlara and Cappadocia.",
+      "pl": "Formed inside a volcanic maar crater and fed by mineral thermal springs, Narlıgöl is a dramatic photo stop between Ihlara and Cappadocia.",
+      "ru": "Formed inside a volcanic maar crater and fed by mineral thermal springs, Narlıgöl is a dramatic photo stop between Ihlara and Cappadocia.",
+      "nl": "Formed inside a volcanic maar crater and fed by mineral thermal springs, Narlıgöl is a dramatic photo stop between Ihlara and Cappadocia.",
+      "lt": "Formed inside a volcanic maar crater and fed by mineral thermal springs, Narlıgöl is a dramatic photo stop between Ihlara and Cappadocia."
+    },
+    "insiderTip": {
+      "tr": "Gölün kalp şeklini net görmek için güney yamacındaki seyir noktasına çık!",
+      "en": "Climb the southern rim viewpoint to capture the lake's distinct heart-shaped silhouette.",
+      "de": "Climb the southern rim viewpoint to capture the lake's distinct heart-shaped silhouette.",
+      "pl": "Climb the southern rim viewpoint to capture the lake's distinct heart-shaped silhouette.",
+      "ru": "Climb the southern rim viewpoint to capture the lake's distinct heart-shaped silhouette.",
+      "nl": "Climb the southern rim viewpoint to capture the lake's distinct heart-shaped silhouette.",
+      "lt": "Climb the southern rim viewpoint to capture the lake's distinct heart-shaped silhouette."
+    },
+    "tags": {
+      "tr": [
+        "Krater Gölü",
+        "Fotoğraf",
+        "Termal"
+      ],
+      "en": [
+        "Crater Lake",
+        "Photography",
+        "Thermal"
+      ],
+      "de": [
+        "Crater Lake",
+        "Photography",
+        "Thermal"
+      ],
+      "pl": [
+        "Crater Lake",
+        "Photography",
+        "Thermal"
+      ],
+      "ru": [
+        "Crater Lake",
+        "Photography",
+        "Thermal"
+      ],
+      "nl": [
+        "Crater Lake",
+        "Photography",
+        "Thermal"
+      ],
+      "lt": [
+        "Crater Lake",
+        "Photography",
+        "Thermal"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Lake_Nar_-_Narl%C4%B1g%C3%B6l.jpg/960px-Lake_Nar_-_Narl%C4%B1g%C3%B6l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons · Theugursevinc"
+  },
+  {
+    "id": "aksaray-egri-minare",
+    "cityId": "aksaray",
+    "name": {
+      "tr": "Eğri Minare (Aksaray'ın Pisa Kulesi)",
+      "en": "Eğri Minare (Leaning Red Minaret)",
+      "de": "Eğri Minare (Leaning Red Minaret)",
+      "pl": "Eğri Minare (Leaning Red Minaret)",
+      "ru": "Eğri Minare (Leaning Red Minaret)",
+      "nl": "Eğri Minare (Leaning Red Minaret)",
+      "lt": "Eğri Minare (Leaning Red Minaret)"
+    },
+    "category": "historical",
+    "neighborhood": "Merkez",
+    "lat": 38.3742,
+    "lng": 34.0278,
+    "rating": 4.6,
+    "reviewCount": 3900,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "24 saat / 24/7",
+    "durationMinutes": 25,
+    "shortDesc": {
+      "tr": "1221–1236 yılları arasında kırmızı tuğladan yapılan, 27 derece eğikliğiyle ünlü Selçuklu simgesi.",
+      "en": "13th-century red-brick Seljuk minaret famous for its striking 27-degree lean—nicknamed Aksaray's Leaning Tower.",
+      "de": "13th-century red-brick Seljuk minaret famous for its striking 27-degree lean—nicknamed Aksaray's Leaning Tower.",
+      "pl": "13th-century red-brick Seljuk minaret famous for its striking 27-degree lean—nicknamed Aksaray's Leaning Tower.",
+      "ru": "13th-century red-brick Seljuk minaret famous for its striking 27-degree lean—nicknamed Aksaray's Leaning Tower.",
+      "nl": "13th-century red-brick Seljuk minaret famous for its striking 27-degree lean—nicknamed Aksaray's Leaning Tower.",
+      "lt": "13th-century red-brick Seljuk minaret famous for its striking 27-degree lean—nicknamed Aksaray's Leaning Tower."
+    },
+    "description": {
+      "tr": "Anadolu Selçuklu Sultanı I. Alaeddin Keykubat döneminde yapılan Kızıl Minare, zemin oturması nedeniyle yana yatmış olup 800 yıldır Aksaray'ın en tanınmış simgesidir.",
+      "en": "Built under Seljuk Sultan Kayqubad I in the 1220s, this red-brick minaret has leaned dramatically for centuries without falling.",
+      "de": "Built under Seljuk Sultan Kayqubad I in the 1220s, this red-brick minaret has leaned dramatically for centuries without falling.",
+      "pl": "Built under Seljuk Sultan Kayqubad I in the 1220s, this red-brick minaret has leaned dramatically for centuries without falling.",
+      "ru": "Built under Seljuk Sultan Kayqubad I in the 1220s, this red-brick minaret has leaned dramatically for centuries without falling.",
+      "nl": "Built under Seljuk Sultan Kayqubad I in the 1220s, this red-brick minaret has leaned dramatically for centuries without falling.",
+      "lt": "Built under Seljuk Sultan Kayqubad I in the 1220s, this red-brick minaret has leaned dramatically for centuries without falling."
+    },
+    "insiderTip": {
+      "tr": "Gün batımında kırmızı tuğlalar turuncuya dönerken karşısındaki parktan en iyi açıyı yakalarsın.",
+      "en": "Photograph it from the small park across the street at sunset when the red brickwork glows.",
+      "de": "Photograph it from the small park across the street at sunset when the red brickwork glows.",
+      "pl": "Photograph it from the small park across the street at sunset when the red brickwork glows.",
+      "ru": "Photograph it from the small park across the street at sunset when the red brickwork glows.",
+      "nl": "Photograph it from the small park across the street at sunset when the red brickwork glows.",
+      "lt": "Photograph it from the small park across the street at sunset when the red brickwork glows."
+    },
+    "tags": {
+      "tr": [
+        "Selçuklu",
+        "Simge Yapı",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Seljuk",
+        "Landmark",
+        "Free"
+      ],
+      "de": [
+        "Seldschuken",
+        "Landmark",
+        "Free"
+      ],
+      "pl": [
+        "Seldżuccy",
+        "Landmark",
+        "Free"
+      ],
+      "ru": [
+        "Сельджуки",
+        "Landmark",
+        "Free"
+      ],
+      "nl": [
+        "Seldjoeken",
+        "Landmark",
+        "Free"
+      ],
+      "lt": [
+        "Seldžiukai",
+        "Landmark",
+        "Free"
+      ]
+    }
+  },
+  {
+    "id": "aksaray-guzelyurt-manastir",
+    "cityId": "aksaray",
+    "name": {
+      "tr": "Güzelyurt (Gelveri) ve Manastır Vadisi",
+      "en": "Güzelyurt Old Town & Monastery Valley",
+      "de": "Güzelyurt Old Town & Monastery Valley",
+      "pl": "Güzelyurt Old Town & Monastery Valley",
+      "ru": "Güzelyurt Old Town & Monastery Valley",
+      "nl": "Güzelyurt Old Town & Monastery Valley",
+      "lt": "Güzelyurt Old Town & Monastery Valley"
+    },
+    "category": "historical",
+    "neighborhood": "Güzelyurt",
+    "lat": 38.2781,
+    "lng": 34.3719,
+    "rating": 4.8,
+    "reviewCount": 3300,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "08:00 - 19:00",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "Küçük Kapadokya olarak bilinen tarihi taş konaklar, yeraltı şehirleri ve 50'den fazla kaya kiliseli vadi.",
+      "en": "Quiet 'Mini Cappadocia' boasting historic Greek-Ottoman stone mansions, underground cities, and a valley of 50+ rock churches.",
+      "de": "Quiet 'Mini Cappadocia' boasting historic Greek-Ottoman stone mansions, underground cities, and a valley of 50+ rock churches.",
+      "pl": "Quiet 'Mini Cappadocia' boasting historic Greek-Ottoman stone mansions, underground cities, and a valley of 50+ rock churches.",
+      "ru": "Quiet 'Mini Cappadocia' boasting historic Greek-Ottoman stone mansions, underground cities, and a valley of 50+ rock churches.",
+      "nl": "Quiet 'Mini Cappadocia' boasting historic Greek-Ottoman stone mansions, underground cities, and a valley of 50+ rock churches.",
+      "lt": "Quiet 'Mini Cappadocia' boasting historic Greek-Ottoman stone mansions, underground cities, and a valley of 50+ rock churches."
+    },
+    "description": {
+      "tr": "Aziz Gregorius'un memleketi Güzelyurt, 19. yüzyıl kesme taş konakları, Kilise Camii ve hemen altındaki Manastır Vadisi ile Kapadokya'nın en otantik, turist kalabalığından uzak kasabasıdır.",
+      "en": "Birthplace of St. Gregory of Nazianzus, Güzelyurt charms visitors with stone mansions, the historic Church-Mosque, and tranquil Monastery Valley.",
+      "de": "Birthplace of St. Gregory of Nazianzus, Güzelyurt charms visitors with stone mansions, the historic Church-Mosque, and tranquil Monastery Valley.",
+      "pl": "Birthplace of St. Gregory of Nazianzus, Güzelyurt charms visitors with stone mansions, the historic Church-Mosque, and tranquil Monastery Valley.",
+      "ru": "Birthplace of St. Gregory of Nazianzus, Güzelyurt charms visitors with stone mansions, the historic Church-Mosque, and tranquil Monastery Valley.",
+      "nl": "Birthplace of St. Gregory of Nazianzus, Güzelyurt charms visitors with stone mansions, the historic Church-Mosque, and tranquil Monastery Valley.",
+      "lt": "Birthplace of St. Gregory of Nazianzus, Güzelyurt charms visitors with stone mansions, the historic Church-Mosque, and tranquil Monastery Valley."
+    },
+    "insiderTip": {
+      "tr": "Ihlara Vadisi'nden sadece 10 dakika uzaklıkta; taş konaklardan birinde kahve içip yeraltı şehrini gez!",
+      "en": "Just 10 minutes from Ihlara Valley—wander the silent stone lanes and explore the local underground city.",
+      "de": "Just 10 minutes from Ihlara Valley—wander the silent stone lanes and explore the local underground city.",
+      "pl": "Just 10 minutes from Ihlara Valley—wander the silent stone lanes and explore the local underground city.",
+      "ru": "Just 10 minutes from Ihlara Valley—wander the silent stone lanes and explore the local underground city.",
+      "nl": "Just 10 minutes from Ihlara Valley—wander the silent stone lanes and explore the local underground city.",
+      "lt": "Just 10 minutes from Ihlara Valley—wander the silent stone lanes and explore the local underground city."
+    },
+    "tags": {
+      "tr": [
+        "Kapadokya",
+        "Kaya Kiliseleri",
+        "Taş Konaklar"
+      ],
+      "en": [
+        "Cappadocia",
+        "Rock Churches",
+        "Stone Town"
+      ],
+      "de": [
+        "Cappadocia",
+        "Rock Churches",
+        "Stone Town"
+      ],
+      "pl": [
+        "Cappadocia",
+        "Rock Churches",
+        "Stone Town"
+      ],
+      "ru": [
+        "Cappadocia",
+        "Rock Churches",
+        "Stone Town"
+      ],
+      "nl": [
+        "Cappadocia",
+        "Rock Churches",
+        "Stone Town"
+      ],
+      "lt": [
+        "Cappadocia",
+        "Rock Churches",
+        "Stone Town"
+      ]
+    }
+  },
+  {
+    "id": "aksaray-nora-antik-kenti",
+    "cityId": "aksaray",
+    "name": {
+      "tr": "Nora (Viranşehir) Antik Kenti",
+      "en": "Nora (Viranşehir) Ancient City",
+      "de": "Nora (Viranşehir) Ancient City",
+      "pl": "Nora (Viranşehir) Ancient City",
+      "ru": "Nora (Viranşehir) Ancient City",
+      "nl": "Nora (Viranşehir) Ancient City",
+      "lt": "Nora (Viranşehir) Ancient City"
+    },
+    "category": "historical",
+    "neighborhood": "Helvadere",
+    "lat": 38.1986,
+    "lng": 34.1972,
+    "rating": 4.5,
+    "reviewCount": 1400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "24 saat / 24/7",
+    "durationMinutes": 50,
+    "shortDesc": {
+      "tr": "Hasan Dağı eteklerinde Roma-Bizans dönemi siyah bazalt taşından yapılmış gizemli kilise ve kale kalıntıları.",
+      "en": "Atmospheric black-basalt Roman and Byzantine ruins scattered dramatically across the foothills of Mount Hasan.",
+      "de": "Atmospheric black-basalt Roman and Byzantine ruins scattered dramatically across the foothills of Mount Hasan.",
+      "pl": "Atmospheric black-basalt Roman and Byzantine ruins scattered dramatically across the foothills of Mount Hasan.",
+      "ru": "Atmospheric black-basalt Roman and Byzantine ruins scattered dramatically across the foothills of Mount Hasan.",
+      "nl": "Atmospheric black-basalt Roman and Byzantine ruins scattered dramatically across the foothills of Mount Hasan.",
+      "lt": "Atmospheric black-basalt Roman and Byzantine ruins scattered dramatically across the foothills of Mount Hasan."
+    },
+    "description": {
+      "tr": "Tarihi İpek Yolu'nu koruyan askeri bir garnizon kenti olan Nora, siyah volkanik bazalt taşından yapılmış kemerli kiliseleri ve arkadaki karlı Hasan Dağı fonuyla eşsiz bir atmosfere sahiptir.",
+      "en": "Once a strategic mountain fortress on the Silk Road, Nora's dark volcanic stone churches stand silhouetted against snow-capped Mount Hasan.",
+      "de": "Once a strategic mountain fortress on the Silk Road, Nora's dark volcanic stone churches stand silhouetted against snow-capped Mount Hasan.",
+      "pl": "Once a strategic mountain fortress on the Silk Road, Nora's dark volcanic stone churches stand silhouetted against snow-capped Mount Hasan.",
+      "ru": "Once a strategic mountain fortress on the Silk Road, Nora's dark volcanic stone churches stand silhouetted against snow-capped Mount Hasan.",
+      "nl": "Once a strategic mountain fortress on the Silk Road, Nora's dark volcanic stone churches stand silhouetted against snow-capped Mount Hasan.",
+      "lt": "Once a strategic mountain fortress on the Silk Road, Nora's dark volcanic stone churches stand silhouetted against snow-capped Mount Hasan."
+    },
+    "insiderTip": {
+      "tr": "Helvadere göleti ve Hasan Dağı rotasıyla birleştir; tamamen sakin ve fotoğrafik bir ören yeridir.",
+      "en": "Combine with Helvadere and Mount Hasan—you'll likely have the entire ancient basalt city to yourself.",
+      "de": "Combine with Helvadere and Mount Hasan—you'll likely have the entire ancient basalt city to yourself.",
+      "pl": "Combine with Helvadere and Mount Hasan—you'll likely have the entire ancient basalt city to yourself.",
+      "ru": "Combine with Helvadere and Mount Hasan—you'll likely have the entire ancient basalt city to yourself.",
+      "nl": "Combine with Helvadere and Mount Hasan—you'll likely have the entire ancient basalt city to yourself.",
+      "lt": "Combine with Helvadere and Mount Hasan—you'll likely have the entire ancient basalt city to yourself."
+    },
+    "tags": {
+      "tr": [
+        "Antik Kent",
+        "Bizans",
+        "Hasan Dağı"
+      ],
+      "en": [
+        "Ancient City",
+        "Byzantine",
+        "Mount Hasan"
+      ],
+      "de": [
+        "Antike Stadt",
+        "Byzantine",
+        "Mount Hasan"
+      ],
+      "pl": [
+        "Starożytne miasto",
+        "Byzantine",
+        "Mount Hasan"
+      ],
+      "ru": [
+        "Древний город",
+        "Byzantine",
+        "Mount Hasan"
+      ],
+      "nl": [
+        "Antieke stad",
+        "Byzantine",
+        "Mount Hasan"
+      ],
+      "lt": [
+        "Senovinis miestas",
+        "Byzantine",
+        "Mount Hasan"
+      ]
+    }
+  },
+  {
+    "id": "aksaray-muzesi",
+    "cityId": "aksaray",
+    "name": {
+      "tr": "Aksaray Müzesi (Aşıklı Höyük ve Mumyalar)",
+      "en": "Aksaray Museum (10,000-Year-Old Aşıklı & Mummies)",
+      "de": "Aksaray Museum (10,000-Year-Old Aşıklı & Mummies)",
+      "pl": "Aksaray Museum (10,000-Year-Old Aşıklı & Mummies)",
+      "ru": "Aksaray Museum (10,000-Year-Old Aşıklı & Mummies)",
+      "nl": "Aksaray Museum (10,000-Year-Old Aşıklı & Mummies)",
+      "lt": "Aksaray Museum (10,000-Year-Old Aşıklı & Mummies)"
+    },
+    "category": "museum",
+    "neighborhood": "Merkez",
+    "lat": 38.3703,
+    "lng": 34.0186,
+    "rating": 4.6,
+    "reviewCount": 1900,
+    "priceLevel": "budget",
+    "entryFee": {
+      "tr": "MüzeKart geçerli",
+      "en": "MuseumPass valid",
+      "de": "MuseumPass valid",
+      "pl": "MuseumPass valid",
+      "ru": "MuseumPass valid",
+      "nl": "MuseumPass valid",
+      "lt": "MuseumPass valid"
+    },
+    "hours": "08:30 - 17:00",
+    "durationMinutes": 50,
+    "shortDesc": {
+      "tr": "Dünyanın ilk beyin ameliyatı izinin bulunduğu 10.000 yıllık Aşıklı Höyük eserleri ve Ihlara'dan çıkarılan mumyalar.",
+      "en": "Houses 10,000-year-old Neolithic finds from Aşıklı Höyük (including early trepanation) and preserved Byzantine mummies from Ihlara.",
+      "de": "Houses 10,000-year-old Neolithic finds from Aşıklı Höyük (including early trepanation) and preserved Byzantine mummies from Ihlara.",
+      "pl": "Houses 10,000-year-old Neolithic finds from Aşıklı Höyük (including early trepanation) and preserved Byzantine mummies from Ihlara.",
+      "ru": "Houses 10,000-year-old Neolithic finds from Aşıklı Höyük (including early trepanation) and preserved Byzantine mummies from Ihlara.",
+      "nl": "Houses 10,000-year-old Neolithic finds from Aşıklı Höyük (including early trepanation) and preserved Byzantine mummies from Ihlara.",
+      "lt": "Houses 10,000-year-old Neolithic finds from Aşıklı Höyük (including early trepanation) and preserved Byzantine mummies from Ihlara."
+    },
+    "description": {
+      "tr": "Selçuklu kümbeti mimarisinden esinlenen binasıyla Aksaray Müzesi, Orta Anadolu'nun en eski yerleşimi Aşıklı Höyük'ten Acemhöyük fildişi eserlerine ve Ihlara mumyalarına kadar şaşırtıcı bir koleksiyon sunar.",
+      "en": "Inspired by Seljuk tomb architecture, the museum displays Neolithic Aşıklı Höyük relics, Assyrian ivory carvings, and rare Anatolian mummies.",
+      "de": "Inspired by Seljuk tomb architecture, the museum displays Neolithic Aşıklı Höyük relics, Assyrian ivory carvings, and rare Anatolian mummies.",
+      "pl": "Inspired by Seljuk tomb architecture, the museum displays Neolithic Aşıklı Höyük relics, Assyrian ivory carvings, and rare Anatolian mummies.",
+      "ru": "Inspired by Seljuk tomb architecture, the museum displays Neolithic Aşıklı Höyük relics, Assyrian ivory carvings, and rare Anatolian mummies.",
+      "nl": "Inspired by Seljuk tomb architecture, the museum displays Neolithic Aşıklı Höyük relics, Assyrian ivory carvings, and rare Anatolian mummies.",
+      "lt": "Inspired by Seljuk tomb architecture, the museum displays Neolithic Aşıklı Höyük relics, Assyrian ivory carvings, and rare Anatolian mummies."
+    },
+    "insiderTip": {
+      "tr": "Müzenin alt katındaki Ihlara mumyaları bölümü Türkiye'de çok az yerde görebileceğin ilginç bir koleksiyondur.",
+      "en": "Don't miss the downstairs mummy gallery showcasing naturally preserved medieval mummies from Ihlara Valley.",
+      "de": "Don't miss the downstairs mummy gallery showcasing naturally preserved medieval mummies from Ihlara Valley.",
+      "pl": "Don't miss the downstairs mummy gallery showcasing naturally preserved medieval mummies from Ihlara Valley.",
+      "ru": "Don't miss the downstairs mummy gallery showcasing naturally preserved medieval mummies from Ihlara Valley.",
+      "nl": "Don't miss the downstairs mummy gallery showcasing naturally preserved medieval mummies from Ihlara Valley.",
+      "lt": "Don't miss the downstairs mummy gallery showcasing naturally preserved medieval mummies from Ihlara Valley."
+    },
+    "tags": {
+      "tr": [
+        "Müze",
+        "Neolitik",
+        "Mumya"
+      ],
+      "en": [
+        "Museum",
+        "Neolithic",
+        "Mummies"
+      ],
+      "de": [
+        "Museum",
+        "Neolithic",
+        "Mummies"
+      ],
+      "pl": [
+        "Museum",
+        "Neolithic",
+        "Mummies"
+      ],
+      "ru": [
+        "Museum",
+        "Neolithic",
+        "Mummies"
+      ],
+      "nl": [
+        "Museum",
+        "Neolithic",
+        "Mummies"
+      ],
+      "lt": [
+        "Museum",
+        "Neolithic",
+        "Mummies"
+      ]
+    }
+  },
+  {
+    "id": "kutahya-kalesi",
+    "cityId": "kutahya",
+    "name": {
+      "tr": "Kütahya Kalesi (72 Burçlu Hisar ve Döner Gazino)",
+      "en": "Kütahya Castle & Panoramic Viewpoint",
+      "de": "Kütahya Castle & Panoramic Viewpoint",
+      "pl": "Kütahya Castle & Panoramic Viewpoint",
+      "ru": "Kütahya Castle & Panoramic Viewpoint",
+      "nl": "Kütahya Castle & Panoramic Viewpoint",
+      "lt": "Kütahya Castle & Panoramic Viewpoint"
+    },
+    "category": "historical",
+    "neighborhood": "Maruf, Merkez",
+    "lat": 39.4203,
+    "lng": 29.9703,
+    "rating": 4.6,
+    "reviewCount": 6400,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "08:00 - 23:00",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "Bizans'tan Osmanlı'ya 72 burcuyla Türkiye'nin en büyük 3. kalesi; 360 derece şehir manzaralı döner seyir terası.",
+      "en": "Turkey's third-largest historic fortress with 72 bastions and a 360-degree revolving panoramic hilltop cafe.",
+      "de": "Turkey's third-largest historic fortress with 72 bastions and a 360-degree revolving panoramic hilltop cafe.",
+      "pl": "Turkey's third-largest historic fortress with 72 bastions and a 360-degree revolving panoramic hilltop cafe.",
+      "ru": "Turkey's third-largest historic fortress with 72 bastions and a 360-degree revolving panoramic hilltop cafe.",
+      "nl": "Turkey's third-largest historic fortress with 72 bastions and a 360-degree revolving panoramic hilltop cafe.",
+      "lt": "Turkey's third-largest historic fortress with 72 bastions and a 360-degree revolving panoramic hilltop cafe."
+    },
+    "description": {
+      "tr": "5. yüzyıldan kalma temelleri ve Germiyanoğulları–Osmanlı eklemeleriyle Hisar Tepesi'ni taçlandıran Kütahya Kalesi, Evliya Çelebi'nin de övdüğü görkemli surlarıyla şehre tepeden bakar.",
+      "en": "Crowning Hisar Hill since the 5th century, Kütahya's massive 72-tower citadel offers sweeping views over the historic tile-making city.",
+      "de": "Crowning Hisar Hill since the 5th century, Kütahya's massive 72-tower citadel offers sweeping views over the historic tile-making city.",
+      "pl": "Crowning Hisar Hill since the 5th century, Kütahya's massive 72-tower citadel offers sweeping views over the historic tile-making city.",
+      "ru": "Crowning Hisar Hill since the 5th century, Kütahya's massive 72-tower citadel offers sweeping views over the historic tile-making city.",
+      "nl": "Crowning Hisar Hill since the 5th century, Kütahya's massive 72-tower citadel offers sweeping views over the historic tile-making city.",
+      "lt": "Crowning Hisar Hill since the 5th century, Kütahya's massive 72-tower citadel offers sweeping views over the historic tile-making city."
+    },
+    "insiderTip": {
+      "tr": "Akşam gün batımında çıkıp 45 dakikada tam tur atan Döner Gazino'da Kütahya manzarasına karşı çay iç!",
+      "en": "Head up at sunset for tea in the slowly revolving hilltop cafe overlooking all of Kütahya.",
+      "de": "Head up at sunset for tea in the slowly revolving hilltop cafe overlooking all of Kütahya.",
+      "pl": "Head up at sunset for tea in the slowly revolving hilltop cafe overlooking all of Kütahya.",
+      "ru": "Head up at sunset for tea in the slowly revolving hilltop cafe overlooking all of Kütahya.",
+      "nl": "Head up at sunset for tea in the slowly revolving hilltop cafe overlooking all of Kütahya.",
+      "lt": "Head up at sunset for tea in the slowly revolving hilltop cafe overlooking all of Kütahya."
+    },
+    "tags": {
+      "tr": [
+        "Kale",
+        "Manzara",
+        "Ücretsiz"
+      ],
+      "en": [
+        "Castle",
+        "Panorama",
+        "Free"
+      ],
+      "de": [
+        "Castle",
+        "Panorama",
+        "Free"
+      ],
+      "pl": [
+        "Castle",
+        "Panorama",
+        "Free"
+      ],
+      "ru": [
+        "Castle",
+        "Panorama",
+        "Free"
+      ],
+      "nl": [
+        "Castle",
+        "Panorama",
+        "Free"
+      ],
+      "lt": [
+        "Castle",
+        "Panorama",
+        "Free"
+      ]
+    },
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/K%C3%BCtahya_hisar-%C3%BC%C3%A7ler_tepesinden.jpg/960px-K%C3%BCtahya_hisar-%C3%BC%C3%A7ler_tepesinden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons · Omerserez"
+  },
+  {
+    "id": "kutahya-kossuth-evi",
+    "cityId": "kutahya",
+    "name": {
+      "tr": "Macar Evi (Lajos Kossuth Müzesi)",
+      "en": "Kossuth House Museum (Hungarian Heritage)",
+      "de": "Kossuth House Museum (Hungarian Heritage)",
+      "pl": "Kossuth House Museum (Hungarian Heritage)",
+      "ru": "Kossuth House Museum (Hungarian Heritage)",
+      "nl": "Kossuth House Museum (Hungarian Heritage)",
+      "lt": "Kossuth House Museum (Hungarian Heritage)"
+    },
+    "category": "museum",
+    "neighborhood": "Börekçiler, Merkez",
+    "lat": 39.4214,
+    "lng": 29.9789,
+    "rating": 4.7,
+    "reviewCount": 2300,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "09:00 - 17:00",
+    "durationMinutes": 40,
+    "shortDesc": {
+      "tr": "Macar özgürlük kahramanı Lajos Kossuth'un 1850–1851'de yaşayıp Macar anayasasını yazdığı tarihi Osmanlı konağı.",
+      "en": "18th-century Ottoman mansion where Hungarian freedom fighter Lajos Kossuth lived in exile (1850–51) and drafted Hungary's constitution.",
+      "de": "18th-century Ottoman mansion where Hungarian freedom fighter Lajos Kossuth lived in exile (1850–51) and drafted Hungary's constitution.",
+      "pl": "18th-century Ottoman mansion where Hungarian freedom fighter Lajos Kossuth lived in exile (1850–51) and drafted Hungary's constitution.",
+      "ru": "18th-century Ottoman mansion where Hungarian freedom fighter Lajos Kossuth lived in exile (1850–51) and drafted Hungary's constitution.",
+      "nl": "18th-century Ottoman mansion where Hungarian freedom fighter Lajos Kossuth lived in exile (1850–51) and drafted Hungary's constitution.",
+      "lt": "18th-century Ottoman mansion where Hungarian freedom fighter Lajos Kossuth lived in exile (1850–51) and drafted Hungary's constitution."
+    },
+    "description": {
+      "tr": "Osmanlı'ya sığınan Macar lider Lajos Kossuth'un misafir edildiği iki katlı zarif konak, Türk-Macar dostluğunun en özel simgesi olup orijinal çalışma odasını ve dönemin eşyalarını sergiler.",
+      "en": "Preserving the study where exiled Hungarian statesman Lajos Kossuth wrote democratic reforms, this charming mansion celebrates Turkish–Hungarian friendship.",
+      "de": "Preserving the study where exiled Hungarian statesman Lajos Kossuth wrote democratic reforms, this charming mansion celebrates Turkish–Hungarian friendship.",
+      "pl": "Preserving the study where exiled Hungarian statesman Lajos Kossuth wrote democratic reforms, this charming mansion celebrates Turkish–Hungarian friendship.",
+      "ru": "Preserving the study where exiled Hungarian statesman Lajos Kossuth wrote democratic reforms, this charming mansion celebrates Turkish–Hungarian friendship.",
+      "nl": "Preserving the study where exiled Hungarian statesman Lajos Kossuth wrote democratic reforms, this charming mansion celebrates Turkish–Hungarian friendship.",
+      "lt": "Preserving the study where exiled Hungarian statesman Lajos Kossuth wrote democratic reforms, this charming mansion celebrates Turkish–Hungarian friendship."
+    },
+    "insiderTip": {
+      "tr": "Germiyan Sokağı'na yürüyerek 3 dakikadır; giriş ücretsiz ve bahçesi çok huzurludur.",
+      "en": "Just a 3-minute walk from historic Germiyan Street—free entry with a peaceful courtyard garden.",
+      "de": "Just a 3-minute walk from historic Germiyan Street—free entry with a peaceful courtyard garden.",
+      "pl": "Just a 3-minute walk from historic Germiyan Street—free entry with a peaceful courtyard garden.",
+      "ru": "Just a 3-minute walk from historic Germiyan Street—free entry with a peaceful courtyard garden.",
+      "nl": "Just a 3-minute walk from historic Germiyan Street—free entry with a peaceful courtyard garden.",
+      "lt": "Just a 3-minute walk from historic Germiyan Street—free entry with a peaceful courtyard garden."
+    },
+    "tags": {
+      "tr": [
+        "Müze",
+        "Osmanlı Konağı",
+        "Tarih"
+      ],
+      "en": [
+        "Museum",
+        "Ottoman Mansion",
+        "History"
+      ],
+      "de": [
+        "Museum",
+        "Ottoman Mansion",
+        "History"
+      ],
+      "pl": [
+        "Museum",
+        "Ottoman Mansion",
+        "History"
+      ],
+      "ru": [
+        "Museum",
+        "Ottoman Mansion",
+        "History"
+      ],
+      "nl": [
+        "Museum",
+        "Ottoman Mansion",
+        "History"
+      ],
+      "lt": [
+        "Museum",
+        "Ottoman Mansion",
+        "History"
+      ]
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Kossuth_heykeli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons · Merhabaviki"
+  },
+  {
+    "id": "kutahya-ulu-camii",
+    "cityId": "kutahya",
+    "name": {
+      "tr": "Kütahya Ulu Camii (Yıldırım Bayezid)",
+      "en": "Kütahya Great Mosque (1410)",
+      "de": "Kütahya Great Mosque (1410)",
+      "pl": "Kütahya Great Mosque (1410)",
+      "ru": "Kütahya Great Mosque (1410)",
+      "nl": "Kütahya Great Mosque (1410)",
+      "lt": "Kütahya Great Mosque (1410)"
+    },
+    "category": "historical",
+    "neighborhood": "Merkez",
+    "lat": 39.4192,
+    "lng": 29.9767,
+    "rating": 4.8,
+    "reviewCount": 4100,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "08:00 - 21:00",
+    "durationMinutes": 30,
+    "shortDesc": {
+      "tr": "1410 yapımı erken Osmanlı şaheseri; Aizanoi'den getirilen antik mermer sütunlar ve eşsiz Kütahya çinili mihrap.",
+      "en": "1410 early Ottoman masterpiece blending ancient marble columns from Aizanoi with hand-painted Kütahya tilework.",
+      "de": "1410 early Ottoman masterpiece blending ancient marble columns from Aizanoi with hand-painted Kütahya tilework.",
+      "pl": "1410 early Ottoman masterpiece blending ancient marble columns from Aizanoi with hand-painted Kütahya tilework.",
+      "ru": "1410 early Ottoman masterpiece blending ancient marble columns from Aizanoi with hand-painted Kütahya tilework.",
+      "nl": "1410 early Ottoman masterpiece blending ancient marble columns from Aizanoi with hand-painted Kütahya tilework.",
+      "lt": "1410 early Ottoman masterpiece blending ancient marble columns from Aizanoi with hand-painted Kütahya tilework."
+    },
+    "description": {
+      "tr": "Yıldırım Bayezid tarafından başlatılıp Çelebi Mehmed döneminde tamamlanan Ulu Camii, Mimar Sinan'ın da onardığı görkemli iç mekanı ve hemen yanındaki Çini Müzesi ile Kütahya'nın tarihi merkezidir.",
+      "en": "Begun by Sultan Bayezid I and later restored by master architect Sinan, this grand mosque anchors Kütahya's historic quarter.",
+      "de": "Begun by Sultan Bayezid I and later restored by master architect Sinan, this grand mosque anchors Kütahya's historic quarter.",
+      "pl": "Begun by Sultan Bayezid I and later restored by master architect Sinan, this grand mosque anchors Kütahya's historic quarter.",
+      "ru": "Begun by Sultan Bayezid I and later restored by master architect Sinan, this grand mosque anchors Kütahya's historic quarter.",
+      "nl": "Begun by Sultan Bayezid I and later restored by master architect Sinan, this grand mosque anchors Kütahya's historic quarter.",
+      "lt": "Begun by Sultan Bayezid I and later restored by master architect Sinan, this grand mosque anchors Kütahya's historic quarter."
+    },
+    "insiderTip": {
+      "tr": "Cami avlusunun hemen karşısındaki Çini Müzesi ve Arkeoloji Müzesi ile üçlü kültür turu yap!",
+      "en": "Steps from both the Tile Museum and Archaeology Museum—combine all three in one effortless walk.",
+      "de": "Steps from both the Tile Museum and Archaeology Museum—combine all three in one effortless walk.",
+      "pl": "Steps from both the Tile Museum and Archaeology Museum—combine all three in one effortless walk.",
+      "ru": "Steps from both the Tile Museum and Archaeology Museum—combine all three in one effortless walk.",
+      "nl": "Steps from both the Tile Museum and Archaeology Museum—combine all three in one effortless walk.",
+      "lt": "Steps from both the Tile Museum and Archaeology Museum—combine all three in one effortless walk."
+    },
+    "tags": {
+      "tr": [
+        "Osmanlı",
+        "Cami",
+        "Çini"
+      ],
+      "en": [
+        "Ottoman",
+        "Mosque",
+        "Tiles"
+      ],
+      "de": [
+        "Ottoman",
+        "Mosque",
+        "Tiles"
+      ],
+      "pl": [
+        "Ottoman",
+        "Mosque",
+        "Tiles"
+      ],
+      "ru": [
+        "Ottoman",
+        "Mosque",
+        "Tiles"
+      ],
+      "nl": [
+        "Ottoman",
+        "Mosque",
+        "Tiles"
+      ],
+      "lt": [
+        "Ottoman",
+        "Mosque",
+        "Tiles"
+      ]
+    }
+  },
+  {
+    "id": "kutahya-dumlupinar-sehitligi",
+    "cityId": "kutahya",
+    "name": {
+      "tr": "Dumlupınar Şehitliği ve Zafertepe Anıtı",
+      "en": "Dumlupınar Martyrs' Memorial (1922)",
+      "de": "Dumlupınar Martyrs' Memorial (1922)",
+      "pl": "Dumlupınar Martyrs' Memorial (1922)",
+      "ru": "Dumlupınar Martyrs' Memorial (1922)",
+      "nl": "Dumlupınar Martyrs' Memorial (1922)",
+      "lt": "Dumlupınar Martyrs' Memorial (1922)"
+    },
+    "category": "historical",
+    "neighborhood": "Dumlupınar",
+    "lat": 38.8542,
+    "lng": 29.9781,
+    "rating": 4.9,
+    "reviewCount": 5200,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "08:00 - 20:00",
+    "durationMinutes": 60,
+    "shortDesc": {
+      "tr": "30 Ağustos 1922 Başkomutanlık Meydan Muharebesi'nin kazanıldığı kutsal topraklar ve anıtsal şehitlik.",
+      "en": "Monumental memorial honoring the decisive August 30, 1922 Battle of Dumlupınar that secured Turkish independence.",
+      "de": "Monumental memorial honoring the decisive August 30, 1922 Battle of Dumlupınar that secured Turkish independence.",
+      "pl": "Monumental memorial honoring the decisive August 30, 1922 Battle of Dumlupınar that secured Turkish independence.",
+      "ru": "Monumental memorial honoring the decisive August 30, 1922 Battle of Dumlupınar that secured Turkish independence.",
+      "nl": "Monumental memorial honoring the decisive August 30, 1922 Battle of Dumlupınar that secured Turkish independence.",
+      "lt": "Monumental memorial honoring the decisive August 30, 1922 Battle of Dumlupınar that secured Turkish independence."
+    },
+    "description": {
+      "tr": "Kurtuluş Savaşı'nın kaderini belirleyen Büyük Taarruz'un zaferle sonuçlandığı Dumlupınar'da yer alan şehitlik; Üç Komutan Anıtı, Milis Anıtı ve baba-oğul heykeliyle derin bir tarih yolculuğu sunar.",
+      "en": "Marking the decisive 1922 victory of the Turkish War of Independence, this moving hilltop memorial features sculptures and a battlefield panorama.",
+      "de": "Marking the decisive 1922 victory of the Turkish War of Independence, this moving hilltop memorial features sculptures and a battlefield panorama.",
+      "pl": "Marking the decisive 1922 victory of the Turkish War of Independence, this moving hilltop memorial features sculptures and a battlefield panorama.",
+      "ru": "Marking the decisive 1922 victory of the Turkish War of Independence, this moving hilltop memorial features sculptures and a battlefield panorama.",
+      "nl": "Marking the decisive 1922 victory of the Turkish War of Independence, this moving hilltop memorial features sculptures and a battlefield panorama.",
+      "lt": "Marking the decisive 1922 victory of the Turkish War of Independence, this moving hilltop memorial features sculptures and a battlefield panorama."
+    },
+    "insiderTip": {
+      "tr": "Afyon–Uşak–Kütahya güzergahında seyahat ediyorsan mutlaka 45 dakikalık anlamlı bir mola ver.",
+      "en": "A deeply moving 45-minute stop if you are road-tripping between Afyonkarahisar, Kütahya, and Uşak.",
+      "de": "A deeply moving 45-minute stop if you are road-tripping between Afyonkarahisar, Kütahya, and Uşak.",
+      "pl": "A deeply moving 45-minute stop if you are road-tripping between Afyonkarahisar, Kütahya, and Uşak.",
+      "ru": "A deeply moving 45-minute stop if you are road-tripping between Afyonkarahisar, Kütahya, and Uşak.",
+      "nl": "A deeply moving 45-minute stop if you are road-tripping between Afyonkarahisar, Kütahya, and Uşak.",
+      "lt": "A deeply moving 45-minute stop if you are road-tripping between Afyonkarahisar, Kütahya, and Uşak."
+    },
+    "tags": {
+      "tr": [
+        "30 Ağustos",
+        "Anıt",
+        "Tarih"
+      ],
+      "en": [
+        "Monument",
+        "History",
+        "Memorial"
+      ],
+      "de": [
+        "Monument",
+        "History",
+        "Memorial"
+      ],
+      "pl": [
+        "Monument",
+        "History",
+        "Memorial"
+      ],
+      "ru": [
+        "Monument",
+        "History",
+        "Memorial"
+      ],
+      "nl": [
+        "Monument",
+        "History",
+        "Memorial"
+      ],
+      "lt": [
+        "Monument",
+        "History",
+        "Memorial"
+      ]
+    }
+  },
+  {
+    "id": "kutahya-frig-vadisi",
+    "cityId": "kutahya",
+    "name": {
+      "tr": "Kütahya Frig Vadisi (İnli ve Yenice Çiftliği)",
+      "en": "Kütahya Phrygian Valley & Rock Caves",
+      "de": "Kütahya Phrygian Valley & Rock Caves",
+      "pl": "Kütahya Phrygian Valley & Rock Caves",
+      "ru": "Kütahya Phrygian Valley & Rock Caves",
+      "nl": "Kütahya Phrygian Valley & Rock Caves",
+      "lt": "Kütahya Phrygian Valley & Rock Caves"
+    },
+    "category": "nature",
+    "neighborhood": "Sabuncupınar / Ovacık",
+    "lat": 39.5056,
+    "lng": 30.2208,
+    "rating": 4.7,
+    "reviewCount": 2800,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "24 saat / 24/7",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "3000 yıllık Frig kaya anıtları, peri bacaları, Deliktaş Kalesi ve 506 km'lik Frig Yolu'nun en sakin etabı.",
+      "en": "3,000-year-old Phrygian rock fortresses, carved cliff chambers, and tranquil hiking trails along the Phrygian Way.",
+      "de": "3,000-year-old Phrygian rock fortresses, carved cliff chambers, and tranquil hiking trails along the Phrygian Way.",
+      "pl": "3,000-year-old Phrygian rock fortresses, carved cliff chambers, and tranquil hiking trails along the Phrygian Way.",
+      "ru": "3,000-year-old Phrygian rock fortresses, carved cliff chambers, and tranquil hiking trails along the Phrygian Way.",
+      "nl": "3,000-year-old Phrygian rock fortresses, carved cliff chambers, and tranquil hiking trails along the Phrygian Way.",
+      "lt": "3,000-year-old Phrygian rock fortresses, carved cliff chambers, and tranquil hiking trails along the Phrygian Way."
+    },
+    "description": {
+      "tr": "Kütahya–Eskişehir arasındaki geniş tüf vadisinde uzanan Kütahya Frig Vadisi; İnli Köyü'nün çok katlı kaya evleri, Deliktaş Kalesi ve çam ormanlarıyla yürüyüşçülerin gizli cennetidir.",
+      "en": "Stretching between Kütahya and Eskişehir, this quiet section of the Phrygian Valley hides multi-story rock dwellings and ancient cliff citadels.",
+      "de": "Stretching between Kütahya and Eskişehir, this quiet section of the Phrygian Valley hides multi-story rock dwellings and ancient cliff citadels.",
+      "pl": "Stretching between Kütahya and Eskişehir, this quiet section of the Phrygian Valley hides multi-story rock dwellings and ancient cliff citadels.",
+      "ru": "Stretching between Kütahya and Eskişehir, this quiet section of the Phrygian Valley hides multi-story rock dwellings and ancient cliff citadels.",
+      "nl": "Stretching between Kütahya and Eskişehir, this quiet section of the Phrygian Valley hides multi-story rock dwellings and ancient cliff citadels.",
+      "lt": "Stretching between Kütahya and Eskişehir, this quiet section of the Phrygian Valley hides multi-story rock dwellings and ancient cliff citadels."
+    },
+    "insiderTip": {
+      "tr": "Yürüyüş ayakkabısı giy; İnli Köyü'ndeki kayaya oyulmuş şapel ve mağara odalarını mutlaka keşfet.",
+      "en": "Wear sturdy shoes and explore the rock-carved chapels and cliff chambers around İnli village.",
+      "de": "Wear sturdy shoes and explore the rock-carved chapels and cliff chambers around İnli village.",
+      "pl": "Wear sturdy shoes and explore the rock-carved chapels and cliff chambers around İnli village.",
+      "ru": "Wear sturdy shoes and explore the rock-carved chapels and cliff chambers around İnli village.",
+      "nl": "Wear sturdy shoes and explore the rock-carved chapels and cliff chambers around İnli village.",
+      "lt": "Wear sturdy shoes and explore the rock-carved chapels and cliff chambers around İnli village."
+    },
+    "tags": {
+      "tr": [
+        "Frig Vadisi",
+        "Yürüyüş",
+        "Kaya Evleri"
+      ],
+      "en": [
+        "Phrygian Valley",
+        "Hiking",
+        "Rock Dwellings"
+      ],
+      "de": [
+        "Phrygian Valley",
+        "Hiking",
+        "Rock Dwellings"
+      ],
+      "pl": [
+        "Phrygian Valley",
+        "Hiking",
+        "Rock Dwellings"
+      ],
+      "ru": [
+        "Phrygian Valley",
+        "Hiking",
+        "Rock Dwellings"
+      ],
+      "nl": [
+        "Phrygian Valley",
+        "Hiking",
+        "Rock Dwellings"
+      ],
+      "lt": [
+        "Phrygian Valley",
+        "Hiking",
+        "Rock Dwellings"
+      ]
+    }
+  },
+  {
+    "id": "kutahya-domanic-ormanlari",
+    "cityId": "kutahya",
+    "name": {
+      "tr": "Domaniç Ormanları ve Hayme Ana Türbesi",
+      "en": "Domaniç Beech Forests & Hayme Ana Tomb",
+      "de": "Domaniç Beech Forests & Hayme Ana Tomb",
+      "pl": "Domaniç Beech Forests & Hayme Ana Tomb",
+      "ru": "Domaniç Beech Forests & Hayme Ana Tomb",
+      "nl": "Domaniç Beech Forests & Hayme Ana Tomb",
+      "lt": "Domaniç Beech Forests & Hayme Ana Tomb"
+    },
+    "category": "nature",
+    "neighborhood": "Domaniç",
+    "lat": 39.8017,
+    "lng": 29.6094,
+    "rating": 4.8,
+    "reviewCount": 3600,
+    "priceLevel": "free",
+    "entryFee": {
+      "tr": "Ücretsiz",
+      "en": "Free",
+      "de": "Free",
+      "pl": "Free",
+      "ru": "Free",
+      "nl": "Free",
+      "lt": "Free"
+    },
+    "hours": "08:00 - 20:00",
+    "durationMinutes": 90,
+    "shortDesc": {
+      "tr": "Osmanlı'nın kurulduğu yaylalar, sonbaharda renk şölenine dönen kayın ormanları ve Ertuğrul Gazi'nin annesi Hayme Ana Türbesi.",
+      "en": "Lush Ottoman-birthplace highlands, glowing autumn beech forests, and the historic tomb of Hayme Ana (mother of Ertuğrul Gazi).",
+      "de": "Lush Ottoman-birthplace highlands, glowing autumn beech forests, and the historic tomb of Hayme Ana (mother of Ertuğrul Gazi).",
+      "pl": "Lush Ottoman-birthplace highlands, glowing autumn beech forests, and the historic tomb of Hayme Ana (mother of Ertuğrul Gazi).",
+      "ru": "Lush Ottoman-birthplace highlands, glowing autumn beech forests, and the historic tomb of Hayme Ana (mother of Ertuğrul Gazi).",
+      "nl": "Lush Ottoman-birthplace highlands, glowing autumn beech forests, and the historic tomb of Hayme Ana (mother of Ertuğrul Gazi).",
+      "lt": "Lush Ottoman-birthplace highlands, glowing autumn beech forests, and the historic tomb of Hayme Ana (mother of Ertuğrul Gazi)."
+    },
+    "description": {
+      "tr": "Kayı Boyu'nun yazlık yaylası olan Domaniç, Topuk Yaylası Tabiat Parkı, dev kayın ağaçları ve Çarşamba Köyü'ndeki Hayme Ana Türbesi ile tarih ve doğayı bir araya getirir.",
+      "en": "Summer highlands of the early Ottoman Kayı tribe, combining towering beech forests with the historic shrine of Hayme Ana.",
+      "de": "Summer highlands of the early Ottoman Kayı tribe, combining towering beech forests with the historic shrine of Hayme Ana.",
+      "pl": "Summer highlands of the early Ottoman Kayı tribe, combining towering beech forests with the historic shrine of Hayme Ana.",
+      "ru": "Summer highlands of the early Ottoman Kayı tribe, combining towering beech forests with the historic shrine of Hayme Ana.",
+      "nl": "Summer highlands of the early Ottoman Kayı tribe, combining towering beech forests with the historic shrine of Hayme Ana.",
+      "lt": "Summer highlands of the early Ottoman Kayı tribe, combining towering beech forests with the historic shrine of Hayme Ana."
+    },
+    "insiderTip": {
+      "tr": "Ekim–Kasım aylarında İnegöl–Domaniç arasındaki kayın ormanı yolu Türkiye'nin en güzel sonbahar sürüş rotalarından biridir!",
+      "en": "In October–November, the Domaniç–İnegöl beech forest road is one of Turkey's most breathtaking autumn drives.",
+      "de": "In October–November, the Domaniç–İnegöl beech forest road is one of Turkey's most breathtaking autumn drives.",
+      "pl": "In October–November, the Domaniç–İnegöl beech forest road is one of Turkey's most breathtaking autumn drives.",
+      "ru": "In October–November, the Domaniç–İnegöl beech forest road is one of Turkey's most breathtaking autumn drives.",
+      "nl": "In October–November, the Domaniç–İnegöl beech forest road is one of Turkey's most breathtaking autumn drives.",
+      "lt": "In October–November, the Domaniç–İnegöl beech forest road is one of Turkey's most breathtaking autumn drives."
+    },
+    "tags": {
+      "tr": [
+        "Orman",
+        "Osmanlı Tarihi",
+        "Sonbahar"
+      ],
+      "en": [
+        "Forest",
+        "Ottoman History",
+        "Autumn"
+      ],
+      "de": [
+        "Forest",
+        "Ottoman History",
+        "Autumn"
+      ],
+      "pl": [
+        "Forest",
+        "Ottoman History",
+        "Autumn"
+      ],
+      "ru": [
+        "Forest",
+        "Ottoman History",
+        "Autumn"
+      ],
+      "nl": [
+        "Forest",
+        "Ottoman History",
+        "Autumn"
+      ],
+      "lt": [
+        "Forest",
+        "Ottoman History",
+        "Autumn"
+      ]
+    }
   }
 ]
