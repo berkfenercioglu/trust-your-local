@@ -298,7 +298,7 @@ export default function PlaceDetailSheet({
 
             {typeof navigator !== "undefined" && /Android/i.test(navigator.userAgent) ? (
               <a
-                href={getDirectionsUrl(place)}
+                href={getGoogleMapsDirectionsUrl(place)}
                 target="_blank"
                 rel="noopener noreferrer"
                 title="Google Maps"
