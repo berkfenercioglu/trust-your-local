@@ -23,11 +23,14 @@ export default function PackerSplash() {
       }`}
     >
       <div className="flex flex-col items-center animate-bounce">
-        <div className="flex h-28 w-28 items-center justify-center rounded-3xl bg-[#FAF8F5] p-2 shadow-2xl ring-4 ring-[#F56A00]/40">
+        <div
+          className="flex h-28 w-28 items-center justify-center rounded-3xl p-2 shadow-2xl ring-4 ring-[#F56A00]/40"
+          style={{ backgroundColor: "#FFFFFF" }}
+        >
           <img
             src="/images/packer-wave.jpg"
             alt="Packer"
-            className="h-24 w-24 object-contain mix-blend-multiply select-none"
+            className="h-24 w-24 object-contain select-none"
           />
         </div>
       </div>
