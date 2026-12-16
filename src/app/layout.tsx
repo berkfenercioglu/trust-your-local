@@ -16,11 +16,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default:
-      "Trust Your Local — Türkiye’nin 81 İli İçin Yerel Şehir Rehberi | Turkey Travel Guide",
+      "Trust Your Local: Travel Guide — Maps, Local Food, Tips & FX",
     template: "%s | Trust Your Local",
   },
   description:
-    "Türkiye'nin 81 ili için 7 dilde (TR, EN, DE, PL, RU, NL, LT) interaktif harita, yerel mekanlar, yöresel yemekler, şehir tarihçeleri, ortam bilgileri, ulaşım kartları ve TCMB döviz kalkanı.",
+    "Explore Turkey's 81 provinces like a local in 7 languages (EN, TR, DE, PL, RU, NL, LT): interactive maps, hidden gems, regional food, transit cards, and live Central Bank FX rates.",
   keywords: [
     "Türkiye şehir rehberi",
     "Turkey travel guide",
@@ -66,28 +66,28 @@ export const metadata: Metadata = {
     apple: "/icon-192.png",
   },
   openGraph: {
-    title: "Trust Your Local — Türkiye’nin 81 İli İçin Yerel Şehir Rehberi",
+    title: "Trust Your Local: Travel Guide — Maps, Local Food, Tips & FX",
     description:
-      "81 ilde yerel mekanlar, ne yenir rehberi, kronolojik tarihçe, ortam bilgileri, şehir içi ulaşım kartları ve resmi TCMB döviz kalkanı. 7 dilde destek.",
+      "Discover local gems, authentic regional food, city timelines, transit cards, and live Central Bank FX rates across 81 provinces in 7 languages.",
     url: SITE_URL,
     siteName: "Trust Your Local",
     type: "website",
-    locale: "tr_TR",
-    alternateLocale: ["en_US", "de_DE", "pl_PL", "ru_RU", "nl_NL", "lt_LT"],
+    locale: "en_US",
+    alternateLocale: ["tr_TR", "de_DE", "pl_PL", "ru_RU", "nl_NL", "lt_LT"],
     images: [
       {
         url: "/images/cities/denizli.jpg",
         width: 1200,
         height: 675,
-        alt: "Trust Your Local — Türkiye Şehir Rehberi",
+        alt: "Trust Your Local: Travel Guide",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Trust Your Local — Türkiye 81 İl Yerel Şehir Rehberi",
+    title: "Trust Your Local: Travel Guide — Maps, Local Food, Tips & FX",
     description:
-      "81 ilde yerel mekanlar, ne yenir, şehir tarihçeleri, ortam bilgileri, ulaşım kartları ve TCMB döviz kalkanı.",
+      "Explore like a local in 7 languages: interactive maps, curated spots, regional dishes, transit cards, and live FX scam shield.",
     images: ["/images/cities/denizli.jpg"],
   },
   appleWebApp: {

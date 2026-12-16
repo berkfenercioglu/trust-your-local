@@ -1,7 +1,7 @@
 {
-  "name": "Trust Your Local — Türkiye Şehir Rehberi",
+  "name": "Trust Your Local: Travel Guide",
   "short_name": "Trust Your Local",
-  "description": "Türkiye'nin 81 ili için yerel mekanlar, yöresel yemekler, şehir tarihçeleri, ortam bilgileri, ulaşım kartları ve TCMB döviz kalkanı.",
+  "description": "Explore like a local in 7 languages: interactive maps, curated spots, regional food, transit cards, and live Central Bank FX rates.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FAF8F5",
