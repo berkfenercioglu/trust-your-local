@@ -44,15 +44,36 @@ export default function PrivacyConsent({
 
   useEffect(() => {
     const saved = readPrivacyPreferences();
-    if (!saved) {
-      setHasDecision(false);
-    } else {
+    if (saved) {
       setHasDecision(true);
       setFunctionalStorage(saved.functionalStorage);
       setExternalMedia(saved.externalMedia);
       setPersonalizedAds(saved.personalizedAds);
       onPreferencesChange(saved);
+      return;
     }
+
+    // On iOS native app, Apple's App Tracking Transparency (ATT) prompt is the sole
+    // tracking consent flow (Guideline 5.1.1(iv)). Never show a second GDPR tracking
+    // banner after ATT; default to non-personalized ads (npa=true) until ATT grants permission.
+    import("@capacitor/core")
+      .then(({ Capacitor }) => {
+        if (Capacitor.getPlatform() === "ios") {
+          const iosDefaults = savePrivacyPreferences({
+            functionalStorage: true,
+            externalMedia: true,
+            personalizedAds: false,
+          });
+          setHasDecision(true);
+          setPersonalizedAds(false);
+          onPreferencesChange(iosDefaults);
+        } else {
+          setHasDecision(false);
+        }
+      })
+      .catch(() => {
+        setHasDecision(false);
+      });
   }, [onPreferencesChange]);
 
   const applyChoice = (
