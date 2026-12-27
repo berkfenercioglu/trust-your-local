@@ -1132,10 +1132,10 @@ export default function CityExplorer({
           }`}
         >
           <div className="flex-1 overflow-y-auto bg-[#FAF8F5] custom-scroll">
-            {/* Editorial City Hero Banner */}
-            <div className="px-3 pt-3 pb-1">
+            {/* Editorial City Hero Banner with Floating Frosted-Glass Section Dock */}
+            <div className="px-3 pt-3 pb-2">
             <div
-              className="relative h-56 sm:h-64 w-full overflow-hidden rounded-[26px] bg-[#14212E] shadow-lg shadow-slate-950/20 ring-1 ring-white/10"
+              className="relative h-72 sm:h-80 w-full overflow-hidden rounded-[28px] bg-[#14212E] shadow-xl shadow-slate-950/25 ring-1 ring-white/10"
               style={
                 !activeCity.heroImage
                   ? {
@@ -1198,12 +1198,90 @@ export default function CityExplorer({
                     {t(language, {"tr":"dönem","en":"eras","de":"Epochen","pl":"epoki","ru":"эпохи","nl":"tijdperken","lt":"epocha"})}
                   </span>
                 </div>
-                <h1 className="mt-1.5 font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold tracking-tight leading-none">
+                <h1 className="mt-1.5 font-[family-name:var(--font-display)] text-3xl sm:text-4xl font-bold tracking-tight leading-none">
                   {activeCity.name[language]}
                 </h1>
                 <p className="mt-1.5 text-xs leading-relaxed text-white/85 line-clamp-2">
                   {activeCity.tagline[language]}
                 </p>
+
+                {/* Floating Frosted-Glass Section Dock right on top of the Hero */}
+                <div className="mt-3.5 grid grid-cols-5 gap-1 rounded-2xl bg-[#0F2233]/70 backdrop-blur-xl p-1.5 ring-1 ring-white/20 shadow-lg">
+                  <button
+                    type="button"
+                    onClick={() => setSidebarTab("places")}
+                    className={`flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
+                      sidebarTab === "places"
+                        ? "bg-[#F56A00] text-white shadow-md"
+                        : "text-white/80 hover:bg-white/10 hover:text-white"
+                    }`}
+                  >
+                    <Compass className="w-3.5 h-3.5 shrink-0" />
+                    <span className="truncate">
+                      {t(language, {"tr":"Keşfet","en":"Explore","de":"Entdecken","pl":"Odkryj","ru":"Исследовать","nl":"Verkennen","lt":"Naršyti"})}
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => setSidebarTab("dishes")}
+                    className={`flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
+                      sidebarTab === "dishes"
+                        ? "bg-[#F56A00] text-white shadow-md"
+                        : "text-white/80 hover:bg-white/10 hover:text-white"
+                    }`}
+                  >
+                    <Utensils className="w-3.5 h-3.5 shrink-0" />
+                    <span className="truncate">
+                      {t(language, {"tr":"Ne Yenir","en":"Food","de":"Essen","pl":"Jedzenie","ru":"Еда","nl":"Eten","lt":"Maistas"})}
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => setSidebarTab("history")}
+                    className={`flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
+                      sidebarTab === "history"
+                        ? "bg-[#F56A00] text-white shadow-md"
+                        : "text-white/80 hover:bg-white/10 hover:text-white"
+                    }`}
+                  >
+                    <BookOpen className="w-3.5 h-3.5 shrink-0" />
+                    <span className="truncate">
+                      {t(language, {"tr":"Tarih","en":"History","de":"Geschichte","pl":"Historia","ru":"История","nl":"Geschiedenis","lt":"Istorija"})}
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => setSidebarTab("facts")}
+                    className={`flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
+                      sidebarTab === "facts"
+                        ? "bg-[#F56A00] text-white shadow-md"
+                        : "text-white/80 hover:bg-white/10 hover:text-white"
+                    }`}
+                  >
+                    <Flame className="w-3.5 h-3.5 shrink-0" />
+                    <span className="truncate">
+                      {t(language, {"tr":"Bilgi","en":"Facts","de":"Fakten","pl":"Fakty","ru":"Факты","nl":"Feiten","lt":"Faktai"})}
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => setSidebarTab("transit")}
+                    className={`flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
+                      sidebarTab === "transit"
+                        ? "bg-[#F56A00] text-white shadow-md"
+                        : "text-white/80 hover:bg-white/10 hover:text-white"
+                    }`}
+                  >
+                    <CreditCard className="w-3.5 h-3.5 shrink-0" />
+                    <span className="truncate">
+                      {t(language, {"tr":"Ulaşım","en":"Transit","de":"Verkehr","pl":"Transport","ru":"Транспорт","nl":"Vervoer","lt":"Transportas"})}
+                    </span>
+                  </button>
+                </div>
               </div>
             </div>
             </div>
@@ -1224,86 +1302,6 @@ export default function CityExplorer({
                 <span className="leading-snug">
                   {activeCity.transportTip[language]}
                 </span>
-              </div>
-            </div>
-
-            {/* Sidebar Section Switcher: Keşfet / Ne Yenir / Tarih / Ortam / Ulaşım */}
-            <div className="px-3 py-2.5">
-              <div className="grid grid-cols-5 gap-1 rounded-2xl bg-[#F3F0EB] p-1.5 shadow-sm ring-1 ring-slate-200/60">
-                <button
-                  type="button"
-                  onClick={() => setSidebarTab("places")}
-                  className={`flex flex-col items-center justify-center gap-0.5 rounded-lg py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
-                    sidebarTab === "places"
-                      ? "bg-white text-[#14212E] shadow-xs"
-                      : "text-slate-600 hover:text-[#14212E]"
-                  }`}
-                >
-                  <Compass className="w-3.5 h-3.5 text-[#D95D39] shrink-0" />
-                  <span className="truncate">
-                    {t(language, {"tr":"Keşfet","en":"Explore","de":"Entdecken","pl":"Odkryj","ru":"Исследовать","nl":"Verkennen","lt":"Naršyti"})}
-                  </span>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => setSidebarTab("dishes")}
-                  className={`flex flex-col items-center justify-center gap-0.5 rounded-lg py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
-                    sidebarTab === "dishes"
-                      ? "bg-white text-[#14212E] shadow-xs"
-                      : "text-slate-600 hover:text-[#14212E]"
-                  }`}
-                >
-                  <Utensils className="w-3.5 h-3.5 text-amber-600 shrink-0" />
-                  <span className="truncate">
-                    {t(language, {"tr":"Ne Yenir","en":"Food","de":"Essen","pl":"Jedzenie","ru":"Еда","nl":"Eten","lt":"Maistas"})}
-                  </span>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => setSidebarTab("history")}
-                  className={`flex flex-col items-center justify-center gap-0.5 rounded-lg py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
-                    sidebarTab === "history"
-                      ? "bg-white text-[#14212E] shadow-xs"
-                      : "text-slate-600 hover:text-[#14212E]"
-                  }`}
-                >
-                  <BookOpen className="w-3.5 h-3.5 text-[#1B6B84] shrink-0" />
-                  <span className="truncate">
-                    {t(language, {"tr":"Tarih","en":"History","de":"Geschichte","pl":"Historia","ru":"История","nl":"Geschiedenis","lt":"Istorija"})}
-                  </span>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => setSidebarTab("facts")}
-                  className={`flex flex-col items-center justify-center gap-0.5 rounded-lg py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
-                    sidebarTab === "facts"
-                      ? "bg-white text-[#14212E] shadow-xs"
-                      : "text-slate-600 hover:text-[#14212E]"
-                  }`}
-                >
-                  <Flame className="w-3.5 h-3.5 text-[#F56A00] shrink-0" />
-                  <span className="truncate">
-                    {t(language, {"tr":"Biliyor muydun?","en":"Did You Know?","de":"Wusstest du?","pl":"Czy wiesz?","ru":"Знаете ли вы?","nl":"Wist je dat?","lt":"Ar žinojote?"})}
-                  </span>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => setSidebarTab("transit")}
-                  className={`flex flex-col items-center justify-center gap-0.5 rounded-lg py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
-                    sidebarTab === "transit"
-                      ? "bg-white text-[#14212E] shadow-xs"
-                      : "text-slate-600 hover:text-[#14212E]"
-                  }`}
-                >
-                  <CreditCard className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                  <span className="truncate">
-                    {t(language, {"tr":"Ulaşım","en":"Transit","de":"Verkehr","pl":"Transport","ru":"Транспорт","nl":"Vervoer","lt":"Transportas"})}
-                  </span>
-                </button>
               </div>
             </div>
 

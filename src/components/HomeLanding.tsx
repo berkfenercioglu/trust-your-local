@@ -561,69 +561,80 @@ export default function HomeLanding({
             </button>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {featuredCities.map((city) => {
               const pCount = placesCountByCity[city.id] ?? 0;
               const dCount = dishesCountByCity[city.id] ?? 0;
-              const fCount = factsCountByCity[city.id] ?? 0;
               return (
                 <button
                   key={city.id}
                   type="button"
                   onClick={() => onSelectCity(city.id)}
-                  className="group flex flex-col overflow-hidden rounded-3xl border border-slate-200/80 bg-white text-left shadow-2xs transition hover:-translate-y-0.5 hover:border-[#D95D39]/40 hover:shadow-lg cursor-pointer"
+                  className="group relative h-72 w-full overflow-hidden rounded-[28px] bg-[#0F2233] text-left shadow-md shadow-slate-950/15 ring-1 ring-white/10 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl cursor-pointer"
                 >
-                  <div className="relative h-40 w-full overflow-hidden bg-[#0F2233]">
-                    {city.heroImage && (
-                      <img
-                        src={city.heroImage}
-                        alt={city.name[language]}
-                        className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
-                      />
-                    )}
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0F2233]/85 via-[#0F2233]/15 to-transparent" />
-                    <span className="absolute top-3 left-3 inline-flex h-6 min-w-6 items-center justify-center rounded-lg bg-[#D95D39] px-1.5 text-[11px] font-extrabold text-white shadow-xs">
-                      {city.plateCode}
-                    </span>
-                    <div className="absolute bottom-3 left-3 right-3 text-white">
-                      <div className="font-[family-name:var(--font-display)] text-lg font-bold leading-tight">
-                        {city.name[language]}
-                      </div>
-                      <div className="text-[11px] text-white/80">
+                  {city.heroImage && (
+                    <img
+                      src={city.heroImage}
+                      alt={city.name[language]}
+                      className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-108"
+                    />
+                  )}
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#08131E]/95 via-[#0F2233]/35 to-[#0F2233]/20" />
+
+                  {/* Top-left Frosted Glass Plate + Region Pill */}
+                  <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2">
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0F2233]/65 backdrop-blur-md px-2.5 py-1 text-[11px] font-bold text-white ring-1 ring-white/20">
+                      <span className="inline-flex h-4 min-w-4 items-center justify-center rounded-full bg-[#F56A00] px-1 text-[9px] font-extrabold text-white">
+                        {city.plateCode}
+                      </span>
+                      <span className="uppercase tracking-wider text-[10px]">
                         {city.region[language]}
-                      </div>
-                    </div>
+                      </span>
+                    </span>
                   </div>
 
-                  <div className="flex flex-1 flex-col justify-between p-4">
-                    <p className="text-xs leading-relaxed text-slate-600 line-clamp-2">
-                      {city.tagline[language]}
-                    </p>
-                    <div className="mt-3 flex items-center justify-between border-t border-slate-100 pt-2.5 text-[11px] font-semibold text-slate-500">
-                      <span>
-                        {pCount}{" "}
-                        {t(language, {
-                          tr: "mekan",
-                          en: "spots",
-                          de: "Orte",
-                          pl: "miejsc",
-                  ru: "мест",
-                  nl: "plaatsen",
-                  lt: "vietos",
-                        })}{" "}
-                        • {dCount}{" "}
-                        {t(language, {
-                          tr: "yemek",
-                          en: "dishes",
-                          de: "Gerichte",
-                          pl: "dań",
-                  ru: "блюд",
-                  nl: "gerechten",
-                  lt: "patiekalai",
-                        })}
-                        {fCount > 0 ? ` • ${fCount}` : ""}
+                  {/* Bottom Full-Bleed Editorial Content + Circular Arrow Button */}
+                  <div className="absolute inset-x-0 bottom-0 p-4 text-white">
+                    <div className="flex items-end justify-between gap-3">
+                      <div className="min-w-0 flex-1">
+                        <div className="font-[family-name:var(--font-display)] text-2xl font-bold leading-tight tracking-tight">
+                          {city.name[language]}
+                        </div>
+                        <p className="mt-1 text-[11px] leading-snug text-white/80 line-clamp-2">
+                          {city.tagline[language]}
+                        </p>
+                        <div className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-white/15 backdrop-blur-md px-2.5 py-0.5 text-[10px] font-semibold text-white/95 ring-1 ring-white/15">
+                          <span>
+                            {pCount}{" "}
+                            {t(language, {
+                              tr: "mekan",
+                              en: "spots",
+                              de: "Orte",
+                              pl: "miejsc",
+                              ru: "мест",
+                              nl: "plaatsen",
+                              lt: "vietos",
+                            })}
+                          </span>
+                          <span>·</span>
+                          <span>
+                            {dCount}{" "}
+                            {t(language, {
+                              tr: "yemek",
+                              en: "dishes",
+                              de: "Gerichte",
+                              pl: "dań",
+                              ru: "блюд",
+                              nl: "gerechten",
+                              lt: "patiekalai",
+                            })}
+                          </span>
+                        </div>
+                      </div>
+
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white text-[#0F2233] shadow-lg transition duration-300 group-hover:bg-[#F56A00] group-hover:text-white group-hover:scale-105">
+                        <ArrowRight className="w-4 h-4" />
                       </span>
-                      <ArrowRight className="w-3.5 h-3.5 text-[#D95D39] transition group-hover:translate-x-0.5" />
                     </div>
                   </div>
                 </button>

@@ -52,6 +52,114 @@ export default function PlaceCard({
   const [imgError, setImgError] = useState(false);
   const showImage = Boolean(place.imageUrl) && !imgError;
 
+  // Full-bleed Envato-style Editorial Photo Card when image is available & not in admin manage mode
+  if (showImage && !isManageMode) {
+    return (
+      <article
+        onClick={onSelect}
+        role="button"
+        tabIndex={0}
+        onKeyDown={(e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            onSelect();
+          }
+        }}
+        className={`group relative h-56 w-full overflow-hidden rounded-[26px] bg-[#0F2233] transition-all duration-300 cursor-pointer ${
+          isSelected
+            ? "ring-2 ring-[#F56A00] shadow-xl shadow-[#F56A00]/25"
+            : "ring-1 ring-white/10 shadow-md hover:-translate-y-0.5 hover:shadow-xl"
+        }`}
+      >
+        <img
+          src={place.imageUrl}
+          alt={place.name?.[language] ?? place.name?.tr ?? ""}
+          loading="lazy"
+          referrerPolicy="no-referrer"
+          onError={() => setImgError(true)}
+          className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
+        />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#08131E]/95 via-[#0F2233]/35 to-[#0F2233]/20" />
+
+        {/* Top-left Frosted Glass Badges */}
+        <div className="absolute left-3.5 top-3.5 right-14 flex flex-wrap items-center gap-1.5">
+          <span className="inline-flex items-center gap-1 rounded-full bg-[#0F2233]/70 backdrop-blur-md px-2.5 py-1 text-[11px] font-semibold text-white ring-1 ring-white/20">
+            <CategoryIcon category={place.category} className="w-3 h-3 text-[#F56A00]" />
+            {categoryMeta.label[language]}
+          </span>
+          {place.mustSee && (
+            <span className="inline-flex items-center gap-1 rounded-full bg-amber-400/95 px-2.5 py-1 text-[10px] font-extrabold text-[#0F2233]">
+              <Sparkles className="w-3 h-3" />
+              {t(language, {"tr":"Öne Çıkan","en":"Must See","de":"Ein Muss","pl":"Trzeba zobaczyć","ru":"Must See","nl":"Zeker zien","lt":"Būtina pamatyti"})}
+            </span>
+          )}
+        </div>
+
+        {/* Top-right Circular Frosted Glass Favorite Button */}
+        <button
+          type="button"
+          onClick={onToggleFavorite}
+          aria-label={t(language, {"tr":"Favori","en":"Favorite","de":"Favorit","pl":"Ulubione","ru":"Избранное","nl":"Favoriet","lt":"Mėgstamiausias"})}
+          className={`absolute right-3.5 top-3.5 flex h-9 w-9 items-center justify-center rounded-full backdrop-blur-md ring-1 transition cursor-pointer ${
+            isFavorite
+              ? "bg-rose-500 text-white ring-rose-400/50 shadow-md"
+              : "bg-[#0F2233]/65 text-white ring-white/25 hover:bg-[#0F2233]/90"
+          }`}
+        >
+          <Heart className={`w-4 h-4 ${isFavorite ? "fill-current" : ""}`} />
+        </button>
+
+        {/* Bottom Editorial Title + Meta + Circular Trip Action */}
+        <div className="absolute inset-x-0 bottom-0 p-4 text-white">
+          <div className="flex items-end justify-between gap-3">
+            <div className="min-w-0 flex-1">
+              <h3 className="font-[family-name:var(--font-display)] text-[19px] font-bold leading-tight tracking-tight text-white line-clamp-2">
+                {place.name[language]}
+              </h3>
+              <div className="mt-1.5 flex flex-wrap items-center gap-2 text-[11px] text-white/80">
+                <span className="inline-flex items-center gap-1 truncate max-w-[160px]">
+                  <MapPin className="w-3 h-3 text-[#F56A00] shrink-0" />
+                  <span className="truncate">{place.neighborhood}</span>
+                </span>
+                <span className="inline-flex items-center gap-1 font-bold text-white">
+                  <Star className="w-3 h-3 fill-amber-400 text-amber-400" />
+                  {place.rating.toFixed(1)}
+                </span>
+                {distanceKm !== null && Number.isFinite(distanceKm) && (
+                  <span className="rounded-full bg-white/15 px-1.5 py-0.5 text-[10px] font-semibold text-white">
+                    {formatDistanceLabel(distanceKm)}
+                  </span>
+                )}
+              </div>
+            </div>
+
+            <button
+              type="button"
+              onClick={onToggleRoute}
+              className={`inline-flex h-9 shrink-0 items-center gap-1 rounded-full px-3 text-xs font-bold shadow-lg transition cursor-pointer ${
+                routeNumber
+                  ? "bg-emerald-500 text-white"
+                  : "bg-white text-[#0F2233] hover:bg-[#F56A00] hover:text-white"
+              }`}
+            >
+              {routeNumber ? (
+                <>
+                  <Check className="w-3.5 h-3.5" />
+                  <span>#{routeNumber}</span>
+                </>
+              ) : (
+                <>
+                  <Plus className="w-3.5 h-3.5" />
+                  <span>{t(language, {"tr":"Rota","en":"Trip","de":"Reise","pl":"Trasa","ru":"Маршрут","nl":"Reis","lt":"Kelionė"})}</span>
+                </>
+              )}
+            </button>
+          </div>
+        </div>
+      </article>
+    );
+  }
+
   return (
     <article
       onClick={onSelect}
