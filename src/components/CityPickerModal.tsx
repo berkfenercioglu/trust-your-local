@@ -160,28 +160,16 @@ export default function CityPickerModal({
                         : "border-slate-200/80 bg-white hover:border-slate-300 hover:shadow-sm"
                     }`}
                   >
-                    <div
-                      className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-xs font-extrabold text-white shadow-2xs"
-                      style={{
-                        backgroundColor: isSelected
-                          ? "#D95D39"
-                          : city.accentColor,
-                      }}
-                    >
-                      {city.plateCode}
-                    </div>
-
                     <div className="min-w-0 flex-1">
                       <div className="truncate text-sm font-bold text-[#14212E] group-hover:text-[#D95D39] transition-colors">
                         {city.name[language]}
                       </div>
                       <div className="mt-0.5 flex items-center gap-2 text-[11px] text-slate-500">
-                        <span className="truncate">{city.region[language]}</span>
-                        <span>•</span>
                         <span className="inline-flex items-center gap-0.5 shrink-0">
-                          <MapPin className="w-3 h-3 text-slate-400" />
+                          <MapPin className="w-3 h-3 text-[#F56A00]" />
                           {placesCount}
                         </span>
+                        <span>•</span>
                         <span className="inline-flex items-center gap-0.5 shrink-0">
                           <BookOpen className="w-3 h-3 text-slate-400" />
                           {erasCount}

@@ -1057,11 +1057,9 @@ export default function CityExplorer({
           <button
             type="button"
             onClick={() => setIsCityPickerOpen(true)}
-            className="inline-flex min-w-0 flex-1 sm:flex-none items-center gap-1.5 sm:gap-2 rounded-2xl bg-[#14212E] px-2.5 sm:px-4 py-1.5 sm:py-2 text-xs font-bold text-white shadow-sm transition hover:bg-[#1f3347] cursor-pointer"
+            className="inline-flex min-w-0 flex-1 sm:flex-none items-center gap-1.5 sm:gap-2 rounded-2xl bg-[#14212E] px-3 sm:px-4 py-1.5 sm:py-2 text-xs font-bold text-white shadow-sm transition hover:bg-[#1f3347] cursor-pointer"
           >
-            <span className="inline-flex h-5 min-w-5 shrink-0 items-center justify-center rounded-md bg-[#D95D39] px-1 text-[10px] font-extrabold text-white">
-              {activeCity.plateCode}
-            </span>
+            <Compass className="w-3.5 h-3.5 shrink-0 text-[#F56A00]" />
             <span className="min-w-0 flex-1 sm:flex-none sm:max-w-[180px] truncate text-left">
               {activeCity.name[language]}
             </span>
@@ -1185,13 +1183,7 @@ export default function CityExplorer({
 
               <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5 text-white">
                 <div className="flex flex-wrap items-center gap-1.5">
-                  <span className="rounded-md bg-[#D95D39] px-1.5 py-0.5 text-[10px] font-extrabold text-white shadow-xs">
-                    {activeCity.plateCode}
-                  </span>
-                  <span className="rounded-full bg-[#0F2233]/75 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">
-                    {activeCity.region[language]}
-                  </span>
-                  <span className="rounded-full bg-[#0F2233]/70 px-2.5 py-0.5 text-[10px] font-semibold text-white/95">
+                  <span className="rounded-full bg-[#0F2233]/70 backdrop-blur-md px-2.5 py-0.5 text-[10px] font-semibold text-white/95 ring-1 ring-white/15">
                     {cityPlaces.length}{" "}
                     {t(language, {"tr":"mekan","en":"spots","de":"Orte","pl":"miejsca","ru":"места","nl":"plekken","lt":"vietos"})} •{" "}
                     {activeCityHistory.eras.length}{" "}

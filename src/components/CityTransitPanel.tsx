@@ -313,9 +313,6 @@ export default function CityTransitPanel({
         }}
       >
         <div className="pointer-events-none absolute -right-8 -bottom-10 h-40 w-40 rounded-full bg-white/10 blur-xl" />
-        <div className="pointer-events-none absolute right-5 top-4 select-none font-[family-name:var(--font-display)] text-6xl font-bold text-white/10">
-          {city.plateCode}
-        </div>
 
         <div className="relative z-10">
           {/* Card Top Line */}
@@ -326,7 +323,7 @@ export default function CityTransitPanel({
             </div>
 
             <span className="rounded-full bg-white/15 backdrop-blur-xs px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">
-              {city.plateCode} • {city.name[language]}
+              {city.name[language]}
             </span>
           </div>
 

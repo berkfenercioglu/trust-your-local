@@ -341,15 +341,11 @@ export default function HomeLanding({
                                 className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left transition hover:bg-[#FAF8F5] cursor-pointer"
                               >
                                 <div className="flex items-center gap-3 min-w-0">
-                                  <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#14212E] text-xs font-extrabold text-white">
-                                    {city.plateCode}
-                                  </span>
                                   <div className="min-w-0">
                                     <div className="text-sm font-bold text-[#14212E] truncate">
                                       {city.name[language]}
                                     </div>
                                     <div className="text-xs text-slate-500 truncate">
-                                      {city.region[language]} •{" "}
                                       {city.tagline[language]}
                                     </div>
                                   </div>
@@ -549,18 +545,6 @@ export default function HomeLanding({
                     />
                   )}
                   <div className="absolute inset-0 bg-gradient-to-t from-[#08131E]/95 via-[#0F2233]/35 to-[#0F2233]/20" />
-
-                  {/* Top-left Frosted Glass Plate + Region Pill */}
-                  <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2">
-                    <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0F2233]/65 backdrop-blur-md px-2.5 py-1 text-[11px] font-bold text-white ring-1 ring-white/20">
-                      <span className="inline-flex h-4 min-w-4 items-center justify-center rounded-full bg-[#F56A00] px-1 text-[9px] font-extrabold text-white">
-                        {city.plateCode}
-                      </span>
-                      <span className="uppercase tracking-wider text-[10px]">
-                        {city.region[language]}
-                      </span>
-                    </span>
-                  </div>
 
                   {/* Bottom Full-Bleed Editorial Content + Circular Arrow Button */}
                   <div className="absolute inset-x-0 bottom-0 p-4 text-white">
