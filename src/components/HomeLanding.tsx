@@ -384,96 +384,13 @@ export default function HomeLanding({
                 </form>
               </div>
 
-              {/* Right Visual — Meet Packer Glassmorphic Showcase */}
-              <div className="lg:col-span-5">
-                <div className="relative rounded-[32px] border border-white/20 bg-white/10 backdrop-blur-xl p-4 shadow-2xl shadow-black/40">
-                  <div
-                    className="relative flex flex-col items-center justify-center overflow-hidden rounded-2xl px-4 pt-5 pb-4 text-center border border-[#F3D8C8]/70"
-                    style={{ backgroundColor: "#FFFFFF" }}
-                  >
-                    <div className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1 text-[11px] font-extrabold text-[#B84726] ring-1 ring-[#F3D8C8] shadow-2xs">
-                      <span>
-                        {t(language, {
-                          tr: "Packer ile Tanış! 🐾",
-                          en: "Meet Packer! 🐾",
-                          de: "Lern Packer kennen! 🐾",
-                          pl: "Poznaj Packera! 🐾",
-                          ru: "Познакомься с Пакером! 🐾",
-                          nl: "Maak kennis met Packer! 🐾",
-                          lt: "Susipažink su Packer! 🐾",
-                        })}
-                      </span>
-                    </div>
-                    <img
-                      src="/images/packer-wave.jpg"
-                      alt="Packer — Trust Your Local"
-                      className="mt-2 h-52 w-52 sm:h-60 sm:w-60 object-contain mix-blend-multiply select-none transition duration-300 hover:scale-[1.03]"
-                    />
-                    <p className="mt-1 max-w-xs text-xs font-medium leading-snug text-[#6B3220]">
-                      {t(language, {
-                        tr: "81 ilde turist tuzaklarından uzak, en samimi yerel tavsiyeler benden sorulur!",
-                        en: "Your friendly calico buddy for honest local tips across all 81 provinces!",
-                        de: "Dein freundlicher Reisebegleiter für ehrliche lokale Tipps in allen 81 Provinzen!",
-                        pl: "Twój przyjazny koci przewodnik po lokalnych perełkach w całych 81 prowincjach!",
-                        ru: "Твой дружелюбный кот-гид с честными местными советами по всем 81 провинциям!",
-                        nl: "Jouw gezellige reismaatje voor eerlijke lokale tips in alle 81 provincies!",
-                        lt: "Tavo draugiškas kelionių bičiulis su tikrais vietiniais patarimais visose 81 provincijose!",
-                      })}
-                    </p>
-                  </div>
-
-                  {/* Mini Stat Row */}
-                  <div className="mt-3 grid grid-cols-3 gap-2">
-                    <div className="rounded-2xl bg-[#FAF8F5] px-3 py-2.5 text-center border border-slate-100">
-                      <div className="text-lg font-extrabold text-[#0F2233]">
-                        81
-                      </div>
-                      <div className="text-[11px] font-semibold text-slate-500">
-                        {t(language, {
-                          tr: "İl Rehberi",
-                          en: "Provinces",
-                          de: "Provinzen",
-                          pl: "Prowincji",
-                  ru: "Провинции",
-                  nl: "Provincies",
-                  lt: "Provincijos",
-                        })}
-                      </div>
-                    </div>
-                    <div className="rounded-2xl bg-[#FAF8F5] px-3 py-2.5 text-center border border-slate-100">
-                      <div className="text-lg font-extrabold text-[#D95D39]">
-                        {totalPlaces}
-                      </div>
-                      <div className="text-[11px] font-semibold text-slate-500">
-                        {t(language, {
-                          tr: "Yerel Mekan",
-                          en: "Curated Spots",
-                          de: "Ausgewählte Orte",
-                          pl: "Wybrane miejsca",
-                  ru: "Избранные места",
-                  nl: "Uitgelichte plekken",
-                  lt: "Saugomos vietos",
-                        })}
-                      </div>
-                    </div>
-                    <div className="rounded-2xl bg-[#FAF8F5] px-3 py-2.5 text-center border border-slate-100">
-                      <div className="text-lg font-extrabold text-emerald-700">
-                        {totalDishes}
-                      </div>
-                      <div className="text-[11px] font-semibold text-slate-500">
-                        {t(language, {
-                          tr: "Yöresel Tat",
-                          en: "Local Dishes",
-                          de: "Lokale Gerichte",
-                          pl: "Lokalne dania",
-                  ru: "Местные блюда",
-                  nl: "Lokale gerechten",
-                  lt: "Vietiniai patiekalai",
-                        })}
-                      </div>
-                    </div>
-                  </div>
-                </div>
+              {/* Right Visual — Floating Transparent Packer */}
+              <div className="lg:col-span-5 flex items-center justify-center">
+                <img
+                  src="/images/packer-wave-transparent.png"
+                  alt="Packer — Trust Your Local"
+                  className="h-60 sm:h-72 lg:h-80 w-auto object-contain select-none drop-shadow-[0_24px_38px_rgba(0,0,0,0.55)] transition duration-500 hover:scale-[1.04]"
+                />
               </div>
             </div>
           </div>
