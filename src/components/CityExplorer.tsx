@@ -15,6 +15,7 @@ import {
   Flame,
   Globe,
   Heart,
+  Landmark,
   List,
   LocateFixed,
   Lock,
@@ -45,6 +46,11 @@ import {
 } from "@/lib/admob";
 import { PrivacyPreferences } from "@/lib/consent";
 import { haversineDistanceKm } from "@/lib/geo";
+import {
+  getPlaceUnescoInfo,
+  getUnescoFilterLabel,
+  getUnescoGastronomyCity,
+} from "@/lib/unesco";
 import { getApiUrl, hapticTap, requestUserLocation } from "@/lib/native";
 import {
   CategoryId,
@@ -95,7 +101,7 @@ const InteractiveMap = dynamic(() => import("./InteractiveMap"), {
   ),
 });
 
-type QuickFilter = "all" | "free" | "mustSee" | "favorites";
+type QuickFilter = "all" | "free" | "mustSee" | "unesco" | "favorites";
 
 const DEFAULT_ROUTES: Record<string, string[]> = {
   denizli: [
@@ -859,6 +865,9 @@ export default function CityExplorer({
       if (quickFilter === "mustSee" && !place.mustSee) {
         return false;
       }
+      if (quickFilter === "unesco" && !getPlaceUnescoInfo(place)) {
+        return false;
+      }
       if (quickFilter === "favorites" && !favorites.includes(place.id)) {
         return false;
       }
@@ -905,6 +914,16 @@ export default function CityExplorer({
   const cityFavoritesCount = useMemo(
     () => cityPlaces.filter((p) => favorites.includes(p.id)).length,
     [cityPlaces, favorites]
+  );
+
+  const cityUnescoCount = useMemo(
+    () => cityPlaces.filter((p) => Boolean(getPlaceUnescoInfo(p))).length,
+    [cityPlaces]
+  );
+
+  const cityUnescoGastro = useMemo(
+    () => getUnescoGastronomyCity(activeCity.id),
+    [activeCity.id]
   );
 
   const handleCityChange = useCallback(
@@ -1227,6 +1246,18 @@ export default function CityExplorer({
                     {activeCityHistory.eras.length}{" "}
                     {t(language, {"tr":"dönem","en":"eras","de":"Epochen","pl":"epoki","ru":"эпохи","nl":"tijdperken","lt":"epocha"})}
                   </span>
+                  {cityUnescoCount > 0 && (
+                    <span className="inline-flex items-center gap-1 rounded-full bg-[#0077D4]/90 backdrop-blur-md px-2.5 py-0.5 text-[10px] font-bold text-white ring-1 ring-white/25">
+                      <Landmark className="w-3 h-3" />
+                      {getUnescoFilterLabel(language)} ({cityUnescoCount})
+                    </span>
+                  )}
+                  {cityUnescoGastro && (
+                    <span className="inline-flex items-center gap-1 rounded-full bg-[#0077D4]/90 backdrop-blur-md px-2.5 py-0.5 text-[10px] font-bold text-white ring-1 ring-white/25">
+                      <Utensils className="w-3 h-3" />
+                      {t(language, {"tr":"UNESCO Gastronomi","en":"UNESCO Gastronomy","de":"UNESCO Gastronomie","pl":"UNESCO Gastronomia","ru":"ЮНЕСКО Гастрономия","nl":"UNESCO Gastronomie","lt":"UNESCO gastronomija"})}
+                    </span>
+                  )}
                 </div>
                 <h1 className="mt-1.5 font-[family-name:var(--font-display)] text-3xl sm:text-4xl font-bold tracking-tight leading-none">
                   {activeCity.name[language]}
@@ -1506,6 +1537,27 @@ export default function CityExplorer({
                   <Sparkles className="w-3 h-3 text-amber-500" />
                   {t(language, {"tr":"Öne Çıkan","en":"Must See","de":"Ein Muss","pl":"Trzeba zobaczyć","ru":"Must See","nl":"Zeker zien","lt":"Būtina pamatyti"})}
                 </button>
+
+                {cityUnescoCount > 0 && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setQuickFilter((f) => (f === "unesco" ? "all" : "unesco"))
+                    }
+                    className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
+                      quickFilter === "unesco"
+                        ? "bg-[#0077D4] text-white ring-1 ring-[#0077D4]"
+                        : "bg-white text-slate-600 ring-1 ring-slate-200/80 hover:bg-slate-50"
+                    }`}
+                  >
+                    <Landmark
+                      className={`w-3 h-3 ${
+                        quickFilter === "unesco" ? "text-white" : "text-[#0077D4]"
+                      }`}
+                    />
+                    {getUnescoFilterLabel(language)} ({cityUnescoCount})
+                  </button>
+                )}
 
                 <button
                   type="button"

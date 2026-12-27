@@ -6,6 +6,7 @@ import {
   Clock,
   Edit3,
   Heart,
+  Landmark,
   MapPin,
   Plus,
   Sparkles,
@@ -14,6 +15,7 @@ import {
 } from "lucide-react";
 import { CATEGORY_MAP } from "@/data/cities";
 import { formatDistanceLabel } from "@/lib/native";
+import { getPlaceUnescoInfo } from "@/lib/unesco";
 import { Language, Place } from "@/types/guide";
 import { t } from "@/lib/i18n";
 import { CategoryIcon } from "./CategoryIcon";
@@ -48,6 +50,7 @@ export default function PlaceCard({
   onDelete,
 }: PlaceCardProps) {
   const categoryMeta = CATEGORY_MAP[place.category] ?? CATEGORY_MAP.historical;
+  const unescoInfo = getPlaceUnescoInfo(place);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [imgError, setImgError] = useState(false);
   const showImage = Boolean(place.imageUrl) && !imgError;
@@ -91,6 +94,19 @@ export default function PlaceCard({
             <span className="inline-flex items-center gap-1 rounded-full bg-amber-400/95 px-2.5 py-1 text-[10px] font-extrabold text-[#0F2233]">
               <Sparkles className="w-3 h-3" />
               {t(language, {"tr":"Öne Çıkan","en":"Must See","de":"Ein Muss","pl":"Trzeba zobaczyć","ru":"Must See","nl":"Zeker zien","lt":"Būtina pamatyti"})}
+            </span>
+          )}
+          {unescoInfo && (
+            <span
+              title={unescoInfo.label[language]}
+              className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[10px] font-extrabold shadow-sm backdrop-blur-md ${
+                unescoInfo.type === "tentative"
+                  ? "bg-sky-950/75 text-sky-200 ring-1 ring-sky-300/35"
+                  : "bg-[#0077D4]/95 text-white ring-1 ring-white/25"
+              }`}
+            >
+              <Landmark className="w-3 h-3" />
+              {unescoInfo.shortLabel[language]}
             </span>
           )}
         </div>
@@ -203,6 +219,20 @@ export default function PlaceCard({
                 {t(language, {"tr":"Öne Çıkan","en":"Must See","de":"Ein Muss","pl":"Trzeba zobaczyć","ru":"Must See","nl":"Zeker zien","lt":"Būtina pamatyti"})}
               </span>
             )}
+
+            {unescoInfo && (
+              <span
+                title={unescoInfo.label[language]}
+                className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[10px] font-extrabold shadow-sm ${
+                  unescoInfo.type === "tentative"
+                    ? "bg-sky-950/75 text-sky-200 ring-1 ring-sky-300/35"
+                    : "bg-[#0077D4]/95 text-white ring-1 ring-white/25"
+                }`}
+              >
+                <Landmark className="w-3 h-3" />
+                {unescoInfo.shortLabel[language]}
+              </span>
+            )}
           </div>
 
           {/* Floating Frosted-Glass Favorite Button (Envato Travel Kit style) */}
@@ -243,6 +273,20 @@ export default function PlaceCard({
                 <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2 py-1 text-[11px] font-semibold text-amber-800 border border-amber-200/60">
                   <Sparkles className="w-3 h-3 text-amber-500" />
                   {t(language, {"tr":"Öne Çıkan","en":"Must See","de":"Ein Muss","pl":"Trzeba zobaczyć","ru":"Must See","nl":"Zeker zien","lt":"Būtina pamatyti"})}
+                </span>
+              )}
+
+              {unescoInfo && (
+                <span
+                  title={unescoInfo.label[language]}
+                  className={`inline-flex items-center gap-1 rounded-full px-2 py-1 text-[11px] font-bold ${
+                    unescoInfo.type === "tentative"
+                      ? "bg-sky-50 text-sky-800 border border-sky-200/70"
+                      : "bg-[#0077D4] text-white"
+                  }`}
+                >
+                  <Landmark className="w-3 h-3" />
+                  {unescoInfo.shortLabel[language]}
                 </span>
               )}
             </div>

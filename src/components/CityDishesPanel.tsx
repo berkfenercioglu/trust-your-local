@@ -9,6 +9,7 @@ import {
   ChevronDown,
   ChevronUp,
   Edit3,
+  Landmark,
   Plus,
   Save,
   Sparkles,
@@ -18,6 +19,7 @@ import {
   X,
 } from "lucide-react";
 import { City, DishType, Language, LocalDish } from "@/types/guide";
+import { getDishUnescoInfo, getUnescoGastronomyCity } from "@/lib/unesco";
 
 interface CityDishesPanelProps {
   city: City;
@@ -87,6 +89,7 @@ export default function CityDishesPanel({
   const [showEnglish, setShowEnglish] = useState(false);
   const [isUploading, setIsUploading] = useState(false);
   const [brokenImages, setBrokenImages] = useState<Record<string, boolean>>({});
+  const unescoGastroCity = getUnescoGastronomyCity(city.id);
 
   const openAddForm = () => {
     setDraft(emptyDraft(city.id));
@@ -436,6 +439,25 @@ export default function CityDishesPanel({
         </form>
       )}
 
+      {/* UNESCO Creative City of Gastronomy Banner */}
+      {unescoGastroCity && (
+        <div className="rounded-2xl bg-gradient-to-br from-[#0077D4] to-[#0B4F8A] p-4 text-white shadow-md shadow-[#0077D4]/20 ring-1 ring-white/15">
+          <div className="flex items-start gap-3">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/15 ring-1 ring-white/25">
+              <Landmark className="w-4.5 h-4.5 text-white" />
+            </div>
+            <div className="min-w-0">
+              <div className="text-xs font-extrabold tracking-wide">
+                {unescoGastroCity.title[language]}
+              </div>
+              <p className="mt-1 text-[11px] leading-relaxed text-sky-100">
+                {unescoGastroCity.subtitle[language]}
+              </p>
+            </div>
+          </div>
+        </div>
+      )}
+
       {/* Famous Dishes Cards */}
       {dishes.length === 0 ? (
         <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center">
@@ -458,6 +480,7 @@ export default function CityDishesPanel({
           {dishes.map((dish) => {
             const typeMeta = DISH_TYPE_MAP[dish.type] ?? DISH_TYPES[0];
             const showImg = Boolean(dish.imageUrl) && !brokenImages[dish.id];
+            const dishUnesco = getDishUnescoInfo(dish, city.id);
 
             return (
               <article
@@ -495,6 +518,13 @@ export default function CityDishesPanel({
                           {t(language, {"tr":"Coğrafi İşaretli","en":"Protected Origin","de":"Geschützter Ursprung","pl":"Chronione pochodzenie","ru":"Защищенное происхождение","nl":"Beschermde oorsprong","lt":"Saugoma kilmė"})}
                         </span>
                       )}
+
+                      {dishUnesco && (
+                        <span className="inline-flex items-center gap-1 rounded-full bg-[#0077D4]/95 px-2.5 py-1 text-[10px] font-extrabold text-white shadow-sm ring-1 ring-white/25">
+                          <Landmark className="w-3 h-3" />
+                          {dishUnesco.label[language]}
+                        </span>
+                      )}
                     </div>
                   </div>
                 )}
@@ -517,6 +547,12 @@ export default function CityDishesPanel({
                             <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-bold text-amber-800 ring-1 ring-amber-200/70">
                               <Award className="w-3 h-3 text-amber-600" />
                               {t(language, {"tr":"Coğrafi İşaretli","en":"Protected Origin","de":"Geschützter Ursprung","pl":"Chronione pochodzenie","ru":"Защищенное происхождение","nl":"Beschermde oorsprong","lt":"Saugoma kilmė"})}
+                            </span>
+                          )}
+                          {dishUnesco && (
+                            <span className="inline-flex items-center gap-1 rounded-full bg-[#0077D4] px-2 py-0.5 text-[10px] font-bold text-white">
+                              <Landmark className="w-3 h-3" />
+                              {dishUnesco.label[language]}
                             </span>
                           )}
                         </div>

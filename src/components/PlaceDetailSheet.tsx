@@ -9,6 +9,7 @@ import {
   Clock,
   ExternalLink,
   Heart,
+  Landmark,
   Lightbulb,
   MapPin,
   Navigation,
@@ -22,6 +23,7 @@ import {
   getAppleMapsDirectionsUrl,
   getGoogleMapsDirectionsUrl,
 } from "@/lib/geo";
+import { getPlaceUnescoInfo } from "@/lib/unesco";
 import { Language, Place } from "@/types/guide";
 import { CategoryIcon } from "./CategoryIcon";
 
@@ -57,6 +59,7 @@ export default function PlaceDetailSheet({
   if (!place) return null;
 
   const categoryMeta = CATEGORY_MAP[place.category] ?? CATEGORY_MAP.historical;
+  const unescoInfo = getPlaceUnescoInfo(place);
   const showImage = Boolean(place.imageUrl) && !imgError;
 
   return (
@@ -127,6 +130,22 @@ export default function PlaceDetailSheet({
                   ({place.reviewCount.toLocaleString()})
                 </span>
               </span>
+
+              {unescoInfo && (
+                <span
+                  className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-bold ${
+                    unescoInfo.type === "tentative"
+                      ? "bg-sky-50 text-sky-800 ring-1 ring-sky-200/80"
+                      : "bg-[#0077D4] text-white shadow-xs"
+                  }`}
+                >
+                  <Landmark className="w-3.5 h-3.5" />
+                  <span>
+                    {unescoInfo.label[language]}
+                    {unescoInfo.year ? ` · ${unescoInfo.year}` : ""}
+                  </span>
+                </span>
+              )}
             </div>
 
             {!showImage && (
