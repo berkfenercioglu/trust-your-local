@@ -1,0 +1,26 @@
+# Trust Your Local: Travel Guide
+
+> Independent 7-language travel guide (`EN, TR, DE, PL, RU, NL, LT`) covering all 81 provinces of Turkey with 592+ hand-curated local spots, 166 authentic regional dishes, interactive maps & route planning, public transit card guides, chronological city histories, and a live Central Bank (TCMB) FX scam shield — with zero sign-up walls.
+
+## Core Features
+- **All 81 Provinces of Turkey**: From Istanbul, Cappadocia (Nevşehir), Antalya, İzmir, Denizli (Pamukkale), and Gaziantep to hidden gems across Anatolia, the Black Sea, Aegean, and Mediterranean.
+- **592+ Curated Local Places**: Real photography, honest insider tips from our mascot **Packer**, opening hours, entry fees, and "Must See" / "Free Entry" / "Near Me" filters.
+- **166 Authentic Regional Dishes**: What each city is truly famous for and how to order like a local without tourist markups.
+- **81-Province Public Transit Cards**: Exact transit card names, contactless bank card support, official mobile app links, and cash tips.
+- **Live Central Bank FX & Scam Shield**: Real-time Turkish Central Bank (TCMB) exchange rates to compare against local exchange booths.
+- **7 Languages**: English (`en`), Turkish (`tr`), German (`de`), Polish (`pl`), Russian (`ru`), Dutch (`nl`), and Lithuanian (`lt`).
+
+## Key Pages
+- [Home & Interactive Travel Explorer](https://trustyourlocal.app/): Launch the interactive map, search all 81 cities, and plan custom multi-stop itineraries.
+- [Istanbul Travel Guide](https://trustyourlocal.app/city/istanbul): 22 curated spots, Bosphorus ferries, Istanbulkart transit guide, and local food.
+- [Denizli & Pamukkale Travel Guide](https://trustyourlocal.app/city/denizli): 20 curated spots including Pamukkale travertines, Hierapolis, Laodikeia, and Karahayıt thermal springs.
+- [Antalya Travel Guide](https://trustyourlocal.app/city/antalya): 15 curated spots covering Kaleiçi, Düden Waterfalls, Olympos, and Antalyakart transit tips.
+- [İzmir Travel Guide](https://trustyourlocal.app/city/izmir): 15 curated spots from Ephesus and Şirince to Kemeraltı and Alaçatı.
+- [Nevşehir (Cappadocia) Travel Guide](https://trustyourlocal.app/city/nevsehir): Göreme Open-Air Museum, Derinkuyu Underground City, Uçhisar Castle, and hot-air balloon viewpoints.
+- [Gaziantep Travel Guide](https://trustyourlocal.app/city/gaziantep): Zeugma Mosaic Museum, historic coppersmith bazaar, and UNESCO gastronomy.
+- [Full XML Sitemap (All 81 City Pages)](https://trustyourlocal.app/sitemap.xml)
+- [Privacy Policy (GDPR / KVKK)](https://trustyourlocal.app/privacy)
+
+## Platforms
+- **Web**: https://trustyourlocal.app
+- **iOS & Android**: Trust Your Local: Travel Guide by Berkas Studio
