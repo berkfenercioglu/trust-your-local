@@ -59,7 +59,7 @@ export default function CityPickerModal({
               {t(language, {"tr":"Türkiye’nin 81 İlini Keşfet","en":"Explore All 81 Provinces of Turkey","de":"Alle 81 Provinzen der Türkei entdecken","pl":"Odkryj wszystkie 81 prowincji Turcji","ru":"Исследуйте все 81 провинцию Турции","nl":"Verken alle 81 provincies van Turkije","lt":"Naršykite visas 81 Turkijos provincijas"})}
             </h2>
             <p className="text-xs text-slate-500 mt-0.5">
-              {t(language, {"tr":"Şehir adı veya plaka kodu (ör. 20, 34, 63) ile arayın ya da bölgeye göre filtreleyin.","en":"Search by city name or plate code (e.g. 20, 34, 63), or filter by region.","de":"Nach Stadtname oder Kfz-Kennzeichen suchen (z. B. 20, 34, 63) oder nach Region filtern.","pl":"Szukaj według nazwy miasta lub kodu tablicy (np. 20, 34, 63) lub filtruj według regionu.","ru":"Поиск по названию города или коду (напр. 20, 34, 63) или фильтр по региону.","nl":"Zoek op stadsnaam of kentekencode (bijv. 20, 34, 63), of filter op regio.","lt":"Ieškokite pagal miesto pavadinimą arba valstybinį kodą (pvz., 20, 34, 63) arba filtruokite pagal regioną."})}
+              {t(language, {"tr":"Gitmek istediğin şehri ara ve keşfetmeye başla.","en":"Search any city and start exploring like a local.","de":"Suche eine Stadt und entdecke sie wie ein Einheimischer.","pl":"Wyszukaj dowolne miasto i zacznij odkrywać jak lokalny mieszkaniec.","ru":"Найдите любой город и исследуйте его как местный житель.","nl":"Zoek een stad en ontdek haar als een local.","lt":"Ieškokite bet kurio miesto ir atraskite jį kaip vietinis."})}
             </p>
           </div>
 
@@ -73,8 +73,8 @@ export default function CityPickerModal({
           </button>
         </div>
 
-        {/* Search + Region Filters */}
-        <div className="border-b border-slate-200/80 bg-white/80 px-5 py-3.5 space-y-3">
+        {/* Clean Search Bar */}
+        <div className="border-b border-slate-200/80 bg-white/80 px-5 py-3.5">
           <div className="relative">
             <Search className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
             <input
@@ -83,7 +83,7 @@ export default function CityPickerModal({
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={
-                t(language, {"tr":"İl adı veya plaka ara... (Denizli, 20, Mardin, Trabzon)","en":"Search province or plate code... (Denizli, 20, Mardin)","de":"Provinz oder Kfz-Kennzeichen suchen... (Denizli, 20, Mardin)","pl":"Szukaj prowincji lub kodu... (Denizli, 20, Mardin)","ru":"Поиск провинции или кода... (Денизли, 20, Мардин)","nl":"Zoek provincie of kentekencode... (Denizli, 20, Mardin)","lt":"Ieškoti provincijos ar kodo... (Denizli, 20, Mardin)"})
+                t(language, {"tr":"Şehir ara... (İstanbul, Denizli, Kapadokya, Antalya)","en":"Search city... (Istanbul, Denizli, Cappadocia, Antalya)","de":"Stadt suchen... (Istanbul, Denizli, Kappadokien, Antalya)","pl":"Szukaj miasta... (Stambuł, Denizli, Kapadocja, Antalya)","ru":"Поиск города... (Стамбул, Денизли, Каппадокия, Анталья)","nl":"Zoek stad... (Istanbul, Denizli, Cappadocië, Antalya)","lt":"Ieškoti miesto... (Stambulas, Denizli, Kapadokija, Antalija)"})
               }
               className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-10 pr-9 text-sm text-[#14212E] placeholder:text-slate-400 outline-none focus:border-[#D95D39] focus:ring-2 focus:ring-[#D95D39]/15"
             />
@@ -97,50 +97,18 @@ export default function CityPickerModal({
               </button>
             )}
           </div>
-
-          <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
-            {REGIONS.map((region) => {
-              const isActive = activeRegion === region.id;
-              const count =
-                region.id === "all"
-                  ? cities.length
-                  : cities.filter((c) => c.regionId === region.id).length;
-
-              return (
-                <button
-                  key={region.id}
-                  type="button"
-                  onClick={() => setActiveRegion(region.id)}
-                  className={`inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
-                    isActive
-                      ? "bg-[#14212E] text-white shadow-xs"
-                      : "bg-white text-slate-600 ring-1 ring-slate-200 hover:text-[#14212E]"
-                  }`}
-                >
-                  <span>{region.label[language]}</span>
-                  <span
-                    className={`text-[10px] ${
-                      isActive ? "text-white/70" : "text-slate-400"
-                    }`}
-                  >
-                    {count}
-                  </span>
-                </button>
-              );
-            })}
-          </div>
         </div>
 
-        {/* 81-Province Grid */}
+        {/* 81-City Visual Card Grid */}
         <div className="flex-1 overflow-y-auto custom-scroll p-5">
           {filteredCities.length === 0 ? (
             <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center">
               <p className="text-sm font-bold text-[#14212E]">
-                {t(language, {"tr":"Aramanıza uygun şehir bulunamadı.","en":"No matching provinces found.","de":"Keine passenden Provinzen gefunden.","pl":"Nie znaleziono pasujących prowincji.","ru":"Совпадений не найдено.","nl":"Geen overeenkomende provincies gevonden.","lt":"Atitinkančių provincijų nerasta."})}
+                {t(language, {"tr":"Aramanıza uygun şehir bulunamadı.","en":"No matching cities found.","de":"Keine passenden Städte gefunden.","pl":"Nie znaleziono pasujących miast.","ru":"Совпадений не найдено.","nl":"Geen overeenkomende steden gevonden.","lt":"Atitinkančių miestų nerasta."})}
               </p>
             </div>
           ) : (
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
               {filteredCities.map((city) => {
                 const isSelected = city.id === activeCityId;
                 const placesCount = placeCounts[city.id] ?? 0;
@@ -154,24 +122,41 @@ export default function CityPickerModal({
                       onSelectCity(city.id);
                       onClose();
                     }}
-                    className={`group flex items-center gap-3 rounded-2xl border p-3 text-left transition cursor-pointer ${
+                    className={`group relative h-28 w-full overflow-hidden rounded-2xl text-left transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg cursor-pointer ${
                       isSelected
-                        ? "border-[#D95D39] bg-[#FDF5F0] ring-2 ring-[#D95D39]/20"
-                        : "border-slate-200/80 bg-white hover:border-slate-300 hover:shadow-sm"
+                        ? "ring-2 ring-[#F56A00] shadow-md shadow-[#F56A00]/20"
+                        : "ring-1 ring-white/15 shadow-sm"
                     }`}
+                    style={
+                      !city.heroImage
+                        ? {
+                            background: `linear-gradient(135deg, #0F2233 0%, ${city.accentColor}cc 100%)`,
+                          }
+                        : { backgroundColor: "#0F2233" }
+                    }
                   >
-                    <div className="min-w-0 flex-1">
-                      <div className="truncate text-sm font-bold text-[#14212E] group-hover:text-[#D95D39] transition-colors">
+                    {city.heroImage && (
+                      <img
+                        src={city.heroImage}
+                        alt={city.name[language]}
+                        loading="lazy"
+                        className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-110"
+                      />
+                    )}
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#08131E]/95 via-[#0F2233]/40 to-transparent" />
+
+                    <div className="absolute inset-x-0 bottom-0 p-3 text-white">
+                      <div className="truncate font-[family-name:var(--font-display)] text-base font-bold leading-tight tracking-tight">
                         {city.name[language]}
                       </div>
-                      <div className="mt-0.5 flex items-center gap-2 text-[11px] text-slate-500">
+                      <div className="mt-1 flex items-center gap-2 text-[11px] font-medium text-white/80">
                         <span className="inline-flex items-center gap-0.5 shrink-0">
                           <MapPin className="w-3 h-3 text-[#F56A00]" />
                           {placesCount}
                         </span>
                         <span>•</span>
                         <span className="inline-flex items-center gap-0.5 shrink-0">
-                          <BookOpen className="w-3 h-3 text-slate-400" />
+                          <BookOpen className="w-3 h-3 text-white/70" />
                           {erasCount}
                         </span>
                       </div>
