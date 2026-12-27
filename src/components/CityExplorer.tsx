@@ -1036,28 +1036,14 @@ export default function CityExplorer({
   return (
     <div className="relative flex h-[100dvh] w-full flex-col overflow-hidden bg-[#FAF8F5]">
       <PackerSplash />
-      {/* Floating Seamless Frosted-Glass Header over Full-Height Map & Hero */}
+      {/* Floating Seamless Frosted-Glass Map & App Controls */}
       <header className="pointer-events-none absolute top-0 inset-x-0 z-[500] safe-top">
-        <div className="flex h-16 items-center justify-between gap-1.5 sm:gap-3 px-3 sm:px-4 lg:px-5 pt-1.5">
-          {/* Brand Logo (click to return to Homepage) */}
-          <button
-            type="button"
-            onClick={handleGoHome}
-            title={t(language, {"tr":"Ana Sayfaya Dön","en":"Back to Home","de":"Zurück zur Startseite","pl":"Powrót do strony głównej","ru":"На главную","nl":"Terug naar home","lt":"Atgal į pradžią"})}
-            className="pointer-events-auto flex items-center shrink-0 rounded-2xl transition hover:scale-[1.03] cursor-pointer drop-shadow-md"
-          >
-            <img
-              src="/images/logo.png"
-              alt="Trust Your Local"
-              className="h-9 sm:h-10 w-auto object-contain select-none"
-            />
-          </button>
-
+        <div className="flex h-16 items-center justify-end lg:justify-between gap-1.5 sm:gap-3 px-3 sm:px-4 lg:pl-[460px] xl:pl-[496px] lg:pr-5 pt-1.5">
           {/* 81-City Selector Button */}
           <button
             type="button"
             onClick={() => setIsCityPickerOpen(true)}
-            className="pointer-events-auto inline-flex min-w-0 flex-1 sm:flex-none items-center gap-1.5 sm:gap-2 rounded-2xl bg-[#0F2233]/85 backdrop-blur-xl px-3.5 sm:px-4 py-2 text-xs font-bold text-white shadow-lg shadow-slate-950/25 ring-1 ring-white/20 transition hover:bg-[#163047] cursor-pointer"
+            className="pointer-events-auto inline-flex min-w-0 items-center gap-1.5 sm:gap-2 rounded-2xl bg-[#0F2233]/85 backdrop-blur-xl px-3.5 sm:px-4 py-2 text-xs font-bold text-white shadow-lg shadow-slate-950/25 ring-1 ring-white/20 transition hover:bg-[#163047] cursor-pointer"
           >
             <Compass className="w-3.5 h-3.5 shrink-0 text-[#F56A00]" />
             <span className="min-w-0 flex-1 sm:flex-none sm:max-w-[180px] truncate text-left">
@@ -1156,6 +1142,20 @@ export default function CityExplorer({
                 </div>
               )}
               <div className="absolute inset-0 bg-gradient-to-t from-[#0F1A24]/92 via-[#0F1A24]/30 to-transparent" />
+
+              {/* Brand Logo inside Hero (scrolls naturally with Hero, never covers Search) */}
+              <button
+                type="button"
+                onClick={handleGoHome}
+                title={t(language, {"tr":"Ana Sayfaya Dön","en":"Back to Home","de":"Zurück zur Startseite","pl":"Powrót do strony głównej","ru":"На главную","nl":"Terug naar home","lt":"Atgal į pradžią"})}
+                className="absolute top-3.5 left-3.5 z-20 flex items-center rounded-2xl transition hover:scale-[1.03] cursor-pointer drop-shadow-md safe-top"
+              >
+                <img
+                  src="/images/logo.png"
+                  alt="Trust Your Local"
+                  className="h-9 sm:h-10 w-auto object-contain select-none"
+                />
+              </button>
 
               {/* Upload / Change City Cartoon Cover (Admin Only) */}
               {isAdmin && (
