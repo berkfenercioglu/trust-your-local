@@ -213,21 +213,6 @@ export default function HomeLanding({
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
               {/* Left Copy & Instant City Search */}
               <div className="lg:col-span-7 space-y-6">
-                <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-md pl-1.5 pr-4 py-1 text-xs font-bold text-white shadow-lg">
-                  <PackerMascot size={28} />
-                  <span>
-                    {t(language, {
-                      tr: "Türkiye’nin 81 İli • %100 Yerel Rehber",
-                      en: "All 81 Provinces of Turkey • 100% Local Guide",
-                      de: "Alle 81 Provinzen der Türkei • 100 % Lokaler Guide",
-                      pl: "Wszystkie 81 prowincji Turcji • 100% lokalny przewodnik",
-                      ru: "Все 81 провинция Турции • 100% локальный гид",
-                      nl: "Alle 81 provincies van Turkije • 100% lokale gids",
-                      lt: "Visos 81 Turkijos provincijos • 100 % vietinis gidas",
-                    })}
-                  </span>
-                </div>
-
                 <h1 className="font-[family-name:var(--font-display)] text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-white leading-[1.08] drop-shadow-sm">
                   {language === "tr" ? (
                     <>
@@ -401,34 +386,6 @@ export default function HomeLanding({
                     </div>
                   )}
                 </form>
-
-                {/* Quick Jump Chips */}
-                <div className="flex flex-wrap items-center gap-2 pt-1">
-                  <span className="text-xs font-semibold text-slate-300 mr-1">
-                    {t(language, {
-                      tr: "Hızlı Başla:",
-                      en: "Quick Jump:",
-                      de: "Schnellstart:",
-                      pl: "Szybki wybór:",
-                  ru: "Быстрый переход:",
-                  nl: "Snelle sprong:",
-                  lt: "Greitasis perėjimas:",
-                    })}
-                  </span>
-                  {featuredCities.slice(0, 6).map((city) => (
-                    <button
-                      key={city.id}
-                      type="button"
-                      onClick={() => onSelectCity(city.id)}
-                      className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 backdrop-blur-md px-3 py-1.5 text-xs font-bold text-white shadow-sm transition hover:border-[#F56A00] hover:bg-[#F56A00] cursor-pointer"
-                    >
-                      <span className="text-[10px] font-extrabold text-[#F56A00] group-hover:text-white">
-                        {city.plateCode}
-                      </span>
-                      <span>{city.name[language]}</span>
-                    </button>
-                  ))}
-                </div>
               </div>
 
               {/* Right Visual — Meet Packer Glassmorphic Showcase */}
@@ -878,86 +835,6 @@ export default function HomeLanding({
                 </p>
               </button>
             </div>
-          </div>
-        </section>
-
-        {/* All 81 Provinces Directory */}
-        <section className="mx-auto max-w-6xl px-4 sm:px-6 py-12">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
-            <div>
-              <h2 className="font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold text-[#0F2233]">
-                {t(language, {
-                  tr: "Türkiye’nin 81 İli",
-                  en: "All 81 Provinces of Turkey",
-                  de: "Alle 81 Provinzen der Türkei",
-                  pl: "Wszystkie 81 prowincji Turcji",
-                  ru: "Все 81 провинция Турции",
-                  nl: "Alle 81 provincies van Turkije",
-                  lt: "Visos 81 Turkijos provincijos",
-                })}
-              </h2>
-              <p className="mt-1 text-sm text-slate-600">
-                {t(language, {
-                  tr: "Bölgeye göre filtrele, 01 Adana’dan 81 Düzce’ye dilediğin şehri aç.",
-                  en: "Filter by region and jump into any province from 01 Adana to 81 Düzce.",
-                  de: "Nach Region filtern und jede Provinz von 01 Adana bis 81 Düzce öffnen.",
-                  pl: "Filtruj według regionu i otwórz dowolną prowincję od 01 Adana po 81 Düzce.",
-                  ru: "Фильтруйте по регионам и переходите к любой провинции от 01 Адана до 81 Дюздже.",
-                  nl: "Filter op regio en spring naar elke provincie van 01 Adana tot 81 Düzce.",
-                  lt: "Filtruokite pagal regioną ir pereikite į bet kurią provinciją nuo 01 Adanos iki 81 Düzce.",
-                })}
-              </p>
-            </div>
-          </div>
-
-          {/* Region Filter Pills */}
-          <div className="flex flex-wrap gap-1.5 mb-5">
-            {REGIONS.map((region) => {
-              const active = activeRegion === region.id;
-              return (
-                <button
-                  key={region.id}
-                  type="button"
-                  onClick={() => setActiveRegion(region.id)}
-                  className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition cursor-pointer ${
-                    active
-                      ? "bg-[#14212E] text-white shadow-xs"
-                      : "border border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:text-[#14212E]"
-                  }`}
-                >
-                  {region.label[language]}
-                </button>
-              );
-            })}
-          </div>
-
-          {/* Compact 81-City Grid */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2">
-            {regionCities.map((city) => {
-              const pCount = placesCountByCity[city.id] ?? 0;
-              return (
-                <button
-                  key={city.id}
-                  type="button"
-                  onClick={() => onSelectCity(city.id)}
-                  className="group flex items-center justify-between gap-2 rounded-2xl border border-slate-200/80 bg-white px-3 py-2.5 text-left transition hover:border-[#D95D39]/50 hover:bg-[#FDF0EB]/50 cursor-pointer"
-                >
-                  <div className="flex items-center gap-2 min-w-0">
-                    <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-[#14212E]/90 text-[10px] font-extrabold text-white group-hover:bg-[#D95D39] transition">
-                      {city.plateCode}
-                    </span>
-                    <span className="text-xs font-bold text-[#14212E] truncate">
-                      {city.name[language]}
-                    </span>
-                  </div>
-                  {pCount > 0 && (
-                    <span className="shrink-0 text-[10px] font-semibold text-slate-400">
-                      {pCount}
-                    </span>
-                  )}
-                </button>
-              );
-            })}
           </div>
         </section>
       </main>
