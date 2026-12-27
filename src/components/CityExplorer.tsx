@@ -108,6 +108,44 @@ const DEFAULT_ROUTES: Record<string, string[]> = {
   istanbul: ["ist-ayasofya", "ist-yerebatan", "ist-kapalicarsi"],
 };
 
+const MONTH_LABELS: Record<Language, string[]> = {
+  tr: ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"],
+  en: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  de: ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"],
+  pl: ["Sty", "Lut", "Mar", "Kwi", "Maj", "Cze", "Lip", "Sie", "Wrz", "Paź", "Lis", "Gru"],
+  ru: ["Янв", "Фев", "Мар", "Апр", "Май", "Июн", "Июл", "Авг", "Сен", "Окт", "Ноя", "Дек"],
+  nl: ["Jan", "Feb", "Mrt", "Apr", "Mei", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dec"],
+  lt: ["Sau", "Vas", "Kov", "Bal", "Geg", "Bir", "Lie", "Rgp", "Rgs", "Spa", "Lap", "Grd"],
+};
+
+const EN_MONTH_INDEX: Record<string, number> = {
+  jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5,
+  jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11,
+};
+
+function getBestMonthSet(bestTimeEn: string): Set<number> {
+  const active = new Set<number>();
+  const lower = (bestTimeEn || "").toLowerCase();
+  if (lower.includes("winter")) {
+    active.add(11);
+    active.add(0);
+    active.add(1);
+  }
+  const regex = /(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\s*[–\-]\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/g;
+  let match: RegExpExecArray | null;
+  while ((match = regex.exec(lower)) !== null) {
+    const start = EN_MONTH_INDEX[match[1]];
+    const end = EN_MONTH_INDEX[match[2]];
+    if (start <= end) {
+      for (let m = start; m <= end; m++) active.add(m);
+    } else {
+      for (let m = start; m < 12; m++) active.add(m);
+      for (let m = 0; m <= end; m++) active.add(m);
+    }
+  }
+  return active;
+}
+
 export default function CityExplorer({
   initialCityId,
 }: {
@@ -1278,23 +1316,42 @@ export default function CityExplorer({
             </div>
             </div>
 
-            {/* Quick Local Practical Info Strip */}
-            <div className="grid grid-cols-1 gap-2 border-b border-slate-200/70 bg-white px-4 py-3 text-[11px] text-slate-600">
-              <div className="flex items-center gap-2">
-                <Calendar className="w-3.5 h-3.5 shrink-0 text-[#D95D39]" />
-                <span>
-                  <strong className="text-[#14212E]">
-                    {t(language, {"tr":"En iyi dönem:","en":"Best season:","de":"Beste Reisezeit:","pl":"Najlepsza pora:","ru":"Лучший сезон:","nl":"Beste seizoen:","lt":"Geriausias sezonas:"})}
-                  </strong>{" "}
+            {/* Visual 12-Month Best Season Strip */}
+            <div className="border-b border-slate-200/70 bg-white px-3.5 py-3">
+              <div className="flex items-center justify-between gap-2 mb-2">
+                <div className="flex items-center gap-1.5 text-[11px] font-bold text-[#14212E]">
+                  <Calendar className="w-3.5 h-3.5 shrink-0 text-[#F56A00]" />
+                  <span>
+                    {t(language, {"tr":"En İyi Dönem","en":"Best Season","de":"Beste Reisezeit","pl":"Najlepsza pora","ru":"Лучший сезон","nl":"Beste seizoen","lt":"Geriausias sezonas"})}
+                  </span>
+                </div>
+                <span className="text-[10px] font-semibold text-slate-400">
                   {activeCity.bestTime[language]}
                 </span>
               </div>
-              <div className="flex items-start gap-2">
-                <TrainFront className="w-3.5 h-3.5 shrink-0 text-[#1B6B84] mt-0.5" />
-                <span className="leading-snug">
-                  {activeCity.transportTip[language]}
-                </span>
-              </div>
+              {(() => {
+                const bestMonths = getBestMonthSet(activeCity.bestTime.en);
+                const labels = MONTH_LABELS[language] ?? MONTH_LABELS.en;
+                return (
+                  <div className="grid grid-cols-6 gap-1.5">
+                    {labels.map((label, idx) => {
+                      const isBest = bestMonths.has(idx);
+                      return (
+                        <div
+                          key={idx}
+                          className={`flex items-center justify-center rounded-lg py-1 text-[10px] font-bold tracking-tight transition ${
+                            isBest
+                              ? "bg-[#F56A00] text-white shadow-xs shadow-[#F56A00]/30"
+                              : "bg-slate-100 text-slate-400"
+                          }`}
+                        >
+                          {label}
+                        </div>
+                      );
+                    })}
+                  </div>
+                );
+              })()}
             </div>
 
             {sidebarTab === "dishes" ? (
