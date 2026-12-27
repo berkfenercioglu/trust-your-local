@@ -280,7 +280,8 @@
       "nl": "Het centrum van Amasya is gemakkelijk te voet te verkennen; regionale minibuses of een huurauto werken het best voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinę Amasiją lengva apžiūrėti pėsčiomis; norint nuvykti į netoliese esančius gamtos parkus ir senovines vietas, geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/amasya.jpg"
   },
   {
     "id": "ankara",
@@ -450,7 +451,8 @@
       "nl": "Het centrum van Artvin is gemakkelijk te voet te verkennen; regionale minibuses of een huurauto werken het best voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Artviną lengva apžiūrėti pėsčiomis; norint nuvykti į netoliese esančius gamtos parkus ir senovines vietas, geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/artvin.jpg"
   },
   {
     "id": "aydin",
@@ -789,7 +791,8 @@
       "nl": "Het centrum van Bolu is gemakkelijk te voet te verkennen; regionale minibussen of een huurauto werken het best voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Bolu lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėms vietovėms geriausiai tinka vietiniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/bolu.jpg"
   },
   {
     "id": "burdur",
@@ -1073,7 +1076,8 @@
       "nl": "Het centrum van Çorum is gemakkelijk te voet te verkennen; regionale minibussen of een huurauto werken het best voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Čorumą lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėms vietovėms geriausiai tinka vietiniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/corum.jpg"
   },
   {
     "id": "denizli",
@@ -1582,7 +1586,8 @@
       "nl": "Het centrum van Giresun is gemakkelijk te voet te verkennen; regionale minibussen of een huurauto werken het best voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Giresuną lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėms vietovėms geriausiai tinka vietiniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/giresun.jpg"
   },
   {
     "id": "gumushane",
@@ -3734,7 +3739,8 @@
       "nl": "Centraal Yozgat is eenvoudig te voet te verkennen; regionale minibussen of een huurauto werken het beste voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Jozgatą lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėms vietovėms geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#B97919"
+    "accentColor": "#B97919",
+    "heroImage": "/images/cities/yozgat.jpg"
   },
   {
     "id": "zonguldak",
