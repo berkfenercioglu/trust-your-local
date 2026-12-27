@@ -1044,12 +1044,12 @@ export default function CityExplorer({
             type="button"
             onClick={handleGoHome}
             title={t(language, {"tr":"Ana Sayfaya Dön","en":"Back to Home","de":"Zurück zur Startseite","pl":"Powrót do strony głównej","ru":"На главную","nl":"Terug naar home","lt":"Atgal į pradžią"})}
-            className="pointer-events-auto flex items-center shrink-0 rounded-2xl bg-white/95 backdrop-blur-xl px-2.5 py-1 shadow-lg shadow-slate-950/15 ring-1 ring-white/40 transition hover:scale-[1.02] cursor-pointer"
+            className="pointer-events-auto flex items-center shrink-0 rounded-2xl transition hover:scale-[1.03] cursor-pointer drop-shadow-md"
           >
             <img
               src="/images/logo.png"
               alt="Trust Your Local"
-              className="h-8 sm:h-9 w-auto object-contain select-none"
+              className="h-9 sm:h-10 w-auto object-contain select-none"
             />
           </button>
 
@@ -1131,9 +1131,9 @@ export default function CityExplorer({
         >
           <div className="flex-1 overflow-y-auto bg-[#FAF8F5] custom-scroll">
             {/* Editorial City Hero Banner with Floating Frosted-Glass Section Dock */}
-            <div className="px-3 pt-[74px] pb-2">
+            <div className="pb-2">
             <div
-              className="relative h-72 sm:h-80 w-full overflow-hidden rounded-[28px] bg-[#14212E] shadow-xl shadow-slate-950/25 ring-1 ring-white/10"
+              className="relative h-80 sm:h-[340px] w-full overflow-hidden rounded-b-[28px] bg-[#14212E] shadow-xl shadow-slate-950/25"
               style={
                 !activeCity.heroImage
                   ? {
