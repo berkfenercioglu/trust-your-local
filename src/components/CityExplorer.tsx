@@ -1034,22 +1034,22 @@ export default function CityExplorer({
   }
 
   return (
-    <div className="flex h-[100dvh] w-full flex-col overflow-hidden bg-[#FAF8F5]">
+    <div className="relative flex h-[100dvh] w-full flex-col overflow-hidden bg-[#FAF8F5]">
       <PackerSplash />
-      {/* Top Navigation Header */}
-      <header className="z-[500] shrink-0 border-b border-slate-200/80 bg-white safe-top">
-        <div className="flex h-16 items-center justify-between gap-1.5 sm:gap-3 px-2.5 sm:px-4 lg:px-6">
+      {/* Floating Seamless Frosted-Glass Header over Full-Height Map & Hero */}
+      <header className="pointer-events-none absolute top-0 inset-x-0 z-[500] safe-top">
+        <div className="flex h-16 items-center justify-between gap-1.5 sm:gap-3 px-3 sm:px-4 lg:px-5 pt-1.5">
           {/* Brand Logo (click to return to Homepage) */}
           <button
             type="button"
             onClick={handleGoHome}
             title={t(language, {"tr":"Ana Sayfaya Dön","en":"Back to Home","de":"Zurück zur Startseite","pl":"Powrót do strony głównej","ru":"На главную","nl":"Terug naar home","lt":"Atgal į pradžią"})}
-            className="flex items-center shrink-0 rounded-xl transition hover:opacity-85 cursor-pointer"
+            className="pointer-events-auto flex items-center shrink-0 rounded-2xl bg-white/95 backdrop-blur-xl px-2.5 py-1 shadow-lg shadow-slate-950/15 ring-1 ring-white/40 transition hover:scale-[1.02] cursor-pointer"
           >
             <img
               src="/images/logo.png"
               alt="Trust Your Local"
-              className="h-9 sm:h-11 lg:h-12 w-auto object-contain select-none"
+              className="h-8 sm:h-9 w-auto object-contain select-none"
             />
           </button>
 
@@ -1057,7 +1057,7 @@ export default function CityExplorer({
           <button
             type="button"
             onClick={() => setIsCityPickerOpen(true)}
-            className="inline-flex min-w-0 flex-1 sm:flex-none items-center gap-1.5 sm:gap-2 rounded-2xl bg-[#14212E] px-3 sm:px-4 py-1.5 sm:py-2 text-xs font-bold text-white shadow-sm transition hover:bg-[#1f3347] cursor-pointer"
+            className="pointer-events-auto inline-flex min-w-0 flex-1 sm:flex-none items-center gap-1.5 sm:gap-2 rounded-2xl bg-[#0F2233]/85 backdrop-blur-xl px-3.5 sm:px-4 py-2 text-xs font-bold text-white shadow-lg shadow-slate-950/25 ring-1 ring-white/20 transition hover:bg-[#163047] cursor-pointer"
           >
             <Compass className="w-3.5 h-3.5 shrink-0 text-[#F56A00]" />
             <span className="min-w-0 flex-1 sm:flex-none sm:max-w-[180px] truncate text-left">
@@ -1070,16 +1070,16 @@ export default function CityExplorer({
           </button>
 
           {/* Right Action Controls */}
-          <div className="flex items-center gap-1 sm:gap-2 shrink-0">
+          <div className="pointer-events-auto flex items-center gap-1.5 sm:gap-2 shrink-0 rounded-2xl bg-[#0F2233]/80 backdrop-blur-xl px-1.5 py-1 shadow-lg shadow-slate-950/25 ring-1 ring-white/20">
             <button
               type="button"
               onClick={() => setIsCurrencyOpen(true)}
               title={
                 t(language, {"tr":"TCMB Günlük Döviz Kurları","en":"Official Central Bank Exchange Rates","de":"Offizielle Zentralbank-Wechselkurse","pl":"Oficjalne kursy Banku Centralnego","ru":"Официальные курсы ЦБ","nl":"Officiële wisselkoersen Centrale Bank","lt":"Oficialūs Centrinio banko valiutų kursai"})
               }
-              className="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-emerald-50 px-2 sm:px-3 py-1.5 sm:py-2 text-xs font-bold text-emerald-800 ring-1 ring-emerald-200/80 transition hover:bg-emerald-100 cursor-pointer"
+              className="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-emerald-500/20 px-2.5 py-1.5 text-xs font-bold text-emerald-200 ring-1 ring-emerald-400/30 transition hover:bg-emerald-500/30 cursor-pointer"
             >
-              <Banknote className="w-4 h-4 text-emerald-700" />
+              <Banknote className="w-4 h-4 text-emerald-300" />
               <span className="hidden sm:inline">
                 {t(language, {"tr":"Döviz","en":"FX","de":"Währ.","pl":"Waluty","ru":"Курсы","nl":"Valuta","lt":"Valiutos"})}
               </span>
@@ -1088,14 +1088,14 @@ export default function CityExplorer({
             <button
               type="button"
               onClick={() => setIsRouteDrawerOpen(true)}
-              className="relative hidden sm:inline-flex items-center gap-1 sm:gap-1.5 rounded-xl bg-[#FDF0EB] px-2 sm:px-3 py-1.5 sm:py-2 text-xs font-bold text-[#B84726] ring-1 ring-[#D95D39]/20 transition hover:bg-[#FBE4DA] cursor-pointer"
+              className="relative hidden sm:inline-flex items-center gap-1 sm:gap-1.5 rounded-xl bg-[#F56A00]/20 px-2.5 py-1.5 text-xs font-bold text-orange-200 ring-1 ring-[#F56A00]/35 transition hover:bg-[#F56A00]/35 cursor-pointer"
             >
-              <RouteIcon className="w-4 h-4" />
+              <RouteIcon className="w-4 h-4 text-[#F56A00]" />
               <span className="hidden sm:inline">
                 {t(language, {"tr":"Rotam","en":"My Trip","de":"Meine Reise","pl":"Moja podróż","ru":"Моя поездка","nl":"Mijn reis","lt":"Mano kelionė"})}
               </span>
               {currentCityRouteStops.length > 0 && (
-                <span className="ml-0.5 inline-flex h-4.5 min-w-4.5 sm:h-5 sm:min-w-5 items-center justify-center rounded-full bg-[#D95D39] px-1 sm:px-1.5 text-[10px] sm:text-[11px] font-bold text-white">
+                <span className="ml-0.5 inline-flex h-4.5 min-w-4.5 sm:h-5 sm:min-w-5 items-center justify-center rounded-full bg-[#F56A00] px-1 sm:px-1.5 text-[10px] sm:text-[11px] font-bold text-white">
                   {currentCityRouteStops.length}
                 </span>
               )}
@@ -1111,7 +1111,7 @@ export default function CityExplorer({
                 title={
                   t(language, {"tr":"Admin Modu Aktif (Çıkış için tıklayın)","en":"Admin Mode Active","de":"Admin-Modus aktiv","pl":"Tryb administratora aktywny","ru":"Режим администратора активен","nl":"Beheerdersmodus actief","lt":"Administratoriaus režimas įjungtas"})
                 }
-                className="inline-flex items-center gap-1 rounded-xl bg-[#14212E] px-2 sm:px-2.5 py-1.5 sm:py-2 text-xs font-bold text-emerald-300 shadow-xs transition hover:bg-[#1f3347] cursor-pointer"
+                className="inline-flex items-center gap-1 rounded-xl bg-white/10 px-2 sm:px-2.5 py-1.5 text-xs font-bold text-emerald-300 shadow-xs transition hover:bg-white/20 cursor-pointer"
               >
                 <ShieldCheck className="w-3.5 h-3.5" />
                 <span className="hidden md:inline">Admin</span>
@@ -1131,7 +1131,7 @@ export default function CityExplorer({
         >
           <div className="flex-1 overflow-y-auto bg-[#FAF8F5] custom-scroll">
             {/* Editorial City Hero Banner with Floating Frosted-Glass Section Dock */}
-            <div className="px-3 pt-3 pb-2">
+            <div className="px-3 pt-[74px] pb-2">
             <div
               className="relative h-72 sm:h-80 w-full overflow-hidden rounded-[28px] bg-[#14212E] shadow-xl shadow-slate-950/25 ring-1 ring-white/10"
               style={

@@ -507,7 +507,7 @@ export default function InteractiveMap({
       )}
 
       {/* Top-right floating map controls */}
-      <div className="absolute top-4 right-4 z-[400] flex flex-col gap-2">
+      <div className="absolute top-[74px] right-4 z-[400] flex flex-col gap-2">
         {onRequestLocation && (
           <button
             type="button"
