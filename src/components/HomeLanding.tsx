@@ -197,14 +197,23 @@ export default function HomeLanding({
         style={{ WebkitOverflowScrolling: "touch", touchAction: "pan-y" }}
       >
       <main>
-        {/* Hero Section */}
-        <section className="relative overflow-hidden border-b border-slate-200/70 bg-gradient-to-b from-white via-[#FAF8F5] to-[#F4EFE8]">
+        {/* Cinematic Full-Bleed Travel Hero Section */}
+        <section className="relative overflow-hidden bg-[#08131E]">
+          {/* Full-bleed Cappadocia illustrated backdrop */}
+          <img
+            src="/images/cities/nevsehir.jpg"
+            alt=""
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-55 scale-105"
+          />
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#08131E]/80 via-[#0F2233]/72 to-[#08131E]/95" />
+          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_75%_30%,rgba(245,106,0,0.22),transparent_55%)]" />
 
-          <div className="relative mx-auto max-w-6xl px-4 sm:px-6 py-10 sm:py-14 lg:py-16">
+          <div className="relative mx-auto max-w-6xl px-4 sm:px-6 py-12 sm:py-16 lg:py-20">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
               {/* Left Copy & Instant City Search */}
               <div className="lg:col-span-7 space-y-6">
-                <div className="inline-flex items-center gap-2 rounded-full border border-[#D95D39]/25 bg-[#FDF0EB] pl-1.5 pr-3.5 py-1 text-xs font-bold text-[#B84726]">
+                <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-md pl-1.5 pr-4 py-1 text-xs font-bold text-white shadow-lg">
                   <PackerMascot size={28} />
                   <span>
                     {t(language, {
@@ -219,53 +228,53 @@ export default function HomeLanding({
                   </span>
                 </div>
 
-                <h1 className="font-[family-name:var(--font-display)] text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[#0F2233] leading-[1.12]">
+                <h1 className="font-[family-name:var(--font-display)] text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-white leading-[1.08] drop-shadow-sm">
                   {language === "tr" ? (
                     <>
                       Türkiye’yi turist gibi değil,{" "}
-                      <span className="text-[#D95D39]">yerlisi gibi</span>{" "}
+                      <span className="text-[#F56A00]">yerlisi gibi</span>{" "}
                       keşfet.
                     </>
                   ) : language === "de" ? (
                     <>
                       Entdecke die Türkei{" "}
-                      <span className="text-[#D95D39]">wie ein Einheimischer</span>,
+                      <span className="text-[#F56A00]">wie ein Einheimischer</span>,
                       nicht wie ein Tourist.
                     </>
                   ) : language === "pl" ? (
                     <>
                       Odkrywaj Turcję{" "}
-                      <span className="text-[#D95D39]">jak lokalny mieszkaniec</span>,
+                      <span className="text-[#F56A00]">jak lokalny mieszkaniec</span>,
                       nie jak turysta.
                     </>
                   ) : language === "ru" ? (
                     <>
                       Откройте Турцию{" "}
-                      <span className="text-[#D95D39]">как местный житель</span>,
+                      <span className="text-[#F56A00]">как местный житель</span>,
                       а не как турист.
                     </>
                   ) : language === "nl" ? (
                     <>
                       Ontdek Turkije{" "}
-                      <span className="text-[#D95D39]">als een local</span>, niet
+                      <span className="text-[#F56A00]">als een local</span>, niet
                       als een toerist.
                     </>
                   ) : language === "lt" ? (
                     <>
                       Atraskite Turkiją{" "}
-                      <span className="text-[#D95D39]">kaip vietinis</span>, o ne
+                      <span className="text-[#F56A00]">kaip vietinis</span>, o ne
                       kaip turistas.
                     </>
                   ) : (
                     <>
                       Explore Turkey{" "}
-                      <span className="text-[#D95D39]">like a local</span>, not
+                      <span className="text-[#F56A00]">like a local</span>, not
                       a tourist.
                     </>
                   )}
                 </h1>
 
-                <p className="max-w-xl text-sm sm:text-base leading-relaxed text-slate-600">
+                <p className="max-w-xl text-sm sm:text-base leading-relaxed text-slate-200/90">
                   {t(language, {
                     tr: "Merhaba, ben Packer! 81 ilde turist tuzaklarından uzak, gerçek fotoğraflı mekanlar, yöresel tatlar, ulaşım kartları ve canlı TCMB döviz kalkanıyla Türkiye’yi birlikte keşfedelim.",
                     en: "Hi, I’m Packer! Let’s explore all 81 provinces of Turkey together—real-photo local spots, regional food, transit cards, and a live Central Bank FX scam shield, zero tourist traps.",
@@ -395,7 +404,7 @@ export default function HomeLanding({
 
                 {/* Quick Jump Chips */}
                 <div className="flex flex-wrap items-center gap-2 pt-1">
-                  <span className="text-xs font-semibold text-slate-500 mr-1">
+                  <span className="text-xs font-semibold text-slate-300 mr-1">
                     {t(language, {
                       tr: "Hızlı Başla:",
                       en: "Quick Jump:",
@@ -411,9 +420,9 @@ export default function HomeLanding({
                       key={city.id}
                       type="button"
                       onClick={() => onSelectCity(city.id)}
-                      className="inline-flex items-center gap-1.5 rounded-full border border-slate-200/90 bg-white px-3 py-1.5 text-xs font-bold text-[#14212E] shadow-2xs transition hover:border-[#D95D39]/50 hover:bg-[#FDF0EB] hover:text-[#B84726] cursor-pointer"
+                      className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 backdrop-blur-md px-3 py-1.5 text-xs font-bold text-white shadow-sm transition hover:border-[#F56A00] hover:bg-[#F56A00] cursor-pointer"
                     >
-                      <span className="text-[10px] font-extrabold text-[#D95D39]">
+                      <span className="text-[10px] font-extrabold text-[#F56A00] group-hover:text-white">
                         {city.plateCode}
                       </span>
                       <span>{city.name[language]}</span>
@@ -422,9 +431,9 @@ export default function HomeLanding({
                 </div>
               </div>
 
-              {/* Right Visual — Meet Packer Hero Showcase */}
+              {/* Right Visual — Meet Packer Glassmorphic Showcase */}
               <div className="lg:col-span-5">
-                <div className="relative rounded-3xl border border-slate-200/90 bg-white p-4 shadow-xl shadow-slate-900/8">
+                <div className="relative rounded-[32px] border border-white/20 bg-white/10 backdrop-blur-xl p-4 shadow-2xl shadow-black/40">
                   <div className="relative flex flex-col items-center justify-center overflow-hidden rounded-2xl bg-gradient-to-b from-[#FFFDFB] via-[#FDF5F0]/55 to-[#FAF8F5] px-4 pt-5 pb-4 text-center border border-[#F3D8C8]/70">
                     <div className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1 text-[11px] font-extrabold text-[#B84726] ring-1 ring-[#F3D8C8] shadow-2xs">
                       <span>
