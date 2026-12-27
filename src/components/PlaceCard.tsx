@@ -63,15 +63,15 @@ export default function PlaceCard({
           onSelect();
         }
       }}
-      className={`group relative overflow-hidden rounded-2xl border transition-all duration-200 cursor-pointer ${
+      className={`group relative overflow-hidden rounded-[24px] border transition-all duration-300 cursor-pointer ${
         isSelected
-          ? "border-[#D95D39] bg-white shadow-md shadow-[#D95D39]/10 ring-2 ring-[#D95D39]/20"
-          : "border-slate-200/80 bg-white hover:border-slate-300 hover:shadow-md hover:shadow-slate-900/5"
+          ? "border-[#F56A00] bg-white shadow-lg shadow-[#F56A00]/15 ring-2 ring-[#F56A00]/25"
+          : "border-slate-200/80 bg-white shadow-sm hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-xl hover:shadow-slate-900/10"
       }`}
     >
       {/* Real Place Photo Header */}
       {showImage && (
-        <div className="relative h-36 w-full overflow-hidden bg-slate-100">
+        <div className="relative h-44 w-full overflow-hidden bg-slate-100">
           <img
             src={place.imageUrl}
             alt={place.name?.[language] ?? place.name?.tr ?? ""}
@@ -80,27 +80,38 @@ export default function PlaceCard({
             onError={() => setImgError(true)}
             className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
           />
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/45 via-transparent to-slate-950/15" />
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/65 via-slate-950/10 to-slate-950/20" />
 
-          {/* Floating Category + MustSee Badges over Photo */}
+          {/* Floating Frosted-Glass Category + MustSee Badges over Photo */}
           <div className="absolute left-3 top-3 flex flex-wrap items-center gap-1.5">
-            <span
-              className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold shadow-sm"
-              style={{
-                color: categoryMeta.textColor,
-              }}
-            >
-              <CategoryIcon category={place.category} className="w-3 h-3" />
+            <span className="inline-flex items-center gap-1 rounded-full bg-[#0F2233]/75 backdrop-blur-md px-2.5 py-1 text-[11px] font-semibold text-white ring-1 ring-white/20 shadow-sm">
+              <CategoryIcon category={place.category} className="w-3 h-3 text-[#F56A00]" />
               {categoryMeta.label[language]}
             </span>
 
             {place.mustSee && (
-              <span className="inline-flex items-center gap-1 rounded-full bg-amber-400/95 px-2 py-1 text-[10px] font-extrabold text-[#14212E] shadow-sm">
+              <span className="inline-flex items-center gap-1 rounded-full bg-amber-400/95 px-2.5 py-1 text-[10px] font-extrabold text-[#0F2233] shadow-sm">
                 <Sparkles className="w-3 h-3" />
                 {t(language, {"tr":"Öne Çıkan","en":"Must See","de":"Ein Muss","pl":"Trzeba zobaczyć","ru":"Must See","nl":"Zeker zien","lt":"Būtina pamatyti"})}
               </span>
             )}
           </div>
+
+          {/* Floating Frosted-Glass Favorite Button (Envato Travel Kit style) */}
+          {!isManageMode && (
+            <button
+              type="button"
+              onClick={onToggleFavorite}
+              aria-label={t(language, {"tr":"Favori","en":"Favorite","de":"Favorit","pl":"Ulubione","ru":"Избранное","nl":"Favoriet","lt":"Mėgstamiausias"})}
+              className={`absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full backdrop-blur-md ring-1 transition cursor-pointer ${
+                isFavorite
+                  ? "bg-rose-500 text-white ring-rose-400/50 shadow-md"
+                  : "bg-[#0F2233]/60 text-white ring-white/25 hover:bg-[#0F2233]/85"
+              }`}
+            >
+              <Heart className={`w-4 h-4 ${isFavorite ? "fill-current" : ""}`} />
+            </button>
+          )}
         </div>
       )}
 

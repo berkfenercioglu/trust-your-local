@@ -1133,8 +1133,9 @@ export default function CityExplorer({
         >
           <div className="flex-1 overflow-y-auto bg-[#FAF8F5] custom-scroll">
             {/* Editorial City Hero Banner */}
+            <div className="px-3 pt-3 pb-1">
             <div
-              className="relative h-48 sm:h-52 w-full overflow-hidden bg-[#14212E]"
+              className="relative h-56 sm:h-64 w-full overflow-hidden rounded-[26px] bg-[#14212E] shadow-lg shadow-slate-950/20 ring-1 ring-white/10"
               style={
                 !activeCity.heroImage
                   ? {
@@ -1205,6 +1206,7 @@ export default function CityExplorer({
                 </p>
               </div>
             </div>
+            </div>
 
             {/* Quick Local Practical Info Strip */}
             <div className="grid grid-cols-1 gap-2 border-b border-slate-200/70 bg-white px-4 py-3 text-[11px] text-slate-600">
@@ -1226,8 +1228,8 @@ export default function CityExplorer({
             </div>
 
             {/* Sidebar Section Switcher: Keşfet / Ne Yenir / Tarih / Ortam / Ulaşım */}
-            <div className="border-b border-slate-200/80 bg-white px-2.5 py-2.5">
-              <div className="grid grid-cols-5 gap-1 rounded-xl bg-[#F3F0EB] p-1">
+            <div className="px-3 py-2.5">
+              <div className="grid grid-cols-5 gap-1 rounded-2xl bg-[#F3F0EB] p-1.5 shadow-sm ring-1 ring-slate-200/60">
                 <button
                   type="button"
                   onClick={() => setSidebarTab("places")}
