@@ -136,68 +136,12 @@ export default function HomeLanding({
 
   return (
     <div className="h-[100dvh] w-full overflow-hidden bg-[#FAF8F5] text-[#14212E] flex flex-col">
-      {/* Top Navbar */}
-      <header className="z-[400] shrink-0 border-b border-slate-200/80 bg-white safe-top">
-        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
-          <div className="flex items-center gap-2.5">
-            <img
-              src="/images/logo.png"
-              alt="Trust Your Local"
-              className="h-11 sm:h-12 w-auto object-contain select-none"
-            />
-          </div>
-
-          <div className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={onOpenCurrency}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-50 px-3 py-2 text-xs font-bold text-emerald-800 ring-1 ring-emerald-200/80 transition hover:bg-emerald-100 cursor-pointer"
-            >
-              <Banknote className="w-4 h-4 text-emerald-700" />
-              <span className="hidden sm:inline">
-                {t(language, {
-                  tr: "TCMB Döviz",
-                  en: "Official FX",
-                  de: "Wechselkurse",
-                  pl: "Kursy walut",
-                  ru: "Курсы ЦБ",
-                  nl: "Wisselkoersen",
-                  lt: "Valiutų kursai",
-                })}
-              </span>
-            </button>
-
-            <button
-              type="button"
-              onClick={onOpenCityPicker}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-[#14212E] px-3 sm:px-3.5 py-2 text-xs font-bold text-white shadow-xs transition hover:bg-[#1f3347] cursor-pointer"
-            >
-              <Compass className="w-3.5 h-3.5 text-[#F56A00]" />
-              <span>
-                {t(language, {
-                  tr: "81 İl",
-                  en: "81 Cities",
-                  de: "81 Städte",
-                  pl: "81 miast",
-                  ru: "81 город",
-                  nl: "81 steden",
-                  lt: "81 miestas",
-                })}
-              </span>
-            </button>
-
-            <ThemeToggle />
-            <LanguageSwitcher lang={language} onChange={onChangeLanguage} />
-          </div>
-        </div>
-      </header>
-
       <div
         className="flex-1 min-h-0 overflow-y-auto overflow-x-hidden overscroll-y-contain custom-scroll"
         style={{ WebkitOverflowScrolling: "touch", touchAction: "pan-y" }}
       >
       <main>
-        {/* Cinematic Full-Bleed Travel Hero Section */}
+        {/* Cinematic Full-Bleed Travel Hero Section (Seamless with Header) */}
         <section className="relative overflow-hidden bg-[#08131E]">
           {/* Full-bleed Cappadocia illustrated backdrop */}
           <img
@@ -209,7 +153,63 @@ export default function HomeLanding({
           <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#08131E]/80 via-[#0F2233]/72 to-[#08131E]/95" />
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_75%_30%,rgba(245,106,0,0.22),transparent_55%)]" />
 
-          <div className="relative mx-auto max-w-6xl px-4 sm:px-6 py-12 sm:py-16 lg:py-20">
+          {/* Seamless Integrated Transparent Header */}
+          <header className="relative z-[400] safe-top">
+            <div className="mx-auto flex h-18 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6 pt-2">
+              <div className="flex items-center gap-2.5 rounded-2xl bg-white/95 backdrop-blur-md px-3 py-1.5 shadow-md ring-1 ring-white/30">
+                <img
+                  src="/images/logo.png"
+                  alt="Trust Your Local"
+                  className="h-9 sm:h-10 w-auto object-contain select-none"
+                />
+              </div>
+
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={onOpenCurrency}
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-500/20 backdrop-blur-md px-3 py-2 text-xs font-bold text-emerald-200 ring-1 ring-emerald-400/35 transition hover:bg-emerald-500/30 cursor-pointer"
+                >
+                  <Banknote className="w-4 h-4 text-emerald-300" />
+                  <span className="hidden sm:inline">
+                    {t(language, {
+                      tr: "TCMB Döviz",
+                      en: "Official FX",
+                      de: "Wechselkurse",
+                      pl: "Kursy walut",
+                      ru: "Курсы ЦБ",
+                      nl: "Wisselkoersen",
+                      lt: "Valiutų kursai",
+                    })}
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={onOpenCityPicker}
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-white/15 backdrop-blur-md px-3 sm:px-3.5 py-2 text-xs font-bold text-white ring-1 ring-white/25 shadow-sm transition hover:bg-[#F56A00] hover:ring-[#F56A00] cursor-pointer"
+                >
+                  <Compass className="w-3.5 h-3.5 text-[#F56A00]" />
+                  <span>
+                    {t(language, {
+                      tr: "81 İl",
+                      en: "81 Cities",
+                      de: "81 Städte",
+                      pl: "81 miast",
+                      ru: "81 город",
+                      nl: "81 steden",
+                      lt: "81 miestas",
+                    })}
+                  </span>
+                </button>
+
+                <ThemeToggle />
+                <LanguageSwitcher lang={language} onChange={onChangeLanguage} />
+              </div>
+            </div>
+          </header>
+
+          <div className="relative mx-auto max-w-6xl px-4 sm:px-6 pt-8 pb-12 sm:pt-10 sm:pb-16 lg:pt-12 lg:pb-20">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
               {/* Left Copy & Instant City Search */}
               <div className="lg:col-span-7 space-y-6">
@@ -434,7 +434,10 @@ export default function HomeLanding({
               {/* Right Visual — Meet Packer Glassmorphic Showcase */}
               <div className="lg:col-span-5">
                 <div className="relative rounded-[32px] border border-white/20 bg-white/10 backdrop-blur-xl p-4 shadow-2xl shadow-black/40">
-                  <div className="relative flex flex-col items-center justify-center overflow-hidden rounded-2xl bg-gradient-to-b from-[#FFFDFB] via-[#FDF5F0]/55 to-[#FAF8F5] px-4 pt-5 pb-4 text-center border border-[#F3D8C8]/70">
+                  <div
+                    className="relative flex flex-col items-center justify-center overflow-hidden rounded-2xl px-4 pt-5 pb-4 text-center border border-[#F3D8C8]/70"
+                    style={{ backgroundColor: "#FFFFFF" }}
+                  >
                     <div className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1 text-[11px] font-extrabold text-[#B84726] ring-1 ring-[#F3D8C8] shadow-2xs">
                       <span>
                         {t(language, {
