@@ -1107,7 +1107,7 @@ export default function CityExplorer({
               {activeCity.name[language]}
             </span>
             <span className="hidden sm:inline-flex shrink-0 rounded-full bg-white/15 px-2 py-0.5 text-[10px] font-semibold text-white/90">
-              81 {t(language, {"tr":"İl","en":"Cities","de":"Städte","pl":"Miasta","ru":"Города","nl":"Steden","lt":"Miestai"})}
+              {t(language, {"tr":"Şehirler","en":"Cities","de":"Städte","pl":"Miasta","ru":"Города","nl":"Steden","lt":"Miestai"})}
             </span>
             <ChevronDown className="w-3.5 h-3.5 shrink-0 text-white/70" />
           </button>

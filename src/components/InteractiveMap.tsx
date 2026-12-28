@@ -560,7 +560,7 @@ export default function InteractiveMap({
               ? language === "tr"
                 ? `${city.name.tr}’ye Dön`
                 : `Back to ${city.name.en}`
-              : t(language, {"tr":"81 İl Haritası","en":"All 81 Provinces","de":"Alle 81 Provinzen","pl":"Wszystkie 81 prowincji","ru":"Все 81 провинция","nl":"Alle 81 provincies","lt":"Visos 81 provincijos"})}
+              : t(language, {"tr":"Tüm Şehirler","en":"All Cities","de":"Alle Städte","pl":"Wszystkie miasta","ru":"Все города","nl":"Alle steden","lt":"Visi miestai"})}
           </span>
         </button>
 
@@ -605,7 +605,7 @@ export default function InteractiveMap({
         <span className="h-2 w-2 rounded-full bg-[#F4A261]" />
         <span>
           {isTurkeyOverview
-            ? t(language, {"tr":"Türkiye 81 İl — Haritadan herhangi bir ile tıklayın","en":"All 81 Turkish Provinces — Click any pin to explore","de":"Alle 81 türkischen Provinzen – Klicken Sie auf einen Pin zum Erkunden","pl":"Wszystkie 81 prowincji Turcji – Kliknij pin, aby odkryć","ru":"Все 81 провинция Турции — Нажмите на метку, чтобы исследовать","nl":"Alle 81 Turkse provincies — Klik op een speld om te verkennen","lt":"Visos 81 Turkijos provincijos – Spustelėkite bet kurį smeigtuką, kad naršytumėte"})
+            ? t(language, {"tr":"Tüm Şehirler — Haritadan herhangi bir şehre tıklayın","en":"All Cities — Click any pin to explore","de":"Alle Städte – Klicken Sie auf einen Pin zum Erkunden","pl":"Wszystkie miasta – Kliknij pin, aby odkryć","ru":"Все города — Нажмите на метку, чтобы исследовать","nl":"Alle steden — Klik op een speld om te verkennen","lt":"Visi miestai – Spustelėkite bet kurį smeigtuką, kad naršytumėte"})
             : `${places.length} ${t(language, {
                 tr: `${city.name.tr} noktası haritada`,
                 en: `spots in ${city.name.en}`,

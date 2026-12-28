@@ -56,7 +56,7 @@ export default function CityPickerModal({
         <div className="flex items-center justify-between border-b border-slate-200/80 bg-white px-5 py-4">
           <div>
             <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#14212E]">
-              {t(language, {"tr":"Türkiye’nin 81 İlini Keşfet","en":"Explore All 81 Provinces of Turkey","de":"Alle 81 Provinzen der Türkei entdecken","pl":"Odkryj wszystkie 81 prowincji Turcji","ru":"Исследуйте все 81 провинцию Турции","nl":"Verken alle 81 provincies van Turkije","lt":"Naršykite visas 81 Turkijos provincijas"})}
+              {t(language, {"tr":"Şehirleri Keşfet","en":"Explore Cities","de":"Städte entdecken","pl":"Odkryj miasta","ru":"Исследуйте города","nl":"Verken steden","lt":"Naršykite miestus"})}
             </h2>
             <p className="text-xs text-slate-500 mt-0.5">
               {t(language, {"tr":"Gitmek istediğin şehri ara ve keşfetmeye başla.","en":"Search any city and start exploring like a local.","de":"Suche eine Stadt und entdecke sie wie ein Einheimischer.","pl":"Wyszukaj dowolne miasto i zacznij odkrywać jak lokalny mieszkaniec.","ru":"Найдите любой город и исследуйте его как местный житель.","nl":"Zoek een stad en ontdek haar als een local.","lt":"Ieškokite bet kurio miesto ir atraskite jį kaip vietinis."})}

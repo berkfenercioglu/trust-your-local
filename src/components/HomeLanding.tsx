@@ -192,13 +192,13 @@ export default function HomeLanding({
                   <Compass className="w-3.5 h-3.5 text-[#F56A00]" />
                   <span>
                     {t(language, {
-                      tr: "81 İl",
-                      en: "81 Cities",
-                      de: "81 Städte",
-                      pl: "81 miast",
-                      ru: "81 город",
-                      nl: "81 steden",
-                      lt: "81 miestas",
+                      tr: "Şehirler",
+                      en: "Cities",
+                      de: "Städte",
+                      pl: "Miasta",
+                      ru: "Города",
+                      nl: "Steden",
+                      lt: "Miestai",
                     })}
                   </span>
                 </button>
@@ -430,13 +430,13 @@ export default function HomeLanding({
             >
               <span>
                 {t(language, {
-                  tr: "81 İlin Tamamını Ara",
-                  en: "Search All 81 Provinces",
-                  de: "Alle 81 Provinzen durchsuchen",
-                  pl: "Przeszukaj wszystkie 81 prowincji",
-                  ru: "Поиск по всем 81 провинциям",
-                  nl: "Doorzoek alle 81 provincies",
-                  lt: "Ieškoti visose 81 provincijoje",
+                  tr: "Tüm Şehirleri Ara",
+                  en: "Search All Cities",
+                  de: "Alle Städte durchsuchen",
+                  pl: "Przeszukaj wszystkie miasta",
+                  ru: "Поиск по всем городам",
+                  nl: "Doorzoek alle steden",
+                  lt: "Ieškoti visuose miestuose",
                 })}
               </span>
               <ArrowRight className="w-3.5 h-3.5" />
