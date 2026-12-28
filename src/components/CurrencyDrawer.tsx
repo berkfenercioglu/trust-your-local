@@ -161,20 +161,15 @@ export default function CurrencyDrawer({
       <aside className="relative z-10 flex h-full w-full max-w-md flex-col bg-[#FAF8F5] shadow-2xl">
         {/* Header */}
         <div className="flex items-center justify-between border-b border-slate-200/80 bg-white px-5 py-4">
-          <div className="flex items-center gap-2.5">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 ring-1 ring-emerald-200/70">
-              <Landmark className="w-5 h-5" />
-            </div>
-            <div>
-              <h2 className="font-[family-name:var(--font-display)] text-lg font-bold text-[#14212E] leading-tight">
-                {t(language, {"tr":"TCMB Döviz & Güvenli Kur","en":"Central Bank FX & Scam Shield","de":"Zentralbank-Devisen & Betrugsschutz","pl":"Waluty Banku Centralnego i tarcza przed oszustwami","ru":"Валюты ЦБ и защита от мошенников","nl":"Centrale Bank FX & antifraudeschild","lt":"Centrinio banko valiuta ir apsauga nuo sukčiavimo"})}
-              </h2>
-              <p className="text-[11px] text-slate-500">
-                {data
-                  ? `${t(language, {"tr":"Resmi TCMB Bülteni","en":"Official TCMB","de":"Offizielle TCMB","pl":"Oficjalny TCMB","ru":"Официальный TCMB","nl":"Officiële TCMB","lt":"Oficialus TCMB"})}: ${data.date}`
-                  : t(language, {"tr":"Türkiye Cumhuriyet Merkez Bankası","en":"Central Bank of the Republic of Turkey","de":"Zentralbank der Republik Türkei","pl":"Centralny Bank Republiki Turcji","ru":"Центральный банк Турецкой Республики","nl":"Centrale Bank van de Republiek Turkije","lt":"Turkijos Respublikos centrinis bankas"})}
-              </p>
-            </div>
+          <div>
+            <h2 className="font-[family-name:var(--font-display)] text-lg font-bold text-[#14212E] leading-tight">
+              {t(language, {"tr":"TCMB Döviz & Güvenli Kur","en":"Central Bank FX & Scam Shield","de":"Zentralbank-Devisen & Betrugsschutz","pl":"Waluty Banku Centralnego i tarcza przed oszustwami","ru":"Валюты ЦБ и защита от мошенников","nl":"Centrale Bank FX & antifraudeschild","lt":"Centrinio banko valiuta ir apsauga nuo sukčiavimo"})}
+            </h2>
+            <p className="text-[11px] text-slate-500">
+              {data
+                ? `${t(language, {"tr":"Resmi TCMB Bülteni","en":"Official TCMB","de":"Offizielle TCMB","pl":"Oficjalny TCMB","ru":"Официальный TCMB","nl":"Officiële TCMB","lt":"Oficialus TCMB"})}: ${data.date}`
+                : t(language, {"tr":"Türkiye Cumhuriyet Merkez Bankası","en":"Central Bank of the Republic of Turkey","de":"Zentralbank der Republik Türkei","pl":"Centralny Bank Republiki Turcji","ru":"Центральный банк Турецкой Республики","nl":"Centrale Bank van de Republiek Turkije","lt":"Turkijos Respublikos centrinis bankas"})}
+            </p>
           </div>
 
           <div className="flex items-center gap-1.5">

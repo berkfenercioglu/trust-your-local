@@ -138,33 +138,28 @@ export default function PrivacyConsent({
           style={{ bottom: "calc(0.75rem + var(--admob-banner-height, 0px))" }}
         >
           <div className="rounded-3xl border border-slate-200/90 bg-white p-4 sm:p-5 shadow-2xl shadow-slate-950/20">
-            <div className="flex items-start gap-3">
-              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 ring-1 ring-emerald-200/80">
-                <ShieldCheck className="w-5 h-5" />
-              </div>
-              <div className="min-w-0">
-                <h2 className="text-sm font-bold text-[#14212E]">
+            <div className="min-w-0">
+              <h2 className="text-sm font-bold text-[#14212E]">
+                {language === "tr"
+                  ? "Gizlilik & Reklam Tercihleri (KVKK / GDPR)"
+                  : "Privacy & Ad Choices (GDPR / KVKK)"}
+              </h2>
+              <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                {language === "tr"
+                  ? "Favori ve rota kaydı yalnızca cihazında tutulur. Mobil uygulamada ücretsiz hizmet için Google AdMob banner reklamı gösterilir; kişiselleştirilmiş reklamı reddedebilirsin."
+                  : "Favorites and routes stay on your device only. The mobile app displays Google AdMob banner ads to stay free; you can opt out of personalized ads anytime."}
+              </p>
+              <a
+                href="/privacy"
+                className="mt-1.5 inline-flex items-center gap-1 text-[11px] font-bold text-[#D95D39] hover:underline"
+              >
+                <span>
                   {language === "tr"
-                    ? "Gizlilik & Reklam Tercihleri (KVKK / GDPR)"
-                    : "Privacy & Ad Choices (GDPR / KVKK)"}
-                </h2>
-                <p className="mt-1 text-xs leading-relaxed text-slate-600">
-                  {language === "tr"
-                    ? "Favori ve rota kaydı yalnızca cihazında tutulur. Mobil uygulamada ücretsiz hizmet için Google AdMob banner reklamı gösterilir; kişiselleştirilmiş reklamı reddedebilirsin."
-                    : "Favorites and routes stay on your device only. The mobile app displays Google AdMob banner ads to stay free; you can opt out of personalized ads anytime."}
-                </p>
-                <a
-                  href="/privacy"
-                  className="mt-1.5 inline-flex items-center gap-1 text-[11px] font-bold text-[#D95D39] hover:underline"
-                >
-                  <span>
-                    {language === "tr"
-                      ? "KVKK Aydınlatma Metni & Gizlilik Politikası"
-                      : "Read Full GDPR / KVKK Privacy Notice"}
-                  </span>
-                  <ExternalLink className="w-3 h-3" />
-                </a>
-              </div>
+                    ? "KVKK Aydınlatma Metni & Gizlilik Politikası"
+                    : "Read Full GDPR / KVKK Privacy Notice"}
+                </span>
+                <ExternalLink className="w-3 h-3" />
+              </a>
             </div>
 
             <div className="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-2">
@@ -207,22 +202,17 @@ export default function PrivacyConsent({
 
           <div className="relative z-10 w-full max-w-lg max-h-[88vh] overflow-y-auto custom-scroll rounded-3xl bg-white shadow-2xl ring-1 ring-slate-900/10">
             <div className="flex items-center justify-between border-b border-slate-100 px-5 py-4">
-              <div className="flex items-center gap-2.5">
-                <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700">
-                  <ShieldCheck className="w-5 h-5" />
-                </div>
-                <div>
-                  <h2 className="font-[family-name:var(--font-display)] text-base font-bold text-[#14212E]">
-                    {language === "tr"
-                      ? "KVKK & GDPR Gizlilik Merkezi"
-                      : "GDPR & KVKK Privacy Center"}
-                  </h2>
-                  <p className="text-[11px] text-slate-500">
-                    {language === "tr"
-                      ? "Tercihlerini yönet, verilerini indir veya sil"
-                      : "Manage consent, export, or erase your data"}
-                  </p>
-                </div>
+              <div>
+                <h2 className="font-[family-name:var(--font-display)] text-base font-bold text-[#14212E]">
+                  {language === "tr"
+                    ? "KVKK & GDPR Gizlilik Merkezi"
+                    : "GDPR & KVKK Privacy Center"}
+                </h2>
+                <p className="text-[11px] text-slate-500">
+                  {language === "tr"
+                    ? "Tercihlerini yönet, verilerini indir veya sil"
+                    : "Manage consent, export, or erase your data"}
+                </p>
               </div>
 
               <button

@@ -442,18 +442,13 @@ export default function CityDishesPanel({
       {/* UNESCO Creative City of Gastronomy Banner */}
       {unescoGastroCity && (
         <div className="rounded-2xl bg-gradient-to-br from-[#0077D4] to-[#0B4F8A] p-4 text-white shadow-md shadow-[#0077D4]/20 ring-1 ring-white/15">
-          <div className="flex items-start gap-3">
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/15 ring-1 ring-white/25">
-              <Landmark className="w-4.5 h-4.5 text-white" />
+          <div className="min-w-0">
+            <div className="text-xs font-extrabold tracking-wide">
+              {unescoGastroCity.title[language]}
             </div>
-            <div className="min-w-0">
-              <div className="text-xs font-extrabold tracking-wide">
-                {unescoGastroCity.title[language]}
-              </div>
-              <p className="mt-1 text-[11px] leading-relaxed text-sky-100">
-                {unescoGastroCity.subtitle[language]}
-              </p>
-            </div>
+            <p className="mt-1 text-[11px] leading-relaxed text-sky-100">
+              {unescoGastroCity.subtitle[language]}
+            </p>
           </div>
         </div>
       )}

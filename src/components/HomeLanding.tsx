@@ -549,10 +549,7 @@ export default function HomeLanding({
                 onClick={() => onSelectCity("denizli", "places")}
                 className="group rounded-3xl border border-slate-200/80 bg-[#FAF8F5] p-5 text-left transition hover:border-[#D95D39]/40 hover:bg-white hover:shadow-md cursor-pointer"
               >
-                <div className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-[#FDF0EB] text-[#D95D39]">
-                  <MapPin className="w-5 h-5" />
-                </div>
-                <h3 className="mt-3.5 text-sm font-bold text-[#0F2233]">
+                <h3 className="text-sm font-bold text-[#0F2233]">
                   {t(language, {
                     tr: "İnteraktif Harita & Rota Planlayıcı",
                     en: "Interactive Map & Route Planner",
@@ -581,10 +578,7 @@ export default function HomeLanding({
                 onClick={() => onSelectCity("denizli", "dishes")}
                 className="group rounded-3xl border border-slate-200/80 bg-[#FAF8F5] p-5 text-left transition hover:border-[#D95D39]/40 hover:bg-white hover:shadow-md cursor-pointer"
               >
-                <div className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-amber-50 text-amber-700">
-                  <Utensils className="w-5 h-5" />
-                </div>
-                <h3 className="mt-3.5 text-sm font-bold text-[#0F2233]">
+                <h3 className="text-sm font-bold text-[#0F2233]">
                   {t(language, {
                     tr: `Ne Yenir? (${totalDishes} Yöresel Lezzet)`,
                     en: `Local Food (${totalDishes} Regional Dishes)`,
@@ -613,10 +607,7 @@ export default function HomeLanding({
                 onClick={() => onSelectCity("denizli", "history")}
                 className="group rounded-3xl border border-slate-200/80 bg-[#FAF8F5] p-5 text-left transition hover:border-[#D95D39]/40 hover:bg-white hover:shadow-md cursor-pointer"
               >
-                <div className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-blue-50 text-blue-700">
-                  <BookOpen className="w-5 h-5" />
-                </div>
-                <h3 className="mt-3.5 text-sm font-bold text-[#0F2233]">
+                <h3 className="text-sm font-bold text-[#0F2233]">
                   {t(language, {
                     tr: "Kronolojik Şehir Tarihçesi",
                     en: "Chronological City History",
@@ -645,10 +636,7 @@ export default function HomeLanding({
                 onClick={() => onSelectCity("denizli", "facts")}
                 className="group rounded-3xl border border-slate-200/80 bg-[#FAF8F5] p-5 text-left transition hover:border-[#D95D39]/40 hover:bg-white hover:shadow-md cursor-pointer"
               >
-                <div className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-orange-50 text-orange-600">
-                  <Flame className="w-5 h-5" />
-                </div>
-                <h3 className="mt-3.5 text-sm font-bold text-[#0F2233]">
+                <h3 className="text-sm font-bold text-[#0F2233]">
                   {t(language, {
                     tr: `Biliyor muydun? (${totalFacts} Yerel Gerçek)`,
                     en: `Did You Know? (${totalFacts} Local Facts)`,
@@ -677,10 +665,7 @@ export default function HomeLanding({
                 onClick={() => onSelectCity("denizli", "transit")}
                 className="group rounded-3xl border border-slate-200/80 bg-[#FAF8F5] p-5 text-left transition hover:border-[#D95D39]/40 hover:bg-white hover:shadow-md cursor-pointer"
               >
-                <div className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-700">
-                  <TrainFront className="w-5 h-5" />
-                </div>
-                <h3 className="mt-3.5 text-sm font-bold text-[#0F2233]">
+                <h3 className="text-sm font-bold text-[#0F2233]">
                   {t(language, {
                     tr: "81 İl Ulaşım Kartları",
                     en: "81-Province Transit Cards",
@@ -709,10 +694,7 @@ export default function HomeLanding({
                 onClick={onOpenCurrency}
                 className="group rounded-3xl border border-emerald-200/80 bg-emerald-50/60 p-5 text-left transition hover:border-emerald-400 hover:bg-emerald-50 hover:shadow-md cursor-pointer"
               >
-                <div className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-emerald-100 text-emerald-800">
-                  <Banknote className="w-5 h-5" />
-                </div>
-                <h3 className="mt-3.5 text-sm font-bold text-[#0F2233]">
+                <h3 className="text-sm font-bold text-[#0F2233]">
                   {t(language, {
                     tr: "TCMB Döviz & Dolandırıcılık Kalkanı",
                     en: "Central Bank FX & Scam Shield",

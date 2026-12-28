@@ -87,19 +87,14 @@ export default function RouteDrawer({
       <aside className="relative z-10 flex h-full w-full max-w-md flex-col bg-[#FAF8F5] shadow-2xl">
         {/* Header */}
         <div className="flex items-center justify-between border-b border-slate-200/80 bg-white px-5 py-4">
-          <div className="flex items-center gap-2.5">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#FDF0EB] text-[#D95D39]">
-              <RouteIcon className="w-5 h-5" />
-            </div>
-            <div>
-              <h2 className="font-[family-name:var(--font-display)] text-lg font-bold text-[#14212E]">
-                {t(language, {"tr":"Gezi Rotam","en":"My Day Route","de":"Meine Tagesroute","pl":"Moja trasa dnia","ru":"Маршрут на день","nl":"Mijn dagroute","lt":"Mano dienos maršrutas"})}
-              </h2>
-              <p className="text-xs text-slate-500">
-                {city.name[language]} • {stops.length}{" "}
-                {t(language, {"tr":"durak","en":"stops","de":"Stopps","pl":"przystanki","ru":"остановки","nl":"stops","lt":"stotelės"})}
-              </p>
-            </div>
+          <div>
+            <h2 className="font-[family-name:var(--font-display)] text-lg font-bold text-[#14212E]">
+              {t(language, {"tr":"Gezi Rotam","en":"My Day Route","de":"Meine Tagesroute","pl":"Moja trasa dnia","ru":"Маршрут на день","nl":"Mijn dagroute","lt":"Mano dienos maršrutas"})}
+            </h2>
+            <p className="text-xs text-slate-500">
+              {city.name[language]} • {stops.length}{" "}
+              {t(language, {"tr":"durak","en":"stops","de":"Stopps","pl":"przystanki","ru":"остановки","nl":"stops","lt":"stotelės"})}
+            </p>
           </div>
 
           <button

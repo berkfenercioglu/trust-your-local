@@ -133,9 +133,7 @@ export default function TravelerEssentialsCard({
         </div>
 
         <div className="space-y-2">
-          {items.map((item) => {
-            const Icon = item.icon;
-            return (
+          {items.map((item) => (
               <a
                 key={item.id}
                 href={item.href}
@@ -143,25 +141,17 @@ export default function TravelerEssentialsCard({
                 rel="noopener noreferrer sponsored"
                 className="group flex items-center justify-between gap-2.5 rounded-xl border border-slate-200/80 bg-white px-3 py-2.5 transition hover:border-[#D95D39]/50 hover:shadow-xs"
               >
-                <div className="flex items-center gap-2.5 min-w-0">
-                  <span
-                    className={`inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${item.iconBg}`}
-                  >
-                    <Icon className="w-4 h-4" />
-                  </span>
-                  <div className="min-w-0">
-                    <div className="text-xs font-bold text-[#0F2233] truncate group-hover:text-[#D95D39] transition">
-                      {item.title}
-                    </div>
-                    <div className="text-[11px] text-slate-500 truncate">
-                      {item.desc}
-                    </div>
+                <div className="min-w-0">
+                  <div className="text-xs font-bold text-[#0F2233] truncate group-hover:text-[#D95D39] transition">
+                    {item.title}
+                  </div>
+                  <div className="text-[11px] text-slate-500 truncate">
+                    {item.desc}
                   </div>
                 </div>
                 <ExternalLink className="w-3.5 h-3.5 shrink-0 text-slate-400 group-hover:text-[#D95D39]" />
               </a>
-            );
-          })}
+          ))}
         </div>
       </div>
     );
@@ -190,9 +180,7 @@ export default function TravelerEssentialsCard({
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-          {items.map((item) => {
-            const Icon = item.icon;
-            return (
+          {items.map((item) => (
               <a
                 key={item.id}
                 href={item.href}
@@ -200,28 +188,20 @@ export default function TravelerEssentialsCard({
                 rel="noopener noreferrer sponsored"
                 className="group flex flex-col justify-between rounded-2xl border border-slate-200/80 bg-white p-4 transition hover:border-[#D95D39]/50 hover:shadow-md"
               >
-                <div className="flex items-start gap-3">
-                  <span
-                    className={`inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${item.iconBg}`}
-                  >
-                    <Icon className="w-5 h-5" />
-                  </span>
-                  <div className="min-w-0">
-                    <h3 className="text-sm font-bold text-[#0F2233] group-hover:text-[#D95D39] transition">
-                      {item.title}
-                    </h3>
-                    <p className="mt-1 text-xs leading-relaxed text-slate-600">
-                      {item.desc}
-                    </p>
-                  </div>
+                <div className="min-w-0">
+                  <h3 className="text-sm font-bold text-[#0F2233] group-hover:text-[#D95D39] transition">
+                    {item.title}
+                  </h3>
+                  <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                    {item.desc}
+                  </p>
                 </div>
                 <div className="mt-3 flex items-center justify-between border-t border-slate-100 pt-2.5 text-[11px] font-bold text-[#D95D39]">
                   <span>{item.cta}</span>
                   <ExternalLink className="w-3.5 h-3.5 transition group-hover:translate-x-0.5" />
                 </div>
               </a>
-            );
-          })}
+          ))}
         </div>
       </div>
     </section>
