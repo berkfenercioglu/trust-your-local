@@ -224,7 +224,8 @@
       "nl": "Het centrum van Ağrı is gemakkelijk te voet te verkennen; regionale minibuses of een huurauto werken het best voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Agri lengva apžiūrėti pėsčiomis; norint nuvykti į netoliese esančius gamtos parkus ir senovines vietas, geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2C5E8A"
+    "accentColor": "#2C5E8A",
+    "heroImage": "/images/cities/agri.jpg"
   },
   {
     "id": "amasya",
@@ -679,7 +680,8 @@
       "nl": "Het centrum van Bingöl is gemakkelijk te voet te verkennen; regionale minibussen of een huurauto werken het best voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Bingiolį lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėms vietovėms geriausiai tinka vietiniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2C5E8A"
+    "accentColor": "#2C5E8A",
+    "heroImage": "/images/cities/bingol.jpg"
   },
   {
     "id": "bitlis",
@@ -735,7 +737,8 @@
       "nl": "Het centrum van Bitlis is gemakkelijk te voet te verkennen; regionale minibussen of een huurauto werken het best voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Bitlisą lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėms vietovėms geriausiai tinka vietiniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2C5E8A"
+    "accentColor": "#2C5E8A",
+    "heroImage": "/images/cities/bitlis.jpg"
   },
   {
     "id": "bolu",
@@ -1304,7 +1307,8 @@
       "nl": "Het centrum van Elazığ is gemakkelijk te voet te verkennen; regionale minibussen of een huurauto werken het best voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Elazığ lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėms vietovėms geriausiai tinka vietiniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2C5E8A"
+    "accentColor": "#2C5E8A",
+    "heroImage": "/images/cities/elazig.jpg"
   },
   {
     "id": "erzincan",
@@ -1643,7 +1647,8 @@
       "nl": "Het centrum van Gümüşhane is gemakkelijk te voet te verkennen; regionale minibussen of een huurauto werken het best voor nabijgelegen natuurparken en oude locaties.",
       "lt": "Centrinę Giumušhanės dalį lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėse vietovėse geriausiai tiks regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/gumushane.jpg"
   },
   {
     "id": "hakkari",
@@ -2096,7 +2101,8 @@
       "nl": "Het centrum van Kastamonu is gemakkelijk te voet te verkennen; regionale minibussen of een huurauto werken het best voor nabijgelegen natuurparken en oude locaties.",
       "lt": "Centrinę Kastamonu dalį lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėse vietovėse geriausiai tiks regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/kastamonu.jpg"
   },
   {
     "id": "kayseri",
@@ -2948,7 +2954,8 @@
       "nl": "Het centrum van Ordu is gemakkelijk te voet te verkennen; voor nabijgelegen natuurparken en oude sites werken regionale minibussen of een huurauto het best.",
       "lt": "Centrinę Ordu dalį lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėse vietovėse geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/ordu.jpg"
   },
   {
     "id": "rize",
@@ -3004,7 +3011,8 @@
       "nl": "Het centrum van Rize is gemakkelijk te voet te verkennen; voor nabijgelegen natuurparken en oude sites werken regionale minibussen of een huurauto het best.",
       "lt": "Centrinę Rizės dalį lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėse vietovėse geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/rize.jpg"
   },
   {
     "id": "sakarya",
@@ -3117,7 +3125,8 @@
       "nl": "Het centrum van Samsun is gemakkelijk te voet te verkennen; voor nabijgelegen natuurparken en oude sites werken regionale minibussen of een huurauto het best.",
       "lt": "Centrinę Samsuno dalį lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėse vietovėse geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/samsun.jpg"
   },
   {
     "id": "siirt",
@@ -3230,7 +3239,8 @@
       "nl": "Het centrum van Sinop is gemakkelijk te voet te verkennen; voor nabijgelegen natuurparken en oude sites werken regionale minibussen of een huurauto het best.",
       "lt": "Centrinę Sinopo dalį lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėse vietovėse geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/sinop.jpg"
   },
   {
     "id": "sivas",
@@ -3400,7 +3410,8 @@
       "nl": "Het centrum van Tokat is gemakkelijk te voet te verkennen; voor nabijgelegen natuurparken en oude sites werken regionale minibussen of een huurauto het best.",
       "lt": "Centrinę Tokato dalį lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėse vietovėse geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/tokat.jpg"
   },
   {
     "id": "trabzon",
@@ -3796,7 +3807,8 @@
       "nl": "Centraal Zonguldak is eenvoudig te voet te verkennen; regionale minibussen of een huurauto werken het beste voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Zonguldaką lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėms vietovėms geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/zonguldak.jpg"
   },
   {
     "id": "aksaray",
@@ -3909,7 +3921,8 @@
       "nl": "Centraal Bayburt is eenvoudig te voet te verkennen; regionale minibussen of een huurauto werken het beste voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Bayburtą lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėms vietovėms geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/bayburt.jpg"
   },
   {
     "id": "karaman",
@@ -4193,7 +4206,8 @@
       "nl": "Centraal Bartın is eenvoudig te voet te verkennen; regionale minibussen of een huurauto werken het beste voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Bartiną lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėms vietovėms geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/bartin.jpg"
   },
   {
     "id": "ardahan",
@@ -4418,7 +4432,8 @@
       "nl": "Centraal Karabük is eenvoudig te voet te verkennen; regionale minibussen of een huurauto werken het beste voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Karabiuką lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėms vietovėms geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/karabuk.jpg"
   },
   {
     "id": "kilis",
@@ -4588,6 +4603,7 @@
       "nl": "Centraal Düzce is eenvoudig te voet te verkennen; regionale minibussen of een huurauto werken het beste voor nabijgelegen natuurparken en oude sites.",
       "lt": "Centrinį Düzce lengva apžiūrėti pėsčiomis; netoliese esantiems gamtos parkams ir senovinėms vietovėms geriausiai tinka regioniniai mikroautobusai arba nuomojamas automobilis."
     },
-    "accentColor": "#2E7D5B"
+    "accentColor": "#2E7D5B",
+    "heroImage": "/images/cities/duzce.jpg"
   }
 ]
