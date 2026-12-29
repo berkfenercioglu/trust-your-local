@@ -18,16 +18,16 @@ export default function TravelerEssentialsCard({
   if (process.env.NEXT_PUBLIC_IS_NATIVE_BUILD === "1") return null;
 
   const queryTarget = cityName ? `${cityName} Turkey` : "Turkey";
-  const gygUrl = `https://www.getyourguide.com/s/?q=${encodeURIComponent(
+  const tiqetsUrl = `https://www.tiqets.com/en/search/?q=${encodeURIComponent(
     queryTarget
   )}`;
   const airaloUrl = "https://www.airalo.com/turkey-esim";
-  const carsUrl = "https://www.discovercars.com/turkey";
+  const localrentUrl = "https://localrent.com/en/turkey/";
 
   const items = [
     {
       id: "tours",
-      href: gygUrl,
+      href: tiqetsUrl,
       icon: Ticket,
       iconBg: "bg-orange-50 text-[#D95D39]",
       title: cityName
@@ -58,7 +58,7 @@ export default function TravelerEssentialsCard({
         nl: "Rondleidingen, boottochten & snelle toegang",
         lt: "Ekskursijos su gidu, plaukimai ir bilietai",
       }),
-      cta: "GetYourGuide",
+      cta: "Tiqets",
     },
     {
       id: "esim",
@@ -87,7 +87,7 @@ export default function TravelerEssentialsCard({
     },
     {
       id: "cars",
-      href: carsUrl,
+      href: localrentUrl,
       icon: Car,
       iconBg: "bg-emerald-50 text-emerald-700",
       title: t(language, {
@@ -108,7 +108,7 @@ export default function TravelerEssentialsCard({
         nl: "Beste deals op luchthavens en in steden in Turkije",
         lt: "Geriausi pasiūlymai oro uostuose ir miestuose",
       }),
-      cta: "DiscoverCars",
+      cta: "Localrent",
     },
   ];
 
