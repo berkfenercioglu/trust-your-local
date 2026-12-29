@@ -4,6 +4,7 @@ import { t } from "@/lib/i18n";
 import { useState } from "react";
 import {
   Banknote,
+  Bus,
   Check,
   CreditCard,
   Edit3,
@@ -12,12 +13,21 @@ import {
   Info,
   Lightbulb,
   MapPin,
+  Plane,
   Save,
   Smartphone,
+  TrainFront,
   Wifi,
   X,
 } from "lucide-react";
 import { City, CityTransitCard, Language } from "@/types/guide";
+import {
+  getBusBookingUrl,
+  getCityAirportInfo,
+  getCityRailInfo,
+  getFlightBookingUrl,
+  getTrainBookingUrl,
+} from "@/lib/travelBooking";
 
 interface CityTransitPanelProps {
   city: City;
@@ -127,6 +137,12 @@ export default function CityTransitPanel({
   const androidSearchUrl = transit.appName
     ? `https://play.google.com/store/search?q=${encodeURIComponent(transit.appName)}&c=apps`
     : null;
+
+  const airport = getCityAirportInfo(city.id);
+  const rail = getCityRailInfo(city.id);
+  const flightUrl = getFlightBookingUrl(airport.iata);
+  const trainUrl = getTrainBookingUrl();
+  const busUrl = getBusBookingUrl(language);
 
   return (
     <div className="p-4 pb-24 lg:pb-8 space-y-4">
@@ -477,6 +493,158 @@ export default function CityTransitPanel({
         <p className="mt-1.5 text-xs leading-relaxed text-[#6B3220]">
           {transit.touristTip[language]}
         </p>
+      </div>
+
+      {/* Intercity Travel Tickets: Flights · Train · Bus */}
+      <div className="rounded-2xl border border-slate-200/80 bg-white p-4 shadow-2xs space-y-2.5">
+        <div className="flex items-center justify-between gap-2">
+          <h3 className="text-xs font-extrabold uppercase tracking-wider text-[#14212E]">
+            {language === "tr"
+              ? `${city.name.tr} Ulaşım Biletleri`
+              : t(language, {
+                  tr: `${city.name.tr} Ulaşım Biletleri`,
+                  en: `Tickets to ${city.name.en}`,
+                  de: `Tickets nach ${city.name.de || city.name.en}`,
+                  pl: `Bilety do ${city.name.pl || city.name.en}`,
+                  ru: `Билеты в ${city.name.ru || city.name.en}`,
+                  nl: `Tickets naar ${city.name.nl || city.name.en}`,
+                  lt: `Bilietai į ${city.name.lt || city.name.en}`,
+                })}
+          </h3>
+          <span className="text-[10px] font-semibold text-slate-400">
+            {t(language, {
+              tr: "Uçak · Tren · Otobüs",
+              en: "Flight · Train · Bus",
+              de: "Flug · Zug · Bus",
+              pl: "Lot · Pociąg · Bus",
+              ru: "Авиа · Поезд · Автобус",
+              nl: "Vlucht · Trein · Bus",
+              lt: "Skrydis · Traukinys · Autobusas",
+            })}
+          </span>
+        </div>
+
+        {/* Flight Ticket Row */}
+        <a
+          href={flightUrl}
+          target="_blank"
+          rel="noopener noreferrer sponsored"
+          className="group flex items-center justify-between gap-3 rounded-xl border border-slate-200/80 bg-[#FAF8F5] px-3.5 py-3 transition hover:border-[#F56A00]/50 hover:bg-white"
+        >
+          <div className="min-w-0">
+            <div className="flex items-center gap-1.5 text-xs font-bold text-[#14212E] group-hover:text-[#D95D39] transition">
+              <Plane className="w-3.5 h-3.5 text-[#0077D4] shrink-0" />
+              <span>
+                {t(language, {
+                  tr: "Uçak Bileti Ara",
+                  en: "Compare Flights",
+                  de: "Flüge vergleichen",
+                  pl: "Porównaj loty",
+                  ru: "Найти авиабилеты",
+                  nl: "Vluchten vergelijken",
+                  lt: "Palyginti skrydžius",
+                })}
+              </span>
+              <span className="rounded-md bg-sky-100/80 px-1.5 py-0.5 text-[10px] font-extrabold text-sky-900">
+                {airport.iata}
+              </span>
+            </div>
+            <p className="mt-0.5 text-[11px] text-slate-500 truncate">
+              {airport.isNearby
+                ? `${t(language, {
+                    tr: "En yakın havalimanı:",
+                    en: "Nearest airport:",
+                    de: "Nächster Flughafen:",
+                    pl: "Najbliższe lotnisko:",
+                    ru: "Ближайший аэропорт:",
+                    nl: "Dichtstbijzijnde luchthaven:",
+                    lt: "Artimiausias oro uostas:",
+                  })} ${airport.name}`
+                : airport.name}
+            </p>
+          </div>
+          <span className="inline-flex items-center gap-1 shrink-0 text-[11px] font-bold text-[#D95D39]">
+            <span>Aviasales</span>
+            <ExternalLink className="w-3.5 h-3.5" />
+          </span>
+        </a>
+
+        {/* Train Ticket Row (shown for YHT, Express & Regional rail cities) */}
+        {rail && (
+          <a
+            href={trainUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex items-center justify-between gap-3 rounded-xl border border-slate-200/80 bg-[#FAF8F5] px-3.5 py-3 transition hover:border-[#F56A00]/50 hover:bg-white"
+          >
+            <div className="min-w-0">
+              <div className="flex items-center gap-1.5 text-xs font-bold text-[#14212E] group-hover:text-[#D95D39] transition">
+                <TrainFront className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                <span>
+                  {t(language, {
+                    tr: "Tren Bileti",
+                    en: "Train Tickets",
+                    de: "Zugtickets",
+                    pl: "Bilety kolejowe",
+                    ru: "Ж/д билеты",
+                    nl: "Treintickets",
+                    lt: "Traukinio bilietai",
+                  })}
+                </span>
+                <span className="rounded-md bg-emerald-100/80 px-1.5 py-0.5 text-[10px] font-extrabold text-emerald-900">
+                  {rail.badge[language]}
+                </span>
+              </div>
+              <p className="mt-0.5 text-[11px] text-slate-500 line-clamp-1">
+                {rail.note[language]}
+              </p>
+            </div>
+            <span className="inline-flex items-center gap-1 shrink-0 text-[11px] font-bold text-[#D95D39]">
+              <span>TCDD</span>
+              <ExternalLink className="w-3.5 h-3.5" />
+            </span>
+          </a>
+        )}
+
+        {/* Intercity Bus Ticket Row (All 81 provinces) */}
+        <a
+          href={busUrl}
+          target="_blank"
+          rel="noopener noreferrer sponsored"
+          className="group flex items-center justify-between gap-3 rounded-xl border border-slate-200/80 bg-[#FAF8F5] px-3.5 py-3 transition hover:border-[#F56A00]/50 hover:bg-white"
+        >
+          <div className="min-w-0">
+            <div className="flex items-center gap-1.5 text-xs font-bold text-[#14212E] group-hover:text-[#D95D39] transition">
+              <Bus className="w-3.5 h-3.5 text-[#F56A00] shrink-0" />
+              <span>
+                {t(language, {
+                  tr: "Otobüs Bileti Ara",
+                  en: "Intercity Bus Tickets",
+                  de: "Fernbus-Tickets",
+                  pl: "Bilety autobusowe",
+                  ru: "Билеты на автобус",
+                  nl: "Intercity bustickets",
+                  lt: "Tarpmiestinių autobusų bilietai",
+                })}
+              </span>
+            </div>
+            <p className="mt-0.5 text-[11px] text-slate-500 truncate">
+              {t(language, {
+                tr: "Türkiye'nin tüm şehirlerinden direkt otobüs seferlerini karşılaştır.",
+                en: "Compare intercity coaches from across Turkey with instant e-tickets.",
+                de: "Vergleiche Fernbusse aus der ganzen Türkei mit Sofort-E-Tickets.",
+                pl: "Porównuj połączenia autobusowe z całej Turcji z natychmiastowym e-biletem.",
+                ru: "Сравните междугородние автобусы по всей Турции с мгновенным билетом.",
+                nl: "Vergelijk intercitybussen door heel Turkije met directe e-tickets.",
+                lt: "Palyginkite tarpmiestinius autobusus visoje Turkijoje su e-bilietais.",
+              })}
+            </p>
+          </div>
+          <span className="inline-flex items-center gap-1 shrink-0 text-[11px] font-bold text-[#D95D39]">
+            <span>{language === "tr" ? "Obilet" : "Busbud"}</span>
+            <ExternalLink className="w-3.5 h-3.5" />
+          </span>
+        </a>
       </div>
     </div>
   );
