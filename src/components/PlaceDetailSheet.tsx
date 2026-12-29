@@ -61,6 +61,11 @@ export default function PlaceDetailSheet({
   const categoryMeta = CATEGORY_MAP[place.category] ?? CATEGORY_MAP.historical;
   const unescoInfo = getPlaceUnescoInfo(place);
   const showImage = Boolean(place.imageUrl) && !imgError;
+  const acceptsMuseumPass =
+    /müzekart|museumpass|museum pass/i.test(
+      `${place.entryFee?.tr ?? ""} ${place.entryFee?.en ?? ""}`
+    ) ||
+    (place.category === "museum" && place.priceLevel !== "free");
 
   return (
     <div
@@ -206,6 +211,35 @@ export default function PlaceDetailSheet({
               </div>
             </div>
           </div>
+
+          {/* Official MüzeKart / MuseumPass Türkiye Link */}
+          {acceptsMuseumPass && (
+            <a
+              href="https://muze.gov.tr/MuseumPass"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 flex items-center justify-between gap-2 rounded-xl border border-sky-200/80 bg-sky-50/70 px-3.5 py-2.5 text-xs font-bold text-sky-950 transition hover:border-sky-300 hover:bg-sky-50"
+            >
+              <span className="flex items-center gap-2 min-w-0">
+                <Ticket className="w-3.5 h-3.5 shrink-0 text-[#0077D4]" />
+                <span className="truncate">
+                  {t(language, {
+                    tr: "MüzeKart geçerli — Resmi bilet & MüzeKart al",
+                    en: "MuseumPass Türkiye valid — Official tickets",
+                    de: "MuseumPass Türkiye gültig — Offizielle Tickets",
+                    pl: "Ważny MuseumPass Türkiye — Oficjalne bilety",
+                    ru: "Действует MuseumPass Türkiye — Официальные билеты",
+                    nl: "MuseumPass Türkiye geldig — Officiële tickets",
+                    lt: "Galioja MuseumPass Türkiye — Oficialūs bilietai",
+                  })}
+                </span>
+              </span>
+              <span className="inline-flex items-center gap-1 shrink-0 text-[11px] font-extrabold text-[#0077D4]">
+                <span>muze.gov.tr</span>
+                <ExternalLink className="w-3 h-3" />
+              </span>
+            </a>
+          )}
 
           {/* Description */}
           <p className="mt-4 text-sm leading-relaxed text-slate-700">
