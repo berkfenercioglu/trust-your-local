@@ -213,21 +213,23 @@ body {
 }
 
 /* =========================================================
-   Trust Your Local — Atmospheric Glass Dark Mode (data-theme="dark")
+   Trust Your Local — Liquid & Atmospheric Glass (data-theme="dark")
    ========================================================= */
 .glass-surface {
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px) saturate(165%);
+  -webkit-backdrop-filter: blur(20px) saturate(165%);
   box-shadow:
-    inset 1px 1px 0 rgba(255, 255, 255, 0.16),
-    0 8px 32px rgba(0, 0, 0, 0.16);
+    inset 0 1px 0 rgba(255, 255, 255, 0.26),
+    inset 1px 0 0 rgba(255, 255, 255, 0.14),
+    0 8px 32px rgba(0, 0, 0, 0.18);
 }
 
 .glass-elevated {
-  backdrop-filter: blur(40px);
-  -webkit-backdrop-filter: blur(40px);
+  backdrop-filter: blur(36px) saturate(175%);
+  -webkit-backdrop-filter: blur(36px) saturate(175%);
   box-shadow:
-    inset 1px 1px 0 rgba(255, 255, 255, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3),
+    inset 1px 0 0 rgba(255, 255, 255, 0.16),
     0 16px 48px rgba(6, 14, 32, 0.36);
 }
 
