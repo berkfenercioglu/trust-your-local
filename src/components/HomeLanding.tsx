@@ -316,7 +316,7 @@ export default function HomeLanding({
                     )}
                     <button
                       type="submit"
-                      className="inline-flex items-center gap-1.5 rounded-xl bg-[#D95D39] px-4 py-2.5 text-xs sm:text-sm font-bold text-white shadow-xs transition hover:bg-[#c24f2d] shrink-0 cursor-pointer"
+                      className="shimmer-cta inline-flex items-center gap-1.5 rounded-xl bg-[#D95D39] px-4 py-2.5 text-xs sm:text-sm font-bold text-white shadow-xs transition hover:bg-[#c24f2d] shrink-0 cursor-pointer"
                     >
                       <span>
                         {t(language, {

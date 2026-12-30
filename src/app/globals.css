@@ -237,6 +237,36 @@ body {
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.22);
 }
 
+/* MagicUI-inspired subtle shimmer sheen for primary CTAs */
+.shimmer-cta {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-cta::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-120%) skewX(-20deg);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.28) 50%,
+    transparent 100%
+  );
+  animation: cta-shimmer 4.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes cta-shimmer {
+  0%, 72% {
+    transform: translateX(-120%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(160%) skewX(-20deg);
+  }
+}
+
 html[data-theme="dark"] {
   color-scheme: dark;
   --bg-canvas: #0b1326;

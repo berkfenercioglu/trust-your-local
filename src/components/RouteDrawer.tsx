@@ -3,6 +3,7 @@
 import { t } from "@/lib/i18n";
 import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
+import NumberFlow from "@number-flow/react";
 import {
   ArrowDown,
   ArrowUp,
@@ -125,8 +126,16 @@ export default function RouteDrawer({
                 <Footprints className="w-3 h-3 text-[#D95D39]" />
                 {t(language, {"tr":"Mesafe","en":"Distance","de":"Entfernung","pl":"Odległość","ru":"Расстояние","nl":"Afstand","lt":"Atstumas"})}
               </div>
-              <div className="mt-0.5 text-sm font-bold text-[#14212E]">
-                {stops.length > 1 ? `${stats.distanceKm.toFixed(1)} km` : "—"}
+              <div className="mt-0.5 text-sm font-bold tabular-nums text-[#14212E]">
+                {stops.length > 1 ? (
+                  <NumberFlow
+                    value={Number(stats.distanceKm.toFixed(1))}
+                    format={{ minimumFractionDigits: 1, maximumFractionDigits: 1 }}
+                    suffix=" km"
+                  />
+                ) : (
+                  "—"
+                )}
               </div>
             </div>
 
@@ -137,10 +146,15 @@ export default function RouteDrawer({
                   ? t(language, {"tr":"Araçla","en":"Driving","de":"Mit dem Auto","pl":"Samochodem","ru":"На машине","nl":"Autorijden","lt":"Automobiliu"})
                   : t(language, {"tr":"Yürüyüş","en":"Walking","de":"Zu Fuß","pl":"Pieszo","ru":"Пешком","nl":"Lopen","lt":"Pėsčiomis"})}
               </div>
-              <div className="mt-0.5 text-sm font-bold text-[#14212E]">
-                {stops.length > 1
-                  ? `${stats.travelMinutes} ${t(language, {"tr":"dk","en":"min","de":"Min.","pl":"min","ru":"мин","nl":"min","lt":"min."})}`
-                  : "—"}
+              <div className="mt-0.5 text-sm font-bold tabular-nums text-[#14212E]">
+                {stops.length > 1 ? (
+                  <NumberFlow
+                    value={stats.travelMinutes}
+                    suffix={` ${t(language, {"tr":"dk","en":"min","de":"Min.","pl":"min","ru":"мин","nl":"min","lt":"min."})}`}
+                  />
+                ) : (
+                  "—"
+                )}
               </div>
             </div>
 

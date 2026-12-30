@@ -3,6 +3,7 @@
 import { t } from "@/lib/i18n";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
+import NumberFlow from "@number-flow/react";
 import {
   AlertTriangle,
   ArrowLeftRight,
@@ -309,19 +310,23 @@ export default function CurrencyDrawer({
                 <div className="text-[11px] text-white/70">
                   {t(language, {"tr":"TCMB Resmi Karşılığı","en":"Official TCMB Value","de":"Offizieller TCMB-Wert","pl":"Oficjalna wartość TCMB","ru":"Официальное значение TCMB","nl":"Officiële TCMB-waarde","lt":"Oficiali TCMB vertė"})}
                 </div>
-                <div className="mt-0.5 font-[family-name:var(--font-display)] text-2xl font-bold text-white">
-                  {direction === "toTry"
-                    ? `${officialTryValue.toLocaleString("tr-TR", {
-                        minimumFractionDigits: 2,
-                        maximumFractionDigits: 2,
-                      })} ₺`
-                    : `${activeRate.symbol}${officialTryValue.toLocaleString(
-                        "tr-TR",
-                        {
-                          minimumFractionDigits: 2,
-                          maximumFractionDigits: 2,
-                        }
-                      )} ${activeRate.code}`}
+                <div className="mt-0.5 font-[family-name:var(--font-display)] text-2xl font-bold tabular-nums text-white">
+                  {direction === "toTry" ? (
+                    <NumberFlow
+                      value={Number.isFinite(officialTryValue) ? officialTryValue : 0}
+                      locales="tr-TR"
+                      format={{ minimumFractionDigits: 2, maximumFractionDigits: 2 }}
+                      suffix=" ₺"
+                    />
+                  ) : (
+                    <NumberFlow
+                      value={Number.isFinite(officialTryValue) ? officialTryValue : 0}
+                      locales="tr-TR"
+                      format={{ minimumFractionDigits: 2, maximumFractionDigits: 2 }}
+                      prefix={activeRate.symbol}
+                      suffix={` ${activeRate.code}`}
+                    />
+                  )}
                 </div>
 
                 {direction === "toTry" && amount > 0 && (
@@ -329,9 +334,9 @@ export default function CurrencyDrawer({
                     <span>
                       {t(language, {"tr":"Adil döviz bürosu aralığı:","en":"Fair cash booth range:","de":"Faire Wechselstuben-Spanne:","pl":"Uczciwy zakres w kantorze:","ru":"Справедливый диапазон в обменниках:","nl":"Eerlijk bereik wisselkantoor:","lt":"Sąžiningas keityklų diapazonas:"})}
                     </span>
-                    <strong className="font-mono">
-                      {Math.round(fairMinTry).toLocaleString("tr-TR")} –{" "}
-                      {Math.round(fairMaxTry).toLocaleString("tr-TR")} ₺
+                    <strong className="tabular-nums font-bold">
+                      <NumberFlow value={Math.round(fairMinTry)} locales="tr-TR" /> –{" "}
+                      <NumberFlow value={Math.round(fairMaxTry)} locales="tr-TR" suffix=" ₺" />
                     </strong>
                   </div>
                 )}
