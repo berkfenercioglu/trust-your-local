@@ -115,8 +115,11 @@ export default function PlaceCard({
         </div>
 
         {/* Top-right Circular Frosted Glass Favorite Button */}
-        <button
+        <motion.button
           type="button"
+          whileTap={{ scale: 0.82 }}
+          animate={isFavorite ? { scale: [1, 1.28, 0.95, 1] } : { scale: 1 }}
+          transition={{ type: "spring", stiffness: 500, damping: 20 }}
           onClick={onToggleFavorite}
           aria-label={t(language, {"tr":"Favori","en":"Favorite","de":"Favorit","pl":"Ulubione","ru":"Избранное","nl":"Favoriet","lt":"Mėgstamiausias"})}
           className={`absolute right-3.5 top-3.5 flex h-9 w-9 items-center justify-center rounded-full backdrop-blur-md ring-1 transition cursor-pointer ${
@@ -126,7 +129,7 @@ export default function PlaceCard({
           }`}
         >
           <Heart className={`w-4 h-4 ${isFavorite ? "fill-current" : ""}`} />
-        </button>
+        </motion.button>
 
         {/* Bottom Editorial Title + Meta + Circular Trip Action */}
         <div className="absolute inset-x-0 bottom-0 p-4 text-white">
@@ -152,8 +155,11 @@ export default function PlaceCard({
               </div>
             </div>
 
-            <button
+            <motion.button
               type="button"
+              whileTap={{ scale: 0.9 }}
+              animate={routeNumber ? { scale: [1, 1.12, 1] } : { scale: 1 }}
+              transition={{ type: "spring", stiffness: 480, damping: 22 }}
               onClick={onToggleRoute}
               className={`inline-flex h-9 shrink-0 items-center gap-1 rounded-full px-3 text-xs font-bold shadow-lg transition cursor-pointer ${
                 routeNumber
@@ -172,7 +178,7 @@ export default function PlaceCard({
                   <span>{t(language, {"tr":"Rota","en":"Trip","de":"Reise","pl":"Trasa","ru":"Маршрут","nl":"Reis","lt":"Kelionė"})}</span>
                 </>
               )}
-            </button>
+            </motion.button>
           </div>
         </div>
       </motion.article>

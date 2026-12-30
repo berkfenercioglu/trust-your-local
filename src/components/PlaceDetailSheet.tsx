@@ -347,8 +347,11 @@ export default function PlaceDetailSheet({
               </button>
             )}
 
-            <button
+            <motion.button
               type="button"
+              whileTap={{ scale: 0.85 }}
+              animate={isFavorite ? { scale: [1, 1.25, 0.95, 1] } : { scale: 1 }}
+              transition={{ type: "spring", stiffness: 500, damping: 20 }}
               onClick={onToggleFavorite}
               aria-label={t(language, {"tr":"Favori","en":"Favorite","de":"Favorit","pl":"Ulubione","ru":"Избранное","nl":"Favoriet","lt":"Mėgstamiausias"})}
               className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border transition cursor-pointer ${
@@ -360,7 +363,7 @@ export default function PlaceDetailSheet({
               <Heart
                 className={`w-4 h-4 ${isFavorite ? "fill-current" : ""}`}
               />
-            </button>
+            </motion.button>
 
             {!(typeof navigator !== "undefined" && /Android/i.test(navigator.userAgent)) && (
               <a

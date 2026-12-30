@@ -1368,53 +1368,77 @@ export default function CityExplorer({
             </div>
 
             {sidebarTab === "dishes" ? (
-              <CityDishesPanel
-                key={activeCity.id}
-                city={activeCity}
-                dishes={activeCityDishes}
-                language={language}
-                isAdmin={isAdmin}
-                isSaving={isSavingDishes}
-                saveStatus={dishesSaveStatus}
-                onSaveDishes={handleSaveCityDishes}
-              />
+              <motion.div
+                key={`dishes-${activeCity.id}`}
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.22, ease: "easeOut" }}
+              >
+                <CityDishesPanel
+                  city={activeCity}
+                  dishes={activeCityDishes}
+                  language={language}
+                  isAdmin={isAdmin}
+                  isSaving={isSavingDishes}
+                  saveStatus={dishesSaveStatus}
+                  onSaveDishes={handleSaveCityDishes}
+                />
+              </motion.div>
             ) : sidebarTab === "history" ? (
-              <CityHistoryPanel
-                key={activeCity.id}
-                city={activeCity}
-                history={activeCityHistory}
-                cityPlaces={cityPlaces}
-                language={language}
-                isAdmin={isAdmin}
-                isSaving={isSavingHistory}
-                saveStatus={historySaveStatus}
-                onSaveHistory={handleSaveCityHistory}
-                onSelectPlace={handleSelectPlace}
-              />
+              <motion.div
+                key={`history-${activeCity.id}`}
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.22, ease: "easeOut" }}
+              >
+                <CityHistoryPanel
+                  city={activeCity}
+                  history={activeCityHistory}
+                  cityPlaces={cityPlaces}
+                  language={language}
+                  isAdmin={isAdmin}
+                  isSaving={isSavingHistory}
+                  saveStatus={historySaveStatus}
+                  onSaveHistory={handleSaveCityHistory}
+                  onSelectPlace={handleSelectPlace}
+                />
+              </motion.div>
             ) : sidebarTab === "facts" ? (
-              <LocalFactsPanel
-                key={activeCity.id}
-                city={activeCity}
-                facts={activeCityFacts}
-                cityPlaces={cityPlaces}
-                language={language}
-                isAdmin={isAdmin}
-                isSaving={isSavingFacts}
-                saveStatus={factsSaveStatus}
-                onSaveFacts={handleSaveCityFacts}
-                onSelectPlace={handleSelectPlace}
-              />
+              <motion.div
+                key={`facts-${activeCity.id}`}
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.22, ease: "easeOut" }}
+              >
+                <LocalFactsPanel
+                  city={activeCity}
+                  facts={activeCityFacts}
+                  cityPlaces={cityPlaces}
+                  language={language}
+                  isAdmin={isAdmin}
+                  isSaving={isSavingFacts}
+                  saveStatus={factsSaveStatus}
+                  onSaveFacts={handleSaveCityFacts}
+                  onSelectPlace={handleSelectPlace}
+                />
+              </motion.div>
             ) : sidebarTab === "transit" ? (
-              <CityTransitPanel
-                key={activeCity.id}
-                city={activeCity}
-                transit={activeCityTransit}
-                language={language}
-                isAdmin={isAdmin}
-                isSaving={isSavingTransit}
-                saveStatus={transitSaveStatus}
-                onSaveTransit={handleSaveCityTransit}
-              />
+              <motion.div
+                key={`transit-${activeCity.id}`}
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.22, ease: "easeOut" }}
+              >
+                <CityTransitPanel
+                  city={activeCity}
+                  transit={activeCityTransit}
+                  language={language}
+                  isAdmin={isAdmin}
+                  isSaving={isSavingTransit}
+                  saveStatus={transitSaveStatus}
+                  onSaveTransit={handleSaveCityTransit}
+                />
+              </motion.div>
             ) : (
               <>
                 {/* Sticky Search + Filter Controls */}
