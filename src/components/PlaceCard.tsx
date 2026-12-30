@@ -68,7 +68,7 @@ export default function PlaceCard({
             onSelect();
           }
         }}
-        className={`group relative h-56 w-full overflow-hidden rounded-[26px] bg-[#0F2233] transition-all duration-300 cursor-pointer ${
+        className={`group relative h-56 w-full overflow-hidden rounded-[26px] bg-[#0b1326] transition-[transform,box-shadow,border-color] duration-300 cursor-pointer ${
           isSelected
             ? "ring-2 ring-[#F56A00] shadow-xl shadow-[#F56A00]/25"
             : "ring-1 ring-white/10 shadow-md hover:-translate-y-0.5 hover:shadow-xl"
@@ -129,10 +129,10 @@ export default function PlaceCard({
         <div className="absolute inset-x-0 bottom-0 p-4 text-white">
           <div className="flex items-end justify-between gap-3">
             <div className="min-w-0 flex-1">
-              <h3 className="font-[family-name:var(--font-display)] text-[19px] font-bold leading-tight tracking-tight text-white line-clamp-2">
+              <h3 className="font-[family-name:var(--font-display)] text-[19px] font-bold leading-tight tracking-tight text-white glass-text-shadow line-clamp-2">
                 {place.name[language]}
               </h3>
-              <div className="mt-1.5 flex flex-wrap items-center gap-2 text-[11px] text-white/80">
+              <div className="mt-1.5 flex flex-wrap items-center gap-2 text-[11px] tabular-nums text-white/85 glass-text-shadow">
                 <span className="inline-flex items-center gap-1 truncate max-w-[160px]">
                   <MapPin className="w-3 h-3 text-[#F56A00] shrink-0" />
                   <span className="truncate">{place.neighborhood}</span>
@@ -187,7 +187,7 @@ export default function PlaceCard({
           onSelect();
         }
       }}
-      className={`group relative overflow-hidden rounded-[24px] border transition-all duration-300 cursor-pointer ${
+      className={`group relative overflow-hidden rounded-[24px] border transition-[transform,box-shadow,border-color] duration-300 cursor-pointer ${
         isSelected
           ? "border-[#F56A00] bg-white shadow-lg shadow-[#F56A00]/15 ring-2 ring-[#F56A00]/25"
           : "border-slate-200/80 bg-white shadow-sm hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-xl hover:shadow-slate-900/10"

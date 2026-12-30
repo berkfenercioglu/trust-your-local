@@ -78,7 +78,7 @@ export default function PlaceDetailSheet({
         className="fixed inset-0 bg-slate-950/40 lg:hidden -z-10"
       />
 
-      <div className="relative max-h-[84vh] lg:max-h-[calc(100vh-110px)] overflow-y-auto custom-scroll rounded-t-3xl lg:rounded-3xl bg-white shadow-2xl shadow-slate-950/25 ring-1 ring-slate-900/10">
+      <div className="relative max-h-[84vh] lg:max-h-[calc(100vh-110px)] overflow-y-auto custom-scroll rounded-t-3xl lg:rounded-3xl bg-white glass-elevated shadow-2xl shadow-slate-950/25 ring-1 ring-slate-900/10">
         {showImage ? (
           <div className="relative h-48 w-full overflow-hidden rounded-t-3xl bg-slate-200">
             <img
@@ -128,7 +128,7 @@ export default function PlaceDetailSheet({
                 {categoryMeta.label[language]}
               </span>
 
-              <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-1 text-xs font-bold text-[#14212E]">
+              <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-1 text-xs font-bold tabular-nums text-[#14212E]">
                 <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
                 {place.rating.toFixed(1)}
                 <span className="font-normal text-slate-500">

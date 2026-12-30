@@ -202,22 +202,49 @@ body {
 }
 
 /* =========================================================
-   Trust Your Local — Midnight Navy Dark Mode (data-theme="dark")
+   Trust Your Local — Atmospheric Glass Dark Mode (data-theme="dark")
    ========================================================= */
+.glass-surface {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.16),
+    0 8px 32px rgba(0, 0, 0, 0.16);
+}
+
+.glass-elevated {
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.2),
+    0 16px 48px rgba(6, 14, 32, 0.36);
+}
+
+.glass-text-shadow {
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.22);
+}
+
 html[data-theme="dark"] {
   color-scheme: dark;
+  --bg-canvas: #0b1326;
+  --bg-surface: #171f33;
+  --ink-primary: #dae2fd;
+  --ink-secondary: #9aa7c4;
 }
 
 html[data-theme="dark"] body {
-  background-color: #0b1622;
-  color: #f1f5f9;
+  background-color: #0b1326;
+  color: #dae2fd;
 }
 
 html[data-theme="dark"] .bg-white,
 html[data-theme="dark"] .bg-white\/95,
 html[data-theme="dark"] .bg-white\/90,
 html[data-theme="dark"] .bg-white\/80 {
-  background-color: #132232 !important;
+  background-color: rgba(23, 31, 51, 0.88) !important;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.08);
 }
 
 html[data-theme="dark"] .bg-\[\#FAF8F5\],
@@ -225,12 +252,12 @@ html[data-theme="dark"] .bg-\[\#F8F6F2\],
 html[data-theme="dark"] .bg-\[\#F4EFE8\],
 html[data-theme="dark"] .bg-slate-50,
 html[data-theme="dark"] .bg-slate-100 {
-  background-color: #0b1622 !important;
+  background-color: #0b1326 !important;
 }
 
 html[data-theme="dark"] .bg-\[\#FDF5F0\],
 html[data-theme="dark"] .bg-\[\#FDF0EB\] {
-  background-color: #241914 !important;
+  background-color: rgba(45, 28, 22, 0.85) !important;
 }
 
 html[data-theme="dark"] .border-slate-100,
@@ -238,11 +265,11 @@ html[data-theme="dark"] .border-slate-200,
 html[data-theme="dark"] .border-slate-200\/90,
 html[data-theme="dark"] .border-slate-200\/80,
 html[data-theme="dark"] .border-slate-200\/70 {
-  border-color: #1e3349 !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
 }
 
 html[data-theme="dark"] .border-\[\#F3D8C8\] {
-  border-color: #4a2c1d !important;
+  border-color: rgba(245, 106, 0, 0.28) !important;
 }
 
 html[data-theme="dark"] .text-\[\#0F2233\],
@@ -250,12 +277,12 @@ html[data-theme="dark"] .text-\[\#14212E\],
 html[data-theme="dark"] .text-slate-900,
 html[data-theme="dark"] .text-slate-800,
 html[data-theme="dark"] .text-slate-700 {
-  color: #f1f5f9 !important;
+  color: #edf2ff !important;
 }
 
 html[data-theme="dark"] .text-slate-600,
 html[data-theme="dark"] .text-slate-500 {
-  color: #94a3b8 !important;
+  color: #a6b3cf !important;
 }
 
 html[data-theme="dark"] .text-\[\#6B3220\] {
@@ -265,9 +292,9 @@ html[data-theme="dark"] .text-\[\#6B3220\] {
 html[data-theme="dark"] .from-white,
 html[data-theme="dark"] .via-\[\#FAF8F5\],
 html[data-theme="dark"] .to-\[\#F4EFE8\] {
-  --tw-gradient-from: #0b1622 !important;
-  --tw-gradient-via: #0f1d2c !important;
-  --tw-gradient-to: #132232 !important;
+  --tw-gradient-from: #0b1326 !important;
+  --tw-gradient-via: #131b2e !important;
+  --tw-gradient-to: #171f33 !important;
 }
 
 /* Keep Trust Your Local logo crisp & readable on dark header */
@@ -293,34 +320,45 @@ html[data-theme="dark"] .bg-\[\#F3F0EB\],
 html[data-theme="dark"] .bg-\[\#F4EFE8\]\/80,
 html[data-theme="dark"] .bg-\[\#F4EFE8\]\/90,
 html[data-theme="dark"] .bg-slate-100\/80 {
-  background-color: #0f1d2c !important;
+  background-color: #131b2e !important;
 }
 
-/* Soften harsh bright ring outlines on filter pills in dark mode */
+/* Soften ring outlines on filter pills & glass containers in dark mode */
 html[data-theme="dark"] .ring-slate-200\/90,
 html[data-theme="dark"] .ring-slate-200\/80,
-html[data-theme="dark"] .ring-slate-200 {
-  --tw-ring-color: rgba(148, 163, 184, 0.2) !important;
+html[data-theme="dark"] .ring-slate-200,
+html[data-theme="dark"] .ring-slate-900\/10 {
+  --tw-ring-color: rgba(255, 255, 255, 0.16) !important;
 }
 
 html[data-theme="dark"] .text-slate-400 {
-  color: #94a3b8 !important;
+  color: #9aa7c4 !important;
 }
 
-/* Fix emerald FX card, amber rating badges, and partner card gradient in dark mode */
+/* Fix emerald FX card, sky MüzeKart card, amber rating badges, and partner card gradient in dark mode */
 html[data-theme="dark"] .bg-emerald-50\/60,
 html[data-theme="dark"] .bg-emerald-50 {
-  background-color: #0d2922 !important;
-  border-color: #164e3f !important;
+  background-color: rgba(13, 41, 34, 0.85) !important;
+  border-color: rgba(52, 211, 153, 0.25) !important;
 }
 html[data-theme="dark"] .text-emerald-800,
 html[data-theme="dark"] .text-emerald-700 {
   color: #34d399 !important;
 }
 
+html[data-theme="dark"] .bg-sky-50\/70,
+html[data-theme="dark"] .bg-sky-50 {
+  background-color: rgba(12, 42, 74, 0.78) !important;
+  border-color: rgba(56, 189, 248, 0.28) !important;
+}
+html[data-theme="dark"] .text-sky-950,
+html[data-theme="dark"] .text-sky-800 {
+  color: #bae6fd !important;
+}
+
 html[data-theme="dark"] .bg-amber-50 {
-  background-color: #2b2110 !important;
-  border-color: #5c4318 !important;
+  background-color: rgba(43, 33, 16, 0.85) !important;
+  border-color: rgba(251, 191, 36, 0.28) !important;
 }
 html[data-theme="dark"] .text-amber-700,
 html[data-theme="dark"] .text-amber-800 {
@@ -329,17 +367,29 @@ html[data-theme="dark"] .text-amber-800 {
 
 html[data-theme="dark"] .from-\[\#FAF8F5\],
 html[data-theme="dark"] .to-white {
-  background-color: #132232 !important;
-  --tw-gradient-from: #132232 !important;
-  --tw-gradient-to: #0f1d2c !important;
+  background-color: #171f33 !important;
+  --tw-gradient-from: #171f33 !important;
+  --tw-gradient-to: #131b2e !important;
 }
 
 /* Dark mode sidebar tab container & photo category pill contrast */
 html[data-theme="dark"] .bg-\[\#F1ECE4\],
 html[data-theme="dark"] .bg-\[\#F5F2EC\] {
-  background-color: #0f1d2c !important;
+  background-color: #131b2e !important;
 }
 html[data-theme="dark"] .backdrop-blur-xs[style*="color:"] {
   color: #f8fafc !important;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+/* Honor user reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

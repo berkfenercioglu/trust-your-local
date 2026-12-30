@@ -452,7 +452,7 @@ export default function HomeLanding({
                   key={city.id}
                   type="button"
                   onClick={() => onSelectCity(city.id)}
-                  className="group relative h-72 w-full overflow-hidden rounded-[28px] bg-[#0F2233] text-left shadow-md shadow-slate-950/15 ring-1 ring-white/10 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl cursor-pointer"
+                  className="group relative h-72 w-full overflow-hidden rounded-[28px] bg-[#0b1326] text-left shadow-md shadow-slate-950/15 ring-1 ring-white/15 transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-2xl cursor-pointer"
                 >
                   {city.heroImage && (
                     <img
@@ -467,13 +467,13 @@ export default function HomeLanding({
                   <div className="absolute inset-x-0 bottom-0 p-4 text-white">
                     <div className="flex items-end justify-between gap-3">
                       <div className="min-w-0 flex-1">
-                        <div className="font-[family-name:var(--font-display)] text-2xl font-bold leading-tight tracking-tight">
+                        <div className="font-[family-name:var(--font-display)] text-2xl font-bold leading-tight tracking-tight glass-text-shadow">
                           {city.name[language]}
                         </div>
-                        <p className="mt-1 text-[11px] leading-snug text-white/80 line-clamp-2">
+                        <p className="mt-1 text-[11px] leading-snug text-white/85 glass-text-shadow line-clamp-2">
                           {city.tagline[language]}
                         </p>
-                        <div className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-white/15 backdrop-blur-md px-2.5 py-0.5 text-[10px] font-semibold text-white/95 ring-1 ring-white/15">
+                        <div className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-white/15 glass-surface px-2.5 py-0.5 text-[10px] font-semibold tabular-nums text-white/95 ring-1 ring-white/20">
                           <span>
                             {pCount}{" "}
                             {t(language, {

@@ -1100,7 +1100,7 @@ export default function CityExplorer({
           <button
             type="button"
             onClick={() => setIsCityPickerOpen(true)}
-            className="pointer-events-auto inline-flex min-w-0 items-center gap-1.5 sm:gap-2 rounded-2xl bg-[#0F2233]/85 backdrop-blur-xl px-3.5 sm:px-4 py-2 text-xs font-bold text-white shadow-lg shadow-slate-950/25 ring-1 ring-white/20 transition hover:bg-[#163047] cursor-pointer"
+            className="pointer-events-auto inline-flex min-w-0 items-center gap-1.5 sm:gap-2 rounded-2xl bg-[#0b1326]/82 glass-surface px-3.5 sm:px-4 py-2 text-xs font-bold text-white ring-1 ring-white/20 transition hover:bg-[#171f33] cursor-pointer"
           >
             <Compass className="w-3.5 h-3.5 shrink-0 text-[#F56A00]" />
             <span className="min-w-0 flex-1 sm:flex-none sm:max-w-[180px] truncate text-left">
@@ -1113,7 +1113,7 @@ export default function CityExplorer({
           </button>
 
           {/* Right Action Controls */}
-          <div className="pointer-events-auto flex items-center gap-1.5 sm:gap-2 shrink-0 rounded-2xl bg-[#0F2233]/80 backdrop-blur-xl px-1.5 py-1 shadow-lg shadow-slate-950/25 ring-1 ring-white/20">
+          <div className="pointer-events-auto flex items-center gap-1.5 sm:gap-2 shrink-0 rounded-2xl bg-[#0b1326]/78 glass-surface px-1.5 py-1 ring-1 ring-white/20">
             <button
               type="button"
               onClick={() => setIsCurrencyOpen(true)}
@@ -1259,15 +1259,15 @@ export default function CityExplorer({
                     </span>
                   )}
                 </div>
-                <h1 className="mt-1.5 font-[family-name:var(--font-display)] text-3xl sm:text-4xl font-bold tracking-tight leading-none">
+                <h1 className="mt-1.5 font-[family-name:var(--font-display)] text-3xl sm:text-4xl font-bold tracking-tight leading-none glass-text-shadow">
                   {activeCity.name[language]}
                 </h1>
-                <p className="mt-1.5 text-xs leading-relaxed text-white/85 line-clamp-2">
+                <p className="mt-1.5 text-xs leading-relaxed text-white/90 glass-text-shadow line-clamp-2">
                   {activeCity.tagline[language]}
                 </p>
 
                 {/* Floating Frosted-Glass Section Dock right on top of the Hero */}
-                <div className="mt-3.5 grid grid-cols-5 gap-1 rounded-2xl bg-[#0F2233]/70 backdrop-blur-xl p-1.5 ring-1 ring-white/20 shadow-lg">
+                <div className="mt-3.5 grid grid-cols-5 gap-1 rounded-2xl bg-[#0b1326]/72 glass-surface p-1.5 ring-1 ring-white/20">
                   <button
                     type="button"
                     onClick={() => setSidebarTab("places")}
