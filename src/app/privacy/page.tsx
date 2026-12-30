@@ -48,7 +48,7 @@ export default function PrivacyPage() {
             KVKK Aydınlatma Metni &amp; GDPR Gizlilik Politikası
           </h1>
           <p className="text-xs text-slate-500">
-            Yürürlük / Son Güncelleme: 03 Aralık 2026 • Sürüm 1.0
+            Yürürlük / Son Güncelleme: 31 Aralık 2026 • Sürüm 1.1 • Berkas Studio
           </p>
         </div>
 
@@ -66,14 +66,15 @@ export default function PrivacyPage() {
             </h3>
             <p className="mt-1.5">
               6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) uyarınca,{" "}
-              <strong>Trust Your Local</strong> web sitesi ve mobil uygulaması
-              kapsamında veri sorumlusu <strong>Trust Your Local</strong>{" "}
-              proje yönetimidir. Gizlilik ve veri hakları başvurularınız için:{" "}
+              <strong>Trust Your Local</strong> web sitesi (<code>trustyourlocal.app</code>)
+              ve iOS/Android mobil uygulamaları kapsamında veri sorumlusu{" "}
+              <strong>Berkas Studio</strong>’dur. Gizlilik ve veri hakları
+              başvurularınız için:{" "}
               <a
-                href="mailto:privacy@trustyourlocal.app"
+                href="mailto:info@trustyourlocal.app"
                 className="font-semibold text-[#D95D39] underline"
               >
-                privacy@trustyourlocal.app
+                info@trustyourlocal.app
               </a>
             </p>
           </div>
@@ -86,21 +87,34 @@ export default function PrivacyPage() {
               <li>
                 <strong>Üyelik / Kimlik Verisi Yoktur:</strong> Trust Your Local
                 ziyaretçilerden ad, soyad, e-posta, telefon numarası veya ödeme
-                bilgisi toplamaz. Web sitesinde reklam çerezi kullanılmaz.
+                bilgisi toplamaz; kullanıcı hesabı veya takip veritabanı tutmaz.
               </li>
               <li>
-                <strong>Mobil Reklamcılık (Google AdMob — Yalnızca iOS &amp; Android Uygulama):</strong>{" "}
-                Ücretsiz hizmeti sürdürebilmek amacıyla mobil uygulamada Google
-                AdMob banner reklamları gösterilir. Uygulama içi{" "}
-                <em>Gizlilik Ayarları</em> ve iOS App Tracking Transparency (ATT)
-                izni üzerinden kişiselleştirilmiş reklamları reddettiğinizde
-                yalnızca kişiselleştirilmemiş (bağlamsal) reklamlar sunulur.
+                <strong>Web &amp; Mobil Reklamcılık (Google AdSense &amp; Google AdMob):</strong>{" "}
+                Ücretsiz hizmeti sürdürebilmek amacıyla web sitesinde Google
+                AdSense, iOS &amp; Android mobil uygulamalarında ise Google AdMob
+                banner reklamları gösterilebilir. iOS’ta Apple App Tracking
+                Transparency (ATT) izni ve uygulama içi <em>Gizlilik Ayarları</em>{" "}
+                üzerinden kişiselleştirilmiş reklamları reddettiğinizde yalnızca
+                kişiselleştirilmemiş (bağlamsal) reklamlar sunulur.
               </li>
               <li>
-                <strong>Cihaz İçi Favori ve Rota Tercihleri (Açık Rıza — KVKK m.5/1):</strong>{" "}
-                Onay vermeniz halinde seçtiğiniz favori mekanlar ve kişisel gezi
-                rotaları yalnızca kendi cihazınızın tarayıcı belleğinde (
-                <code>localStorage</code>) saklanır; sunucularımıza aktarılmaz.
+                <strong>Seyahat İş Ortaklığı (Affiliate) ve Dış Bağlantılar:</strong>{" "}
+                Web sitesinde uçak bileti (Aviasales), turlar (Tiqets), eSIM
+                (Airalo), araç kiralama (Localrent) ve şehirlerarası otobüs
+                (Busbud) yönlendirmeleri Travelpayouts iş ortaklığı kapsamında
+                sunulur; tıklamanız halinde ilgili platform kendi çerez/gizlilik
+                politikasına göre yönlendirme takibi yapabilir (size ek ücret
+                yansımaz). Resmi TCDD e-Bilet, MüzeKart (<code>muze.gov.tr</code>),
+                Obilet, Apple Maps ve Google Maps bağlantıları yalnızca kullanıcı
+                kolaylığı içindir.
+              </li>
+              <li>
+                <strong>Cihaz İçi Tercihler, Favoriler ve Ziyaret Edilen Yerler (KVKK m.5/1):</strong>{" "}
+                Seçtiğiniz dil, karanlık/aydınlık tema, favoriler, ziyaret edilen
+                mekanlar ve kişisel gezi rotaları yalnızca kendi cihazınızın
+                yerel belleğinde (<code>localStorage</code>) saklanır;
+                sunucularımıza aktarılmaz.
               </li>
               <li>
                 <strong>İsteğe Bağlı Anlık Konum / GPS Verisi (Açık Rıza — KVKK m.5/1):</strong>{" "}
@@ -152,6 +166,18 @@ export default function PrivacyPage() {
                     <td className="px-3.5 py-2.5">Silinene kadar</td>
                   </tr>
                   <tr>
+                    <td className="px-3.5 py-2.5 font-mono">tyl_visited_v1</td>
+                    <td className="px-3.5 py-2.5">İşlevsel (LocalStorage)</td>
+                    <td className="px-3.5 py-2.5">Ziyaret ettiğiniz mekanları işaretler</td>
+                    <td className="px-3.5 py-2.5">Silinene kadar</td>
+                  </tr>
+                  <tr>
+                    <td className="px-3.5 py-2.5 font-mono">tyl_lang / tyl_theme</td>
+                    <td className="px-3.5 py-2.5">İşlevsel (LocalStorage)</td>
+                    <td className="px-3.5 py-2.5">Seçili dil (7 dil) ve koyu/açık tema tercihinizi hatırlar</td>
+                    <td className="px-3.5 py-2.5">Silinene kadar</td>
+                  </tr>
+                  <tr>
                     <td className="px-3.5 py-2.5 font-mono">tyl_admin_session</td>
                     <td className="px-3.5 py-2.5">Zorunlu (Yalnızca Admin)</td>
                     <td className="px-3.5 py-2.5">İmzalı HttpOnly yönetici oturumu (turistlere atanmaz)</td>
@@ -174,7 +200,8 @@ export default function PrivacyPage() {
             <ul className="mt-2 list-disc pl-5 space-y-1">
               <li><strong>Vercel Inc. (ABD/AB):</strong> Web sitesi barındırma ve CDN altyapısı.</li>
               <li><strong>Supabase Inc.:</strong> Kamuya açık şehir rehberi içeriklerinin (mekanlar, yemekler, tarihçe, ulaşım kartları ve görseller) veritabanı ve medya barındırması (ziyaretçiye ait kişisel veri tutulmaz).</li>
-              <li><strong>Google LLC (Google AdMob):</strong> Yalnızca iOS ve Android mobil uygulamalarda banner reklam gösterimi (reklam kimliği / cihaz sinyalleri yalnızca açık rıza ve ATT izni ile kişiselleştirilmiş reklam için işlenir; aksi halde kişiselleştirilmemiş reklam gösterilir).</li>
+              <li><strong>Google LLC (Google AdSense &amp; Google AdMob):</strong> Web sitesinde ve iOS/Android uygulamalarında reklam gösterimi (kişiselleştirilmiş reklam yalnızca açık rıza ve iOS ATT izni ile işlenir; aksi halde kişiselleştirilmemiş reklam gösterilir).</li>
+              <li><strong>Travelpayouts (Aviasales, Tiqets, Airalo, Localrent, Busbud):</strong> Web sitesindeki seyahat bileti, tur, eSIM ve araç kiralama iş ortaklığı yönlendirmeleri (yalnızca ilgili bağlantıya tıkladığınızda harici platforma yönlendirilirsiniz).</li>
               <li><strong>OpenStreetMap Vakfı &amp; Esri:</strong> İnteraktif harita ve uydu görüntüleri.</li>
               <li><strong>Wikimedia Foundation:</strong> Açık lisanslı gerçek mekan ve yemek fotoğrafları.</li>
               <li><strong>T.C. Merkez Bankası (TCMB):</strong> Günlük resmi döviz kurları (sunucu üzerinden çekilir, kullanıcı verisi iletilmez).</li>
@@ -211,14 +238,15 @@ export default function PrivacyPage() {
               1. Data Controller &amp; Contact
             </h3>
             <p className="mt-1.5">
-              <strong>Trust Your Local</strong> acts as the Data Controller for
-              the Trust Your Local web and mobile applications. For any GDPR
-              requests or privacy inquiries, contact{" "}
+              <strong>Berkas Studio</strong> acts as the Data Controller for the{" "}
+              <strong>Trust Your Local</strong> web (<code>trustyourlocal.app</code>)
+              and iOS/Android mobile applications. For any GDPR requests or
+              privacy inquiries, contact{" "}
               <a
-                href="mailto:privacy@trustyourlocal.app"
+                href="mailto:info@trustyourlocal.app"
                 className="font-semibold text-[#D95D39] underline"
               >
-                privacy@trustyourlocal.app
+                info@trustyourlocal.app
               </a>
               .
             </p>
@@ -230,24 +258,35 @@ export default function PrivacyPage() {
             </h3>
             <ul className="mt-2 list-disc pl-5 space-y-1.5">
               <li>
-                <strong>Privacy by Design:</strong> No account creation, no sale
-                of personal data, and no advertising cookies on the website.
+                <strong>Privacy by Design:</strong> No account creation, no
+                personal data database, and no sale of personal data.
               </li>
               <li>
-                <strong>Mobile Advertising (Google AdMob — iOS &amp; Android App Only):</strong>{" "}
-                To keep the mobile app free, Google AdMob displays banner ads.
-                Personalized advertising is strictly opt-in (via our Privacy
-                Center and iOS App Tracking Transparency); otherwise,
-                non-personalized ads (<code>npa=1</code>) are served.
+                <strong>Advertising (Google AdSense on Web &amp; Google AdMob on iOS/Android):</strong>{" "}
+                To keep Trust Your Local free, Google AdSense (web) and Google
+                AdMob (mobile app) may display ads. Personalized advertising is
+                strictly opt-in via our Privacy Center and Apple’s App Tracking
+                Transparency (ATT); otherwise, non-personalized ads (
+                <code>npa=1</code>) are served.
+              </li>
+              <li>
+                <strong>Travel Affiliate &amp; Official Outbound Links:</strong>{" "}
+                Our web guide includes Travelpayouts affiliate links to travel
+                partners (Aviasales, Tiqets, Airalo, Localrent, Busbud) at zero
+                extra cost to you. Clicking an outbound link takes you to the
+                partner’s site under their own privacy policy. Links to official
+                public services (TCDD e-Bilet, MuseumPass Türkiye /{" "}
+                <code>muze.gov.tr</code>, Obilet, Apple Maps, Google Maps) are
+                non-affiliate convenience links.
               </li>
               <li>
                 <strong>Consent (Art. 6(1)(a)):</strong> Optional on-device
-                storage of favorites &amp; trip routes (<code>localStorage</code>
-                ) and optional live GPS location access to locate your nearest
-                city and compute distances. GPS coordinates are processed
-                exclusively on your device and are never transmitted to our
-                servers. You may withdraw consent at any time via{" "}
-                <em>Privacy Settings</em>.
+                storage of favorites, visited places, trip routes, language, and
+                theme (<code>localStorage</code>) and optional live GPS location
+                access to locate your nearest city and compute distances. GPS
+                coordinates are processed exclusively on your device and are
+                never transmitted to our servers. You may withdraw consent at
+                any time via <em>Privacy Settings</em>.
               </li>
               <li>
                 <strong>Legitimate Interest (Art. 6(1)(f)):</strong> Standard

@@ -727,23 +727,16 @@ export default function HomeLanding({
       {/* Footer with KVKK & GDPR Links */}
       <footer className="border-t border-slate-200/80 bg-white pb-8 safe-bottom">
         <div className="mx-auto flex max-w-6xl flex-col sm:flex-row items-center justify-between gap-4 px-4 sm:px-6 py-6 text-xs text-slate-500">
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2.5">
             <img
               src="/images/logo.png"
               alt="Trust Your Local"
               className="h-8 w-auto object-contain"
             />
             <span className="hidden sm:inline text-slate-300">|</span>
-            <span>
-              {t(language, {
-                tr: "81 İl İçin Bağımsız Yerel Şehir Rehberi",
-                en: "Independent Local City Guide for All 81 Provinces",
-                de: "Unabhängiger lokaler Stadtführer für alle 81 Provinzen",
-                pl: "Niezależny lokalny przewodnik po wszystkich 81 prowincjach",
-                  ru: "Независимый местный путеводитель по всем 81 провинциям",
-                  nl: "Onafhankelijke lokale stadsgids voor alle 81 provincies",
-                  lt: "Nepriklausomas vietinis miesto gidas visoms 81 provincijoms",
-              })}
+            <span className="font-medium">
+              Made in <strong className="text-[#14212E]">Berkas Studio</strong> with{" "}
+              <span className="text-rose-500" aria-label="love">♥</span>
             </span>
           </div>
 
