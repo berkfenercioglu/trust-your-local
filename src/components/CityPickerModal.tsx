@@ -79,13 +79,12 @@ export default function CityPickerModal({
             <Search className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
             <input
               type="text"
-              autoFocus
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={
                 t(language, {"tr":"Şehir ara... (İstanbul, Denizli, Kapadokya, Antalya)","en":"Search city... (Istanbul, Denizli, Cappadocia, Antalya)","de":"Stadt suchen... (Istanbul, Denizli, Kappadokien, Antalya)","pl":"Szukaj miasta... (Stambuł, Denizli, Kapadocja, Antalya)","ru":"Поиск города... (Стамбул, Денизли, Каппадокия, Анталья)","nl":"Zoek stad... (Istanbul, Denizli, Cappadocië, Antalya)","lt":"Ieškoti miesto... (Stambulas, Denizli, Kapadokija, Antalija)"})
               }
-              className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-10 pr-9 text-sm text-[#14212E] placeholder:text-slate-400 outline-none focus:border-[#D95D39] focus:ring-2 focus:ring-[#D95D39]/15"
+              className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-10 pr-9 text-base sm:text-sm text-[#14212E] placeholder:text-slate-400 outline-none focus:border-[#D95D39] focus:ring-2 focus:ring-[#D95D39]/15"
             />
             {query && (
               <button
