@@ -2,6 +2,7 @@
 
 import { t } from "@/lib/i18n";
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { AnimatePresence, motion } from "motion/react";
 import {
   AlertTriangle,
   ArrowLeftRight,
@@ -149,16 +150,26 @@ export default function CurrencyDrawer({
     };
   }, [quotedTryStr, activeRate, amount, direction, language]);
 
-  if (!isOpen) return null;
-
   return (
+    <AnimatePresence>
+    {isOpen && (
     <div className="fixed inset-0 z-[920] flex justify-end">
-      <div
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        exit={{ opacity: 0 }}
+        transition={{ duration: 0.2 }}
         onClick={onClose}
         className="fixed inset-0 bg-slate-950/45 backdrop-blur-xs"
       />
 
-      <aside className="relative z-10 flex h-full w-full max-w-md flex-col bg-[#FAF8F5] shadow-2xl">
+      <motion.aside
+        initial={{ x: "100%" }}
+        animate={{ x: 0 }}
+        exit={{ x: "100%" }}
+        transition={{ type: "spring", stiffness: 360, damping: 34 }}
+        className="relative z-10 flex h-full w-full max-w-md flex-col bg-[#FAF8F5] shadow-2xl"
+      >
         {/* Header */}
         <div className="flex items-center justify-between border-b border-slate-200/80 bg-white px-5 py-4">
           <div>
@@ -468,7 +479,9 @@ export default function CurrencyDrawer({
             </ul>
           </div>
         </div>
-      </aside>
+      </motion.aside>
     </div>
+    )}
+    </AnimatePresence>
   );
 }

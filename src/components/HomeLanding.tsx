@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import { motion } from "motion/react";
 import {
   ArrowRight,
   Banknote,
@@ -214,7 +215,12 @@ export default function HomeLanding({
           <div className="relative mx-auto max-w-6xl px-4 sm:px-6 pt-8 pb-12 sm:pt-10 sm:pb-16 lg:pt-12 lg:pb-20">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
               {/* Left Copy & Instant City Search */}
-              <div className="lg:col-span-7 space-y-6">
+              <motion.div
+                initial={{ opacity: 0, y: 18 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+                className="lg:col-span-7 space-y-6"
+              >
                 <h1 className="font-[family-name:var(--font-display)] text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-white leading-[1.08] drop-shadow-sm">
                   {language === "tr" ? (
                     <>
@@ -384,16 +390,24 @@ export default function HomeLanding({
                     </div>
                   )}
                 </form>
-              </div>
+              </motion.div>
 
-              {/* Right Visual — Floating Transparent Packer */}
-              <div className="lg:col-span-5 flex items-center justify-center">
-                <img
+              {/* Right Visual — Floating Transparent Packer with gentle organic float */}
+              <motion.div
+                initial={{ opacity: 0, scale: 0.92, y: 16 }}
+                animate={{ opacity: 1, scale: 1, y: 0 }}
+                transition={{ type: "spring", stiffness: 220, damping: 22, delay: 0.1 }}
+                className="lg:col-span-5 flex items-center justify-center"
+              >
+                <motion.img
                   src="/images/packer-wave-transparent.png"
                   alt="Packer — Trust Your Local"
-                  className="h-60 sm:h-72 lg:h-80 w-auto object-contain select-none drop-shadow-[0_24px_38px_rgba(0,0,0,0.55)] transition duration-500 hover:scale-[1.04]"
+                  animate={{ y: [0, -8, 0] }}
+                  transition={{ duration: 4.2, repeat: Infinity, ease: "easeInOut" }}
+                  whileHover={{ scale: 1.05 }}
+                  className="h-60 sm:h-72 lg:h-80 w-auto object-contain select-none drop-shadow-[0_24px_38px_rgba(0,0,0,0.55)]"
                 />
-              </div>
+              </motion.div>
             </div>
           </div>
         </section>
@@ -450,9 +464,14 @@ export default function HomeLanding({
               const pCount = placesCountByCity[city.id] ?? 0;
               const dCount = dishesCountByCity[city.id] ?? 0;
               return (
-                <button
+                <motion.button
                   key={city.id}
                   type="button"
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.15 }}
+                  whileTap={{ scale: 0.975 }}
+                  transition={{ type: "spring", stiffness: 320, damping: 28 }}
                   onClick={() => onSelectCity(city.id)}
                   className="group relative h-72 w-full overflow-hidden rounded-[28px] bg-[#0b1326] text-left shadow-md shadow-slate-950/15 ring-1 ring-white/15 transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-2xl cursor-pointer"
                 >
@@ -509,7 +528,7 @@ export default function HomeLanding({
                       </span>
                     </div>
                   </div>
-                </button>
+                </motion.button>
               );
             })}
           </div>

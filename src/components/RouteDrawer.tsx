@@ -2,6 +2,7 @@
 
 import { t } from "@/lib/i18n";
 import { useState } from "react";
+import { AnimatePresence, motion } from "motion/react";
 import {
   ArrowDown,
   ArrowUp,
@@ -44,8 +45,6 @@ export default function RouteDrawer({
 }: RouteDrawerProps) {
   const [sharedStatus, setSharedStatus] = useState(false);
 
-  if (!isOpen) return null;
-
   const stats = calculateRouteStats(stops);
   const totalHours = (stats.totalVisitMinutes / 60).toFixed(1);
 
@@ -78,13 +77,25 @@ export default function RouteDrawer({
   };
 
   return (
+    <AnimatePresence>
+    {isOpen && (
     <div className="fixed inset-0 z-[900] flex justify-end">
-      <div
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        exit={{ opacity: 0 }}
+        transition={{ duration: 0.2 }}
         onClick={onClose}
         className="fixed inset-0 bg-slate-950/40 backdrop-blur-xs"
       />
 
-      <aside className="relative z-10 flex h-full w-full max-w-md flex-col bg-[#FAF8F5] shadow-2xl">
+      <motion.aside
+        initial={{ x: "100%" }}
+        animate={{ x: 0 }}
+        exit={{ x: "100%" }}
+        transition={{ type: "spring", stiffness: 360, damping: 34 }}
+        className="relative z-10 flex h-full w-full max-w-md flex-col bg-[#FAF8F5] shadow-2xl"
+      >
         {/* Header */}
         <div className="flex items-center justify-between border-b border-slate-200/80 bg-white px-5 py-4">
           <div>
@@ -280,7 +291,9 @@ export default function RouteDrawer({
             </button>
           </div>
         )}
-      </aside>
+      </motion.aside>
     </div>
+    )}
+    </AnimatePresence>
   );
 }
