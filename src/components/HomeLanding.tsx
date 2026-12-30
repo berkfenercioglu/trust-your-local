@@ -142,16 +142,18 @@ export default function HomeLanding({
       >
       <main>
         {/* Cinematic Full-Bleed Travel Hero Section (Seamless with Header) */}
-        <section className="relative overflow-hidden bg-[#08131E]">
-          {/* Full-bleed Cappadocia illustrated backdrop */}
-          <img
-            src="/images/cities/nevsehir.jpg"
-            alt=""
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-55 scale-105"
-          />
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#08131E]/80 via-[#0F2233]/72 to-[#08131E]/95" />
-          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_75%_30%,rgba(245,106,0,0.22),transparent_55%)]" />
+        <section className="relative z-30 bg-[#08131E]">
+          {/* Full-bleed Cappadocia illustrated backdrop (clipped cleanly inside hero) */}
+          <div className="pointer-events-none absolute inset-0 overflow-hidden">
+            <img
+              src="/images/cities/nevsehir.jpg"
+              alt=""
+              aria-hidden="true"
+              className="h-full w-full object-cover opacity-55 scale-105"
+            />
+            <div className="absolute inset-0 bg-gradient-to-b from-[#08131E]/80 via-[#0F2233]/72 to-[#08131E]/95" />
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_75%_30%,rgba(245,106,0,0.22),transparent_55%)]" />
+          </div>
 
           {/* Seamless Integrated Transparent Header */}
           <header className="relative z-[400] safe-top">
@@ -327,7 +329,7 @@ export default function HomeLanding({
 
                   {/* Instant Autocomplete Dropdown */}
                   {isSearchFocused && searchQuery.trim().length > 0 && (
-                    <div className="absolute left-0 right-0 mt-2 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl">
+                    <div className="absolute left-0 right-0 z-50 mt-2 max-h-72 overflow-y-auto custom-scroll rounded-2xl border border-slate-200 bg-white glass-elevated shadow-2xl">
                       {searchResults.length > 0 ? (
                         <ul className="divide-y divide-slate-100">
                           {searchResults.map((city) => (
