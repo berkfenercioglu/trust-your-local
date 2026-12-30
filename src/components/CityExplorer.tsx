@@ -1449,7 +1449,7 @@ export default function CityExplorer({
               </div>
 
               {/* Category Filter Chips */}
-              <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+              <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5 lg:flex-wrap lg:overflow-visible">
                 {CATEGORIES.map((cat) => {
                   const isActive = activeCategory === cat.id;
                   const count =
@@ -1486,7 +1486,7 @@ export default function CityExplorer({
               </div>
 
               {/* Secondary Quick Filters */}
-              <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-0.5">
+              <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-0.5 lg:flex-wrap lg:overflow-visible">
                 <button
                   type="button"
                   onClick={handleLocateMe}
