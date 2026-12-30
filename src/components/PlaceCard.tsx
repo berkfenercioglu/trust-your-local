@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { motion } from "motion/react";
 import {
   Check,
   Clock,
@@ -58,7 +59,9 @@ export default function PlaceCard({
   // Full-bleed Envato-style Editorial Photo Card when image is available & not in admin manage mode
   if (showImage && !isManageMode) {
     return (
-      <article
+      <motion.article
+        whileTap={{ scale: 0.985 }}
+        transition={{ type: "spring", stiffness: 450, damping: 30 }}
         onClick={onSelect}
         role="button"
         tabIndex={0}
@@ -172,7 +175,7 @@ export default function PlaceCard({
             </button>
           </div>
         </div>
-      </article>
+      </motion.article>
     );
   }
 

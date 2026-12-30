@@ -2,6 +2,7 @@
 
 import { t } from "@/lib/i18n";
 import { useMemo, useState } from "react";
+import { AnimatePresence, motion } from "motion/react";
 import { BookOpen, MapPin, Search, X } from "lucide-react";
 import { REGIONS } from "@/data/cities";
 import { City, CityHistory, Language, RegionId } from "@/types/guide";
@@ -42,16 +43,26 @@ export default function CityPickerModal({
     });
   }, [cities, activeRegion, query]);
 
-  if (!isOpen) return null;
-
   return (
+    <AnimatePresence>
+    {isOpen && (
     <div className="fixed inset-0 z-[950] flex items-center justify-center p-3 sm:p-6">
-      <div
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        exit={{ opacity: 0 }}
+        transition={{ duration: 0.18 }}
         onClick={onClose}
         className="fixed inset-0 bg-slate-950/50 backdrop-blur-xs"
       />
 
-      <div className="relative z-10 flex max-h-[88vh] w-full max-w-4xl flex-col overflow-hidden rounded-3xl bg-[#FAF8F5] shadow-2xl ring-1 ring-slate-900/10">
+      <motion.div
+        initial={{ opacity: 0, y: 20, scale: 0.96 }}
+        animate={{ opacity: 1, y: 0, scale: 1 }}
+        exit={{ opacity: 0, y: 16, scale: 0.97 }}
+        transition={{ type: "spring", stiffness: 380, damping: 30 }}
+        className="relative z-10 flex max-h-[88vh] w-full max-w-4xl flex-col overflow-hidden rounded-3xl bg-[#FAF8F5] glass-elevated shadow-2xl ring-1 ring-slate-900/10"
+      >
         {/* Header */}
         <div className="flex items-center justify-between border-b border-slate-200/80 bg-white px-5 py-4">
           <div>
@@ -166,7 +177,9 @@ export default function CityPickerModal({
             </div>
           )}
         </div>
-      </div>
+      </motion.div>
     </div>
+    )}
+    </AnimatePresence>
   );
 }

@@ -3,6 +3,7 @@
 import { t } from "@/lib/i18n";
 import PackerMascot from "./PackerMascot";
 import { useEffect, useState } from "react";
+import { AnimatePresence, motion } from "motion/react";
 import {
   Camera,
   Check,
@@ -56,29 +57,41 @@ export default function PlaceDetailSheet({
     setImgError(false);
   }, [place?.id, place?.imageUrl]);
 
-  if (!place) return null;
-
-  const categoryMeta = CATEGORY_MAP[place.category] ?? CATEGORY_MAP.historical;
-  const unescoInfo = getPlaceUnescoInfo(place);
-  const showImage = Boolean(place.imageUrl) && !imgError;
-  const acceptsMuseumPass =
-    /müzekart|museumpass|museum pass/i.test(
-      `${place.entryFee?.tr ?? ""} ${place.entryFee?.en ?? ""}`
-    ) ||
-    (place.category === "museum" && place.priceLevel !== "free");
+  const categoryMeta = place ? (CATEGORY_MAP[place.category] ?? CATEGORY_MAP.historical) : CATEGORY_MAP.historical;
+  const unescoInfo = place ? getPlaceUnescoInfo(place) : null;
+  const showImage = Boolean(place?.imageUrl) && !imgError;
+  const acceptsMuseumPass = place
+    ? /müzekart|museumpass|museum pass/i.test(
+        `${place.entryFee?.tr ?? ""} ${place.entryFee?.en ?? ""}`
+      ) ||
+      (place.category === "museum" && place.priceLevel !== "free")
+    : false;
 
   return (
+    <AnimatePresence>
+    {place && (
     <div
+      key={place.id}
       className="fixed inset-x-0 z-[700] lg:absolute lg:inset-x-auto lg:bottom-5 lg:left-5 lg:w-[410px] pointer-events-auto"
       style={{ bottom: "calc(var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))" }}
     >
       {/* Mobile backdrop */}
-      <div
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        exit={{ opacity: 0 }}
+        transition={{ duration: 0.2 }}
         onClick={onClose}
         className="fixed inset-0 bg-slate-950/40 lg:hidden -z-10"
       />
 
-      <div className="relative max-h-[84vh] lg:max-h-[calc(100vh-110px)] overflow-y-auto custom-scroll rounded-t-3xl lg:rounded-3xl bg-white glass-elevated shadow-2xl shadow-slate-950/25 ring-1 ring-slate-900/10">
+      <motion.div
+        initial={{ opacity: 0, y: 28, scale: 0.98 }}
+        animate={{ opacity: 1, y: 0, scale: 1 }}
+        exit={{ opacity: 0, y: 24, scale: 0.98 }}
+        transition={{ type: "spring", stiffness: 360, damping: 30 }}
+        className="relative max-h-[84vh] lg:max-h-[calc(100vh-110px)] overflow-y-auto custom-scroll rounded-t-3xl lg:rounded-3xl bg-white glass-elevated shadow-2xl shadow-slate-950/25 ring-1 ring-slate-900/10"
+      >
         {showImage ? (
           <div className="relative h-48 w-full overflow-hidden rounded-t-3xl bg-slate-200">
             <img
@@ -382,7 +395,9 @@ export default function PlaceDetailSheet({
             </a>
           </div>
         </div>
-      </div>
+      </motion.div>
     </div>
+    )}
+    </AnimatePresence>
   );
 }

@@ -2,6 +2,7 @@
 
 import dynamic from "next/dynamic";
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { motion, MotionConfig } from "motion/react";
 import {
   Banknote,
   BookOpen,
@@ -1091,6 +1092,7 @@ export default function CityExplorer({
   }
 
   return (
+    <MotionConfig reducedMotion="user">
     <div className="relative flex h-[100dvh] w-full flex-col overflow-hidden bg-[#FAF8F5]">
       <PackerSplash />
       {/* Floating Seamless Frosted-Glass Map & App Controls */}
@@ -1268,80 +1270,60 @@ export default function CityExplorer({
 
                 {/* Floating Frosted-Glass Section Dock right on top of the Hero */}
                 <div className="mt-3.5 grid grid-cols-5 gap-1 rounded-2xl bg-[#0b1326]/72 glass-surface p-1.5 ring-1 ring-white/20">
-                  <button
-                    type="button"
-                    onClick={() => setSidebarTab("places")}
-                    className={`flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
-                      sidebarTab === "places"
-                        ? "bg-[#F56A00] text-white shadow-md"
-                        : "text-white/80 hover:bg-white/10 hover:text-white"
-                    }`}
-                  >
-                    <Compass className="w-3.5 h-3.5 shrink-0" />
-                    <span className="truncate">
-                      {t(language, {"tr":"Keşfet","en":"Explore","de":"Entdecken","pl":"Odkryj","ru":"Исследовать","nl":"Verkennen","lt":"Naršyti"})}
-                    </span>
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={() => setSidebarTab("dishes")}
-                    className={`flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
-                      sidebarTab === "dishes"
-                        ? "bg-[#F56A00] text-white shadow-md"
-                        : "text-white/80 hover:bg-white/10 hover:text-white"
-                    }`}
-                  >
-                    <Utensils className="w-3.5 h-3.5 shrink-0" />
-                    <span className="truncate">
-                      {t(language, {"tr":"Ne Yenir","en":"Food","de":"Essen","pl":"Jedzenie","ru":"Еда","nl":"Eten","lt":"Maistas"})}
-                    </span>
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={() => setSidebarTab("history")}
-                    className={`flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
-                      sidebarTab === "history"
-                        ? "bg-[#F56A00] text-white shadow-md"
-                        : "text-white/80 hover:bg-white/10 hover:text-white"
-                    }`}
-                  >
-                    <BookOpen className="w-3.5 h-3.5 shrink-0" />
-                    <span className="truncate">
-                      {t(language, {"tr":"Tarih","en":"History","de":"Geschichte","pl":"Historia","ru":"История","nl":"Geschiedenis","lt":"Istorija"})}
-                    </span>
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={() => setSidebarTab("facts")}
-                    className={`flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
-                      sidebarTab === "facts"
-                        ? "bg-[#F56A00] text-white shadow-md"
-                        : "text-white/80 hover:bg-white/10 hover:text-white"
-                    }`}
-                  >
-                    <Flame className="w-3.5 h-3.5 shrink-0" />
-                    <span className="truncate">
-                      {t(language, {"tr":"Bilgi","en":"Facts","de":"Fakten","pl":"Fakty","ru":"Факты","nl":"Feiten","lt":"Faktai"})}
-                    </span>
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={() => setSidebarTab("transit")}
-                    className={`flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 px-1 text-[10px] font-bold transition cursor-pointer ${
-                      sidebarTab === "transit"
-                        ? "bg-[#F56A00] text-white shadow-md"
-                        : "text-white/80 hover:bg-white/10 hover:text-white"
-                    }`}
-                  >
-                    <CreditCard className="w-3.5 h-3.5 shrink-0" />
-                    <span className="truncate">
-                      {t(language, {"tr":"Ulaşım","en":"Transit","de":"Verkehr","pl":"Transport","ru":"Транспорт","nl":"Vervoer","lt":"Transportas"})}
-                    </span>
-                  </button>
+                  {(
+                    [
+                      {
+                        id: "places" as const,
+                        icon: Compass,
+                        label: t(language, {"tr":"Keşfet","en":"Explore","de":"Entdecken","pl":"Odkryj","ru":"Исследовать","nl":"Verkennen","lt":"Naršyti"}),
+                      },
+                      {
+                        id: "dishes" as const,
+                        icon: Utensils,
+                        label: t(language, {"tr":"Ne Yenir","en":"Food","de":"Essen","pl":"Jedzenie","ru":"Еда","nl":"Eten","lt":"Maistas"}),
+                      },
+                      {
+                        id: "history" as const,
+                        icon: BookOpen,
+                        label: t(language, {"tr":"Tarih","en":"History","de":"Geschichte","pl":"Historia","ru":"История","nl":"Geschiedenis","lt":"Istorija"}),
+                      },
+                      {
+                        id: "facts" as const,
+                        icon: Flame,
+                        label: t(language, {"tr":"Bilgi","en":"Facts","de":"Fakten","pl":"Fakty","ru":"Факты","nl":"Feiten","lt":"Faktai"}),
+                      },
+                      {
+                        id: "transit" as const,
+                        icon: CreditCard,
+                        label: t(language, {"tr":"Ulaşım","en":"Transit","de":"Verkehr","pl":"Transport","ru":"Транспорт","nl":"Vervoer","lt":"Transportas"}),
+                      },
+                    ]
+                  ).map((tab) => {
+                    const TabIcon = tab.icon;
+                    const isActive = sidebarTab === tab.id;
+                    return (
+                      <button
+                        key={tab.id}
+                        type="button"
+                        onClick={() => setSidebarTab(tab.id)}
+                        className={`relative flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 px-1 text-[10px] font-bold transition-colors cursor-pointer ${
+                          isActive
+                            ? "text-white"
+                            : "text-white/80 hover:bg-white/10 hover:text-white"
+                        }`}
+                      >
+                        {isActive && (
+                          <motion.span
+                            layoutId="city-hero-tab-pill"
+                            transition={{ type: "spring", stiffness: 420, damping: 32 }}
+                            className="absolute inset-0 rounded-xl bg-[#F56A00] shadow-md"
+                          />
+                        )}
+                        <TabIcon className="relative z-10 w-3.5 h-3.5 shrink-0" />
+                        <span className="relative z-10 truncate">{tab.label}</span>
+                      </button>
+                    );
+                  })}
                 </div>
               </div>
             </div>
@@ -2042,5 +2024,6 @@ export default function CityExplorer({
         onDataErased={handlePrivacyDataErased}
       />
     </div>
+    </MotionConfig>
   );
 }
