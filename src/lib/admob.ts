@@ -9,6 +9,8 @@ import {
   MaxAdContentRating,
 } from "@capacitor-community/admob";
 
+export const ADS_ENABLED = process.env.NEXT_PUBLIC_ENABLE_ADS === "1";
+
 const ADMOB_BANNER_IDS = {
   android:
     process.env.NEXT_PUBLIC_ADMOB_ANDROID_BANNER_ID ||
@@ -41,6 +43,7 @@ let attRequested = false;
  * before any ad SDK initialization or tracking data collection.
  */
 export async function requestIosTrackingIfNeeded(): Promise<void> {
+  if (!ADS_ENABLED) return;
   if (typeof window === "undefined" || attRequested) return;
   try {
     if (!Capacitor.isNativePlatform() || Capacitor.getPlatform() !== "ios") {
@@ -59,6 +62,10 @@ export async function requestIosTrackingIfNeeded(): Promise<void> {
 export async function syncMobileBannerAd(options: {
   allowPersonalizedAds: boolean;
 }): Promise<void> {
+  if (!ADS_ENABLED) {
+    setBannerHeightCssVar(0);
+    return;
+  }
   if (typeof window === "undefined") return;
 
   let platform = "web";

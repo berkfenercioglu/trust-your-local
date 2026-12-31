@@ -17,6 +17,7 @@ import {
   readPrivacyPreferences,
   savePrivacyPreferences,
 } from "@/lib/consent";
+import { ADS_ENABLED } from "@/lib/admob";
 import { Language } from "@/types/guide";
 
 interface PrivacyConsentProps {
@@ -140,14 +141,22 @@ export default function PrivacyConsent({
           <div className="rounded-3xl border border-slate-200/90 bg-white p-4 sm:p-5 shadow-2xl shadow-slate-950/20">
             <div className="min-w-0">
               <h2 className="text-sm font-bold text-[#14212E]">
-                {language === "tr"
-                  ? "Gizlilik & Reklam Tercihleri (KVKK / GDPR)"
-                  : "Privacy & Ad Choices (GDPR / KVKK)"}
+                {ADS_ENABLED
+                  ? language === "tr"
+                    ? "Gizlilik & Reklam Tercihleri (KVKK / GDPR)"
+                    : "Privacy & Ad Choices (GDPR / KVKK)"
+                  : language === "tr"
+                    ? "Gizlilik Tercihleri (KVKK / GDPR)"
+                    : "Privacy Choices (GDPR / KVKK)"}
               </h2>
               <p className="mt-1 text-xs leading-relaxed text-slate-600">
-                {language === "tr"
-                  ? "Favori ve rota kaydı yalnızca cihazında tutulur. Mobil uygulamada ücretsiz hizmet için Google AdMob banner reklamı gösterilir; kişiselleştirilmiş reklamı reddedebilirsin."
-                  : "Favorites and routes stay on your device only. The mobile app displays Google AdMob banner ads to stay free; you can opt out of personalized ads anytime."}
+                {ADS_ENABLED
+                  ? language === "tr"
+                    ? "Favori ve rota kaydı yalnızca cihazında tutulur. Mobil uygulamada ücretsiz hizmet için Google AdMob banner reklamı gösterilir; kişiselleştirilmiş reklamı reddedebilirsin."
+                    : "Favorites and routes stay on your device only. The mobile app displays Google AdMob banner ads to stay free; you can opt out of personalized ads anytime."
+                  : language === "tr"
+                    ? "Favori ve rota kaydı yalnızca kendi cihazında tutulur. Reklam veya takip çerezi kullanılmaz."
+                    : "Favorites and trip routes stay on your device only. Zero ads or tracking cookies."}
               </p>
               <a
                 href="/privacy"
@@ -289,27 +298,29 @@ export default function PrivacyConsent({
                 />
               </label>
 
-              {/* Toggle 4: Personalized Mobile Ads (Google AdMob) */}
-              <label className="rounded-2xl border border-slate-200/80 bg-white p-3.5 flex items-start justify-between gap-3 cursor-pointer">
-                <div>
-                  <div className="text-xs font-bold text-[#14212E]">
-                    {language === "tr"
-                      ? "Kişiselleştirilmiş Mobil Reklamlar (Google AdMob)"
-                      : "Personalized Mobile Ads (Google AdMob)"}
+              {/* Toggle 4: Personalized Mobile Ads (Google AdMob) — shown only when ADS_ENABLED */}
+              {ADS_ENABLED && (
+                <label className="rounded-2xl border border-slate-200/80 bg-white p-3.5 flex items-start justify-between gap-3 cursor-pointer">
+                  <div>
+                    <div className="text-xs font-bold text-[#14212E]">
+                      {language === "tr"
+                        ? "Kişiselleştirilmiş Mobil Reklamlar (Google AdMob)"
+                        : "Personalized Mobile Ads (Google AdMob)"}
+                    </div>
+                    <p className="mt-0.5 text-[11px] leading-relaxed text-slate-500">
+                      {language === "tr"
+                        ? "Kapalı tutarsan mobil uygulamada yalnızca kişiselleştirilmemiş (bağlamsal) reklamlar gösterilir. Web sitesinde reklam gösterilmez."
+                        : "When off, the mobile app serves non-personalized ads only. The web version displays no ads."}
+                    </p>
                   </div>
-                  <p className="mt-0.5 text-[11px] leading-relaxed text-slate-500">
-                    {language === "tr"
-                      ? "Kapalı tutarsan mobil uygulamada yalnızca kişiselleştirilmemiş (bağlamsal) reklamlar gösterilir. Web sitesinde reklam gösterilmez."
-                      : "When off, the mobile app serves non-personalized ads only. The web version displays no ads."}
-                  </p>
-                </div>
-                <input
-                  type="checkbox"
-                  checked={personalizedAds}
-                  onChange={(e) => setPersonalizedAds(e.target.checked)}
-                  className="mt-1 h-4 w-4 accent-[#D95D39] shrink-0"
-                />
-              </label>
+                  <input
+                    type="checkbox"
+                    checked={personalizedAds}
+                    onChange={(e) => setPersonalizedAds(e.target.checked)}
+                    className="mt-1 h-4 w-4 accent-[#D95D39] shrink-0"
+                  />
+                </label>
+              )}
 
               {/* KVKK m.11 & GDPR Art. 15-20 Self-Service Rights */}
               <div className="rounded-2xl border border-slate-200/80 bg-[#FAF8F5] p-3.5 space-y-2.5">

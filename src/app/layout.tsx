@@ -149,11 +149,13 @@ export default function RootLayout({
         />
         {process.env.NEXT_PUBLIC_IS_NATIVE_BUILD !== "1" && (
           <>
-            <script
-              async
-              src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3776226872178577"
-              crossOrigin="anonymous"
-            />
+            {process.env.NEXT_PUBLIC_ENABLE_ADS === "1" && (
+              <script
+                async
+                src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3776226872178577"
+                crossOrigin="anonymous"
+              />
+            )}
             <script
               data-noptimize="1"
               data-cfasync="false"
