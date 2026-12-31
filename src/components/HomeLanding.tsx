@@ -72,6 +72,7 @@ const SEARCH_ALIASES: Record<string, string[]> = {
 
 interface ShowcaseItem {
   cityId: string;
+  heroBg: string;
   image: string;
   dishImage: string;
   title: Record<Language, string>;
@@ -86,6 +87,7 @@ interface ShowcaseItem {
 const SHOWCASE_ITEMS: ShowcaseItem[] = [
   {
     cityId: "nevsehir",
+    heroBg: "/images/hero-sky-cappadocia.jpg",
     image: "/images/cities/nevsehir.jpg",
     dishImage:
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/TestiKebabGoreme.jpg/960px-TestiKebabGoreme.jpg",
@@ -155,6 +157,7 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
   },
   {
     cityId: "istanbul",
+    heroBg: "/images/hero-sky-istanbul.jpg",
     image: "/images/cities/istanbul.jpg",
     dishImage:
       "https://upload.wikimedia.org/wikipedia/commons/d/d5/Fish_sandwich%2C_Istanbul%2C_Turkey.JPG",
@@ -224,6 +227,7 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
   },
   {
     cityId: "denizli",
+    heroBg: "/images/hero-sky-pamukkale.jpg",
     image: "/images/cities/denizli.jpg",
     dishImage:
       "https://iasbh.tmgrup.com.tr/3e3561/1200/627/0/167/2048/1237?u=https://isbh.tmgrup.com.tr/sbh/2019/05/17/denizli-kebabi-nasil-yapilir-denizli-kebabi-nasil-yenir-1558100749620.jpg",
@@ -293,6 +297,7 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
   },
   {
     cityId: "gaziantep",
+    heroBg: "/images/hero-sky-landscape.jpg",
     image: "/images/cities/gaziantep.jpg",
     dishImage:
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Baklava_and_ice_cream.jpg/960px-Baklava_and_ice_cream.jpg",
@@ -453,14 +458,19 @@ export default function HomeLanding({
               1. AIRY WATERCOLOR SKY HERO + FLYING BIRDS + TILTED PHONES
               ================================================================ */}
           <section className="relative z-30">
-            {/* Full-bleed Ghibli/Alpine Watercolor Landscape Backdrop */}
-            <div className="pointer-events-none absolute inset-0 overflow-hidden">
-              <img
-                src="/images/hero-sky-landscape.jpg"
-                alt=""
-                aria-hidden="true"
-                className="h-full w-full object-cover object-top"
-              />
+            {/* Full-bleed Ghibli/Alpine Watercolor Regional Backdrops (Silky Crossfade) */}
+            <div className="pointer-events-none absolute inset-0 overflow-hidden bg-[#d8ebfa]">
+              {SHOWCASE_ITEMS.map((item, idx) => (
+                <img
+                  key={item.cityId}
+                  src={item.heroBg}
+                  alt=""
+                  aria-hidden="true"
+                  className={`absolute inset-0 h-full w-full object-cover object-top transition-opacity duration-1000 ease-in-out ${
+                    idx === activeSlide ? "opacity-100" : "opacity-0"
+                  }`}
+                />
+              ))}
               {/* Soft fade into warm paper at bottom */}
               <div className="tyl-hero-fade absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-[#fafaf6] via-[#fafaf6]/85 to-transparent" />
               {/* Subtle top airy haze for ultra-crisp header legibility */}
