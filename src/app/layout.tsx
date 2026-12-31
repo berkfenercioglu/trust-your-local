@@ -156,16 +156,18 @@ export default function RootLayout({
                 crossOrigin="anonymous"
               />
             )}
-            <script
-              data-noptimize="1"
-              data-cfasync="false"
-              data-wpfc-render="false"
-              data-no-defer="1"
-              data-cmp-ab="2"
-              dangerouslySetInnerHTML={{
-                __html: `(function(){var s=document.createElement("script");s.async=1;s.setAttribute("data-cmp-ab","2");s.src="https://emrldco.com/NjEzMTYw.js?t=613160";document.head.appendChild(s);})();`,
-              }}
-            />
+            {process.env.NEXT_PUBLIC_ENABLE_AFFILIATES === "1" && (
+              <script
+                data-noptimize="1"
+                data-cfasync="false"
+                data-wpfc-render="false"
+                data-no-defer="1"
+                data-cmp-ab="2"
+                dangerouslySetInnerHTML={{
+                  __html: `(function(){var s=document.createElement("script");s.async=1;s.setAttribute("data-cmp-ab","2");s.src="https://emrldco.com/NjEzMTYw.js?t=613160";document.head.appendChild(s);})();`,
+                }}
+              />
+            )}
           </>
         )}
       </head>

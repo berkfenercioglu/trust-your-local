@@ -15,7 +15,12 @@ export default function TravelerEssentialsCard({
   cityName,
   compact = false,
 }: TravelerEssentialsCardProps) {
-  if (process.env.NEXT_PUBLIC_IS_NATIVE_BUILD === "1") return null;
+  if (
+    process.env.NEXT_PUBLIC_IS_NATIVE_BUILD === "1" ||
+    process.env.NEXT_PUBLIC_ENABLE_AFFILIATES !== "1"
+  ) {
+    return null;
+  }
 
   const queryTarget = cityName ? `${cityName} Turkey` : "Turkey";
   const tiqetsUrl = `https://www.tiqets.com/en/search/?q=${encodeURIComponent(

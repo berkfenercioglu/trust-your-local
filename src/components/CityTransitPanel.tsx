@@ -495,7 +495,8 @@ export default function CityTransitPanel({
         </p>
       </div>
 
-      {/* Intercity Travel Tickets: Flights · Train · Bus */}
+      {/* Intercity Travel Tickets: Flights · Train · Bus (enabled via NEXT_PUBLIC_ENABLE_AFFILIATES=1) */}
+      {process.env.NEXT_PUBLIC_ENABLE_AFFILIATES === "1" && (
       <div className="rounded-2xl border border-slate-200/80 bg-white p-4 shadow-2xs space-y-2.5">
         <div className="flex items-center justify-between gap-2">
           <h3 className="text-xs font-extrabold uppercase tracking-wider text-[#14212E]">
@@ -646,6 +647,7 @@ export default function CityTransitPanel({
           </span>
         </a>
       </div>
+      )}
     </div>
   );
 }
