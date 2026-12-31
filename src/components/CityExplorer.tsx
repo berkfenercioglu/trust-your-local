@@ -1095,8 +1095,12 @@ export default function CityExplorer({
     <MotionConfig reducedMotion="user">
     <div className="relative flex h-[100dvh] w-full flex-col overflow-hidden bg-[#FAF8F5]">
       <PackerSplash />
-      {/* Floating Seamless Frosted-Glass Map & App Controls */}
-      <header className="pointer-events-none absolute top-0 inset-x-0 z-[500] safe-top">
+      {/* Floating Seamless Frosted-Glass Map & App Controls (desktop + mobile map view; mobile list controls scroll inside Hero) */}
+      <header
+        className={`pointer-events-none absolute top-0 inset-x-0 z-[500] safe-top ${
+          mobileView === "list" ? "hidden lg:block" : "block"
+        }`}
+      >
         <div className="flex h-16 items-center justify-end lg:justify-between gap-1.5 sm:gap-3 px-3 sm:px-4 lg:pl-[460px] xl:pl-[496px] lg:pr-5 pt-1.5">
           {/* 81-City Selector Button */}
           <button
@@ -1215,6 +1219,23 @@ export default function CityExplorer({
                   className="h-9 sm:h-10 w-auto object-contain select-none"
                 />
               </button>
+
+              {/* Mobile City Selector + Theme + Language inside Hero (scrolls naturally away, never overlaps search/filters) */}
+              <div className="lg:hidden absolute top-3.5 right-3 z-20 flex items-center gap-1.5 safe-top">
+                <button
+                  type="button"
+                  onClick={() => setIsCityPickerOpen(true)}
+                  className="inline-flex min-w-0 max-w-[140px] items-center gap-1 rounded-2xl bg-[#0b1326]/82 glass-surface px-2.5 py-1.5 text-xs font-bold text-white ring-1 ring-white/20 cursor-pointer"
+                >
+                  <Compass className="w-3.5 h-3.5 shrink-0 text-[#F56A00]" />
+                  <span className="truncate">{activeCity.name[language]}</span>
+                  <ChevronDown className="w-3 h-3 shrink-0 text-white/70" />
+                </button>
+                <div className="flex items-center gap-1 rounded-2xl bg-[#0b1326]/78 glass-surface px-1 py-0.5 ring-1 ring-white/20">
+                  <ThemeToggle />
+                  <LanguageSwitcher lang={language} onChange={handleLanguageChange} />
+                </div>
+              </div>
 
               {/* Upload / Change City Cartoon Cover (Admin Only) */}
               {isAdmin && (

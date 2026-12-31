@@ -506,8 +506,11 @@ export default function InteractiveMap({
         </div>
       )}
 
-      {/* Top-right floating map controls */}
-      <div className="absolute top-[74px] right-4 z-[400] flex flex-col gap-2">
+      {/* Top-right floating map controls (safely below header + status bar) */}
+      <div
+        className="absolute right-4 z-[400] flex flex-col gap-2"
+        style={{ top: "calc(5.25rem + env(safe-area-inset-top, 0px))" }}
+      >
         {onRequestLocation && (
           <button
             type="button"

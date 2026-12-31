@@ -510,7 +510,7 @@ export default function HomeLanding({
             </div>
 
             {/* Clean Integrated Header */}
-            <header className="relative z-[400] safe-top">
+            <header className="tyl-hero-header relative z-[400] safe-top">
               <div className="mx-auto flex h-[76px] sm:h-[88px] max-w-[1120px] items-center justify-between gap-3 px-4 sm:px-6">
                 <div className="flex items-center gap-7">
                   <button
@@ -710,7 +710,7 @@ export default function HomeLanding({
 
                   {/* Instant Autocomplete Dropdown */}
                   {isSearchFocused && searchQuery.trim().length > 0 && (
-                    <div className="absolute left-0 right-0 z-50 mt-2 max-h-72 overflow-y-auto custom-scroll rounded-2xl border border-[#d6ddda] bg-white shadow-2xl">
+                    <div className="tyl-search-dropdown absolute left-0 right-0 z-[200] mt-2 max-h-72 overflow-y-auto custom-scroll rounded-2xl border border-[#d6ddda] bg-white shadow-2xl">
                       {searchResults.length > 0 ? (
                         <ul className="divide-y divide-[#eef1ef]">
                           {searchResults.map((city) => (
@@ -768,13 +768,13 @@ export default function HomeLanding({
                 <div className="tyl-hero-pill mt-3.5 inline-flex items-center gap-2 rounded-[8px] bg-[#f5fbf0]/90 px-3 py-1 text-[12px] font-medium text-[#253943] ring-1 ring-[#102c30]/8">
                   <span>
                     {t(language, {
-                      tr: `Ücretsiz · Üyelik yok · ${totalPlaces}+ mekan · ${totalDishes} yöresel lezzet`,
-                      en: `Free forever · No sign-up · ${totalPlaces}+ spots · ${totalDishes} regional dishes`,
-                      de: `Kostenlos · Ohne Anmeldung · ${totalPlaces}+ Orte · ${totalDishes} Gerichte`,
-                      pl: `Za darmo · Bez rejestracji · ${totalPlaces}+ miejsc · ${totalDishes} dań`,
-                      ru: `Бесплатно · Без регистрации · ${totalPlaces}+ мест · ${totalDishes} блюд`,
-                      nl: `Gratis · Geen account nodig · ${totalPlaces}+ plekken · ${totalDishes} gerechten`,
-                      lt: `Nemokama · Be registracijos · ${totalPlaces}+ vietų · ${totalDishes} patiekalų`,
+                      tr: `Üyelik yok · ${totalPlaces}+ mekan · ${totalDishes} yöresel lezzet · 7 dil`,
+                      en: `No sign-up · ${totalPlaces}+ spots · ${totalDishes} regional dishes · 7 languages`,
+                      de: `Ohne Anmeldung · ${totalPlaces}+ Orte · ${totalDishes} Gerichte · 7 Sprachen`,
+                      pl: `Bez rejestracji · ${totalPlaces}+ miejsc · ${totalDishes} dań · 7 języków`,
+                      ru: `Без регистрации · ${totalPlaces}+ мест · ${totalDishes} блюд · 7 языков`,
+                      nl: `Geen account nodig · ${totalPlaces}+ plekken · ${totalDishes} gerechten · 7 talen`,
+                      lt: `Be registracijos · ${totalPlaces}+ vietų · ${totalDishes} patiekalų · 7 kalbos`,
                     })}
                   </span>
                 </div>

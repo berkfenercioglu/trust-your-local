@@ -340,11 +340,16 @@ html[data-theme="dark"] .to-\[\#F4EFE8\] {
   --tw-gradient-to: #171f33 !important;
 }
 
-/* Keep Trust Your Local logo crisp & readable on dark header */
+/* Keep Trust Your Local logo crisp & readable on dark header (not on bright watercolor sky) */
 html[data-theme="dark"] img[src="/images/logo.png"] {
   background-color: #faf8f5;
   padding: 3px 10px;
   border-radius: 12px;
+}
+html[data-theme="dark"] .tyl-hero-header img[src="/images/logo.png"] {
+  background-color: transparent !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
 }
 
 /* Keep Meet Packer card clean warm-cream with high-contrast dark text */
@@ -570,6 +575,33 @@ html[data-theme="dark"] .tyl-section .bg-white {
 }
 html[data-theme="dark"] .tyl-section .bg-\[\#fafaf6\]:hover {
   background-color: #162238 !important;
+}
+
+/* Solid opaque search autocomplete dropdown in dark mode */
+html[data-theme="dark"] .tyl-search-dropdown {
+  background-color: #131f33 !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+html[data-theme="dark"] .tyl-search-dropdown ul {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+html[data-theme="dark"] .tyl-search-dropdown li {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+html[data-theme="dark"] .tyl-search-dropdown button:hover {
+  background-color: #1c2c47 !important;
+}
+html[data-theme="dark"] .tyl-search-dropdown .text-\[\#101e24\] {
+  color: #f8fafc !important;
+}
+html[data-theme="dark"] .tyl-search-dropdown .text-\[\#47565b\] {
+  color: #94a3b8 !important;
+}
+html[data-theme="dark"] .tyl-search-dropdown .bg-\[\#e7eee8\] {
+  background-color: rgba(140, 229, 203, 0.18) !important;
+  color: #8ce5cb !important;
 }
 
 /* Honor user reduced-motion preferences */
