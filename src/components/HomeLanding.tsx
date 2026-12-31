@@ -511,7 +511,7 @@ export default function HomeLanding({
                     <img
                       src="/images/logo.png"
                       alt="Trust Your Local"
-                      className="h-9 sm:h-10 w-auto object-contain select-none drop-shadow-[0_2px_6px_rgba(16,30,36,0.12)]"
+                      className="h-12 sm:h-14 w-auto object-contain select-none drop-shadow-[0_3px_10px_rgba(16,30,36,0.14)]"
                     />
                   </button>
 
@@ -1611,7 +1611,7 @@ export default function HomeLanding({
               <img
                 src="/images/logo.png"
                 alt="Trust Your Local"
-                className="h-8 w-auto object-contain"
+                className="h-10 w-auto object-contain"
               />
               <span className="hidden sm:inline text-[#d6ddda]">|</span>
               <span className="font-medium">
