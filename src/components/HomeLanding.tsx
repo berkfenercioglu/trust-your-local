@@ -73,6 +73,7 @@ const SEARCH_ALIASES: Record<string, string[]> = {
 interface ShowcaseItem {
   cityId: string;
   image: string;
+  dishImage: string;
   title: Record<Language, string>;
   badge: Record<Language, string>;
   dish: Record<Language, string>;
@@ -86,6 +87,8 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
   {
     cityId: "nevsehir",
     image: "/images/cities/nevsehir.jpg",
+    dishImage:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/TestiKebabGoreme.jpg/960px-TestiKebabGoreme.jpg",
     title: {
       tr: "Kapadokya",
       en: "Cappadocia",
@@ -153,6 +156,8 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
   {
     cityId: "istanbul",
     image: "/images/cities/istanbul.jpg",
+    dishImage:
+      "https://upload.wikimedia.org/wikipedia/commons/d/d5/Fish_sandwich%2C_Istanbul%2C_Turkey.JPG",
     title: {
       tr: "İstanbul",
       en: "Istanbul",
@@ -220,6 +225,8 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
   {
     cityId: "denizli",
     image: "/images/cities/denizli.jpg",
+    dishImage:
+      "https://iasbh.tmgrup.com.tr/3e3561/1200/627/0/167/2048/1237?u=https://isbh.tmgrup.com.tr/sbh/2019/05/17/denizli-kebabi-nasil-yapilir-denizli-kebabi-nasil-yenir-1558100749620.jpg",
     title: {
       tr: "Pamukkale & Denizli",
       en: "Pamukkale & Denizli",
@@ -287,6 +294,8 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
   {
     cityId: "gaziantep",
     image: "/images/cities/gaziantep.jpg",
+    dishImage:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Baklava_and_ice_cream.jpg/960px-Baklava_and_ice_cream.jpg",
     title: {
       tr: "Gaziantep",
       en: "Gaziantep",
@@ -948,76 +957,77 @@ export default function HomeLanding({
                     <button
                       type="button"
                       onClick={() => onSelectCity(currentShowcase.cityId, "dishes")}
-                      className="tyl-phone-frame group w-[264px] sm:w-[280px] rotate-1 sm:rotate-[3deg] rounded-[34px] p-3.5 text-left transition duration-300 hover:rotate-0 hover:-translate-y-1 cursor-pointer"
-                      style={{ backgroundColor: "#ffffff", color: "#101e24" }}
+                      className="tyl-phone-frame group w-[264px] sm:w-[280px] rotate-1 sm:rotate-[3deg] rounded-[34px] bg-[#0b1326] p-2.5 text-left transition duration-300 hover:rotate-0 hover:-translate-y-1 cursor-pointer"
                     >
-                      <div
-                        className="mx-auto mb-3 h-1.5 w-14 rounded-full"
-                        style={{ backgroundColor: "#e2e8f0" }}
-                      />
-                      <AnimatePresence mode="wait">
-                        <motion.div
-                          key={`tips-${currentShowcase.cityId}`}
-                          initial={{ opacity: 0, y: 6 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          exit={{ opacity: 0, y: -6 }}
-                          transition={{ duration: 0.25 }}
-                          className="space-y-2.5"
-                        >
-                          <div className="flex items-center justify-between gap-2">
-                            <span className="text-[11px] font-bold uppercase tracking-wider text-[#547064]">
-                              {currentShowcase.title[language]}
-                            </span>
-                            <span
-                              className="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-bold"
-                              style={{ backgroundColor: "#e7eee8", color: "#102c30" }}
-                            >
-                              <Utensils className="w-2.5 h-2.5" />
-                              <span>
-                                {t(language, {
-                                  tr: "Yöresel",
-                                  en: "Local",
-                                  de: "Lokal",
-                                  pl: "Lokalne",
-                                  ru: "Местное",
-                                  nl: "Lokaal",
-                                  lt: "Vietinis",
-                                })}
-                              </span>
-                            </span>
-                          </div>
-
-                          <div
-                            className="rounded-2xl p-3"
-                            style={{ backgroundColor: "#fafaf6", border: "1px solid #e6ece8" }}
+                      <div className="relative overflow-hidden rounded-[26px] bg-[#0f1c2e]">
+                        <AnimatePresence mode="wait">
+                          <motion.div
+                            key={`tips-${currentShowcase.cityId}`}
+                            initial={{ opacity: 0, scale: 0.98 }}
+                            animate={{ opacity: 1, scale: 1 }}
+                            exit={{ opacity: 0, scale: 0.98 }}
+                            transition={{ duration: 0.28 }}
                           >
-                            <div className="text-[13px] font-bold leading-snug text-[#101e24]">
-                              {currentShowcase.dish[language]}
+                            <div className="relative h-44 w-full overflow-hidden">
+                              <img
+                                src={currentShowcase.dishImage}
+                                alt={currentShowcase.dish[language]}
+                                className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                              />
+                              <div className="absolute inset-0 bg-gradient-to-t from-[#0b1326] via-[#0b1326]/25 to-transparent" />
+                              <div
+                                className="absolute top-3 left-3 inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[10px] font-bold shadow-xs"
+                                style={{ backgroundColor: "rgba(255,255,255,0.94)", color: "#101e24" }}
+                              >
+                                <Utensils className="w-3 h-3 text-[#D95D39]" />
+                                <span>
+                                  {t(language, {
+                                    tr: "Yöresel Lezzet",
+                                    en: "Local Dish",
+                                    de: "Spezialität",
+                                    pl: "Lokalne danie",
+                                    ru: "Местное блюдо",
+                                    nl: "Streekgerecht",
+                                    lt: "Vietinis patiekalas",
+                                  })}
+                                </span>
+                              </div>
+                              <div className="absolute bottom-3 left-3.5 right-3.5 text-white">
+                                <div className="font-editorial text-[18px] font-bold leading-tight tracking-tight line-clamp-1">
+                                  {currentShowcase.dish[language]}
+                                </div>
+                              </div>
                             </div>
-                            <p className="mt-1.5 text-[11px] leading-relaxed text-[#47565b] line-clamp-3">
-                              “{currentShowcase.packerTip[language]}”
-                            </p>
-                          </div>
 
-                          <div
-                            className="flex items-center justify-between rounded-xl px-3 py-2 text-[11px] font-bold"
-                            style={{ backgroundColor: "#101b20", color: "#ffffff" }}
-                          >
-                            <span>
-                              {t(language, {
-                                tr: "Yöresel tatları gör",
-                                en: "See local dishes",
-                                de: "Gerichte ansehen",
-                                pl: "Zobacz dania",
-                                ru: "Смотреть блюда",
-                                nl: "Bekijk gerechten",
-                                lt: "Žiūrėti patiekalus",
-                              })}
-                            </span>
-                            <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
-                          </div>
-                        </motion.div>
-                      </AnimatePresence>
+                            <div className="p-3 space-y-2.5 bg-[#101c2e] text-white">
+                              <div className="flex items-center gap-2 rounded-xl bg-white/8 px-2.5 py-2 text-[11px] text-white/85">
+                                <Sparkles className="w-3.5 h-3.5 text-[#8ce5cb] shrink-0" />
+                                <span className="truncate">
+                                  {currentShowcase.packerTip[language]}
+                                </span>
+                              </div>
+
+                              <div
+                                className="flex items-center justify-between rounded-xl px-3 py-2 text-[11px] font-bold"
+                                style={{ backgroundColor: "#8ce5cb", color: "#101e24" }}
+                              >
+                                <span>
+                                  {t(language, {
+                                    tr: "Yöresel tatları gör",
+                                    en: "See local dishes",
+                                    de: "Gerichte ansehen",
+                                    pl: "Zobacz dania",
+                                    ru: "Смотреть блюда",
+                                    nl: "Bekijk gerechten",
+                                    lt: "Žiūrėti patiekalus",
+                                  })}
+                                </span>
+                                <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
+                              </div>
+                            </div>
+                          </motion.div>
+                        </AnimatePresence>
+                      </div>
                     </button>
                   </div>
                 </div>
