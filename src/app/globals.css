@@ -518,12 +518,58 @@ html[data-theme="dark"] .tyl-paper {
   background-color: #0b1326 !important;
   color: #f1f5f9 !important;
 }
+html[data-theme="dark"] .tyl-paper .bg-\[\#fafaf6\] {
+  background-color: #0b1326 !important;
+}
+html[data-theme="dark"] .tyl-paper .bg-white\/70 {
+  background-color: #0f192f !important;
+}
 html[data-theme="dark"] .tyl-sage-card {
-  background-color: #132234 !important;
-  border-color: rgba(140, 229, 203, 0.18) !important;
+  background-color: #132438 !important;
+  border-color: rgba(140, 229, 203, 0.22) !important;
 }
 html[data-theme="dark"] .tyl-hairline {
   border-color: rgba(255, 255, 255, 0.1) !important;
+}
+/* Below-hero sections in dark mode: crisp light typography */
+html[data-theme="dark"] .tyl-section .text-\[\#101e24\],
+html[data-theme="dark"] .tyl-section .text-\[\#102c30\],
+html[data-theme="dark"] .tyl-footer .text-\[\#101e24\] {
+  color: #f8fafc !important;
+}
+html[data-theme="dark"] .tyl-section .text-\[\#253943\],
+html[data-theme="dark"] .tyl-section .text-\[\#47565b\],
+html[data-theme="dark"] .tyl-footer .text-\[\#47565b\] {
+  color: #94a3b8 !important;
+}
+html[data-theme="dark"] .tyl-section .text-\[\#547064\],
+html[data-theme="dark"] .tyl-footer .text-\[\#547064\] {
+  color: #8ce5cb !important;
+}
+/* Hero bottom fade smoothly blends into dark navy in dark mode */
+html[data-theme="dark"] .tyl-hero-fade {
+  background: linear-gradient(to top, #0b1326 0%, rgba(11, 19, 38, 0.85) 45%, transparent 100%) !important;
+}
+/* Hero dark-surface search input & header ghost button readability in dark mode */
+html[data-theme="dark"] .tyl-hero-search input {
+  color: #f8fafc !important;
+}
+html[data-theme="dark"] .tyl-hero-ghost {
+  background-color: rgba(16, 27, 32, 0.82) !important;
+  color: #f8fafc !important;
+  border-color: rgba(255, 255, 255, 0.18) !important;
+}
+html[data-theme="dark"] .tyl-hero-pill {
+  background-color: rgba(16, 27, 32, 0.78) !important;
+  color: #e2e8f0 !important;
+}
+html[data-theme="dark"] .tyl-section .bg-white {
+  background-color: #162238 !important;
+  color: #f8fafc !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+html[data-theme="dark"] .tyl-section .bg-\[\#fafaf6\]:hover {
+  background-color: #162238 !important;
 }
 
 /* Honor user reduced-motion preferences */
