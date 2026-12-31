@@ -26430,7 +26430,9 @@
         "Sodas"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Florya001.jpg/960px-Florya001.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "trabzon-cal-magarasi",
@@ -28082,7 +28084,9 @@
         "Muziejus",
         "Odunpazaras"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Camsanatlarimuzesi.jpg/960px-Camsanatlarimuzesi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "eskisehir-kursunlu-kulliyesi",
@@ -29248,7 +29252,9 @@
         "Cittaslow"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Halfeti_on_the_Euphrates.jpg/960px-Halfeti_on_the_Euphrates.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "sanliurfa-arkeoloji-muzesi",
@@ -31289,7 +31295,9 @@
         "Gamta",
         "Legenda"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Samandag1.JPG/960px-Samandag1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "hatay-payas-kulliyesi",
@@ -31384,7 +31392,9 @@
         "Osmanų",
         "Karavansarajus"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sokollu_Mehmet_Pasha_caravanserai.jpg/960px-Sokollu_Mehmet_Pasha_caravanserai.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "hatay-issos",
@@ -31479,7 +31489,9 @@
         "Romėnų",
         "Akvedukas"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Alexander_and_Bucephalus_-_Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_BW.jpg/960px-Alexander_and_Bucephalus_-_Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_BW.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kayseri-kapuzbasi",
@@ -31963,7 +31975,9 @@
         "Akmeniniai dvarai",
         "Kavinės"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Cappadocian_Greeks.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "kayseri-sultan-sazligi",
@@ -32448,7 +32462,9 @@
         "Vaizdai",
         "Istorija"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Erzurum%2C_madrasa_dei_minareti_gemelli%2C_1253_ca.%2C_esterno_01.jpg/960px-Erzurum%2C_madrasa_dei_minareti_gemelli%2C_1253_ca.%2C_esterno_01.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "erzurum-tashan",
@@ -33030,7 +33046,9 @@
         "Archeologija",
         "Tvirtovė"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Urartian_fort_in_%C3%87avu%C5%9Ftepe.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "van-ercek-golu",
@@ -33125,7 +33143,9 @@
         "Ežeras",
         "Gamta"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Erchek_Lake.jpg/960px-Erchek_Lake.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "van-vanadokya",
@@ -33318,7 +33338,9 @@
         "Vaizdai"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Samsun-Sirio-Tram-2.jpg/960px-Samsun-Sirio-Tram-2.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "samsun-sahinkaya-kanyonu",
@@ -33705,7 +33727,9 @@
         "Miškas",
         "Gamta"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Samsun_kolaj_%282018%2C_2%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "samsun-tekkekoy-magaralari",
@@ -34190,7 +34214,9 @@
         "Vaizdai",
         "Kultūra"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Zihni_Derin_b%C3%BCst%C3%BC%2C_Rize.jpg/960px-Zihni_Derin_b%C3%BCst%C3%BC%2C_Rize.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "rize-kalesi",
@@ -34675,7 +34701,9 @@
         "Paminklas",
         "Apžvalgos aikštelė"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Atat%C3%BCrk_Monument_in_Artvin_as_seen_from_a_distance.jpg/960px-Atat%C3%BCrk_Monument_in_Artvin_as_seen_from_a_distance.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "artvin-cehennem-deresi",
@@ -34770,7 +34798,9 @@
         "Nuotykis",
         "Gamta"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Ardanu%C3%A7.jpg/960px-Ardanu%C3%A7.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "artvin-hatila-vadisi",
@@ -34865,7 +34895,9 @@
         "Nacionalinis parkas",
         "Vaizdai"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rhamnus-imeretima-habitat.jpg/960px-Rhamnus-imeretima-habitat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "artvin-ishani-manastiri",
@@ -35058,7 +35090,9 @@
         "Žiema"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Lake_Cildir_NASA.jpg/960px-Lake_Cildir_NASA.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kars-sarikamis",
@@ -35154,7 +35188,9 @@
         "Pušynas"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Sar%C4%B1kam%C4%B1%C5%9Fkayakmerkezi.jpg/960px-Sar%C4%B1kam%C4%B1%C5%9Fkayakmerkezi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kars-katerina-kosku",
@@ -35249,7 +35285,9 @@
         "Istorinis",
         "Fotografija"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/KATER%C4%B0NA_K%C3%96%C5%9EK%C3%9C.png/960px-KATER%C4%B0NA_K%C3%96%C5%9EK%C3%9C.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kars-fethiye-camii",
@@ -35441,7 +35479,9 @@
         "Gastronomija",
         "Muziejus"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Kars_collage_1.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kars-kafkas-cephesi-muzesi",
@@ -35536,7 +35576,9 @@
         "Istorija",
         "Tvirtovė"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Kiazim_Karabekir_Pasha_with_Djemaliye.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "aydin-dilek-yarimadasi",
@@ -36118,7 +36160,9 @@
         "Romėnų",
         "Istorija"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/TrallesTreppe.jpg/960px-TrallesTreppe.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "balikesir-seytan-sofrasi",
@@ -36602,7 +36646,9 @@
         "Architektūra",
         "Kavinės"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Ayval%C4%B1k_-_panoramio_-_collage_bird%27s_eye_v%E2%80%A6_%281%29.jpg/960px-Ayval%C4%B1k_-_panoramio_-_collage_bird%27s_eye_v%E2%80%A6_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "balikesir-avsa-marmara-adasi",
@@ -37378,7 +37424,9 @@
         "Istorija"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/G%C3%B6yn%C3%BCk_genel_g%C3%B6r%C3%BCn%C3%BCm.jpg/960px-G%C3%B6yn%C3%BCk_genel_g%C3%B6r%C3%BCn%C3%BCm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "bolu-mudurnu",
@@ -37473,7 +37521,9 @@
         "Šilko kelias",
         "UNESCO"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Mudurnu_june_2019_2825_panorama.jpg/960px-Mudurnu_june_2019_2825_panorama.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "bolu-kartalkaya",
@@ -37762,7 +37812,9 @@
         "Vėjo malūnai",
         "Fotografija"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%C3%87ubuk_g%C3%B6l%C3%BC1.jpg/960px-%C3%87ubuk_g%C3%B6l%C3%BC1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "bolu-seben-kaya-evleri",
@@ -37857,7 +37909,9 @@
         "Senovė",
         "Nuo pramintų takų"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/G%C3%B6ksun%2C_Provinz_Kahramanmara%C5%9F.jpg/960px-G%C3%B6ksun%2C_Provinz_Kahramanmara%C5%9F.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kastamonu-valla-kanyonu",
@@ -38438,7 +38492,9 @@
         "Nuotykis",
         "Bizantinis"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Il%C4%B1su_houses.jpg/960px-Il%C4%B1su_houses.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "karabuk-hidirlik-tepesi",
@@ -39019,7 +39075,9 @@
         "Kanjonas",
         "Ruduo"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Karab%C3%BCk_Merkez_Mahalle.jpg/960px-Karab%C3%BCk_Merkez_Mahalle.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "amasya-ii-bayezid-kulliyesi",
@@ -39212,7 +39270,9 @@
         "Muziejus",
         "Viduramžių"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Dar%C3%BC%C5%9F%C5%9Fifa_%28Bimarhane%29%2C_Amasya_04.jpg/960px-Dar%C3%BC%C5%9F%C5%9Fifa_%28Bimarhane%29%2C_Amasya_04.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "amasya-arkeoloji-muzesi",
@@ -39404,7 +39464,9 @@
         "Prie upės",
         "Muziejus"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Fethiye_Archaeological_Museum_-_2.jpg/960px-Fethiye_Archaeological_Museum_-_2.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "amasya-ferhat-ile-sirin",
@@ -39792,7 +39854,9 @@
         "Citadelė"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Diyarbak%C4%B1rArkeolojiM%C3%BCzesi1.jpg/960px-Diyarbak%C4%B1rArkeolojiM%C3%BCzesi1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "diyarbakir-dort-ayakli-minare",
@@ -40762,7 +40826,9 @@
         "Forest",
         "Camping"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Do%C4%9Fan%C3%A7ay_%C5%9Eelalesi.jpg/960px-Do%C4%9Fan%C3%A7ay_%C5%9Eelalesi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "bartin-kus-kayasi",
@@ -41052,7 +41118,9 @@
         "Canyon",
         "National Park"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Bart%C4%B1n_districts.png/960px-Bart%C4%B1n_districts.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "bartin-cakraz-plaji",
@@ -41147,7 +41215,9 @@
         "Fishing Village",
         "Black Sea"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/ISS046-E-37484_-_View_of_Earth.jpg/960px-ISS046-E-37484_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "bartin-kemerkopru-irmagi",
@@ -41242,7 +41312,9 @@
         "Historic Houses",
         "Market"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Bilge_Khagan_monument_Mongolia.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "bartin-mugada-sahili",
@@ -41337,7 +41409,9 @@
         "Camping",
         "Sunset"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bart%C4%B1n_Stream_-_panoramio.jpg/960px-Bart%C4%B1n_Stream_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "ordu-ulugol",
@@ -41530,7 +41604,9 @@
         "Skiing",
         "Nature"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ordu%2C_Turkey.JPG/960px-Ordu%2C_Turkey.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "ordu-kurul-kalesi",
@@ -41625,7 +41701,9 @@
         "Archaeology",
         "Views"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Van_Fortress_From_Northwest.JPG/960px-Van_Fortress_From_Northwest.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "ordu-hoynat-adasi",
@@ -41720,7 +41798,9 @@
         "Jūriniai paukščiai",
         "Cittaslow"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Hoynat_Adas%C4%B1.jpg/960px-Hoynat_Adas%C4%B1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "ordu-pasaoğlu-konagi",
@@ -41815,7 +41895,9 @@
         "Museum",
         "Osmanų"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Fethiye_Archaeological_Museum_-_2.jpg/960px-Fethiye_Archaeological_Museum_-_2.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "ordu-ciseli-selalesi",
@@ -41910,7 +41992,9 @@
         "Maudynės",
         "Nature"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ordu%2C_Turkey.JPG/960px-Ordu%2C_Turkey.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "giresun-kumbet-yaylasi",
@@ -42103,7 +42187,9 @@
         "Mansions",
         "Photography"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Vista_centro_storico.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "giresun-muzesi",
@@ -42489,7 +42575,9 @@
         "Turquoise",
         "Nature"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Hot_Springs_of_Pamukkale_Turkey.jpg/960px-Hot_Springs_of_Pamukkale_Turkey.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "tokat-kalesi",
@@ -43460,7 +43548,9 @@
         "Doctor Fish",
         "Wellness"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Balikli_Kaplica%2C_Kangal_-_panoramio.jpg/960px-Balikli_Kaplica%2C_Kangal_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "sivas-asik-veysel-muzesi",
@@ -43555,7 +43645,9 @@
         "Museum",
         "Culture"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/A%C5%9F%C4%B1k_Veysel_M%C3%BCzesi_%28Ev_ve_Ek_Bina%29.jpg/960px-A%C5%9F%C4%B1k_Veysel_M%C3%BCzesi_%28Ev_ve_Ek_Bina%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "sivas-buruciye-medresesi",
@@ -44039,7 +44131,9 @@
         "Canyon",
         "Medieval"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/%D9%85%DB%8C%D8%AF%D8%A7%D9%86_%D9%88%D9%84%DB%8C_%D8%B9%D8%B5%D8%B1_-_%D9%82%D9%84%D8%B9%D9%87_%DA%AF%D9%86%D8%AC.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "adiyaman-muzesi",
@@ -44231,7 +44325,9 @@
         "Coffee",
         "Local Culture"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Yenipinar_Mosque_01.jpg/960px-Yenipinar_Mosque_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "isparta-kovada-golu",
@@ -44425,7 +44521,9 @@
         "Gamta"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/P_20180323_124555.jpg/960px-P_20180323_124555.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "isparta-pisidia-antiocheia",
@@ -44520,7 +44618,9 @@
         "Roman",
         "Šv. Paulius"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Yalva%C3%A7_M%C3%BCzesi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "isparta-davraz-kayak",
@@ -44615,7 +44715,9 @@
         "Kalnas",
         "Vaizdai"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/DavrazDagi.jpg/960px-DavrazDagi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "isparta-egirdir-kalesi",
@@ -44710,7 +44812,9 @@
         "Seldžiukai",
         "Prie ežero"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/E%C4%9Firdir_Castle.jpg/960px-E%C4%9Firdir_Castle.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "isparta-golcuk-tabiat-parki",
@@ -45098,7 +45202,9 @@
         "Sculpture"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Burdur_Museum_3224.jpg/960px-Burdur_Museum_3224.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "burdur-lisinia-doga",
@@ -45193,7 +45299,9 @@
         "Eco-Tourism",
         "Lake Burdur"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/ISS047-E-150987_-_View_of_Earth.jpg/960px-ISS047-E-150987_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "burdur-tas-oda-konagi",
@@ -45288,7 +45396,9 @@
         "Ethnography",
         "Free"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%C4%B0nceler_Kona%C4%9F%C4%B1.jpg/960px-%C4%B0nceler_Kona%C4%9F%C4%B1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "burdur-serenler-tepesi",
@@ -45383,7 +45493,9 @@
         "Sunset",
         "Panorama"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/M%C4%B1s%C4%B1rl%C4%B1larEvi_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "afyon-ulu-camii",
@@ -45577,7 +45689,9 @@
         "Balloons"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ataturk1930s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "afyon-mevlevihane",
@@ -45769,7 +45883,9 @@
         "Hot Springs",
         "Spa"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Afyonkarahisar_Kalesi_9.jpg/960px-Afyonkarahisar_Kalesi_9.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "afyon-zafer-muzesi",
@@ -45961,7 +46077,9 @@
         "Gamta",
         "Free"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Frig_vadisi.jpg/960px-Frig_vadisi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "aksaray-hasan-dagi",
@@ -46057,7 +46175,9 @@
         "Paragliding"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Vulkan_Hasan_Bagi.jpg/960px-Vulkan_Hasan_Bagi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "aksaray-narligol",
@@ -46250,7 +46370,9 @@
         "Landmark",
         "Free"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Aksaray_Leaning_Minaret_3114.jpg/960px-Aksaray_Leaning_Minaret_3114.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "aksaray-guzelyurt-manastir",
@@ -46345,7 +46467,9 @@
         "Rock Churches",
         "Stone Town"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Ihlara_-_25936870521.jpg/960px-Ihlara_-_25936870521.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "aksaray-nora-antik-kenti",
@@ -46440,7 +46564,9 @@
         "Byzantine",
         "Mount Hasan"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Mokisos_%28Viran%C5%9Fehir%29_with_Hasan_Da%C4%9F%C4%B1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "aksaray-muzesi",
@@ -46535,7 +46661,9 @@
         "Neolithic",
         "Mummies"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Aksaray_Museum01.jpg/960px-Aksaray_Museum01.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kutahya-kalesi",
@@ -46825,7 +46953,9 @@
         "Mosque",
         "Tiles"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/K%C3%BCtahya_ulu_cami_bat%C4%B1.JPG/960px-K%C3%BCtahya_ulu_cami_bat%C4%B1.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kutahya-dumlupinar-sehitligi",
@@ -46920,7 +47050,9 @@
         "History",
         "Memorial"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%C5%9Eehit_Sancaktar_Mehmet%C3%A7ik_An%C4%B1t%C4%B1.jpg/960px-%C5%9Eehit_Sancaktar_Mehmet%C3%A7ik_An%C4%B1t%C4%B1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kutahya-frig-vadisi",
@@ -47015,7 +47147,9 @@
         "Hiking",
         "Rock Dwellings"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/G%C3%B6bekli_tepe.JPG/960px-G%C3%B6bekli_tepe.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kutahya-domanic-ormanlari",
@@ -47110,7 +47244,9 @@
         "Ottoman History",
         "Autumn"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Oylat_-_panoramio.jpg/960px-Oylat_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "manisa-muradiye-camii",
@@ -47206,7 +47342,9 @@
         "Tiles"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bursa_Muradiye_Camisi_bah%C3%A7esinden_g%C3%B6r%C3%BCn%C3%BCm%C3%BC.jpg/960px-Bursa_Muradiye_Camisi_bah%C3%A7esinden_g%C3%B6r%C3%BCn%C3%BCm%C3%BC.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "manisa-aigai-antik-kenti",
@@ -47301,7 +47439,9 @@
         "Agora",
         "Aegean"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Aigai_Antik_Kenti.jpg/960px-Aigai_Antik_Kenti.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "manisa-aglayan-kaya-niobe",
@@ -47494,7 +47634,9 @@
         "Culture"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Karaman_Yunus_Emre_monument_4725.jpg/960px-Karaman_Yunus_Emre_monument_4725.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "manisa-kursunlu-kaplicalari",
@@ -47589,7 +47731,9 @@
         "Valley",
         "Nature"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Sivas_Cumhuriyet_Meydan%C4%B1_in_2011_8145.jpg/960px-Sivas_Cumhuriyet_Meydan%C4%B1_in_2011_8145.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "manisa-bintepeler",
@@ -47684,7 +47828,9 @@
         "UNESCO",
         "Tumuli"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Bin_Tepe%2C_large_tumulus.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "malatya-darende-gunpinar",
@@ -47780,7 +47926,9 @@
         "Canyon"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Turgut_%C3%96zal_Tabiat_Park%C4%B1_G%C3%B6l.jpg/960px-Turgut_%C3%96zal_Tabiat_Park%C4%B1_G%C3%B6l.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "malatya-somuncu-baba",
@@ -47876,7 +48024,9 @@
         "Peaceful"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Darende_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "malatya-battalgazi-ulu-camii",
@@ -48068,7 +48218,9 @@
         "Market",
         "Food"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Sevan_Bedros_Ni%C5%9Fanyan.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "malatya-kernek-selalesi",
@@ -48163,7 +48315,9 @@
         "Waterfall",
         "Cafes"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Turgut_%C3%96zal_Tabiat_Park%C4%B1_G%C3%B6l.jpg/960px-Turgut_%C3%96zal_Tabiat_Park%C4%B1_G%C3%B6l.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "malatya-kudret-havuzu",
@@ -48258,7 +48412,9 @@
         "Canyon",
         "Swimming"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Daniel%27s_Answer_to_the_King%2C_by_Briton_Riviere%2C_GMIII_MCAG_1937_123-001.jpg/960px-Daniel%27s_Answer_to_the_King%2C_by_Briton_Riviere%2C_GMIII_MCAG_1937_123-001.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kahramanmaras-kapali-carsi",
@@ -48354,7 +48510,9 @@
         "Ice Cream"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Kahramanmara%C5%9F_Earthquake_effects_seen_in_2024_8223.jpg/960px-Kahramanmara%C5%9F_Earthquake_effects_seen_in_2024_8223.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "kahramanmaras-ulu-camii",
@@ -48449,7 +48607,9 @@
         "Mosque",
         "History"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kahramanmara%C5%9F_Grand_Mosque_portal.jpg/960px-Kahramanmara%C5%9F_Grand_Mosque_portal.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kahramanmaras-yesilgoz",
@@ -48545,7 +48705,9 @@
         "Trout"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tekir_-_panoramio.jpg/960px-Tekir_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "kahramanmaras-yedikuyular",
@@ -48640,7 +48802,9 @@
         "Highland",
         "Mountain"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ahir_Mt_-_Ahir_Da%C4%9F%C4%B1%2C_Kahramanmara%C5%9F_2017-05-12_01-1.jpg/960px-Ahir_Mt_-_Ahir_Da%C4%9F%C4%B1%2C_Kahramanmara%C5%9F_2017-05-12_01-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "kahramanmaras-eshab-i-kehf",
@@ -48832,7 +48996,9 @@
         "Museum",
         "Food"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Jerez0010.jpeg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kocaeli-gayret-gemi-muzesi",
@@ -48928,7 +49094,9 @@
         "Museum"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/USS_Eversole_%28DD-789%29_underway_on_6_July_1951.jpg/960px-USS_Eversole_%28DD-789%29_underway_on_6_July_1951.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "kocaeli-ballikayalar",
@@ -49024,7 +49192,9 @@
         "Hiking"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/BALLIKAYALAR4.jpg/960px-BALLIKAYALAR4.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kocaeli-izmit-saat-kulesi",
@@ -49313,7 +49483,9 @@
         "Sunset",
         "Photography"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Cebeci_plaj%C4%B1_%281%29_01.jpg/960px-Cebeci_plaj%C4%B1_%281%29_01.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kocaeli-yeni-cuma-fethiye",
@@ -49408,7 +49580,9 @@
         "Ottoman",
         "Mosque"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Yeni_cuma_camii_%281%29_06.jpg/960px-Yeni_cuma_camii_%281%29_06.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "sakarya-acarlar-longozu",
@@ -49796,7 +49970,9 @@
         "Sunset",
         "Vaizdai"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/TR_Sakarya_asv2021-10_img01_Lake_Sapanca_airview.jpg/960px-TR_Sakarya_asv2021-10_img01_Lake_Sapanca_airview.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "sakarya-deprem-muzesi",
@@ -49891,7 +50067,9 @@
         "History",
         "Food"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Deprem_M%C3%BCzesi.JPG/960px-Deprem_M%C3%BCzesi.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "sakarya-dogancay-selalesi",
@@ -49986,7 +50164,9 @@
         "Miškas",
         "Žygiai pėsčiomis"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Do%C4%9Fan%C3%A7ay_%C5%9Eelalesi.jpg/960px-Do%C4%9Fan%C3%A7ay_%C5%9Eelalesi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "tekirdag-sarkoy-bag-rotasi",
@@ -50082,7 +50262,9 @@
         "Food"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/M%C3%BCrefte2.jpg/960px-M%C3%BCrefte2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "tekirdag-namik-kemal-evi",
@@ -50177,7 +50359,9 @@
         "Literatūra",
         "Free"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Nam%C4%B1k_Kemal-3.2_a.jpg/960px-Nam%C4%B1k_Kemal-3.2_a.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "tekirdag-arkeoloji-muzesi",
@@ -50370,7 +50554,9 @@
         "Sunset"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Hora_Feneri.jpg/960px-Hora_Feneri.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "tekirdag-kumbag-sahili",
@@ -50465,7 +50651,9 @@
         "Sea",
         "Krantinė"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Kumbag_Tekirdag_2010.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "tekirdag-perinthos-marmaraereglisi",
@@ -50658,7 +50846,9 @@
         "Senovinis"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Alaca_H%C3%B6y%C3%BCk_01.jpg/960px-Alaca_H%C3%B6y%C3%BCk_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "corum-saat-kulesi",
@@ -50851,7 +51041,9 @@
         "Žygiai pėsčiomis"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/%C4%B0ncesu_Canyon%2C_%C3%87orum%2C_Turkey.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "corum-osmancik-koyunbaba",
@@ -50946,7 +51138,9 @@
         "Upė",
         "Pilis"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Osmanc%C4%B1k_college.png/960px-Osmanc%C4%B1k_college.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "corum-iskilip-kaya-mezarlari",
@@ -51041,7 +51235,9 @@
         "Pilis",
         "Maistas"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/ISKILIP_Kale_1024.jpg/960px-ISKILIP_Kale_1024.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "corum-kargi-yaylasi",
@@ -51136,7 +51332,9 @@
         "Pušynas",
         "Gamta"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Montage_of_%C3%87ubuk.png/960px-Montage_of_%C3%87ubuk.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "elazig-keban-baraji-cir-cir",
@@ -51232,7 +51430,9 @@
         "Upėtakis"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/G%C3%BCney_Keban_Dam.jpg/960px-G%C3%BCney_Keban_Dam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "elazig-buzluk-magarasi",
@@ -51327,7 +51527,9 @@
         "Gamtos stebukas",
         "Harputas"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Elaz%C4%B1%C4%9F_City_Center.jpg/960px-Elaz%C4%B1%C4%9F_City_Center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "elazig-saklikapi-kanyonu",
@@ -51423,7 +51625,9 @@
         "Eufratas"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/ISS053-E-214810_-_View_of_Earth.jpg/960px-ISS053-E-214810_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "elazig-kapali-carsi",
@@ -51518,7 +51722,9 @@
         "Maistas",
         "Vietiniai skanėstai"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Hazar_G%C3%B6l%C3%BC_ve_%C3%A7am_a%C4%9Fa%C3%A7lar%C4%B1.jpg/960px-Hazar_G%C3%B6l%C3%BC_ve_%C3%A7am_a%C4%9Fa%C3%A7lar%C4%B1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "elazig-harput-balakgazi",
@@ -51613,7 +51819,9 @@
         "Saulėlydis",
         "Harputas"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Harput_47.jpg/960px-Harput_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "elazig-palu-kalesi-koprusu",
@@ -51708,7 +51916,9 @@
         "Citadela",
         "Istorinis tiltas"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Palo_2019.jpg/960px-Palo_2019.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "erzincan-ergan-dagi",
@@ -51804,7 +52014,9 @@
         "Gondola"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Erzincanmerkezi.jpg/960px-Erzincanmerkezi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "erzincan-mama-hatun-kulliyesi",
@@ -51900,7 +52112,9 @@
         "Karavansarajus"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Shaddadid.gif/960px-Shaddadid.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "erzincan-eksisu-mesire",
@@ -51995,7 +52209,9 @@
         "Wetlands",
         "Nemokamai"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ek%C5%9Fisu_erzincan_-_panoramio.jpg/960px-Ek%C5%9Fisu_erzincan_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "erzincan-altintepe",
@@ -52090,7 +52306,9 @@
         "Senovinis",
         "History"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Mhera_Door.jpg/960px-Mhera_Door.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "erzincan-bakircilar-carsisi",
@@ -52185,7 +52403,9 @@
         "Tulum Cheese",
         "Bazaras"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Carabus_%28Procrustes%29_chevrolati_korbi_Breuning%2C_1928_male_%283392083322%29.jpg/960px-Carabus_%28Procrustes%29_chevrolati_korbi_Breuning%2C_1928_male_%283392083322%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "erzincan-kemah-kalesi",
@@ -52280,7 +52500,9 @@
         "Viduramžių",
         "Eufratas"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Erzincanmerkezi.jpg/960px-Erzincanmerkezi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "bitlis-kalesi-tarihi-carsi",
@@ -52376,7 +52598,9 @@
         "Büryan Kebab"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/K%C3%B6pr%C3%BCk%C3%B6y%2C_ponte_di_%C3%87obandede%2C_1160_ca.%2C_03.jpg/960px-K%C3%B6pr%C3%BCk%C3%B6y%2C_ponte_di_%C3%87obandede%2C_1160_ca.%2C_03.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "bitlis-el-aman-hani",
@@ -52568,7 +52792,9 @@
         "Krantinė",
         "Saulėlydis"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/ISS054-E-40720_-_View_of_Earth.jpg/960px-ISS054-E-40720_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "bitlis-ahlat-emir-bayindir",
@@ -52664,7 +52890,9 @@
         "Architektūra"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/%C4%B0skenderpa%C5%9Fa_Camii_%28Ahlat%29%27nin_Minberi.jpg/960px-%C4%B0skenderpa%C5%9Fa_Camii_%28Ahlat%29%27nin_Minberi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "bitlis-adilcevaz-kef-kalesi",
@@ -52759,7 +52987,9 @@
         "Vano ežeras",
         "Vaizdai"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/S%C3%BCphan_Da%C4%9F%C4%B1_vu_d%27avion.jpg/960px-S%C3%BCphan_Da%C4%9F%C4%B1_vu_d%27avion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "bitlis-ihlas-medresesi",
@@ -52854,7 +53084,9 @@
         "Seldžiukai",
         "Akmens apdirbimas"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Mevlid-i_Halil_Mosque_19.jpg/960px-Mevlid-i_Halil_Mosque_19.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "nigde-tyana-su-kemerleri",
@@ -52950,7 +53182,9 @@
         "Senovės miestas"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Kemerhisar-aqueduct.jpg/960px-Kemerhisar-aqueduct.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "nigde-alaeddin-camii-kale",
@@ -53046,7 +53280,9 @@
         "Architektūra"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Nigde_Kale_1228.jpg/960px-Nigde_Kale_1228.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "nigde-hudavend-hatun-turbesi",
@@ -53141,7 +53377,9 @@
         "Akmenio drožyba",
         "Nemokamai"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Rare_coin_of_Kilij_Arslan_IV%2C_ruler_of_the_Sultanate_of_Rum._Minted_at_Sivas_in_1248_or_1249.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "nigde-ciniligol-bolkar",
@@ -53236,7 +53474,9 @@
         "Kalnai",
         "Kempingas"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Karag%C3%B6l%2C_Toros.JPG/960px-Karag%C3%B6l%2C_Toros.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "nigde-muzesi",
@@ -53428,7 +53668,9 @@
         "Karštosios versmės",
         "SPA"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Pamukkale_30.jpg/960px-Pamukkale_30.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "yalova-karaca-arboretumu",
@@ -53524,7 +53766,9 @@
         "Gamta"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Mamut_A%C4%9Fac%C4%B1_Sequoiadendron_giganteum_Yalova_T%C3%BCrkiye.jpg/960px-Mamut_A%C4%9Fac%C4%B1_Sequoiadendron_giganteum_Yalova_T%C3%BCrkiye.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "yalova-delmece-yaylasi",
@@ -53620,7 +53864,9 @@
         "Miškas"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/ISS043-E-295569_-_View_of_Earth.jpg/960px-ISS043-E-295569_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "yalova-erikli-selalesi",
@@ -53715,7 +53961,9 @@
         "Miškas",
         "Gamta"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/77300_%C5%9Eenk%C3%B6y-%C3%87%C4%B1narc%C4%B1k-Yalova%2C_Turkey_-_panoramio.jpg/960px-77300_%C5%9Eenk%C3%B6y-%C3%87%C4%B1narc%C4%B1k-Yalova%2C_Turkey_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "yalova-ataturk-kosku-termal",
@@ -53810,7 +54058,9 @@
         "Muziejus",
         "Terminis"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Termal%2C_77400_Termal-Yalova%2C_Turkey_-_panoramio.jpg/960px-Termal%2C_77400_Termal-Yalova%2C_Turkey_-_panoramio.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "yalova-cinarcik-sahili",
@@ -53905,7 +54155,9 @@
         "Pakrantė",
         "Marmara"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Bostanc%C4%B1_pier.jpg/960px-Bostanc%C4%B1_pier.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "yalova-kent-muzesi",
@@ -54000,7 +54252,9 @@
         "Krantinė",
         "Nemokamai"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Kuleli_Military_High_School_in_April_2024.jpg/960px-Kuleli_Military_High_School_in_April_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "duzce-samandere-selalesi",
@@ -54096,7 +54350,9 @@
         "Miškas"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Samandere_%C5%9Eelalesi_Tabiat_An%C4%B1t%C4%B1_-_A%C4%9Fustos_2013_IMG_9443_hamdigumus.jpg/960px-Samandere_%C5%9Eelalesi_Tabiat_An%C4%B1t%C4%B1_-_A%C4%9Fustos_2013_IMG_9443_hamdigumus.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "duzce-efteni-golu",
@@ -54191,7 +54447,9 @@
         "Ežeras",
         "Saulėlydis"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Efteni_G%C3%B6l%C3%BC_-_panoramio.jpg/960px-Efteni_G%C3%B6l%C3%BC_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "duzce-fakilli-magarasi",
@@ -54384,7 +54642,9 @@
         "Miškas"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/KARD%C3%9CZ_YAYLASI_%28_%C5%9Fenlik_alan%C4%B1_%29_-_panoramio.jpg/960px-KARD%C3%9CZ_YAYLASI_%28_%C5%9Fenlik_alan%C4%B1_%29_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "duzce-akcakoca-yukari-mahalle",
@@ -54479,7 +54739,9 @@
         "Turgus",
         "Maistas"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/T%C3%BCrkiye_K%C4%B1r%C4%B1m_Tatar_yerle%C5%9Fimleri.png/960px-T%C3%BCrkiye_K%C4%B1r%C4%B1m_Tatar_yerle%C5%9Fimleri.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "duzce-melen-cayi-rafting",
@@ -54574,7 +54836,9 @@
         "Nuotykis",
         "Upė"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Fun_Rafting_Elo_River_Magelang.jpg/960px-Fun_Rafting_Elo_River_Magelang.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "zonguldak-eregli-aleMDar-gemisi",
@@ -54670,7 +54934,9 @@
         "Pakrantė"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Hisar_Tepesi%2C_Tarakl%C4%B1.jpg/960px-Hisar_Tepesi%2C_Tarakl%C4%B1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "zonguldak-harmankaya-selaleleri",
@@ -54765,7 +55031,9 @@
         "Žygiai pėsčiomis",
         "Gamta"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Samandere_%C5%9Eelalesi_Tabiat_An%C4%B1t%C4%B1_-_A%C4%9Fustos_2013_IMG_9443_hamdigumus.jpg/960px-Samandere_%C5%9Eelalesi_Tabiat_An%C4%B1t%C4%B1_-_A%C4%9Fustos_2013_IMG_9443_hamdigumus.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "zonguldak-kapuz-plaji",
@@ -54860,7 +55128,9 @@
         "Švyturys",
         "Juodoji jūra"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/TTK_-_panoramio.jpg/960px-TTK_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "zonguldak-devrek-bastoncular",
@@ -54955,7 +55225,9 @@
         "Meistrai",
         "Turgus"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Devrek_66.JPG/960px-Devrek_66.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "zonguldak-bolucu-yenice-ormanlari",
@@ -55050,7 +55322,9 @@
         "Romėnų",
         "Archeologija"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Filyos_Bay.jpg/960px-Filyos_Bay.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "zonguldak-kizilcapinar-baraji",
@@ -55145,7 +55419,9 @@
         "Pilis",
         "Istorija"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/AK%C3%87AKOCA%2C_D%C3%BCzce%2C_Turkey_-_Murat_%C3%96zsoy_37.jpg/960px-AK%C3%87AKOCA%2C_D%C3%BCzce%2C_Turkey_-_Murat_%C3%96zsoy_37.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kirklareli-kiyikoy",
@@ -55241,7 +55517,9 @@
         "Juodoji jūra"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/39400_K%C4%B1y%C4%B1k%C3%B6y-Vize-K%C4%B1rklareli%2C_Turkey_-_panoramio.jpg/960px-39400_K%C4%B1y%C4%B1k%C3%B6y-Vize-K%C4%B1rklareli%2C_Turkey_-_panoramio.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kirklareli-vize-antik-tiyatro",
@@ -55336,7 +55614,9 @@
         "Romėnų teatras",
         "Trakija"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Vize_view_-_P1020883.JPG/960px-Vize_view_-_P1020883.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kirklareli-ataturk-evi",
@@ -55431,7 +55711,9 @@
         "Historic Quarter",
         "Nemokamai"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Babaeski_Koprusu.JPG/960px-Babaeski_Koprusu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kirklareli-igneada-feneri",
@@ -55527,7 +55809,9 @@
         "Longoz"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%C4%B0%C4%9Fneada_Liman%C4%B1..._-_panoramio.jpg/960px-%C4%B0%C4%9Fneada_Liman%C4%B1..._-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "kirklareli-asagi-pinar",
@@ -55622,7 +55906,9 @@
         "Open-Air Museum",
         "Istorija"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Yoeruek10.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kirklareli-luleburgaz-sokullu",
@@ -55717,7 +56003,9 @@
         "Ottoman",
         "Architecture"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/L%C3%BCleburgaz_Sokollu_Mehmet_Pa%C5%9Fa_mosque_exterior_6332.jpg/960px-L%C3%BCleburgaz_Sokollu_Mehmet_Pa%C5%9Fa_mosque_exterior_6332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "bilecik-harmankaya-kanyonu",
@@ -55813,7 +56101,9 @@
         "Gamta"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/ISS023-E-21796_-_View_of_Asia.jpg/960px-ISS023-E-21796_-_View_of_Asia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "bilecik-kure-dursun-fakih",
@@ -55908,7 +56198,9 @@
         "Sögjutas",
         "Panorama"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Folk_dancing_%28Celebrating_the_706th_year_of_the_Ottoman_Empire%29_-_panoramio.jpg/960px-Folk_dancing_%28Celebrating_the_706th_year_of_the_Ottoman_Empire%29_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "bilecik-osmaneli-tarihi-evler",
@@ -56003,7 +56295,9 @@
         "Šilko kelias",
         "Kultūra"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Kilise_%28_osmaneli_-_panoramio.jpg/960px-Kilise_%28_osmaneli_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "bilecik-kucukelmalı-tabiat-parki",
@@ -56098,7 +56392,9 @@
         "Miškas",
         "Iškyla"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/TR_Sakarya_asv2021-10_img29_Lake_Poyrazlar.jpg/960px-TR_Sakarya_asv2021-10_img29_Lake_Poyrazlar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "bilecik-metristepe-zafer-aniti",
@@ -56193,7 +56489,9 @@
         "Istorija",
         "Vaizdai"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ataturk%27s_Mausoleum_%286225341313%29.jpg/960px-Ataturk%27s_Mausoleum_%286225341313%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "bilecik-pelitozu-golepark",
@@ -56288,7 +56586,9 @@
         "Pasivaikščiojimas",
         "Museum"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/%C3%87orum_districts.png/960px-%C3%87orum_districts.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "usak-clandras-koprusu",
@@ -56384,7 +56684,9 @@
         "Fotografija"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Lydian_Cilandiras_Bridge_Karahalli_Usak_Province_Turkey.jpg/960px-Lydian_Cilandiras_Bridge_Karahalli_Usak_Province_Turkey.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "usak-tasyaran-vadisi",
@@ -56480,7 +56782,9 @@
         "Fotografija"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/U%C5%9Fak_Kurtulu%C5%9F_An%C4%B1t%C4%B1_ve_Atat%C3%BCrk_Heykeli.jpg/960px-U%C5%9Fak_Kurtulu%C5%9F_An%C4%B1t%C4%B1_ve_Atat%C3%BCrk_Heykeli.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "usak-ataturk-etnografya-muzesi",
@@ -56575,7 +56879,9 @@
         "Istorija",
         "Kilimai"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/TR_Denizli_asv2020-02_img03_Ethnography_Museum.jpg/960px-TR_Denizli_asv2020-02_img03_Ethnography_Museum.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "usak-kent-tarihi-muzesi",
@@ -56670,7 +56976,9 @@
         "Istorija",
         "Nemokamai"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/tr/a/a9/Kanatl%C4%B1_Deniz_At%C4%B1_Bro%C5%9Fu.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "usak-ulubey-pepuza",
@@ -56765,7 +57073,9 @@
         "Vienuolynas",
         "Tarpeklis"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/ISS053-E-98301_-_View_of_Earth.jpg/960px-ISS053-E-98301_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "usak-murat-dagi-termal",
@@ -56860,7 +57170,9 @@
         "Pušynas",
         "Karštosios versmės"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/BULKAZ_DA%C4%9ELARI.jpg/960px-BULKAZ_DA%C4%9ELARI.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "karaman-binbirkilise",
@@ -56956,7 +57268,9 @@
         "Lukiniai arkliai"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Binbirkilise6.jpg/960px-Binbirkilise6.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "karaman-aktekke-mader-i-mevlana",
@@ -57149,7 +57463,9 @@
         "Taškale",
         "Travertinas"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/ISS053-E-405_-_View_of_Earth.jpg/960px-ISS053-E-405_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "karaman-ermeneK-turkuaz-golu",
@@ -57245,7 +57561,9 @@
         "Kalnai"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ermenek_baraj.jpg/960px-Ermenek_baraj.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "karaman-tartanzade-konagi",
@@ -57340,7 +57658,9 @@
         "Freskos",
         "Nemokamai"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/058_Atat%C3%BCrkevi.Silifke.07.2006_resize.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "karaman-yunus-emre-camii",
@@ -57435,7 +57755,9 @@
         "Paveldas",
         "Kultūra"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/YunusEmreT%C3%BCrbesi_%C3%9Cnye01.jpg/960px-YunusEmreT%C3%BCrbesi_%C3%9Cnye01.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "agri-meteor-cukuru",
@@ -60646,7 +60968,9 @@
         "Tuneliai"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Kastamonu_Kalesi.jpg/960px-Kastamonu_Kalesi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kirsehir-ucayak-kilisesi",
@@ -61131,7 +61455,9 @@
         "Gamta"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Akdogandaglari1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (EN)"
   },
   {
     "id": "mus-kayalidere-antik-kenti",
@@ -61226,7 +61552,9 @@
         "Senovės griuvėsiai",
         "Archeologija"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Mu%C5%9F_districts.png/960px-Mu%C5%9F_districts.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "mus-ulu-camii-yildizli-han",
@@ -61906,7 +62234,9 @@
         "Karštieji šaltiniai",
         "Botano slėnis"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/56220_Yerlibah%C3%A7e-Siirt_Merkez-Siirt%2C_Turkey_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "siirt-tillo-gokbilim-muzesi",
@@ -64144,7 +64474,9 @@
         "Culture",
         "Heritage"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Keskin_1_-_panoramio.jpg/960px-Keskin_1_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "kirikkale-ceritkale-kaya-mezarlari",
@@ -64239,7 +64571,9 @@
         "Geležinis amžius",
         "Archeologija"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/K%C4%B1r%C4%B1kkale%2C_K%C4%B1r%C4%B1kkale_Merkez-K%C4%B1r%C4%B1kkale%2C_Turkey_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "kirikkale-balli-baba-turbesi",
@@ -65015,7 +65349,9 @@
         "Heritage",
         "Slėnis"
       ]
-    }
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Batman_dam-GAP.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "sirnak-nuh-peygamber-turbesi",
@@ -65500,7 +65836,9 @@
         "Sveikatingumas",
         "Kanjonas"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Cehennem_Deresi.jpg/960px-Cehennem_Deresi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "sirnak-cudi-dagi-seyir",
@@ -65986,7 +66324,9 @@
         "Kultūra"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Ermakov%2C_Georgian_Muslim%2C_Ardahan%2C_19th_century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "ardahan-bulbulan-yaylasi",
@@ -66081,7 +66421,9 @@
         "Kalnų",
         "Medus"
       ]
-    }
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Confluence_of_the_Aragvi_and_Kura_%28Mtkvari%29_rivers.jpg/960px-Confluence_of_the_Aragvi_and_Kura_%28Mtkvari%29_rivers.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "ardahan-kinzi-kalesi-taskopru",
@@ -66664,7 +67006,9 @@
         "Panorama"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/IgdirGenocideMuseum.jpg/960px-IgdirGenocideMuseum.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "igdir-karakale-harabeleri",
@@ -66857,7 +67201,9 @@
         "Heritage"
       ]
     },
-    "mustSee": true
+    "mustSee": true,
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Urfa_Ulu_Camii_at_1348_street_side_044.jpg/960px-Urfa_Ulu_Camii_at_1348_street_side_044.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "Wikipedia (TR)"
   },
   {
     "id": "kilis-muzesi-neset-efendi-konagi",

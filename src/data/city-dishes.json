@@ -385,7 +385,9 @@
         "ru": "Местные жители обычно едят это блюдо в обед, подавая его с лепешкой тырнак пиде и свежими помидорами.",
         "nl": "De lokale bevolking eet dit gerecht meestal tijdens de lunch, geserveerd met platbrood en verse tomatensalade.",
         "lt": "Vietiniai gyventojai šį patiekalą dažniausiai valgo per pietus, užsikąsdami plokščia duona ir šviežiais pomidorais."
-      }
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Siirt_b%C3%BCryan_kebab%C4%B1_4.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikipedia (TR)"
     },
     {
       "id": "afyonkarahisar-dish-4",
@@ -525,7 +527,9 @@
         "ru": "Местные жители едят его горячим на завтрак в сопровождении домашнего сыра тулум и свежезаваренного стакана черного чая.",
         "nl": "De lokale bevolking eet het warm tijdens het ontbijt, gecombineerd met zelfgemaakte tulum-kaas en een vers glas zwarte thee.",
         "lt": "Vietiniai gyventojai valgo jį karštą pusryčiams, derindami su naminiu tulum sūriu ir šviežiai užplikyta juodosios arbatos stikline."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Turkish_kesme.jpg/960px-Turkish_kesme.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (TR)"
     },
     {
       "id": "agri-dish-4",
@@ -1803,7 +1807,9 @@
         "ru": "Местные жители едят это блюдо горячим, щедро поливая чесночным йогуртом и подавая со свежим тандырным хлебом.",
         "nl": "De lokale bevolking eet dit gerecht heet, rijkelijk overgoten met knoflookyoghurt en geserveerd met vers tandoorbrood.",
         "lt": "Vietiniai gyventojai šį patiekalą valgą karštą, gausiai užpiltą česnakiniu jogurtu ir patiekiamą su šviežia tanduro duona."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Speca_te_mbushura_me_mish.JPG/960px-Speca_te_mbushura_me_mish.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (TR)"
     },
     {
       "id": "bitlis-dish-4",
@@ -2085,7 +2091,9 @@
         "ru": "Местные жители обычно предпочитают есть это блюдо руками, заворачивая его в теплый лаваш, вместо того чтобы использовать вилки.",
         "nl": "De lokale bevolking eet deze lekkernij meestal met de handen door hem in warm lavashbrood te wikkelen in plaats van een vork te gebruiken.",
         "lt": "Vietiniai gyventojai paprastai renkasi šį delikatesą valgyti rankomis, suvyniodami jį į šiltą lavašo duoną, o ne naudodami šakutes."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Kavurma_closeup.jpg/960px-Kavurma_closeup.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (TR)"
     },
     {
       "id": "burdur-dish-4",
@@ -2544,7 +2552,9 @@
         "ru": "Подается прямо на шпажках в сопровождении печеного перца, помидоров и свежей лепешки.",
         "nl": "Wordt direct op de spiezen geserveerd, vergezeld van geroosterde pepers, tomaten en vers platbrood.",
         "lt": "Patiekiamas tiesiai ant iešmelių su keptais pipirais, pomidorais ir šviežia plokščiąja duona."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ci%C4%9Fer_kebab.jpg/960px-Ci%C4%9Fer_kebab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": "Wikimedia Commons"
     }
   ],
   "corum": [
@@ -3393,7 +3403,9 @@
         "ru": "Традиционно подается во время праздников или приема гостей вместе со свежезаваренным черным чаем.",
         "nl": "Traditioneel geserveerd naast vers zet zwarte thee tijdens feestdagen of bij het ontvangen van gasten.",
         "lt": "Tradicingai patiekiamas švenčių metu arba priimant svečius kartu su ką tik užplikyta juodąja arbata."
-      }
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Sam%27dan_lokma_tatlisi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikipedia (TR)"
     }
   ],
   "erzurum": [
@@ -3498,7 +3510,9 @@
         "ru": "Подается горячим зимой и охлажденным летом с мятным маслом.",
         "nl": "Warm geserveerd in de winter en gekoeld in de zomer met muntboter.",
         "lt": "Žiemą patiekiama karšta, o vasarą atšaldyta su mėtų sviestu."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Ayran_a%C5%9F%C4%B1_-_detalles.jpg/960px-Ayran_a%C5%9F%C4%B1_-_detalles.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (TR)"
     },
     {
       "id": "erzurum-dish-4",
@@ -3531,7 +3545,9 @@
         "ru": "Ешьте теплым на завтрак с крепким чаем вприкуску с твердым сахаром (кытлама).",
         "nl": "Eet warm bij het ontbijt met sterke thee op Erzurum-wijze met een hard suikerklontje (kıtlama).",
         "lt": "Valgykite šiltą pusryčiams su stipria arbata ir kietu cukraus gabalėliu (kıtlama)."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Su_B%C3%B6re%C4%9Fi.JPG/960px-Su_B%C3%B6re%C4%9Fi.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (TR)"
     }
   ],
   "eskisehir": [
@@ -3920,7 +3936,9 @@
         "ru": "Оторвите кусочек теплого кукурузного хлеба, макаите в смесь трав и наслаждайтесь за завтраком с черным чаем.",
         "nl": "Scheur een stuk warm maisbrood af, doop het in het kruidenmengsel en eet het bij het ontbijt met zwarte thee.",
         "lt": "Nusilaužkite šiltos kukurūzų duonos, pamirkykite į žolelių mišinį ir valgykite pusryčiams su juodąja arbata."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/M%C4%B1s%C4%B1r_ekme%C4%9Fi.jpg/960px-M%C4%B1s%C4%B1r_ekme%C4%9Fi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (TR)"
     },
     {
       "id": "giresun-dish-4",
@@ -4060,7 +4078,9 @@
         "ru": "Его едят горячим прямо из общей медной сковороды, обмакивая в него свежий деревенский хлеб.",
         "nl": "Het wordt heet gegeten uit een gedeelde koperen pan door er vers dorpsbrood in te dopen.",
         "lt": "Jis valgomas karštas tiesiai iš bendros varinės keptuvės, įmerkiant į jį šviežią kaimišką duoną."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Pestil.jpg/960px-Pestil.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (TR)"
     },
     {
       "id": "gumushane-dish-4",
@@ -4945,7 +4965,9 @@
         "ru": "Лучше всего есть его теплым прямо из печи, когда шоколадная начинка приятно тянется.",
         "nl": "Het lekkerst om warm te eten direct uit de oven, zodat de vulling heerlijk vloeibaar is.",
         "lt": "Geriausia valgyti šiltą tiesiai iš krosnies, kai šokoladinis įdaras maloniai skystas."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/%C4%B0zmir_bombas%C4%B1.jpg/960px-%C4%B0zmir_bombas%C4%B1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (EN)"
     }
   ],
   "kars": [
@@ -5369,7 +5391,9 @@
         "pl": "Tradycyjnie leżakowany w specjalnych glinianych dzbanach i pijany na zimno po posiłkach ze względu na dobroczynny wpływ na nerki.",
         "nl": "Traditioneel gerust in speciale kleikruiken en koud gedronken na de maaltijd vanwege de bekende voordelen voor de nieren.",
         "lt": "Tradiciškai brandinamas specialiose molinėse ąsočiuose ir geriamos šaltos po valgio dėl naudos inkstų sveikatai."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ankara_by_night_2013.jpg/960px-Ankara_by_night_2013.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (TR)"
     }
   ],
   "kirklareli": [
@@ -5509,7 +5533,9 @@
         "ru": "Его отламывают руками в горячем виде и едят на завтрак вместе с местными сырами и свежезаваренным турецким чаем.",
         "nl": "Warm met de hand gescheurd en gegeten tijdens het ontbijt, vergezeld van lokale kazen en vers zetwerk Turkse thee.",
         "lt": "Šiltas plėšomas rankomis ir valgomas per pusryčius su vietiniais sūriais bei šviežiai užplikyta turkiška arbata."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Lob_NARkult_09.JPG/960px-Lob_NARkult_09.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (EN)"
     }
   ],
   "kirsehir": [
@@ -6218,7 +6244,9 @@
         "ru": "Его едят на завтрак, обмакивая в свежезаваренный черный чай или подавая с сыром фета.",
         "nl": "Het wordt tijdens het ontbijt gegeten door het te dopen in vers zet zwarte thee of naast lokale kaas.",
         "lt": "Jis valgomas pusryčiams mirkant į ką tik užplikytą juodąją arbatą arba kartu su vietiniu sūriu."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Ka%27ak_bi_ajwa_%D9%83%D8%B9%D9%83_%D8%A8%D8%B9%D8%AC%D9%88%D8%A9.jpg/960px-Ka%27ak_bi_ajwa_%D9%83%D8%B9%D9%83_%D8%A8%D8%B9%D8%AC%D9%88%D8%A9.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (TR)"
     }
   ],
   "manisa": [
@@ -6749,7 +6777,9 @@
         "ru": "Политое оливковым маслом первого отжима с горным тимьяном, его едят при комнатной температуре или теплым вместе с домашним йогуртом.",
         "nl": "Besprenkeld met extra vierge olijfolie met bergtijm, wordt het op kamertemperatuur of lauw gegeten naast zelfgemaakte yoghurt.",
         "lt": "Apšlakstytas pirmojo spaudimo alyvuogių aliejumi su kalnų čiobreliais, valgomas kambario temperatūros arba šiltas su naminiu jogurtu."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Jan_van_Eyck_054-096.jpg/960px-Jan_van_Eyck_054-096.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (TR)"
     },
     {
       "id": "mugla-dish-4",
@@ -7741,7 +7771,9 @@
         "ru": "Местные жители обычно дают десерту немного остыть после выпечки и подают его к простому турецкому чаю или несладкому кофе.",
         "nl": "De lokale bevolking laat dit dessert na het bakken meestal even rusten en serveert het bij een eenvoudige Turkse thee of ongezoete koffie.",
         "lt": "Vietiniai gyventojai paprastai leidžia desertui šiek tiek pastovėti po kepimo ir patiekia jį su paprasta turkiška arbata arba nesaldinta kava."
-      }
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Baklava%281%29.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikipedia (TR)"
     },
     {
       "id": "samsun-dish-4",
@@ -7881,7 +7913,9 @@
         "ru": "Местные жители обычно наслаждаются этим гранатом в свежем виде, выжимая сок или съедая его как освежающий десерт после завтрака.",
         "nl": "De lokale bevolking geniet meestal vers van deze granaatappel door hem uit te persen of als verfrissend dessert na het ontbijt te eten.",
         "lt": "Vietiniai gyventojai paprastai mėgaujasi šiuo granatu šviežiu – išspaudžia sultis arba valgo kaip gaivų desertą po pusryčių."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pomegranate_Juice_%282019%29.jpg/960px-Pomegranate_Juice_%282019%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (TR)"
     },
     {
       "id": "siirt-dish-4",
@@ -8305,7 +8339,9 @@
         "ru": "Заказывайте теплым после текирдагских котлет с тахини, каймаком и орехами.",
         "nl": "Bestel warm direct na Tekirdağ-gehaktballetjes met tahini, kaymak en walnoten.",
         "lt": "Užsisakykite šiltą iškart po Tekirdago kotletų su tahini, kaimaku ir riešutais."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Hayrabolu_Dessert.jpg/960px-Hayrabolu_Dessert.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (TR)"
     },
     {
       "id": "tekirdag-dish-4",
@@ -8338,7 +8374,9 @@
         "ru": "Попробуйте запеченную в духовке версию теплой с шариком сливочного мороженого.",
         "nl": "Probeer de in de oven gebruinde versie warm met een bolletje roomijs.",
         "lt": "Išbandykite orkaitėje apskrudintą versiją šiltą su vanilinių ledų kaušeliu."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Peynir_helvas%C4%B1.JPG/960px-Peynir_helvas%C4%B1.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (TR)"
     }
   ],
   "tokat": [
@@ -9295,7 +9333,9 @@
         "ru": "Подается горячим с домашним чесночным йогуртом и естся ложкой.",
         "nl": "Het wordt heet geserveerd met huisgemaakte knoflookyoghurt ernaast en met een lepel gegeten.",
         "lt": "Patiekiamas karštas su naminiu česnakiniu jogurtu šone ir valgomas šaukštu."
-      }
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Mad%C4%B1mak.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikipedia (TR)"
     },
     {
       "id": "yozgat-dish-4",
@@ -9470,7 +9510,9 @@
         "ru": "Употребляется в горячем виде на завтрак, макая в него свежий деревенский хлеб, идеально в сочетании со свежезаваренным черным чаем.",
         "nl": "Wordt heet gegeten bij het ontbijt door er vers dorpsbrood in te dopen, bij voorkeur vergezeld door vers zet zwarte thee.",
         "lt": "Valgoma karšta pusryčiams mirkant šviežią kaimišką duoną, geriausiai užsigeriant šviežiai užplikyta juodąja arbata."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sigara_B%C3%B6rek.jpg/960px-Sigara_B%C3%B6rek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (EN)"
     }
   ],
   "aksaray": [
@@ -9717,7 +9759,9 @@
         "ru": "Лучше всего употреблять за завтраком в сопровождении свежезаваренного чая и местного сыра.",
         "nl": "Het wordt het best gegeten tijdens het ontbijt naast vers zet zwarte thee en lokale kaas.",
         "lt": "Geriausia valgyti pusryčiams kartu su šviežiai užplikyta juodąja arbata ir vietiniu sūriu."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Baked_kete_photo.jpg/960px-Baked_kete_photo.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (TR)"
     },
     {
       "id": "bayburt-dish-4",
@@ -10283,7 +10327,9 @@
         "ru": "Местные жители обычно предпочитают есть это великолепное мясо на обед руками, запивая айраном и закусывая свежим лавашом с луком.",
         "nl": "De lokale bevolking eet dit geweldige vlees meestal als lunch met de handen, vergezeld van vers lavasbrood en ui.",
         "lt": "Vietiniai gyventojai paprastai preferuoja šią nuostabią mėsą valgyti pietums rankomis, kartu su šviežia lavašo duona ir svogūnais."
-      }
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Siirt_b%C3%BCryan_kebab%C4%B1_4.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCredit": "Wikipedia (TR)"
     },
     {
       "id": "sirnak-dish-4",
@@ -10458,7 +10504,9 @@
         "ru": "Широко употребляется жаркими летними месяцами со льдом в качестве освежающего дополнения к еде.",
         "nl": "Wordt tijdens de hete zomermaanden royaal gedronken met ijs als Verfrissende begeleider bij maaltijden.",
         "lt": "Karštais vasaros mėnesiais gausiai geriamos su ledu kaip gaivus maisto palydovas."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Afza_Syrup_%28Lal_sharbat%29.JPG/960px-Afza_Syrup_%28Lal_sharbat%29.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (TR)"
     }
   ],
   "ardahan": [
@@ -11025,7 +11073,9 @@
         "ru": "Обычно местные жители едят его порезанным на кусочки за воскресным завтраком в сопровождении деревенского чая.",
         "nl": "Meestal door locals gegeten in plakken tijdens de weekendontbijtjes met een glas versgezette thee.",
         "lt": "Vietinių gyventojų dažniausiai valgomas supjaustytas gabalėliais savaitgalio pusryčių metu su kaimiška arbata."
-      }
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Su_B%C3%B6re%C4%9Fi.JPG/960px-Su_B%C3%B6re%C4%9Fi.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "Wikipedia (TR)"
     }
   ],
   "kilis": [
