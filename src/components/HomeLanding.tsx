@@ -659,7 +659,7 @@ export default function HomeLanding({
                         nl: "Zoek een stad of streek (Cappadocië, Istanbul, Antalya...)",
                         lt: "Ieškok miesto ar vietos (Kapadokija, Stambulas, Antalija...)",
                       })}
-                      className="w-full bg-transparent px-3 py-2.5 text-sm text-[#101e24] placeholder:text-[#5b6c72] focus:outline-none"
+                      className="w-full bg-transparent px-3 py-2.5 text-sm text-[#101e24] placeholder:text-slate-400 focus:outline-none"
                     />
                     {searchQuery && (
                       <button
@@ -762,81 +762,102 @@ export default function HomeLanding({
               </motion.div>
 
               {/* ============================================================
-                  TILTED 2-PHONE INTERACTIVE SHOWCASE ("Without vs. With Packer")
+                  TILTED 2-PHONE INTERACTIVE SHOWCASE (Places & Local Food)
                   ============================================================ */}
               <div
                 id="demo"
                 onMouseEnter={() => setIsPaused(true)}
                 onMouseLeave={() => setIsPaused(false)}
-                className="relative mx-auto mt-12 sm:mt-16 max-w-[820px]"
+                className="relative mx-auto mt-12 sm:mt-16 max-w-[840px]"
               >
-                <div className="grid grid-cols-1 sm:grid-cols-[1fr_auto_1fr] items-center gap-6 sm:gap-4">
-                  {/* LEFT PHONE: Generic Tourist Traps (-3.5deg) */}
+                <div className="grid grid-cols-1 sm:grid-cols-[1fr_auto_1fr] items-center gap-6 sm:gap-5">
+                  {/* LEFT PHONE: City Cover & UNESCO Map Guide (-3deg, clickable) */}
                   <div className="flex flex-col items-center">
                     <span className="font-hand tyl-mark-muted mb-3 -rotate-2 text-[22px] sm:text-[24px] font-bold text-[#102c30]">
                       {t(language, {
-                        tr: "Turist tuzağı",
-                        en: "Without Packer",
-                        de: "Ohne Packer",
-                        pl: "Bez Packera",
-                        ru: "Без Packer",
-                        nl: "Zonder Packer",
-                        lt: "Be Packer",
+                        tr: "Keşfet & Harita",
+                        en: "Explore & Map",
+                        de: "Entdecken & Karte",
+                        pl: "Odkrywaj i Mapa",
+                        ru: "Места и Карта",
+                        nl: "Ontdek & Kaart",
+                        lt: "Atrask ir Žemėlapis",
                       })}
                     </span>
 
-                    <div className="tyl-phone-frame w-[250px] sm:w-[270px] -rotate-2 sm:-rotate-[3.5deg] rounded-[34px] bg-white p-3.5 text-left transition duration-300 hover:rotate-0">
-                      <div className="mx-auto mb-3 h-1.5 w-14 rounded-full bg-slate-200" />
-                      <AnimatePresence mode="wait">
-                        <motion.div
-                          key={`trap-${currentShowcase.cityId}`}
-                          initial={{ opacity: 0, y: 6 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          exit={{ opacity: 0, y: -6 }}
-                          transition={{ duration: 0.25 }}
-                          className="space-y-2.5"
-                        >
-                          <div className="flex items-center justify-between text-[11px] font-semibold text-slate-400">
-                            <span>{currentShowcase.trapTitle[language]}</span>
-                            <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[9px] text-slate-500">
-                              AD
-                            </span>
-                          </div>
-
-                          <div className="h-24 rounded-2xl bg-slate-100 p-3 flex flex-col justify-between">
-                            <div className="h-2.5 w-28 rounded bg-slate-200" />
-                            <div className="space-y-1.5">
-                              <div className="text-[11px] font-semibold text-slate-600 leading-snug">
-                                {currentShowcase.trapLine1[language]}
+                    <button
+                      type="button"
+                      onClick={() => onSelectCity(currentShowcase.cityId, "places")}
+                      className="tyl-phone-frame group w-[264px] sm:w-[280px] -rotate-1 sm:-rotate-[3deg] rounded-[34px] bg-[#0b1326] p-2.5 text-left transition duration-300 hover:rotate-0 hover:-translate-y-1 cursor-pointer"
+                    >
+                      <div className="relative overflow-hidden rounded-[26px] bg-[#0f1c2e]">
+                        <AnimatePresence mode="wait">
+                          <motion.div
+                            key={`places-${currentShowcase.cityId}`}
+                            initial={{ opacity: 0, scale: 0.98 }}
+                            animate={{ opacity: 1, scale: 1 }}
+                            exit={{ opacity: 0, scale: 0.98 }}
+                            transition={{ duration: 0.28 }}
+                          >
+                            <div className="relative h-44 w-full overflow-hidden">
+                              <img
+                                src={currentShowcase.image}
+                                alt={currentShowcase.title[language]}
+                                className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                              />
+                              <div className="absolute inset-0 bg-gradient-to-t from-[#0b1326] via-[#0b1326]/20 to-transparent" />
+                              <div
+                                className="absolute top-3 left-3 inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[10px] font-bold shadow-xs"
+                                style={{ backgroundColor: "rgba(255,255,255,0.94)", color: "#101e24" }}
+                              >
+                                <Landmark className="w-3 h-3 text-[#0b6e4f]" />
+                                <span>{currentShowcase.badge[language]}</span>
                               </div>
-                              <div className="h-2 w-20 rounded bg-slate-200" />
+                              <div className="absolute bottom-3 left-3.5 right-3.5 text-white">
+                                <div className="font-editorial text-xl font-bold tracking-tight">
+                                  {currentShowcase.title[language]}
+                                </div>
+                              </div>
                             </div>
-                          </div>
 
-                          <div className="rounded-xl border border-slate-100 bg-slate-50/80 p-2.5 space-y-1.5">
-                            <div className="text-[11px] font-medium text-slate-500 leading-snug">
-                              {currentShowcase.trapLine2[language]}
-                            </div>
-                            <div className="flex gap-1.5">
-                              <span className="h-5 w-16 rounded-md bg-slate-200/80" />
-                              <span className="h-5 w-14 rounded-md bg-slate-200/60" />
-                            </div>
-                          </div>
+                            <div className="p-3 space-y-2.5 bg-[#101c2e] text-white">
+                              <div className="flex items-center gap-2 rounded-xl bg-white/8 px-2.5 py-2 text-[11px] text-white/85">
+                                <MapPin className="w-3.5 h-3.5 text-[#8ce5cb] shrink-0" />
+                                <span className="truncate">
+                                  {t(language, {
+                                    tr: "İnteraktif harita & rota planlayıcı",
+                                    en: "Interactive map & route planner",
+                                    de: "Interaktive Karte & Routenplaner",
+                                    pl: "Interaktywna mapa i planer trasy",
+                                    ru: "Интерактивная карта и маршрут",
+                                    nl: "Interactieve kaart & routeplanner",
+                                    lt: "Interaktyvus žemėlapis ir maršrutas",
+                                  })}
+                                </span>
+                              </div>
 
-                          <div className="rounded-xl border border-dashed border-slate-200 py-2 text-center text-[10px] font-medium text-slate-400">
-                            {t(language, {
-                              tr: "Devam etmek için üye ol...",
-                              en: "Sign up to unlock tips...",
-                              de: "Anmelden für Tipps...",
-                              pl: "Zarejestruj się...",
-                              ru: "Войдите, чтобы читать...",
-                              nl: "Log in om verder te lezen...",
-                              lt: "Prisijunkite, kad matytumėte...",
-                            })}
-                          </div>
-                        </motion.div>
-                      </AnimatePresence>
-                    </div>
+                              <div
+                                className="flex items-center justify-between rounded-xl px-3 py-2 text-[11px] font-bold"
+                                style={{ backgroundColor: "#8ce5cb", color: "#101e24" }}
+                              >
+                                <span>
+                                  {t(language, {
+                                    tr: "Haritada aç",
+                                    en: "Open on map",
+                                    de: "Auf Karte öffnen",
+                                    pl: "Otwórz na mapie",
+                                    ru: "Открыть на карте",
+                                    nl: "Open op kaart",
+                                    lt: "Atidaryti žemėlapyje",
+                                  })}
+                                </span>
+                                <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
+                              </div>
+                            </div>
+                          </motion.div>
+                        </AnimatePresence>
+                      </div>
+                    </button>
                   </div>
 
                   {/* CENTER CURVED ARROW + PACKER + CONTROLS */}
@@ -882,15 +903,15 @@ export default function HomeLanding({
                           strokeLinejoin="round"
                         />
                       </svg>
-                      <span className="font-hand text-[15px] font-bold text-[#173633]">
+                      <span className="font-hand text-[16px] font-bold text-[#173633]">
                         {t(language, {
-                          tr: "değiştir",
-                          en: "next",
-                          de: "weiter",
-                          pl: "dalej",
-                          ru: "далее",
-                          nl: "volgende",
-                          lt: "kitas",
+                          tr: "başka şehir",
+                          en: "next city",
+                          de: "nächste Stadt",
+                          pl: "inne miasto",
+                          ru: "другой город",
+                          nl: "volgende stad",
+                          lt: "kitas miestas",
                         })}
                       </span>
                     </button>
@@ -899,7 +920,8 @@ export default function HomeLanding({
                       type="button"
                       onClick={() => setIsPaused((p) => !p)}
                       aria-label={isPaused ? "Play" : "Pause"}
-                      className="inline-flex h-7 w-7 items-center justify-center rounded-full border border-[#102c30]/15 bg-white/80 text-[#102c30] transition hover:bg-white cursor-pointer"
+                      style={{ backgroundColor: "rgba(255,255,255,0.88)", color: "#102c30" }}
+                      className="inline-flex h-7 w-7 items-center justify-center rounded-full border border-[#102c30]/15 transition hover:scale-105 cursor-pointer"
                     >
                       {isPaused ? (
                         <Play className="w-3 h-3" />
@@ -909,82 +931,93 @@ export default function HomeLanding({
                     </button>
                   </div>
 
-                  {/* RIGHT PHONE: With Packer (+3deg, Clickable to open city!) */}
+                  {/* RIGHT PHONE: Local Food & Packer Insider Tip (+3deg, clickable) */}
                   <div className="flex flex-col items-center">
                     <span className="font-hand tyl-mark-mint mb-3 rotate-2 text-[22px] sm:text-[24px] font-bold text-[#102c30]">
                       {t(language, {
-                        tr: "Packer ile yerlisi gibi",
-                        en: "With Packer",
-                        de: "Mit Packer",
-                        pl: "Z Packerem",
-                        ru: "С Packer",
-                        nl: "Met Packer",
-                        lt: "Su Packer",
+                        tr: "Ne Yenir? & Tüyo",
+                        en: "Local Food & Tips",
+                        de: "Küche & Insider-Tipp",
+                        pl: "Kuchnia i Porady",
+                        ru: "Кухня и Советы",
+                        nl: "Eten & Lokale Tip",
+                        lt: "Maistas ir Patarimai",
                       })}
                     </span>
 
                     <button
                       type="button"
-                      onClick={() => onSelectCity(currentShowcase.cityId)}
-                      className="tyl-phone-frame group w-[260px] sm:w-[282px] rotate-1 sm:rotate-[3deg] rounded-[34px] bg-[#0b1326] p-2.5 text-left transition duration-300 hover:rotate-0 hover:-translate-y-1 cursor-pointer"
+                      onClick={() => onSelectCity(currentShowcase.cityId, "dishes")}
+                      className="tyl-phone-frame group w-[264px] sm:w-[280px] rotate-1 sm:rotate-[3deg] rounded-[34px] p-3.5 text-left transition duration-300 hover:rotate-0 hover:-translate-y-1 cursor-pointer"
+                      style={{ backgroundColor: "#ffffff", color: "#101e24" }}
                     >
-                      <div className="relative overflow-hidden rounded-[26px] bg-[#0f1c2e]">
-                        <AnimatePresence mode="wait">
-                          <motion.div
-                            key={`good-${currentShowcase.cityId}`}
-                            initial={{ opacity: 0, scale: 0.98 }}
-                            animate={{ opacity: 1, scale: 1 }}
-                            exit={{ opacity: 0, scale: 0.98 }}
-                            transition={{ duration: 0.28 }}
+                      <div
+                        className="mx-auto mb-3 h-1.5 w-14 rounded-full"
+                        style={{ backgroundColor: "#e2e8f0" }}
+                      />
+                      <AnimatePresence mode="wait">
+                        <motion.div
+                          key={`tips-${currentShowcase.cityId}`}
+                          initial={{ opacity: 0, y: 6 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          exit={{ opacity: 0, y: -6 }}
+                          transition={{ duration: 0.25 }}
+                          className="space-y-2.5"
+                        >
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="text-[11px] font-bold uppercase tracking-wider text-[#547064]">
+                              {currentShowcase.title[language]}
+                            </span>
+                            <span
+                              className="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-bold"
+                              style={{ backgroundColor: "#e7eee8", color: "#102c30" }}
+                            >
+                              <Utensils className="w-2.5 h-2.5" />
+                              <span>
+                                {t(language, {
+                                  tr: "Yöresel",
+                                  en: "Local",
+                                  de: "Lokal",
+                                  pl: "Lokalne",
+                                  ru: "Местное",
+                                  nl: "Lokaal",
+                                  lt: "Vietinis",
+                                })}
+                              </span>
+                            </span>
+                          </div>
+
+                          <div
+                            className="rounded-2xl p-3"
+                            style={{ backgroundColor: "#fafaf6", border: "1px solid #e6ece8" }}
                           >
-                            {/* Real City Cover */}
-                            <div className="relative h-44 w-full overflow-hidden">
-                              <img
-                                src={currentShowcase.image}
-                                alt={currentShowcase.title[language]}
-                                className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
-                              />
-                              <div className="absolute inset-0 bg-gradient-to-t from-[#0b1326] via-[#0b1326]/20 to-transparent" />
-                              <div className="absolute top-3 left-3 inline-flex items-center gap-1 rounded-full bg-white/90 px-2.5 py-0.5 text-[10px] font-bold text-[#101e24] shadow-xs">
-                                <Landmark className="w-3 h-3 text-[#0b6e4f]" />
-                                <span>{currentShowcase.badge[language]}</span>
-                              </div>
-                              <div className="absolute bottom-3 left-3.5 right-3.5 text-white">
-                                <div className="font-editorial text-xl font-bold tracking-tight">
-                                  {currentShowcase.title[language]}
-                                </div>
-                              </div>
+                            <div className="text-[13px] font-bold leading-snug text-[#101e24]">
+                              {currentShowcase.dish[language]}
                             </div>
+                            <p className="mt-1.5 text-[11px] leading-relaxed text-[#47565b] line-clamp-3">
+                              “{currentShowcase.packerTip[language]}”
+                            </p>
+                          </div>
 
-                            {/* Local Food & Open Action inside phone */}
-                            <div className="p-3 space-y-2.5 bg-[#101c2e] text-white">
-                              <div className="flex items-center justify-between gap-2 rounded-xl bg-white/8 px-2.5 py-2">
-                                <div className="flex items-center gap-2 min-w-0">
-                                  <Utensils className="w-3.5 h-3.5 text-[#8ce5cb] shrink-0" />
-                                  <span className="text-[11px] font-semibold text-white/90 truncate">
-                                    {currentShowcase.dish[language]}
-                                  </span>
-                                </div>
-                              </div>
-
-                              <div className="flex items-center justify-between rounded-xl bg-[#8ce5cb] px-3 py-2 text-[11px] font-bold text-[#101e24]">
-                                <span>
-                                  {t(language, {
-                                    tr: "Rehberi hemen aç",
-                                    en: "Open city guide",
-                                    de: "Stadtführer öffnen",
-                                    pl: "Otwórz przewodnik",
-                                    ru: "Открыть гид",
-                                    nl: "Open stadsgids",
-                                    lt: "Atidaryti gidą",
-                                  })}
-                                </span>
-                                <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
-                              </div>
-                            </div>
-                          </motion.div>
-                        </AnimatePresence>
-                      </div>
+                          <div
+                            className="flex items-center justify-between rounded-xl px-3 py-2 text-[11px] font-bold"
+                            style={{ backgroundColor: "#101b20", color: "#ffffff" }}
+                          >
+                            <span>
+                              {t(language, {
+                                tr: "Yöresel tatları gör",
+                                en: "See local dishes",
+                                de: "Gerichte ansehen",
+                                pl: "Zobacz dania",
+                                ru: "Смотреть блюда",
+                                nl: "Bekijk gerechten",
+                                lt: "Žiūrėti patiekalus",
+                              })}
+                            </span>
+                            <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
+                          </div>
+                        </motion.div>
+                      </AnimatePresence>
                     </button>
                   </div>
                 </div>
